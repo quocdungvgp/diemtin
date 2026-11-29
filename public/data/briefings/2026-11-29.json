@@ -1,0 +1,295 @@
+{
+ "date": "2026-11-29",
+ "generatedAt": "2026-11-29T01:32:42.393Z",
+ "publishAt": "2026-11-29T02:00:00.000Z",
+ "aiProvider": "none",
+ "kpis": {
+  "totalNewDocs": 0,
+  "xpxdHoanCong": 0,
+  "gcn": 0,
+  "tieuChuan": 0,
+  "gpmb": 0,
+  "nhaO": 0,
+  "totalNews": 30
+ },
+ "legalDocuments": [],
+ "analyses": [],
+ "news": [
+  {
+   "id": "r167",
+   "category": "bat-dong-san",
+   "title": "Gần 34 triệu USD 'rót' vào Trung tâm Tài chính quốc tế tại Đà Nẵng",
+   "summary": "Trung tâm Tài chính quốc tế Việt Nam tại TP. Đà Nẵng (VIFC-DN) vừa có thêm 11 doanh nghiệp thành viên, với tổng vốn điều lệ đăng ký gần 34 triệu USD. Cùng với mở rộng mạng lưới, VIFC-DN bước đầu ghi nhận các hợp đồng, ca",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/gan-34-trieu-usd-rot-vao-trung-tam-tai-chinh-quoc-te-tai-da-nang-188261128211241614.chn",
+   "publishedAt": "2026-11-28T14:12:00.000Z"
+  },
+  {
+   "id": "r8",
+   "category": "kinh-te",
+   "title": "Doanh nghiệp đề xuất mở rộng nguồn thu từ pin lưu trữ điện",
+   "summary": "Doanh nghiệp đề xuất trả phí cho các dịch vụ pin lưu trữ cung cấp cho lưới điện, như điều tần, điều áp, để nhà đầu tư có thêm nguồn thu dài hạn.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/doanh-nghiep-de-xuat-mo-rong-nguon-thu-tu-pin-luu-tru-dien-5150055.html",
+   "publishedAt": "2026-11-28T17:02:00.000Z"
+  },
+  {
+   "id": "r15",
+   "category": "bat-dong-san",
+   "title": "Nhà nghỉ dưỡng lắp ghép bằng gỗ nằm giữa sông và biển",
+   "summary": "Thiết kế công trình ưu tiên sử dụng vật liệu thân thiện với môi trường, kết hợp các giải pháp kiến trúc nhằm thích nghi với điều kiện khí hậu nhiệt đới.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nha-nghi-duong-lap-ghep-bang-go-nam-giua-song-va-bien-5149942.html",
+   "publishedAt": "2026-11-28T23:02:01.000Z"
+  },
+  {
+   "id": "r17",
+   "category": "bat-dong-san",
+   "title": "TP HCM muốn giãn dân, mỗi cực đô thị phải tạo việc làm",
+   "summary": "Quy hoạch đa cực chỉ hiệu quả khi mỗi khu vực mới có việc làm, dịch vụ và hạ tầng đủ sức giữ chân cư dân, thay vì chỉ tạo thêm nơi ở, theo chuyên gia.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tp-hcm-muon-gian-dan-moi-cuc-do-thi-phai-tao-viec-lam-5150008.html",
+   "publishedAt": "2026-11-28T09:04:38.000Z"
+  },
+  {
+   "id": "r38",
+   "category": "thoi-su",
+   "title": "TP.HCM tăng trưởng hai con số năm 2026: Tháo đúng từng điểm nghẽn để đạt mục tiêu",
+   "summary": "Theo PGS.TS Phạm Thị Thanh Xuân, để hiện thực hóa mục tiêu tăng trưởng hai con số, TP.HCM không chỉ huy động thêm nguồn lực mà phải nhận diện đúng điểm nghẽn, xác định rõ trách nhiệm và đo hiệu quả điều hành bằng số nút ",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tphcm-tang-truong-hai-con-so-nam-2026-thao-dung-tung-diem-nghen-de-dat-muc-tieu-100261128190010553.htm",
+   "publishedAt": "2026-11-28T14:11:00.000Z"
+  },
+  {
+   "id": "r54",
+   "category": "thoi-su",
+   "title": "Đề xuất tăng lương, giảm bớt tăng ca cho công nhân",
+   "summary": "Dù lương tối thiểu vùng tăng 7,8% từ ngày 1-1-2027, nhiều công nhân vẫn phải làm thêm giờ để tăng thu nhập.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/de-xuat-tang-luong-giam-bot-tang-ca-cho-cong-nhan-100261128144024984.htm",
+   "publishedAt": "2026-11-28T09:55:00.000Z"
+  },
+  {
+   "id": "r55",
+   "category": "thoi-su",
+   "title": "Thủ tướng Lê Minh Hưng gặp Thủ tướng Campuchia Hun Manet",
+   "summary": "Sáng 28-11, tại Trụ sở Chính phủ, Thủ tướng Lê Minh Hưng đã gặp Thủ tướng Campuchia Hun Manet trước thềm hai hội nghị liên quan Mekong.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/thu-tuong-le-minh-hung-gap-thu-tuong-campuchia-hun-manet-100261128162628068.htm",
+   "publishedAt": "2026-11-28T09:52:00.000Z"
+  },
+  {
+   "id": "r75",
+   "category": "the-gioi",
+   "title": "Ông trùm hàng hiệu LVMH xác nhận đến 95 tuổi mới nghỉ hưu",
+   "summary": "Ở tuổi 77, ông chủ đế chế thời trang LVMH Bernard Arnault vừa nâng giới hạn tuổi giữ chức lên 95, mở đường để tiếp tục kiểm soát tập đoàn hàng xa xỉ hàng đầu thế giới thêm 18 năm.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/ong-trum-hang-hieu-lvmh-xac-nhan-den-95-tuoi-moi-nghi-huu-10026112820474495.htm",
+   "publishedAt": "2026-11-28T14:19:00.000Z"
+  },
+  {
+   "id": "r88",
+   "category": "kinh-te",
+   "title": "Vibrant HCMC: Kích cầu không chỉ là chuyện mua nhiều, bán nhiều",
+   "summary": "Trong một nền kinh tế đô thị có quy mô lớn và mức độ kết nối cao như TP.HCM, kích cầu tiêu dùng không đơn thuần là tạo thêm những đợt giảm giá hay khuyến mại để người dân mua sắm nhiều hơn.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/vibrant-hcmc-kich-cau-khong-chi-la-chuyen-mua-nhieu-ban-nhieu-100261128123446817.htm",
+   "publishedAt": "2026-11-28T12:14:00.000Z"
+  },
+  {
+   "id": "r134",
+   "category": "the-gioi",
+   "title": "Kịch bản 'sát hạch' kinh tế châu Á - Thái Bình Dương",
+   "summary": "Được đánh giá vẫn kiên cường nhưng kinh tế châu Á - Thái Bình Dương (APAC) đang suy giảm về khả năng kiểm soát các cú sốc tiếp, nên vấn đề của kinh tế khu vực này trong năm 2027 không phải có thể chịu thêm cú sốc nữa hay",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/kich-ban-sat-hach-kinh-te-chau-a-thai-binh-duong-185261128221648829.htm",
+   "publishedAt": "2026-11-28T23:12:00.000Z"
+  },
+  {
+   "id": "r148",
+   "category": "kinh-te",
+   "title": "Hệ số K thấp để 'khoan sức dân'",
+   "summary": "UBND TP.HCM vừa ban hành Quyết định phê duyệt dự án xây dựng hệ số điều chỉnh giá đất (hệ số K) năm 2027 trên địa bàn TP.HCM, áp dụng từ ngày 1.1.2027. Hệ số K cùng bảng giá đất dùng để tính tiền sử dụng đất, tiền thuê đ",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/he-so-k-thap-de-khoan-suc-dan-185261128201329814.htm",
+   "publishedAt": "2026-11-28T23:00:00.000Z"
+  },
+  {
+   "id": "r169",
+   "category": "bat-dong-san",
+   "title": "TPHCM: Sớm bồi thường nhà đất mở rộng đường Tôn Thất Thuyết",
+   "summary": "TPHCM đặt mục tiêu hoàn thành công tác bồi thường, hỗ trợ, tái định cư, thu hồi đất và bàn giao mặt bằng dự án mở rộng đường Tôn Thất Thuyết trước ngày 31/3/2027.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/tphcm-som-boi-thuong-nha-dat-mo-rong-duong-ton-that-thuyet-188261128193255173.chn",
+   "publishedAt": "2026-11-28T13:07:00.000Z"
+  },
+  {
+   "id": "r172",
+   "category": "thoi-su",
+   "title": "Điện Biên khơi thông tiềm năng thủy điện, tạo động lực tăng trưởng mới",
+   "summary": "VTV.vn - Từ lợi thế thủy năng, Điện Biên thu hút đầu tư vào các dự án năng lượng, tạo động lực tăng trưởng, tăng thu ngân sách và mở thêm sinh kế cho người dân vùng cao, biên giới.",
+   "sourceName": "VTV",
+   "sourceUrl": "https://vtv.vn/dien-bien-khoi-thong-tiem-nang-thuy-dien-tao-dong-luc-tang-truong-moi-100261128172806659.htm",
+   "publishedAt": "2026-11-28T23:06:00.000Z"
+  },
+  {
+   "id": "r180",
+   "category": "the-gioi",
+   "title": "Nga gia hạn lệnh cấm xuất khẩu nhiên liệu hàng không",
+   "summary": "VTV.vn - Chính phủ Nga đã phê duyệt việc gia hạn hạn chế xuất khẩu nhiên liệu hàng không thêm 4 tháng, đến tháng 3/2027.",
+   "sourceName": "VTV",
+   "sourceUrl": "https://vtv.vn/nga-gia-han-lenh-cam-xuat-khau-nhien-lieu-hang-khong-100261128180412391.htm",
+   "publishedAt": "2026-11-28T23:00:00.000Z"
+  },
+  {
+   "id": "r188",
+   "category": "the-gioi",
+   "title": "Nga đưa tàu ngầm hạt nhân Perm vào biên chế",
+   "summary": "VTV.vn - Nga tiếp tục củng cố năng lực hải quân với việc đưa thêm một tàu ngầm hạt nhân mang tên lửa vào biên chế.",
+   "sourceName": "VTV",
+   "sourceUrl": "https://vtv.vn/nga-dua-tau-ngam-hat-nhan-perm-vao-bien-che-100261128125148582.htm",
+   "publishedAt": "2026-11-28T09:08:00.000Z"
+  },
+  {
+   "id": "r199",
+   "category": "kinh-te",
+   "title": "OPEC+ gặp khó trong đàm phán sản lượng dầu năm 2027",
+   "summary": "VTV.vn - OPEC+ đối mặt bất đồng về hạn ngạch, khiến kế hoạch sản lượng dầu năm 2027 thêm khó khăn.",
+   "sourceName": "VTV",
+   "sourceUrl": "https://vtv.vn/opec-gap-kho-trong-dam-phan-san-luong-dau-nam-2027-100261128070309535.htm",
+   "publishedAt": "2026-11-28T23:42:00.000Z"
+  },
+  {
+   "id": "r203",
+   "category": "kinh-te",
+   "title": "Vay nước ngoài bằng ngoại tệ khác, có phải mở thêm tài khoản?",
+   "summary": "VTV.vn - Ngân hàng Nhà nước hướng dẫn doanh nghiệp có vốn đầu tư trực tiếp nước ngoài sử dụng tài khoản vốn đầu tư để rút vốn, trả nợ khoản vay nước ngoài bằng ngoại tệ khác.",
+   "sourceName": "VTV",
+   "sourceUrl": "https://vtv.vn/vay-nuoc-ngoai-bang-ngoai-te-khac-co-phai-mo-them-tai-khoan-100261128062101161.htm",
+   "publishedAt": "2026-11-28T11:38:00.000Z"
+  },
+  {
+   "id": "r204",
+   "category": "kinh-te",
+   "title": "Đường sắt tiếp nhận thêm lô đầu máy mới, tăng cường sức kéo sẵn sàng phục vụ cao điểm vận tải Tết",
+   "summary": "VTV.vn - Tập đoàn Đường sắt quốc gia Việt Nam (VNR) đã tiếp nhận lô đầu máy diesel thế hệ mới D19E, bổ sung năng lực sức kéo nhằm phục vụ cao điểm vận tải Tết.",
+   "sourceName": "VTV",
+   "sourceUrl": "https://vtv.vn/duong-sat-tiep-nhan-them-lo-dau-may-moi-tang-cuong-suc-keo-san-sang-phuc-vu-cao-diem-van-tai-tet-100261125100338697.htm",
+   "publishedAt": "2026-11-28T11:38:00.000Z"
+  },
+  {
+   "id": "r0",
+   "category": "thoi-su",
+   "title": "Ký ức về kiến trúc sư giúp Hội An hồi sinh",
+   "summary": "Thập niên 1980, kiến trúc sư Kazimierz Kwiatkowski tình cờ đến Hội An rồi say mê, kiên trì đo vẽ và bảo vệ các nếp nhà cổ trước nguy cơ bị lãng quên.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ky-uc-ve-kien-truc-su-giup-hoi-an-hoi-sinh-5149792.html",
+   "publishedAt": "2026-11-28T17:00:00.000Z"
+  },
+  {
+   "id": "r1",
+   "category": "thoi-su",
+   "title": "Giải cứu 20 trẻ mầm non khi nước tràn vào lớp",
+   "summary": "Nước tràn vào lớp khi 20 trẻ đang ngủ trưa, lực lượng cứu hộ phải lội nước, dùng phao đưa các em ra ngoài an toàn, chiều 28/11.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/giai-cuu-20-tre-mam-non-khi-nuoc-tran-vao-lop-5150071.html",
+   "publishedAt": "2026-11-28T12:51:36.000Z"
+  },
+  {
+   "id": "r16",
+   "category": "bat-dong-san",
+   "title": "Tân Á Đại Thành làm khu đô thị đa mục tiêu gần 300 ha tại Hà Nội",
+   "summary": "Chiều 28/11, Tân Á Đại Thành khởi công dự án gần 300 ha tại Bồ Đề, Long Biên, Bát Tràng - khu đô thị đa mục tiêu thứ 5 tại Hà Nội.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tan-a-dai-thanh-lam-khu-do-thi-da-muc-tieu-gan-300-ha-tai-ha-noi-5150005.html",
+   "publishedAt": "2026-11-28T09:58:24.000Z"
+  },
+  {
+   "id": "r18",
+   "category": "bat-dong-san",
+   "title": "Dự án ven biển dành 3 ha làm không gian công cộng",
+   "summary": "Tổ hợp đô thị, du lịch biển DAP, DAP1 và DAP2 rộng 39 ha tại bãi biển Non Nước (Đà Nẵng) vừa tái khởi động sáng 28/11, bố trí 3 ha làm bãi tắm và công viên công cộng.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/du-an-ven-bien-danh-3-ha-lam-khong-gian-cong-cong-5149961.html",
+   "publishedAt": "2026-11-28T08:01:52.000Z"
+  },
+  {
+   "id": "r19",
+   "category": "the-gioi",
+   "title": "Động đất, dư chấn làm rung chuyển Los Angeles",
+   "summary": "Trận động đất mạnh 5 độ xảy ra ngoài khơi bang California, làm rung lắc cửa sổ ở Los Angeles và buộc một máy bay hủy hạ cánh.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/dong-dat-du-chan-lam-rung-chuyen-los-angeles-5150131.html",
+   "publishedAt": "2026-11-28T23:51:52.000Z"
+  },
+  {
+   "id": "r20",
+   "category": "the-gioi",
+   "title": "Chiến thuật 'đánh bồi' của Iran với tàu dầu qua Hormuz",
+   "summary": "Iran tăng cường áp dụng chiến thuật đánh bồi, tập kích nhiều lần vào một mục tiêu, nhằm ngăn các tàu dầu né tránh sự kiểm soát của Tehran khi qua Hormuz.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/chien-thuat-danh-boi-cua-iran-voi-tau-dau-qua-hormuz-5150107.html",
+   "publishedAt": "2026-11-28T23:00:00.000Z"
+  },
+  {
+   "id": "r64",
+   "category": "cong-nghe",
+   "title": "Mỏ vàng lớn nhất Trung Quốc",
+   "summary": "Các nhà nghiên cứu phát hiện mỏ Đại Đồng Câu chứa 1.444 tấn vàng hình thành qua nhiều sự kiện địa chất chủ yếu vào đầu kỷ Phấn Trắng.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/mo-vang-lon-nhat-trung-quoc-5149726.html",
+   "publishedAt": "2026-11-28T17:00:00.000Z"
+  },
+  {
+   "id": "r65",
+   "category": "cong-nghe",
+   "title": "Apple có thể phát triển iPad gập giá 5.000 USD",
+   "summary": "Sau khi gia nhập thị trường smartphone gập với iPhone Duo, Apple được cho là đang nghiên cứu một mẫu iPad gập kích thước lớn mang mã Project J312.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/apple-co-the-phat-trien-ipad-gap-gia-5-000-usd-5150090.html",
+   "publishedAt": "2026-11-29T00:00:00.000Z"
+  },
+  {
+   "id": "r66",
+   "category": "cong-nghe",
+   "title": "Singapore đàm phán với Mỹ để duy trì nguồn chip AI tiên tiến",
+   "summary": "Sau thông tin Nvidia dừng vận chuyển chip đến Singapore, Phó thủ tướng nước này thông báo đang trao đổi với Mỹ và doanh nghiệp trong nước.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/singapore-dam-phan-voi-my-de-duy-tri-nguon-chip-ai-tien-tien-5150013.html",
+   "publishedAt": "2026-11-28T09:10:12.000Z"
+  },
+  {
+   "id": "r67",
+   "category": "cong-nghe",
+   "title": "Bộ phận kiểm duyệt nội dung Meta rối loạn",
+   "summary": "Meta đẩy mạnh thay thế người kiểm duyệt bằng AI, khiến nhiều nhân viên lo ngại về những đợt sa thải lớn và sai sót khi chọn lọc nội dung.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/bo-phan-kiem-duyet-noi-dung-meta-roi-loan-5149793.html",
+   "publishedAt": "2026-11-28T04:00:00.000Z"
+  },
+  {
+   "id": "r68",
+   "category": "cong-nghe",
+   "title": "OpenAI kiện ngược Apple đánh cắp bí mật thương mại",
+   "summary": "OpenAI đệ đơn kiện lên tòa án liên bang California, cáo buộc Apple có hành vi kinh doanh bất hợp pháp, gây thiệt hại và cạnh tranh không công bằng.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/openai-kien-nguoc-apple-danh-cap-bi-mat-thuong-mai-5150060.html",
+   "publishedAt": "2026-11-28T12:46:40.000Z"
+  },
+  {
+   "id": "r69",
+   "category": "cong-nghe",
+   "title": "Còn ba ngày kết thúc vòng Sơ loại Tech Awards 2026",
+   "summary": "Vòng Sơ loại của Tech Awards 2026 kéo dài đến hết ngày 30/11 và đang thu hút hàng chục nghìn lượt bình chọn ở 14 hạng mục.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/con-ba-ngay-ket-thuc-vong-so-loai-tech-awards-2026-5149753.html",
+   "publishedAt": "2026-11-28T01:00:00.000Z"
+  }
+ ],
+ "stats": {
+  "rawCollected": 470,
+  "afterDedupe": 214,
+  "legalDeepAnalyzed": 0,
+  "durationSec": 8
+ }
+}
