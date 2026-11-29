@@ -2,18 +2,107 @@
  "date": "2026-11-29",
  "generatedAt": "2026-11-29T01:32:42.393Z",
  "publishAt": "2026-11-29T02:00:00.000Z",
- "aiProvider": "none",
+ "aiProvider": "claude-task",
  "kpis": {
-  "totalNewDocs": 0,
+  "totalNewDocs": 1,
   "xpxdHoanCong": 0,
-  "gcn": 0,
+  "gcn": 1,
   "tieuChuan": 0,
-  "gpmb": 0,
+  "gpmb": 1,
   "nhaO": 0,
   "totalNews": 30
  },
- "legalDocuments": [],
- "analyses": [],
+ "legalDocuments": [
+  {
+   "id": "doc-1",
+   "docNumber": "7823/QĐ-UBND",
+   "title": "Quyết định phê duyệt Dự án xây dựng hệ số điều chỉnh giá đất (hệ số K) năm 2027 trên địa bàn TP.HCM",
+   "docType": "Quyết định",
+   "issuer": "UBND TP.HCM",
+   "issueDate": null,
+   "effectiveDate": null,
+   "status": "dang-hieu-luc",
+   "isHot": true,
+   "pillars": [
+    "gpmb",
+    "gcn"
+   ],
+   "summary": "UBND TP.HCM phê duyệt dự án xây dựng hệ số K năm 2027 theo Điều 8 Nghị quyết 254/2025/QH15; Sở NN-MT chủ trì điều tra giá thị trường theo từng loại đất, khu vực, vị trí của bảng giá đất, triển khai tháng 11–12/2026 để TP ban hành hệ số áp dụng từ 01/01/2027. Đây là QĐ phê duyệt dự án, chưa có mức hệ số K 2027 cụ thể. Ngày ký, người ký chưa đối chiếu được toàn văn — cần đối chiếu.",
+   "impactBullets": [
+    "Hệ số K 2027 sẽ được ban hành, áp dụng từ 01/01/2027 cùng bảng giá đất.",
+    "Hồ sơ chuyển mục đích, cấp GCN nộp tiền sử dụng đất cần lưu ý mốc 01/01/2027.",
+    "Dự toán bồi thường, giá khởi điểm đấu giá năm 2027 phải chờ hệ số K mới."
+   ],
+   "relatedDocs": [
+    {
+     "docNumber": "Nghị quyết 254/2025/QH15",
+     "relation": "huong-dan",
+     "note": "Căn cứ Điều 8 — hệ số điều chỉnh giá đất"
+    },
+    {
+     "docNumber": "QĐ hệ số điều chỉnh giá đất năm 2026 của UBND TP.HCM",
+     "relation": "dan-chieu",
+     "note": "Số hiệu chưa xác định — cần đối chiếu"
+    }
+   ],
+   "affectedSubjects": [
+    "Hộ gia đình, cá nhân chuyển mục đích sử dụng đất, cấp GCN có nộp tiền sử dụng đất",
+    "Chủ đầu tư dự án nhà ở thương mại, khu công nghiệp",
+    "Ban QLDA, Trung tâm phát triển quỹ đất làm công tác BT-HT-TĐC",
+    "Sở NN-MT, UBND phường/xã"
+   ],
+   "comparisons": [
+    {
+     "topic": "Hệ số K năm 2027",
+     "oldRule": "Chưa xác định từ nội dung văn bản (báo chí nêu hiện K1, K3 = 1; K2 dự án 1–1,7 cao tầng, 1–1,3 thấp tầng/KCN)",
+     "newRule": "Xây dựng mới theo từng loại đất, khu vực, vị trí; gồm hệ số biến động thị trường, hệ số theo quy hoạch (loại đất, hệ số sử dụng đất) và hệ số yếu tố khác; áp dụng từ 01/01/2027",
+     "article": "Điều 8 Nghị quyết 254/2025/QH15"
+    }
+   ],
+   "actionItems": [
+    {
+     "action": "Theo dõi dự thảo hệ số K 2027 khi Sở NN-MT lấy ý kiến, góp ý cho khu vực dự án",
+     "target": "Ban QLDA / Tổ BT-HT-TĐC",
+     "deadline": "Tháng 12/2026"
+    },
+    {
+     "action": "Rà các hồ sơ chuyển mục đích, cấp GCN có nghĩa vụ tài chính để tư vấn người dân về thời điểm áp dụng hệ số mới",
+     "target": "Đơn vị tư vấn / bộ phận một cửa",
+     "deadline": "Trước 01/01/2027"
+    },
+    {
+     "action": "Chuẩn bị điều chỉnh dự toán bồi thường các dự án phê duyệt phương án từ năm 2027",
+     "target": "Ban QLDA, Trung tâm phát triển quỹ đất"
+    }
+   ],
+   "keyQuotes": [],
+   "sourceName": "Cổng Xây dựng chính sách – Chính phủ",
+   "sourceUrl": "https://xaydungchinhsach.chinhphu.vn/tp-hcm-xay-he-so-dieu-chinh-gia-dat-nam-2027-119261125112339081.htm",
+   "enriched": true
+  }
+ ],
+ "analyses": [
+  {
+   "id": "a-1",
+   "kind": "phan-tich",
+   "pillars": [
+    "gpmb",
+    "gcn"
+   ],
+   "title": "Hệ số K thấp để 'khoan sức dân'",
+   "summary": "TP.HCM đang xây dựng hệ số K năm 2027 áp dụng từ 01/01/2027. Chuyên gia đề xuất K1 khoảng 0,73–0,75 ở vùng giá đã tiệm cận đỉnh và 0,9–1 ở tuyến đường mới đầu tư; K2 bằng 1 với đất ở hộ gia đình xây thấp tầng. HoREA kiến nghị K dưới 1 cho hộ gia đình, cá nhân. Các con số là kiến nghị, chưa phải mức chính thức.",
+   "keyPoints": [
+    "Hiện K1, K3 = 1; K2 dự án 1–1,7 (cao tầng), 1–1,3 (thấp tầng, KCN)",
+    "Đề xuất K 0,75–0,80 khi tách thửa cho con",
+    "Chuyển mục đích đất vườn, ao trong hạn mức cùng thửa đất ở: K = 1 hoặc nâng nhẹ",
+    "Chuyển mục đích diện tích lớn/kinh doanh: K sát giá thị trường",
+    "Giá đất thị trường 2026 giảm bình quân 25–27% so với đầu 2025 (theo chuyên gia)"
+   ],
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/he-so-k-thap-de-khoan-suc-dan-185261128201329814.htm",
+   "publishedAt": "2026-11-28T23:00:00.000Z"
+  }
+ ],
  "news": [
   {
    "id": "r167",
@@ -291,5 +380,7 @@
   "afterDedupe": 214,
   "legalDeepAnalyzed": 0,
   "durationSec": 8
- }
+ },
+ "editorNote": "Tâm điểm: TP.HCM phê duyệt dự án xây dựng hệ số K năm 2027 (QĐ 7823/QĐ-UBND), áp dụng từ 01/01/2027 — hồ sơ chuyển mục đích, cấp GCN có nộp tiền sử dụng đất và dự toán bồi thường năm 2027 cần chờ hệ số mới; mức K cụ thể chưa công bố.",
+ "enrichedAt": "2026-11-29T01:35:48.664915+00:00"
 }
