@@ -1,117 +1,46 @@
 {
  "date": "2026-11-29",
- "generatedAt": "2026-11-29T01:32:42.393Z",
+ "generatedAt": "2026-11-29T03:47:18.021Z",
  "publishAt": "2026-11-29T02:00:00.000Z",
- "aiProvider": "claude-task",
+ "aiProvider": "none",
  "kpis": {
-  "totalNewDocs": 1,
+  "totalNewDocs": 0,
   "xpxdHoanCong": 0,
-  "gcn": 1,
+  "gcn": 0,
   "tieuChuan": 0,
-  "gpmb": 1,
+  "gpmb": 0,
   "nhaO": 0,
   "totalNews": 30
  },
- "legalDocuments": [
-  {
-   "id": "doc-1",
-   "docNumber": "7823/QĐ-UBND",
-   "title": "Quyết định phê duyệt Dự án xây dựng hệ số điều chỉnh giá đất (hệ số K) năm 2027 trên địa bàn TP.HCM",
-   "docType": "Quyết định",
-   "issuer": "UBND TP.HCM",
-   "issueDate": null,
-   "effectiveDate": null,
-   "status": "dang-hieu-luc",
-   "isHot": true,
-   "pillars": [
-    "gpmb",
-    "gcn"
-   ],
-   "summary": "UBND TP.HCM phê duyệt dự án xây dựng hệ số K năm 2027 theo Điều 8 Nghị quyết 254/2025/QH15; Sở NN-MT chủ trì điều tra giá thị trường theo từng loại đất, khu vực, vị trí của bảng giá đất, triển khai tháng 11–12/2026 để TP ban hành hệ số áp dụng từ 01/01/2027. Đây là QĐ phê duyệt dự án, chưa có mức hệ số K 2027 cụ thể. Ngày ký, người ký chưa đối chiếu được toàn văn — cần đối chiếu.",
-   "impactBullets": [
-    "Hệ số K 2027 sẽ được ban hành, áp dụng từ 01/01/2027 cùng bảng giá đất.",
-    "Hồ sơ chuyển mục đích, cấp GCN nộp tiền sử dụng đất cần lưu ý mốc 01/01/2027.",
-    "Dự toán bồi thường, giá khởi điểm đấu giá năm 2027 phải chờ hệ số K mới."
-   ],
-   "relatedDocs": [
-    {
-     "docNumber": "Nghị quyết 254/2025/QH15",
-     "relation": "huong-dan",
-     "note": "Căn cứ Điều 8 — hệ số điều chỉnh giá đất"
-    },
-    {
-     "docNumber": "QĐ hệ số điều chỉnh giá đất năm 2026 của UBND TP.HCM",
-     "relation": "dan-chieu",
-     "note": "Số hiệu chưa xác định — cần đối chiếu"
-    }
-   ],
-   "affectedSubjects": [
-    "Hộ gia đình, cá nhân chuyển mục đích sử dụng đất, cấp GCN có nộp tiền sử dụng đất",
-    "Chủ đầu tư dự án nhà ở thương mại, khu công nghiệp",
-    "Ban QLDA, Trung tâm phát triển quỹ đất làm công tác BT-HT-TĐC",
-    "Sở NN-MT, UBND phường/xã"
-   ],
-   "comparisons": [
-    {
-     "topic": "Hệ số K năm 2027",
-     "oldRule": "Chưa xác định từ nội dung văn bản (báo chí nêu hiện K1, K3 = 1; K2 dự án 1–1,7 cao tầng, 1–1,3 thấp tầng/KCN)",
-     "newRule": "Xây dựng mới theo từng loại đất, khu vực, vị trí; gồm hệ số biến động thị trường, hệ số theo quy hoạch (loại đất, hệ số sử dụng đất) và hệ số yếu tố khác; áp dụng từ 01/01/2027",
-     "article": "Điều 8 Nghị quyết 254/2025/QH15"
-    }
-   ],
-   "actionItems": [
-    {
-     "action": "Theo dõi dự thảo hệ số K 2027 khi Sở NN-MT lấy ý kiến, góp ý cho khu vực dự án",
-     "target": "Ban QLDA / Tổ BT-HT-TĐC",
-     "deadline": "Tháng 12/2026"
-    },
-    {
-     "action": "Rà các hồ sơ chuyển mục đích, cấp GCN có nghĩa vụ tài chính để tư vấn người dân về thời điểm áp dụng hệ số mới",
-     "target": "Đơn vị tư vấn / bộ phận một cửa",
-     "deadline": "Trước 01/01/2027"
-    },
-    {
-     "action": "Chuẩn bị điều chỉnh dự toán bồi thường các dự án phê duyệt phương án từ năm 2027",
-     "target": "Ban QLDA, Trung tâm phát triển quỹ đất"
-    }
-   ],
-   "keyQuotes": [],
-   "sourceName": "Cổng Xây dựng chính sách – Chính phủ",
-   "sourceUrl": "https://xaydungchinhsach.chinhphu.vn/tp-hcm-xay-he-so-dieu-chinh-gia-dat-nam-2027-119261125112339081.htm",
-   "enriched": true
-  }
- ],
- "analyses": [
-  {
-   "id": "a-1",
-   "kind": "phan-tich",
-   "pillars": [
-    "gpmb",
-    "gcn"
-   ],
-   "title": "Hệ số K thấp để 'khoan sức dân'",
-   "summary": "TP.HCM đang xây dựng hệ số K năm 2027 áp dụng từ 01/01/2027. Chuyên gia đề xuất K1 khoảng 0,73–0,75 ở vùng giá đã tiệm cận đỉnh và 0,9–1 ở tuyến đường mới đầu tư; K2 bằng 1 với đất ở hộ gia đình xây thấp tầng. HoREA kiến nghị K dưới 1 cho hộ gia đình, cá nhân. Các con số là kiến nghị, chưa phải mức chính thức.",
-   "keyPoints": [
-    "Hiện K1, K3 = 1; K2 dự án 1–1,7 (cao tầng), 1–1,3 (thấp tầng, KCN)",
-    "Đề xuất K 0,75–0,80 khi tách thửa cho con",
-    "Chuyển mục đích đất vườn, ao trong hạn mức cùng thửa đất ở: K = 1 hoặc nâng nhẹ",
-    "Chuyển mục đích diện tích lớn/kinh doanh: K sát giá thị trường",
-    "Giá đất thị trường 2026 giảm bình quân 25–27% so với đầu 2025 (theo chuyên gia)"
-   ],
-   "sourceName": "Thanh Niên",
-   "sourceUrl": "https://thanhnien.vn/he-so-k-thap-de-khoan-suc-dan-185261128201329814.htm",
-   "publishedAt": "2026-11-28T23:00:00.000Z"
-  }
- ],
+ "legalDocuments": [],
+ "analyses": [],
  "news": [
   {
-   "id": "r167",
+   "id": "r191",
    "category": "bat-dong-san",
    "title": "Gần 34 triệu USD 'rót' vào Trung tâm Tài chính quốc tế tại Đà Nẵng",
    "summary": "Trung tâm Tài chính quốc tế Việt Nam tại TP. Đà Nẵng (VIFC-DN) vừa có thêm 11 doanh nghiệp thành viên, với tổng vốn điều lệ đăng ký gần 34 triệu USD. Cùng với mở rộng mạng lưới, VIFC-DN bước đầu ghi nhận các hợp đồng, ca",
    "sourceName": "CafeF",
    "sourceUrl": "https://cafef.vn/gan-34-trieu-usd-rot-vao-trung-tam-tai-chinh-quoc-te-tai-da-nang-188261128211241614.chn",
    "publishedAt": "2026-11-28T14:12:00.000Z"
+  },
+  {
+   "id": "r0",
+   "category": "bat-dong-san",
+   "title": "Nhà nghỉ dưỡng lắp ghép bằng gỗ nằm giữa sông và biển",
+   "summary": "Thiết kế công trình ưu tiên sử dụng vật liệu thân thiện với môi trường, kết hợp các giải pháp kiến trúc nhằm thích nghi với điều kiện khí hậu nhiệt đới.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nha-nghi-duong-lap-ghep-bang-go-nam-giua-song-va-bien-5149942.html",
+   "publishedAt": "2026-11-28T23:02:01.000Z"
+  },
+  {
+   "id": "r2",
+   "category": "bat-dong-san",
+   "title": "TP HCM muốn giãn dân, mỗi cực đô thị phải tạo việc làm",
+   "summary": "Quy hoạch đa cực chỉ hiệu quả khi mỗi khu vực mới có việc làm, dịch vụ và hạ tầng đủ sức giữ chân cư dân, thay vì chỉ tạo thêm nơi ở, theo chuyên gia.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tp-hcm-muon-gian-dan-moi-cuc-do-thi-phai-tao-viec-lam-5150008.html",
+   "publishedAt": "2026-11-28T09:04:38.000Z"
   },
   {
    "id": "r8",
@@ -123,53 +52,17 @@
    "publishedAt": "2026-11-28T17:02:00.000Z"
   },
   {
-   "id": "r15",
-   "category": "bat-dong-san",
-   "title": "Nhà nghỉ dưỡng lắp ghép bằng gỗ nằm giữa sông và biển",
-   "summary": "Thiết kế công trình ưu tiên sử dụng vật liệu thân thiện với môi trường, kết hợp các giải pháp kiến trúc nhằm thích nghi với điều kiện khí hậu nhiệt đới.",
+   "id": "r26",
+   "category": "cong-nghe",
+   "title": "Chó robot chịu nóng 1.000 độ C nhờ mặc áo chống cháy",
+   "summary": "Chó robot cứu hỏa Trung Quốc vượt qua thử nghiệm thực địa đầu tiên với bộ đồ bảo vệ làm từ vật liệu vốn phát triển cho tên lửa.",
    "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/nha-nghi-duong-lap-ghep-bang-go-nam-giua-song-va-bien-5149942.html",
-   "publishedAt": "2026-11-28T23:02:01.000Z"
+   "sourceUrl": "https://vnexpress.net/cho-robot-chiu-nong-1-000-do-c-nho-mac-ao-chong-chay-5150126.html",
+   "publishedAt": "2026-11-29T03:00:00.000Z"
   },
   {
-   "id": "r17",
-   "category": "bat-dong-san",
-   "title": "TP HCM muốn giãn dân, mỗi cực đô thị phải tạo việc làm",
-   "summary": "Quy hoạch đa cực chỉ hiệu quả khi mỗi khu vực mới có việc làm, dịch vụ và hạ tầng đủ sức giữ chân cư dân, thay vì chỉ tạo thêm nơi ở, theo chuyên gia.",
-   "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/tp-hcm-muon-gian-dan-moi-cuc-do-thi-phai-tao-viec-lam-5150008.html",
-   "publishedAt": "2026-11-28T09:04:38.000Z"
-  },
-  {
-   "id": "r38",
-   "category": "thoi-su",
-   "title": "TP.HCM tăng trưởng hai con số năm 2026: Tháo đúng từng điểm nghẽn để đạt mục tiêu",
-   "summary": "Theo PGS.TS Phạm Thị Thanh Xuân, để hiện thực hóa mục tiêu tăng trưởng hai con số, TP.HCM không chỉ huy động thêm nguồn lực mà phải nhận diện đúng điểm nghẽn, xác định rõ trách nhiệm và đo hiệu quả điều hành bằng số nút ",
-   "sourceName": "Tuổi Trẻ",
-   "sourceUrl": "https://tuoitre.vn/tphcm-tang-truong-hai-con-so-nam-2026-thao-dung-tung-diem-nghen-de-dat-muc-tieu-100261128190010553.htm",
-   "publishedAt": "2026-11-28T14:11:00.000Z"
-  },
-  {
-   "id": "r54",
-   "category": "thoi-su",
-   "title": "Đề xuất tăng lương, giảm bớt tăng ca cho công nhân",
-   "summary": "Dù lương tối thiểu vùng tăng 7,8% từ ngày 1-1-2027, nhiều công nhân vẫn phải làm thêm giờ để tăng thu nhập.",
-   "sourceName": "Tuổi Trẻ",
-   "sourceUrl": "https://tuoitre.vn/de-xuat-tang-luong-giam-bot-tang-ca-cho-cong-nhan-100261128144024984.htm",
-   "publishedAt": "2026-11-28T09:55:00.000Z"
-  },
-  {
-   "id": "r55",
-   "category": "thoi-su",
-   "title": "Thủ tướng Lê Minh Hưng gặp Thủ tướng Campuchia Hun Manet",
-   "summary": "Sáng 28-11, tại Trụ sở Chính phủ, Thủ tướng Lê Minh Hưng đã gặp Thủ tướng Campuchia Hun Manet trước thềm hai hội nghị liên quan Mekong.",
-   "sourceName": "Tuổi Trẻ",
-   "sourceUrl": "https://tuoitre.vn/thu-tuong-le-minh-hung-gap-thu-tuong-campuchia-hun-manet-100261128162628068.htm",
-   "publishedAt": "2026-11-28T09:52:00.000Z"
-  },
-  {
-   "id": "r75",
-   "category": "the-gioi",
+   "id": "r42",
+   "category": "kinh-te",
    "title": "Ông trùm hàng hiệu LVMH xác nhận đến 95 tuổi mới nghỉ hưu",
    "summary": "Ở tuổi 77, ông chủ đế chế thời trang LVMH Bernard Arnault vừa nâng giới hạn tuổi giữ chức lên 95, mở đường để tiếp tục kiểm soát tập đoàn hàng xa xỉ hàng đầu thế giới thêm 18 năm.",
    "sourceName": "Tuổi Trẻ",
@@ -177,7 +70,16 @@
    "publishedAt": "2026-11-28T14:19:00.000Z"
   },
   {
-   "id": "r88",
+   "id": "r43",
+   "category": "kinh-te",
+   "title": "TP.HCM tăng trưởng hai con số năm 2026: Tháo đúng từng điểm nghẽn để đạt mục tiêu",
+   "summary": "Theo PGS.TS Phạm Thị Thanh Xuân, để hiện thực hóa mục tiêu tăng trưởng hai con số, TP.HCM không chỉ huy động thêm nguồn lực mà phải nhận diện đúng điểm nghẽn, xác định rõ trách nhiệm và đo hiệu quả điều hành bằng số nút ",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tphcm-tang-truong-hai-con-so-nam-2026-thao-dung-tung-diem-nghen-de-dat-muc-tieu-100261128190010553.htm",
+   "publishedAt": "2026-11-28T14:11:00.000Z"
+  },
+  {
+   "id": "r47",
    "category": "kinh-te",
    "title": "Vibrant HCMC: Kích cầu không chỉ là chuyện mua nhiều, bán nhiều",
    "summary": "Trong một nền kinh tế đô thị có quy mô lớn và mức độ kết nối cao như TP.HCM, kích cầu tiêu dùng không đơn thuần là tạo thêm những đợt giảm giá hay khuyến mại để người dân mua sắm nhiều hơn.",
@@ -186,7 +88,25 @@
    "publishedAt": "2026-11-28T12:14:00.000Z"
   },
   {
-   "id": "r134",
+   "id": "r80",
+   "category": "thoi-su",
+   "title": "Đề xuất tăng lương, giảm bớt tăng ca cho công nhân",
+   "summary": "Dù lương tối thiểu vùng tăng 7,8% từ ngày 1-1-2027, nhiều công nhân vẫn phải làm thêm giờ để tăng thu nhập.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/de-xuat-tang-luong-giam-bot-tang-ca-cho-cong-nhan-100261128144024984.htm",
+   "publishedAt": "2026-11-28T09:55:00.000Z"
+  },
+  {
+   "id": "r81",
+   "category": "thoi-su",
+   "title": "Thủ tướng Lê Minh Hưng gặp Thủ tướng Campuchia Hun Manet",
+   "summary": "Sáng 28-11, tại Trụ sở Chính phủ, Thủ tướng Lê Minh Hưng đã gặp Thủ tướng Campuchia Hun Manet trước thềm hai hội nghị liên quan Mekong.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/thu-tuong-le-minh-hung-gap-thu-tuong-campuchia-hun-manet-100261128162628068.htm",
+   "publishedAt": "2026-11-28T09:52:00.000Z"
+  },
+  {
+   "id": "r140",
    "category": "the-gioi",
    "title": "Kịch bản 'sát hạch' kinh tế châu Á - Thái Bình Dương",
    "summary": "Được đánh giá vẫn kiên cường nhưng kinh tế châu Á - Thái Bình Dương (APAC) đang suy giảm về khả năng kiểm soát các cú sốc tiếp, nên vấn đề của kinh tế khu vực này trong năm 2027 không phải có thể chịu thêm cú sốc nữa hay",
@@ -195,7 +115,7 @@
    "publishedAt": "2026-11-28T23:12:00.000Z"
   },
   {
-   "id": "r148",
+   "id": "r154",
    "category": "kinh-te",
    "title": "Hệ số K thấp để 'khoan sức dân'",
    "summary": "UBND TP.HCM vừa ban hành Quyết định phê duyệt dự án xây dựng hệ số điều chỉnh giá đất (hệ số K) năm 2027 trên địa bàn TP.HCM, áp dụng từ ngày 1.1.2027. Hệ số K cùng bảng giá đất dùng để tính tiền sử dụng đất, tiền thuê đ",
@@ -204,7 +124,7 @@
    "publishedAt": "2026-11-28T23:00:00.000Z"
   },
   {
-   "id": "r169",
+   "id": "r193",
    "category": "bat-dong-san",
    "title": "TPHCM: Sớm bồi thường nhà đất mở rộng đường Tôn Thất Thuyết",
    "summary": "TPHCM đặt mục tiêu hoàn thành công tác bồi thường, hỗ trợ, tái định cư, thu hồi đất và bàn giao mặt bằng dự án mở rộng đường Tôn Thất Thuyết trước ngày 31/3/2027.",
@@ -213,7 +133,7 @@
    "publishedAt": "2026-11-28T13:07:00.000Z"
   },
   {
-   "id": "r172",
+   "id": "r198",
    "category": "thoi-su",
    "title": "Điện Biên khơi thông tiềm năng thủy điện, tạo động lực tăng trưởng mới",
    "summary": "VTV.vn - Từ lợi thế thủy năng, Điện Biên thu hút đầu tư vào các dự án năng lượng, tạo động lực tăng trưởng, tăng thu ngân sách và mở thêm sinh kế cho người dân vùng cao, biên giới.",
@@ -222,25 +142,7 @@
    "publishedAt": "2026-11-28T23:06:00.000Z"
   },
   {
-   "id": "r180",
-   "category": "the-gioi",
-   "title": "Nga gia hạn lệnh cấm xuất khẩu nhiên liệu hàng không",
-   "summary": "VTV.vn - Chính phủ Nga đã phê duyệt việc gia hạn hạn chế xuất khẩu nhiên liệu hàng không thêm 4 tháng, đến tháng 3/2027.",
-   "sourceName": "VTV",
-   "sourceUrl": "https://vtv.vn/nga-gia-han-lenh-cam-xuat-khau-nhien-lieu-hang-khong-100261128180412391.htm",
-   "publishedAt": "2026-11-28T23:00:00.000Z"
-  },
-  {
-   "id": "r188",
-   "category": "the-gioi",
-   "title": "Nga đưa tàu ngầm hạt nhân Perm vào biên chế",
-   "summary": "VTV.vn - Nga tiếp tục củng cố năng lực hải quân với việc đưa thêm một tàu ngầm hạt nhân mang tên lửa vào biên chế.",
-   "sourceName": "VTV",
-   "sourceUrl": "https://vtv.vn/nga-dua-tau-ngam-hat-nhan-perm-vao-bien-che-100261128125148582.htm",
-   "publishedAt": "2026-11-28T09:08:00.000Z"
-  },
-  {
-   "id": "r199",
+   "id": "r212",
    "category": "kinh-te",
    "title": "OPEC+ gặp khó trong đàm phán sản lượng dầu năm 2027",
    "summary": "VTV.vn - OPEC+ đối mặt bất đồng về hạn ngạch, khiến kế hoạch sản lượng dầu năm 2027 thêm khó khăn.",
@@ -249,43 +151,25 @@
    "publishedAt": "2026-11-28T23:42:00.000Z"
   },
   {
-   "id": "r203",
-   "category": "kinh-te",
-   "title": "Vay nước ngoài bằng ngoại tệ khác, có phải mở thêm tài khoản?",
-   "summary": "VTV.vn - Ngân hàng Nhà nước hướng dẫn doanh nghiệp có vốn đầu tư trực tiếp nước ngoài sử dụng tài khoản vốn đầu tư để rút vốn, trả nợ khoản vay nước ngoài bằng ngoại tệ khác.",
+   "id": "r229",
+   "category": "the-gioi",
+   "title": "Nga gia hạn lệnh cấm xuất khẩu nhiên liệu hàng không",
+   "summary": "VTV.vn - Chính phủ Nga đã phê duyệt việc gia hạn hạn chế xuất khẩu nhiên liệu hàng không thêm 4 tháng, đến tháng 3/2027.",
    "sourceName": "VTV",
-   "sourceUrl": "https://vtv.vn/vay-nuoc-ngoai-bang-ngoai-te-khac-co-phai-mo-them-tai-khoan-100261128062101161.htm",
-   "publishedAt": "2026-11-28T11:38:00.000Z"
+   "sourceUrl": "https://vtv.vn/nga-gia-han-lenh-cam-xuat-khau-nhien-lieu-hang-khong-100261128180412391.htm",
+   "publishedAt": "2026-11-28T23:00:00.000Z"
   },
   {
-   "id": "r204",
-   "category": "kinh-te",
-   "title": "Đường sắt tiếp nhận thêm lô đầu máy mới, tăng cường sức kéo sẵn sàng phục vụ cao điểm vận tải Tết",
-   "summary": "VTV.vn - Tập đoàn Đường sắt quốc gia Việt Nam (VNR) đã tiếp nhận lô đầu máy diesel thế hệ mới D19E, bổ sung năng lực sức kéo nhằm phục vụ cao điểm vận tải Tết.",
+   "id": "r237",
+   "category": "the-gioi",
+   "title": "Nga đưa tàu ngầm hạt nhân Perm vào biên chế",
+   "summary": "VTV.vn - Nga tiếp tục củng cố năng lực hải quân với việc đưa thêm một tàu ngầm hạt nhân mang tên lửa vào biên chế.",
    "sourceName": "VTV",
-   "sourceUrl": "https://vtv.vn/duong-sat-tiep-nhan-them-lo-dau-may-moi-tang-cuong-suc-keo-san-sang-phuc-vu-cao-diem-van-tai-tet-100261125100338697.htm",
-   "publishedAt": "2026-11-28T11:38:00.000Z"
-  },
-  {
-   "id": "r0",
-   "category": "thoi-su",
-   "title": "Ký ức về kiến trúc sư giúp Hội An hồi sinh",
-   "summary": "Thập niên 1980, kiến trúc sư Kazimierz Kwiatkowski tình cờ đến Hội An rồi say mê, kiên trì đo vẽ và bảo vệ các nếp nhà cổ trước nguy cơ bị lãng quên.",
-   "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/ky-uc-ve-kien-truc-su-giup-hoi-an-hoi-sinh-5149792.html",
-   "publishedAt": "2026-11-28T17:00:00.000Z"
+   "sourceUrl": "https://vtv.vn/nga-dua-tau-ngam-hat-nhan-perm-vao-bien-che-100261128125148582.htm",
+   "publishedAt": "2026-11-28T09:08:00.000Z"
   },
   {
    "id": "r1",
-   "category": "thoi-su",
-   "title": "Giải cứu 20 trẻ mầm non khi nước tràn vào lớp",
-   "summary": "Nước tràn vào lớp khi 20 trẻ đang ngủ trưa, lực lượng cứu hộ phải lội nước, dùng phao đưa các em ra ngoài an toàn, chiều 28/11.",
-   "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/giai-cuu-20-tre-mam-non-khi-nuoc-tran-vao-lop-5150071.html",
-   "publishedAt": "2026-11-28T12:51:36.000Z"
-  },
-  {
-   "id": "r16",
    "category": "bat-dong-san",
    "title": "Tân Á Đại Thành làm khu đô thị đa mục tiêu gần 300 ha tại Hà Nội",
    "summary": "Chiều 28/11, Tân Á Đại Thành khởi công dự án gần 300 ha tại Bồ Đề, Long Biên, Bát Tràng - khu đô thị đa mục tiêu thứ 5 tại Hà Nội.",
@@ -294,7 +178,7 @@
    "publishedAt": "2026-11-28T09:58:24.000Z"
   },
   {
-   "id": "r18",
+   "id": "r3",
    "category": "bat-dong-san",
    "title": "Dự án ven biển dành 3 ha làm không gian công cộng",
    "summary": "Tổ hợp đô thị, du lịch biển DAP, DAP1 và DAP2 rộng 39 ha tại bãi biển Non Nước (Đà Nẵng) vừa tái khởi động sáng 28/11, bố trí 3 ha làm bãi tắm và công viên công cộng.",
@@ -303,7 +187,25 @@
    "publishedAt": "2026-11-28T08:01:52.000Z"
   },
   {
-   "id": "r19",
+   "id": "r15",
+   "category": "the-gioi",
+   "title": "Ông Zelensky ra lệnh cấm đưa tin về thiệt hại hạ tầng trọng yếu",
+   "summary": "Tổng thống Zelensky ký sắc lệnh cấm truyền thông tiết lộ hậu quả của các cuộc tập kích do Nga tiến hành nhằm vào hạ tầng trọng yếu.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ong-zelensky-ra-lenh-cam-dua-tin-ve-thiet-hai-ha-tang-trong-yeu-5150153.html",
+   "publishedAt": "2026-11-29T02:42:43.000Z"
+  },
+  {
+   "id": "r16",
+   "category": "the-gioi",
+   "title": "'Elon Musk nổi giận' vì Iran dùng Starlink để tập kích lực lượng Mỹ",
+   "summary": "Iran từng sử dụng dịch vụ Starlink để tập kích lực lượng của Mỹ sau khi xung đột Trung Đông bùng phát, khiến Elon Musk nổi giận.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/elon-musk-noi-gian-vi-iran-dung-starlink-de-tap-kich-luc-luong-my-5150140.html",
+   "publishedAt": "2026-11-29T01:45:10.000Z"
+  },
+  {
+   "id": "r17",
    "category": "the-gioi",
    "title": "Động đất, dư chấn làm rung chuyển Los Angeles",
    "summary": "Trận động đất mạnh 5 độ xảy ra ngoài khơi bang California, làm rung lắc cửa sổ ở Los Angeles và buộc một máy bay hủy hạ cánh.",
@@ -312,16 +214,16 @@
    "publishedAt": "2026-11-28T23:51:52.000Z"
   },
   {
-   "id": "r20",
-   "category": "the-gioi",
-   "title": "Chiến thuật 'đánh bồi' của Iran với tàu dầu qua Hormuz",
-   "summary": "Iran tăng cường áp dụng chiến thuật đánh bồi, tập kích nhiều lần vào một mục tiêu, nhằm ngăn các tàu dầu né tránh sự kiểm soát của Tehran khi qua Hormuz.",
+   "id": "r27",
+   "category": "cong-nghe",
+   "title": "Giải pháp kiểm soát nền đất khi Việt Nam làm đường sắt tốc độ cao",
+   "summary": "Chuyên gia Nhật Bản gợi ý đặt cảm biến, lưới dưới lớp đá những khu vực đất yếu, còn nhà khoa học Trung Quốc bày cách dùng AI tính toán, bơm vữa chôn dưới đất.",
    "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/chien-thuat-danh-boi-cua-iran-voi-tau-dau-qua-hormuz-5150107.html",
-   "publishedAt": "2026-11-28T23:00:00.000Z"
+   "sourceUrl": "https://vnexpress.net/giai-phap-kiem-soat-nen-dat-khi-viet-nam-lam-duong-sat-toc-do-cao-5150127.html",
+   "publishedAt": "2026-11-29T01:00:00.000Z"
   },
   {
-   "id": "r64",
+   "id": "r28",
    "category": "cong-nghe",
    "title": "Mỏ vàng lớn nhất Trung Quốc",
    "summary": "Các nhà nghiên cứu phát hiện mỏ Đại Đồng Câu chứa 1.444 tấn vàng hình thành qua nhiều sự kiện địa chất chủ yếu vào đầu kỷ Phấn Trắng.",
@@ -330,7 +232,7 @@
    "publishedAt": "2026-11-28T17:00:00.000Z"
   },
   {
-   "id": "r65",
+   "id": "r29",
    "category": "cong-nghe",
    "title": "Apple có thể phát triển iPad gập giá 5.000 USD",
    "summary": "Sau khi gia nhập thị trường smartphone gập với iPhone Duo, Apple được cho là đang nghiên cứu một mẫu iPad gập kích thước lớn mang mã Project J312.",
@@ -339,7 +241,7 @@
    "publishedAt": "2026-11-29T00:00:00.000Z"
   },
   {
-   "id": "r66",
+   "id": "r30",
    "category": "cong-nghe",
    "title": "Singapore đàm phán với Mỹ để duy trì nguồn chip AI tiên tiến",
    "summary": "Sau thông tin Nvidia dừng vận chuyển chip đến Singapore, Phó thủ tướng nước này thông báo đang trao đổi với Mỹ và doanh nghiệp trong nước.",
@@ -348,7 +250,7 @@
    "publishedAt": "2026-11-28T09:10:12.000Z"
   },
   {
-   "id": "r67",
+   "id": "r31",
    "category": "cong-nghe",
    "title": "Bộ phận kiểm duyệt nội dung Meta rối loạn",
    "summary": "Meta đẩy mạnh thay thế người kiểm duyệt bằng AI, khiến nhiều nhân viên lo ngại về những đợt sa thải lớn và sai sót khi chọn lọc nội dung.",
@@ -357,30 +259,37 @@
    "publishedAt": "2026-11-28T04:00:00.000Z"
   },
   {
-   "id": "r68",
-   "category": "cong-nghe",
-   "title": "OpenAI kiện ngược Apple đánh cắp bí mật thương mại",
-   "summary": "OpenAI đệ đơn kiện lên tòa án liên bang California, cáo buộc Apple có hành vi kinh doanh bất hợp pháp, gây thiệt hại và cạnh tranh không công bằng.",
-   "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/openai-kien-nguoc-apple-danh-cap-bi-mat-thuong-mai-5150060.html",
-   "publishedAt": "2026-11-28T12:46:40.000Z"
+   "id": "r59",
+   "category": "thoi-su",
+   "title": "TP.HCM và Nam Bộ giảm mưa hôm nay, đầu tháng 12 có đợt mưa trở lại",
+   "summary": "Sự suy yếu của rãnh áp thấp khiến mưa giảm tại Nam Bộ và TP.HCM trong ngày 29-11. Tới đầu tháng 12, hình thái này mạnh lại gây ra đợt mưa trong khoảng ngày 2 đến 6-12.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tphcm-va-nam-bo-giam-mua-hom-nay-dau-thang-12-co-dot-mua-tro-lai-10026112907402801.htm",
+   "publishedAt": "2026-11-29T00:58:00.000Z"
   },
   {
-   "id": "r69",
-   "category": "cong-nghe",
-   "title": "Còn ba ngày kết thúc vòng Sơ loại Tech Awards 2026",
-   "summary": "Vòng Sơ loại của Tech Awards 2026 kéo dài đến hết ngày 30/11 và đang thu hút hàng chục nghìn lượt bình chọn ở 14 hạng mục.",
-   "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/con-ba-ngay-ket-thuc-vong-so-loai-tech-awards-2026-5149753.html",
-   "publishedAt": "2026-11-28T01:00:00.000Z"
+   "id": "r60",
+   "category": "thoi-su",
+   "title": "Thời tiết hôm nay 29-11: Miền Trung vẫn mưa xối xả, miền Nam chiều mưa to",
+   "summary": "Hôm nay 29-11, thời tiết Trung Bộ vẫn còn mưa to đến rất to do ảnh hưởng của không khí lạnh tràn về. Bắc Bộ rét đậm, Nam Bộ mưa do nhiễu động gió kết hợp rãnh áp thấp.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/thoi-tiet-hom-nay-29-11-mien-trung-van-mua-xoi-xa-mien-nam-chieu-mua-to-100261128175118807.htm",
+   "publishedAt": "2026-11-28T17:25:00.000Z"
+  },
+  {
+   "id": "r61",
+   "category": "thoi-su",
+   "title": "Nhà tránh lũ tại Đắk Lắk sáng đèn thâu đêm, người dân an tâm đến trú",
+   "summary": "Mưa lớn kéo dài, những căn nhà sinh hoạt cộng đồng kết hợp tránh lũ vừa xây xong vài tháng trước tại Đắk Lắk đã phát huy hiệu quả.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/nha-tranh-lu-tai-dak-lak-sang-den-thau-dem-nguoi-dan-an-tam-den-tru-100261128224552119.htm",
+   "publishedAt": "2026-11-28T16:03:00.000Z"
   }
  ],
  "stats": {
-  "rawCollected": 470,
-  "afterDedupe": 214,
+  "rawCollected": 491,
+  "afterDedupe": 243,
   "legalDeepAnalyzed": 0,
-  "durationSec": 8
- },
- "editorNote": "Tâm điểm: TP.HCM phê duyệt dự án xây dựng hệ số K năm 2027 (QĐ 7823/QĐ-UBND), áp dụng từ 01/01/2027 — hồ sơ chuyển mục đích, cấp GCN có nộp tiền sử dụng đất và dự toán bồi thường năm 2027 cần chờ hệ số mới; mức K cụ thể chưa công bố.",
- "enrichedAt": "2026-11-29T01:35:48.664915+00:00"
+  "durationSec": 20
+ }
 }
