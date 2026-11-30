@@ -2,45 +2,78 @@
  "date": "2026-11-30",
  "generatedAt": "2026-11-30T01:32:32.454Z",
  "publishAt": "2026-11-30T02:00:00.000Z",
- "aiProvider": "none",
+ "aiProvider": "claude-task",
  "kpis": {
-  "totalNewDocs": 1,
+  "totalNewDocs": 0,
   "xpxdHoanCong": 0,
-  "gcn": 1,
+  "gcn": 0,
   "tieuChuan": 0,
   "gpmb": 0,
   "nhaO": 0,
   "totalNews": 30
  },
- "legalDocuments": [
+ "legalDocuments": [],
+ "analyses": [
   {
-   "id": "doc-1",
-   "docNumber": "54/2026/TT-BYT",
-   "title": "Thông tư 54/2026/TT-BYT của Bộ Y tế sửa đổi, bổ sung một số điều của Thông tư 02/2024/TT-BYT ngày 12/3/2024 của Bộ trưởng Bộ Y tế quy định cấp giấy chứng nhận lương y, giấy chứng nhận người có bài thuốc gia truyền, giấy chứng nhận người có phương pháp chữa bệnh gia truyền và kết hợp y học cổ truyền với y học hiện đại tại cơ sở khám bệnh, chữa bệnh",
-   "docType": "Thông tư",
-   "issuer": "—",
-   "issueDate": "2024-03-12",
-   "effectiveDate": null,
-   "status": "dang-hieu-luc",
-   "isHot": false,
+   "id": "a-1",
+   "kind": "tin-nong",
    "pillars": [
+    "xpxd",
+    "nha-o"
+   ],
+   "title": "TP Hồ Chí Minh: Nhiều trường hợp được miễn giấy phép xây dựng từ ngày 30/11",
+   "summary": "Quyết định 102/2026/QĐ-UBND của UBND TP.HCM về các công trình được miễn giấy phép xây dựng (ban hành theo Luật Phát triển đô thị 18/2026/QH16) chính thức có hiệu lực từ hôm nay 30/11/2026. Ngoài các trường hợp miễn phép theo Luật Xây dựng 2025, TP bổ sung nhà ở riêng lẻ dưới 7 tầng, tổng diện tích sàn dưới 500 m² tại khu vực đã có quy chế quản lý kiến trúc, quy hoạch chi tiết 1/500 hoặc thiết kế đô thị được duyệt. Công trình miễn phép vẫn phải tuân thủ quy định đất đai, quy hoạch, kiến trúc, PCCC, môi trường. Phiếu tóm tắt chi tiết đã đăng trong bản tin 27/11.",
+   "keyPoints": [
+    "Nhà riêng lẻ <7 tầng, sàn <500 m², khu đã có quy chế kiến trúc/QH 1/500/thiết kế đô thị: miễn GPXD",
+    "Được xây 1 tầng hầm không cần phép nếu văn bản pháp lý được duyệt chưa quy định, phải bảo đảm an toàn công trình lân cận và hạ tầng ngầm",
+    "Bổ sung công trình tạm không dựa trên quy hoạch (điểm c khoản 2 Điều 14 Luật Phát triển đô thị) và trụ sạc, tủ đổi pin xe điện",
+    "Chủ nhà vẫn có thể nộp hồ sơ xin GPXD tại UBND xã/phường/đặc khu hoặc Sở Xây dựng nếu muốn",
+    "Cần đối chiếu: số điều khoản cụ thể của QĐ 102 theo toàn văn trên Công báo TP.HCM"
+   ],
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/tp-ho-chi-minh-nhieu-truong-hop-duoc-mien-giay-phep-xay-dung-tu-ngay-30-11-188261130065318874.chn",
+   "publishedAt": "2026-11-30T00:52:00.000Z"
+  },
+  {
+   "id": "a-2",
+   "kind": "chi-dao",
+   "pillars": [
+    "gpmb"
+   ],
+   "title": "TP.HCM thu hồi đất mở đường liên cảng Cát Lái gần 8.800 tỉ đồng",
+   "summary": "Phường Cát Lái dự kiến thu hồi khoảng 15,12 ha đất để làm tuyến đường liên cảng Cát Lái – Phú Hữu – nút giao cao tốc TP.HCM – Long Thành – Dầu Giây (tổng mức đầu tư gần 8.800 tỉ đồng). Sáng 29/11 phường đã tổ chức hội nghị phổ biến chủ trương, kế hoạch thu hồi đất; mục tiêu bàn giao mặt bằng trước 30/4/2027. Đây là bước khởi đầu của quy trình kiểm đếm, lập phương án bồi thường cho các hộ trong ranh dự án.",
+   "keyPoints": [
+    "Diện tích dự kiến thu hồi: khoảng 15,12 ha tại phường Cát Lái",
+    "Mốc bàn giao mặt bằng: trước 30/4/2027",
+    "Hội nghị phổ biến chủ trương, kế hoạch thu hồi đất đã tổ chức ngày 29/11/2026",
+    "Người làm hồ sơ bồi thường cần chuẩn bị kiểm đếm, xác định nguồn gốc đất theo QĐ 11/2026/QĐ-UBND",
+    "Cần đối chiếu: số hiệu thông báo thu hồi đất / kế hoạch thu hồi đất khi được công bố"
+   ],
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/tphcm-thu-hoi-dat-mo-duong-lien-cang-cat-lai-gan-8800-ti-dong-185261129104444905.htm",
+   "publishedAt": "2026-11-29T04:06:00.000Z"
+  },
+  {
+   "id": "a-3",
+   "kind": "phan-tich",
+   "pillars": [
+    "gpmb",
     "gcn"
    ],
-   "summary": "Thông tư 54/2026/TT-BYT của Bộ Y tế sửa đổi, bổ sung một số điều của Thông tư 02/2024/TT-BYT ngày 12/3/2024 của Bộ trưởng Bộ Y tế quy định cấp giấy chứng nhận lương y, giấy chứng nhận người có bài thuốc gia truyền, giấy chứng nhận người có phương pháp chữa bệnh gia truyền và kết hợp y học cổ truyền với y học hiện đại tại cơ sở khám bệnh, chữa bệnh Tổng quan VB liên quan Hiệu lực Lược đồ Tiếng Anh Tải về",
-   "impactBullets": [
-    "Thông tư 54/2026/TT-BYT của Bộ Y tế sửa đổi, bổ sung một số điều của Thông tư 02/2024/TT-BYT ngày 12/3/2024 của Bộ trưởng Bộ Y tế quy định c"
+   "title": "Điểm mới Luật Đất đai 2026: Hỗ trợ sinh kế tối thiểu 3 năm, gỡ vướng cấp sổ đỏ",
+   "summary": "Luật Đất đai (sửa đổi) vừa được Quốc hội thông qua, có hiệu lực từ 01/7/2027, tiếp cận thu hồi đất và tái định cư theo hướng ưu tiên bồi thường bằng đất cùng mục đích sử dụng và hỗ trợ phục hồi sinh kế ít nhất 3 năm. Luật cũng xem xét cấp Giấy chứng nhận cho trường hợp đất chậm chi trả bồi thường. Về bảng giá đất, luật mới quy định xây dựng theo loại đất, khu vực, vị trí; HĐND cấp tỉnh quyết định bảng giá đất và hệ số điều chỉnh giá đất định kỳ. Toàn văn và số hiệu luật cần đối chiếu khi được công bố.",
+   "keyPoints": [
+    "Hiệu lực: 01/7/2027",
+    "Ưu tiên bồi thường bằng đất có cùng mục đích sử dụng; hỗ trợ phục hồi sinh kế tối thiểu 3 năm",
+    "Gỡ vướng cấp GCN cho đất chậm chi trả bồi thường",
+    "Bảng giá đất xây dựng theo loại đất, khu vực, vị trí; HĐND cấp tỉnh quyết định bảng giá và hệ số điều chỉnh giá đất",
+    "Cần đối chiếu: số hiệu luật và điều khoản cụ thể khi có toàn văn"
    ],
-   "relatedDocs": [],
-   "affectedSubjects": [],
-   "comparisons": [],
-   "actionItems": [],
-   "keyQuotes": [],
-   "sourceName": "LuatVietnam — Văn bản mới",
-   "sourceUrl": "https://luatvietnam.vn/y-te/thong-tu-54-2026-tt-byt-sua-doi-quy-dinh-cap-giay-chung-nhan-luong-y-va-bai-thuoc-gia-truyen-458306-d1.html",
-   "enriched": false
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/diem-moi-luat-dat-dai-2026-ho-tro-sinh-ke-toi-thieu-3-nam-go-vuong-cap-so-do-188261129185151959.chn",
+   "publishedAt": "2026-11-29T23:59:00.000Z"
   }
  ],
- "analyses": [],
  "news": [
   {
    "id": "r2",
@@ -318,5 +351,7 @@
   "afterDedupe": 280,
   "legalDeepAnalyzed": 0,
   "durationSec": 12
- }
+ },
+ "editorNote": "Tâm điểm hôm nay: từ 30/11/2026 QĐ 102/2026/QĐ-UBND có hiệu lực — nhà ở riêng lẻ dưới 7 tầng, sàn dưới 500 m² tại khu đã có quy chế kiến trúc/QH 1/500 được miễn GPXD, vẫn phải tuân thủ quy hoạch, PCCC và thông báo khởi công. Phường Cát Lái khởi động thu hồi khoảng 15,12 ha làm đường liên cảng, mục tiêu bàn giao mặt bằng trước 30/4/2027; không có văn bản mới thuộc 6 trụ cột ban hành trong 48 giờ qua.",
+ "enrichedAt": "2026-11-30T01:36:13.084859Z"
 }
