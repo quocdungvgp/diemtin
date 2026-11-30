@@ -1,12 +1,12 @@
 [
  {
   "date": "2026-11-30",
-  "generatedAt": "2026-11-30T01:32:32.454Z",
-  "enriched": true,
+  "generatedAt": "2026-11-30T04:17:16.831Z",
+  "enriched": false,
   "kpis": {
-   "totalNewDocs": 0,
+   "totalNewDocs": 1,
    "xpxdHoanCong": 0,
-   "gcn": 0,
+   "gcn": 1,
    "tieuChuan": 0,
    "gpmb": 0,
    "nhaO": 0,

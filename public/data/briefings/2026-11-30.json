@@ -1,82 +1,58 @@
 {
  "date": "2026-11-30",
- "generatedAt": "2026-11-30T01:32:32.454Z",
+ "generatedAt": "2026-11-30T04:17:16.831Z",
  "publishAt": "2026-11-30T02:00:00.000Z",
- "aiProvider": "claude-task",
+ "aiProvider": "none",
  "kpis": {
-  "totalNewDocs": 0,
+  "totalNewDocs": 1,
   "xpxdHoanCong": 0,
-  "gcn": 0,
+  "gcn": 1,
   "tieuChuan": 0,
   "gpmb": 0,
   "nhaO": 0,
   "totalNews": 30
  },
- "legalDocuments": [],
- "analyses": [
+ "legalDocuments": [
   {
-   "id": "a-1",
-   "kind": "tin-nong",
+   "id": "doc-1",
+   "docNumber": "54/2026/TT-BYT",
+   "title": "Thông tư 54/2026/TT-BYT của Bộ Y tế sửa đổi, bổ sung một số điều của Thông tư 02/2024/TT-BYT ngày 12/3/2024 của Bộ trưởng Bộ Y tế quy định cấp giấy chứng nhận lương y, giấy chứng nhận người có bài thuốc gia truyền, giấy chứng nhận người có phương pháp chữa bệnh gia truyền và kết hợp y học cổ truyền với y học hiện đại tại cơ sở khám bệnh, chữa bệnh",
+   "docType": "Thông tư",
+   "issuer": "—",
+   "issueDate": "2024-03-12",
+   "effectiveDate": null,
+   "status": "dang-hieu-luc",
+   "isHot": false,
    "pillars": [
-    "xpxd",
-    "nha-o"
-   ],
-   "title": "TP Hồ Chí Minh: Nhiều trường hợp được miễn giấy phép xây dựng từ ngày 30/11",
-   "summary": "Quyết định 102/2026/QĐ-UBND của UBND TP.HCM về các công trình được miễn giấy phép xây dựng (ban hành theo Luật Phát triển đô thị 18/2026/QH16) chính thức có hiệu lực từ hôm nay 30/11/2026. Ngoài các trường hợp miễn phép theo Luật Xây dựng 2025, TP bổ sung nhà ở riêng lẻ dưới 7 tầng, tổng diện tích sàn dưới 500 m² tại khu vực đã có quy chế quản lý kiến trúc, quy hoạch chi tiết 1/500 hoặc thiết kế đô thị được duyệt. Công trình miễn phép vẫn phải tuân thủ quy định đất đai, quy hoạch, kiến trúc, PCCC, môi trường. Phiếu tóm tắt chi tiết đã đăng trong bản tin 27/11.",
-   "keyPoints": [
-    "Nhà riêng lẻ <7 tầng, sàn <500 m², khu đã có quy chế kiến trúc/QH 1/500/thiết kế đô thị: miễn GPXD",
-    "Được xây 1 tầng hầm không cần phép nếu văn bản pháp lý được duyệt chưa quy định, phải bảo đảm an toàn công trình lân cận và hạ tầng ngầm",
-    "Bổ sung công trình tạm không dựa trên quy hoạch (điểm c khoản 2 Điều 14 Luật Phát triển đô thị) và trụ sạc, tủ đổi pin xe điện",
-    "Chủ nhà vẫn có thể nộp hồ sơ xin GPXD tại UBND xã/phường/đặc khu hoặc Sở Xây dựng nếu muốn",
-    "Cần đối chiếu: số điều khoản cụ thể của QĐ 102 theo toàn văn trên Công báo TP.HCM"
-   ],
-   "sourceName": "CafeF",
-   "sourceUrl": "https://cafef.vn/tp-ho-chi-minh-nhieu-truong-hop-duoc-mien-giay-phep-xay-dung-tu-ngay-30-11-188261130065318874.chn",
-   "publishedAt": "2026-11-30T00:52:00.000Z"
-  },
-  {
-   "id": "a-2",
-   "kind": "chi-dao",
-   "pillars": [
-    "gpmb"
-   ],
-   "title": "TP.HCM thu hồi đất mở đường liên cảng Cát Lái gần 8.800 tỉ đồng",
-   "summary": "Phường Cát Lái dự kiến thu hồi khoảng 15,12 ha đất để làm tuyến đường liên cảng Cát Lái – Phú Hữu – nút giao cao tốc TP.HCM – Long Thành – Dầu Giây (tổng mức đầu tư gần 8.800 tỉ đồng). Sáng 29/11 phường đã tổ chức hội nghị phổ biến chủ trương, kế hoạch thu hồi đất; mục tiêu bàn giao mặt bằng trước 30/4/2027. Đây là bước khởi đầu của quy trình kiểm đếm, lập phương án bồi thường cho các hộ trong ranh dự án.",
-   "keyPoints": [
-    "Diện tích dự kiến thu hồi: khoảng 15,12 ha tại phường Cát Lái",
-    "Mốc bàn giao mặt bằng: trước 30/4/2027",
-    "Hội nghị phổ biến chủ trương, kế hoạch thu hồi đất đã tổ chức ngày 29/11/2026",
-    "Người làm hồ sơ bồi thường cần chuẩn bị kiểm đếm, xác định nguồn gốc đất theo QĐ 11/2026/QĐ-UBND",
-    "Cần đối chiếu: số hiệu thông báo thu hồi đất / kế hoạch thu hồi đất khi được công bố"
-   ],
-   "sourceName": "Thanh Niên",
-   "sourceUrl": "https://thanhnien.vn/tphcm-thu-hoi-dat-mo-duong-lien-cang-cat-lai-gan-8800-ti-dong-185261129104444905.htm",
-   "publishedAt": "2026-11-29T04:06:00.000Z"
-  },
-  {
-   "id": "a-3",
-   "kind": "phan-tich",
-   "pillars": [
-    "gpmb",
     "gcn"
    ],
-   "title": "Điểm mới Luật Đất đai 2026: Hỗ trợ sinh kế tối thiểu 3 năm, gỡ vướng cấp sổ đỏ",
-   "summary": "Luật Đất đai (sửa đổi) vừa được Quốc hội thông qua, có hiệu lực từ 01/7/2027, tiếp cận thu hồi đất và tái định cư theo hướng ưu tiên bồi thường bằng đất cùng mục đích sử dụng và hỗ trợ phục hồi sinh kế ít nhất 3 năm. Luật cũng xem xét cấp Giấy chứng nhận cho trường hợp đất chậm chi trả bồi thường. Về bảng giá đất, luật mới quy định xây dựng theo loại đất, khu vực, vị trí; HĐND cấp tỉnh quyết định bảng giá đất và hệ số điều chỉnh giá đất định kỳ. Toàn văn và số hiệu luật cần đối chiếu khi được công bố.",
-   "keyPoints": [
-    "Hiệu lực: 01/7/2027",
-    "Ưu tiên bồi thường bằng đất có cùng mục đích sử dụng; hỗ trợ phục hồi sinh kế tối thiểu 3 năm",
-    "Gỡ vướng cấp GCN cho đất chậm chi trả bồi thường",
-    "Bảng giá đất xây dựng theo loại đất, khu vực, vị trí; HĐND cấp tỉnh quyết định bảng giá và hệ số điều chỉnh giá đất",
-    "Cần đối chiếu: số hiệu luật và điều khoản cụ thể khi có toàn văn"
+   "summary": "Thông tư 54/2026/TT-BYT của Bộ Y tế sửa đổi, bổ sung một số điều của Thông tư 02/2024/TT-BYT ngày 12/3/2024 của Bộ trưởng Bộ Y tế quy định cấp giấy chứng nhận lương y, giấy chứng nhận người có bài thuốc gia truyền, giấy chứng nhận người có phương pháp chữa bệnh gia truyền và kết hợp y học cổ truyền với y học hiện đại tại cơ sở khám bệnh, chữa bệnh Tổng quan VB liên quan Hiệu lực Lược đồ Tiếng Anh Tải về",
+   "impactBullets": [
+    "Thông tư 54/2026/TT-BYT của Bộ Y tế sửa đổi, bổ sung một số điều của Thông tư 02/2024/TT-BYT ngày 12/3/2024 của Bộ trưởng Bộ Y tế quy định c"
    ],
-   "sourceName": "CafeF",
-   "sourceUrl": "https://cafef.vn/diem-moi-luat-dat-dai-2026-ho-tro-sinh-ke-toi-thieu-3-nam-go-vuong-cap-so-do-188261129185151959.chn",
-   "publishedAt": "2026-11-29T23:59:00.000Z"
+   "relatedDocs": [],
+   "affectedSubjects": [],
+   "comparisons": [],
+   "actionItems": [],
+   "keyQuotes": [],
+   "sourceName": "LuatVietnam — Văn bản mới",
+   "sourceUrl": "https://luatvietnam.vn/y-te/thong-tu-54-2026-tt-byt-sua-doi-quy-dinh-cap-giay-chung-nhan-luong-y-va-bai-thuoc-gia-truyen-458306-d1.html",
+   "enriched": false
   }
  ],
+ "analyses": [],
  "news": [
   {
-   "id": "r2",
+   "id": "r271",
+   "category": "bat-dong-san",
+   "title": "79 căn nhà trong vụ 'đại gia điếu cày' Lê Thanh Thản được bồi thường bao nhiêu?",
+   "summary": "Vụ sai phạm tại dự án CT6 Kiến Hưng khiến 519 căn hộ, nhà ở chưa được cấp giấy chứng nhận. Theo phán quyết của tòa, 79 chủ sở hữu (gồm 76 căn hộ chung cư và 3 nhà liền kề) được nhận tổng cộng gần 260 tỷ đồng tiền hoàn tr",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/79-can-nha-trong-vu-dai-gia-dieu-cay-le-thanh-than-duoc-boi-thuong-bao-nhieu-188261130082304258.chn",
+   "publishedAt": "2026-11-30T02:22:00.000Z"
+  },
+  {
+   "id": "r22",
    "category": "kinh-te",
    "title": "24 nhà máy thủy điện có thể mở rộng thêm 4.250 MW",
    "summary": "Bộ Công Thương dự tính khoảng 24 nhà máy thủy điện hiện hữu có thể bổ sung 4.250 MW, giúp hệ thống đáp ứng nhu cầu điện vào giờ cao điểm.",
@@ -85,43 +61,7 @@
    "publishedAt": "2026-11-29T17:03:00.000Z"
   },
   {
-   "id": "r39",
-   "category": "thoi-su",
-   "title": "Điều gì đưa TP.HCM vào top 10 điểm đến mua sắm của thế giới?",
-   "summary": "Mua quần áo trong chung cư cũ, thưởng thức cà phê trong hẻm, tìm mua những sản phẩm do người Việt thiết kế là những trải nghiệm mua sắm tại TP.HCM được các tạp chí du lịch quốc tế đánh giá cao.",
-   "sourceName": "Tuổi Trẻ",
-   "sourceUrl": "https://tuoitre.vn/dieu-gi-dua-tphcm-vao-top-10-diem-den-mua-sam-cua-the-gioi-100261129173508507.htm",
-   "publishedAt": "2026-11-29T14:19:00.000Z"
-  },
-  {
-   "id": "r45",
-   "category": "thoi-su",
-   "title": "Khánh thành khu tái định cư, dân không còn lo chạy lũ",
-   "summary": "207 hộ dân vùng thiên tai tại xã Ia Tul, tỉnh Gia Lai được đưa về khu tái định cư mới xây dựng khang trang.",
-   "sourceName": "Tuổi Trẻ",
-   "sourceUrl": "https://tuoitre.vn/khanh-thanh-khu-tai-dinh-cu-dan-khong-con-lo-chay-lu-100261129170651932.htm",
-   "publishedAt": "2026-11-29T11:00:00.000Z"
-  },
-  {
-   "id": "r55",
-   "category": "thoi-su",
-   "title": "Phường Cát Lái dự kiến hoàn thành thu hồi hơn 15ha đất trước 30-4-2027 làm đường liên cảng",
-   "summary": "Sáng 29-11, phường Cát Lái tổ chức hội nghị phổ biến, thông tin chủ trương, kế hoạch thu hồi đất để thực hiện dự án xây dựng tuyến đường liên cảng Cát Lái - Phú Hữu - Nút giao cao tốc TP.HCM - Long Thành - Dầu Giây và đư",
-   "sourceName": "Tuổi Trẻ",
-   "sourceUrl": "https://tuoitre.vn/phuong-cat-lai-du-kien-hoan-thanh-thu-hoi-hon-15-ha-dat-truoc-30-4-2027-lam-duong-lien-cang-100261129130733839.htm",
-   "publishedAt": "2026-11-29T06:33:00.000Z"
-  },
-  {
-   "id": "r59",
-   "category": "thoi-su",
-   "title": "Nhà máy đốt rác Khánh Sơn điều chỉnh 5 lần, nay xin lùi tiến độ thêm gần 2 năm",
-   "summary": "Nhà máy đốt rác phát điện Khánh Sơn (Đà Nẵng) đã điều chỉnh dự án 5 lần, tiếp tục đề xuất lùi tiến độ đến quý 2-2028. Trong khi đó, dự án xử lý rác 1.000 tấn/ngày khác cũng chậm thủ tục, sớm nhất cuối năm 2028 mới hoạt đ",
-   "sourceName": "Tuổi Trẻ",
-   "sourceUrl": "https://tuoitre.vn/nha-may-dot-rac-khanh-son-dieu-chinh-5-lan-nay-xin-lui-tien-do-them-gan-2-nam-100261129103747038.htm",
-   "publishedAt": "2026-11-29T05:38:00.000Z"
-  },
-  {
-   "id": "r108",
+   "id": "r57",
    "category": "the-gioi",
    "title": "Tổng thống Ukraine 'muốn đánh sập hoàn toàn cầu Crimea'",
    "summary": "Ukraine dường như đang lên kế hoạch tiến hành thêm các cuộc tập kích nhằm phá hủy hoàn toàn cầu Crimea theo lệnh của Tổng thống Zelensky.",
@@ -130,7 +70,52 @@
    "publishedAt": "2026-11-29T07:55:11.000Z"
   },
   {
-   "id": "r134",
+   "id": "r59",
+   "category": "kinh-te",
+   "title": "Tăng trưởng hai con số: Nguồn lực ở gần hơn ta nghĩ",
+   "summary": "Để tạo thêm dư địa tăng trưởng trong năm 2027, cần nhìn vào những quyết định đầu tư mà người dân và doanh nghiệp thực hiện, những tài sản sớm đưa vào sử dụng và những cơ hội thị trường có thể nắm bắt. Câu chuyện ở TP.HCM",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tang-truong-hai-con-so-nguon-luc-o-gan-hon-ta-nghi-100261129170535108.htm",
+   "publishedAt": "2026-11-30T01:09:00.000Z"
+  },
+  {
+   "id": "r64",
+   "category": "kinh-te",
+   "title": "Điều gì đưa TP.HCM vào top 10 điểm đến mua sắm của thế giới?",
+   "summary": "Mua quần áo trong chung cư cũ, thưởng thức cà phê trong hẻm, tìm mua những sản phẩm do người Việt thiết kế là những trải nghiệm mua sắm tại TP.HCM được các tạp chí du lịch quốc tế đánh giá cao.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/dieu-gi-dua-tphcm-vao-top-10-diem-den-mua-sam-cua-the-gioi-100261129173508507.htm",
+   "publishedAt": "2026-11-29T14:19:00.000Z"
+  },
+  {
+   "id": "r93",
+   "category": "thoi-su",
+   "title": "Khánh thành khu tái định cư, dân không còn lo chạy lũ",
+   "summary": "207 hộ dân vùng thiên tai tại xã Ia Tul, tỉnh Gia Lai được đưa về khu tái định cư mới xây dựng khang trang.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/khanh-thanh-khu-tai-dinh-cu-dan-khong-con-lo-chay-lu-100261129170651932.htm",
+   "publishedAt": "2026-11-29T11:00:00.000Z"
+  },
+  {
+   "id": "r100",
+   "category": "thoi-su",
+   "title": "Phường Cát Lái dự kiến hoàn thành thu hồi hơn 15ha đất trước 30-4-2027 làm đường liên cảng",
+   "summary": "Sáng 29-11, phường Cát Lái tổ chức hội nghị phổ biến, thông tin chủ trương, kế hoạch thu hồi đất để thực hiện dự án xây dựng tuyến đường liên cảng Cát Lái - Phú Hữu - Nút giao cao tốc TP.HCM - Long Thành - Dầu Giây và đư",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/phuong-cat-lai-du-kien-hoan-thanh-thu-hoi-hon-15-ha-dat-truoc-30-4-2027-lam-duong-lien-cang-100261129130733839.htm",
+   "publishedAt": "2026-11-29T06:33:00.000Z"
+  },
+  {
+   "id": "r104",
+   "category": "thoi-su",
+   "title": "Nhà máy đốt rác Khánh Sơn điều chỉnh 5 lần, nay xin lùi tiến độ thêm gần 2 năm",
+   "summary": "Nhà máy đốt rác phát điện Khánh Sơn (Đà Nẵng) đã điều chỉnh dự án 5 lần, tiếp tục đề xuất lùi tiến độ đến quý 2-2028. Trong khi đó, dự án xử lý rác 1.000 tấn/ngày khác cũng chậm thủ tục, sớm nhất cuối năm 2028 mới hoạt đ",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/nha-may-dot-rac-khanh-son-dieu-chinh-5-lan-nay-xin-lui-tien-do-them-gan-2-nam-100261129103747038.htm",
+   "publishedAt": "2026-11-29T05:38:00.000Z"
+  },
+  {
+   "id": "r167",
    "category": "thoi-su",
    "title": "Gia Lai đưa 207 hộ dân Jrai vùng thiên tai về nơi ở mới",
    "summary": "Sau nhiều năm sống trong vùng thường xuyên chịu ảnh hưởng thiên tai, 207 hộ dân buôn Jứ (xã Ia Tul, Gia Lai) đã được di dời đến khu tái định cư buôn Tơ Khế với hạ tầng đồng bộ, những ngôi nhà sàn truyền thống của người J",
@@ -139,7 +124,7 @@
    "publishedAt": "2026-11-29T12:39:00.000Z"
   },
   {
-   "id": "r157",
+   "id": "r190",
    "category": "thoi-su",
    "title": "TP.HCM thu hồi đất mở đường liên cảng Cát Lái gần 8.800 tỉ đồng",
    "summary": "Phường Cát Lái (TP.HCM) dự kiến thu hồi khoảng 15,12 ha đất làm đường liên cảng Cát Lái - Phú Hữu, phấn đấu bàn giao mặt bằng trước ngày 30.4.2027.",
@@ -148,7 +133,25 @@
    "publishedAt": "2026-11-29T04:06:00.000Z"
   },
   {
-   "id": "r172",
+   "id": "r193",
+   "category": "kinh-te",
+   "title": "MSR hướng đến chuỗi cung ứng bán dẫn toàn cầu",
+   "summary": "Từ nguồn tài nguyên tại Núi Pháo, Masan High-Tech Materials (UPCoM: MSR) đã phát triển năng lực chế biến sâu và xây dựng mạng lưới khách hàng tại nhiều thị trường công nghiệp trên thế giới. Kế hoạch hợp tác với Sojitz mở",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/msr-huong-den-chuoi-cung-ung-ban-dan-toan-cau-185261130103157435.htm",
+   "publishedAt": "2026-11-30T03:16:00.000Z"
+  },
+  {
+   "id": "r194",
+   "category": "kinh-te",
+   "title": "Sân bay thời công nghệ: Gương mặt trở thành tấm vé thông hành cho hành trình bay",
+   "summary": "Vừa kéo vali, vừa kiểm tra điện thoại xem đã có vé chưa, tay còn lại tranh thủ tìm căn cước công dân (CCCD) trong túi. Qua quầy check-in, đến cửa an ninh rồi cửa lên máy bay, giấy tờ lại được lấy ra thêm vài lần nữa để đ",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/san-bay-thoi-cong-nghe-guong-mat-tro-thanh-tam-ve-thong-hanh-cho-hanh-trinh-bay-185261130095851777.htm",
+   "publishedAt": "2026-11-30T02:47:00.000Z"
+  },
+  {
+   "id": "r215",
    "category": "cong-nghe",
    "title": "Apple sẽ có thêm thiết bị gập với giá 5.000 USD?",
    "summary": "Apple đang phát triển máy tính bảng gập cỡ lớn, dự kiến có giá 3.000 - 5.000 USD nếu được bán ra trên thị trường.",
@@ -157,34 +160,34 @@
    "publishedAt": "2026-11-30T00:20:00.000Z"
   },
   {
-   "id": "r195",
+   "id": "r234",
    "category": "kinh-te",
-   "title": "Sau 13 tháng từ ngày khởi công, Việt Nam chính thức có thêm nhà máy sản xuất ô tô, hướng đến công suất 200.000 xe/năm",
-   "summary": "Nhà máy được xây dựng trên diện tích khoảng 38,1ha, phát triển theo 3 giai đoạn. Tổng vốn đầu tư giai đoạn 1 và 2 là 319 triệu USD, công suất thiết kế 120.000 xe/năm. Khi phát triển đến giai đoạn 3, tổng vốn đầu tư dự ki",
+   "title": "Báo cáo phương án khai thác đường sắt tạm thời tại ga Phú Xuyên",
+   "summary": "Bộ Xây dựng vừa báo cáo Chính phủ về phương án tổ chức khai thác đường sắt tạm thời tại ga Phú Xuyên, phục vụ giải phóng mặt bằng dự án trục không gian quốc lộ 1A.",
    "sourceName": "CafeF",
-   "sourceUrl": "https://cafef.vn/sau-13-thang-tu-ngay-khoi-cong-viet-nam-chinh-thuc-co-them-nha-may-san-xuat-o-to-huong-den-cong-suat-200000-xe-nam-188261129164540023.chn",
-   "publishedAt": "2026-11-29T09:46:00.000Z"
+   "sourceUrl": "https://cafef.vn/bao-cao-phuong-an-khai-thac-duong-sat-tam-thoi-tai-ga-phu-xuyen-188261130102611943.chn",
+   "publishedAt": "2026-11-30T03:54:00.000Z"
   },
   {
-   "id": "r198",
-   "category": "kinh-te",
-   "title": "Hà Nội: Nút giao Vành đai 3,5 - Đại lộ Thăng Long đối mặt nguy cơ chậm tiến độ",
-   "summary": "Dù công tác giải phóng mặt bằng đã đạt 99,8%, khối lượng thi công mới đạt khoảng 38%, dự án nút giao Vành đai 3,5 - Đại lộ Thăng Long vẫn gặp vướng mắc tại một số vị trí, ảnh hưởng đến tiến độ triển khai.",
+   "id": "r261",
+   "category": "bat-dong-san",
+   "title": "Phá dỡ sân vận động 30.000 chỗ ngồi, địa phương này xây sân mới lớn nhất miền núi phía Bắc, ngang sức chứa sân Hàng Đẫy và thêm một công trình 8.000 chỗ",
+   "summary": "Sau khi phá dỡ sân vận động 30.000 chỗ ngồi cũ, tỉnh này đã triển khai hai công trình thể thao mới với tổng sức chứa tương đương, tổng vốn đầu tư 795 tỷ đồng.",
    "sourceName": "CafeF",
-   "sourceUrl": "https://cafef.vn/ha-noi-nut-giao-vanh-dai-35-dai-lo-thang-long-doi-mat-nguy-co-cham-tien-do-188261129134715274.chn",
-   "publishedAt": "2026-11-29T08:20:00.000Z"
+   "sourceUrl": "https://cafef.vn/pha-do-san-van-dong-30000-cho-ngoi-dia-phuong-nay-xay-san-moi-lon-nhat-mien-nui-phia-bac-ngang-suc-chua-san-hang-day-va-them-mot-cong-trinh-8000-cho-188261130104856781.chn",
+   "publishedAt": "2026-11-30T03:50:00.000Z"
   },
   {
-   "id": "r200",
-   "category": "kinh-te",
-   "title": "Nghỉ phép năm nửa ngày, đi làm thêm giờ có được trả lương 300%?",
-   "summary": "Bộ Nội vụ cho biết, tiền lương làm thêm giờ được tính căn cứ vào tiền lương giờ thực trả của công việc đang làm trong ngày làm việc bình thường hoặc đơn giá tiền lương sản phẩm theo quy định.",
+   "id": "r267",
+   "category": "bat-dong-san",
+   "title": "7 trường hợp bị thu hồi đất từ 1/7/2027",
+   "summary": "Điều 36 Luật Đất đai 2026 quy định 7 trường hợp thu hồi đất do vi phạm pháp luật đất đai từ 1/7/2027.",
    "sourceName": "CafeF",
-   "sourceUrl": "https://cafef.vn/nghi-phep-nam-nua-ngay-di-lam-them-gio-co-duoc-tra-luong-300-188261129133335933.chn",
-   "publishedAt": "2026-11-29T07:46:00.000Z"
+   "sourceUrl": "https://cafef.vn/7-truong-hop-bi-thu-hoi-dat-tu-1-7-2027-188261130065626043.chn",
+   "publishedAt": "2026-11-30T02:56:00.000Z"
   },
   {
-   "id": "r209",
+   "id": "r275",
    "category": "bat-dong-san",
    "title": "TP Hồ Chí Minh: Nhiều trường hợp được miễn giấy phép xây dựng từ ngày 30/11",
    "summary": "UBND TPHCM vừa ban hành Quyết định số 102/2026/QĐ-UBND, quy định các công trình được miễn giấy phép xây dựng trên địa bàn Thành phố theo Luật Phát triển đô thị số 18/2026/QH16. Quyết định có hiệu lực thi hành từ ngày 30/",
@@ -193,7 +196,7 @@
    "publishedAt": "2026-11-30T00:52:00.000Z"
   },
   {
-   "id": "r212",
+   "id": "r278",
    "category": "bat-dong-san",
    "title": "Lãi suất hạ nhiệt, nhà đầu tư tính toán phân bổ dòng tiền sang BĐS bởi quy luật giá thường không giảm quá nhiều khi thị trường xấu, nhưng lại tăng nhanh khi thị trường tốt",
    "summary": "Lãi suất tiết kiệm hạ nhiệt, nhà đầu tư bắt đầu tính toán phân bổ dòng tiền sang bất động sản, kỳ vọng đón đầu cơ hội khi thị trường có thêm nguồn cung mới. Còn với nhu cầu mua nhà ở thật đang chiếm khoảng 60-70%, việc c",
@@ -202,7 +205,7 @@
    "publishedAt": "2026-11-30T00:15:00.000Z"
   },
   {
-   "id": "r213",
+   "id": "r279",
    "category": "bat-dong-san",
    "title": "Bảng giá đất được xây dựng theo tiêu chí nào từ 1/7/2027?",
    "summary": "Luật đất đai sửa đổi 2026 có hiệu lực từ ngày 1/7/2027 quy định bảng giá đất được xây dựng theo loại đất, khu vực, vị trí. HĐND cấp tỉnh có thẩm quyền quyết định bảng giá đất và hệ số điều chỉnh giá đất định kỳ 3 năm một",
@@ -211,43 +214,34 @@
    "publishedAt": "2026-11-30T00:09:00.000Z"
   },
   {
-   "id": "r215",
-   "category": "bat-dong-san",
-   "title": "Điểm mới Luật Đất đai 2026: Hỗ trợ sinh kế tối thiểu 3 năm, gỡ vướng cấp sổ đỏ",
-   "summary": "Luật Đất đai 2026 tiếp cận công tác thu hồi đất và tái định cư theo hướng toàn diện, ưu tiên bồi thường bằng đất có cùng mục đích sử dụng, hỗ trợ phục hồi sinh kế ít nhất 3 năm và xem xét cấp sổ đỏ cho đất chậm chi trả b",
-   "sourceName": "CafeF",
-   "sourceUrl": "https://cafef.vn/diem-moi-luat-dat-dai-2026-ho-tro-sinh-ke-toi-thieu-3-nam-go-vuong-cap-so-do-188261129185151959.chn",
-   "publishedAt": "2026-11-29T23:59:00.000Z"
-  },
-  {
-   "id": "r219",
-   "category": "bat-dong-san",
-   "title": "Đất bố mẹ chia cho các con, thời điểm sử dụng đất tính thế nào?",
-   "summary": "Việc xác định thời điểm sử dụng đất và hạn mức đất ở khi cấp Giấy chứng nhận cho đất bố mẹ chia cho các con cần căn cứ hồ sơ pháp lý và quy định của địa phương.",
-   "sourceName": "CafeF",
-   "sourceUrl": "https://cafef.vn/dat-bo-me-chia-cho-cac-con-thoi-diem-su-dung-dat-tinh-the-nao-188261129204938835.chn",
-   "publishedAt": "2026-11-29T13:49:00.000Z"
-  },
-  {
    "id": "r0",
-   "category": "kinh-te",
-   "title": "Nhân viên ngân hàng làm TikToker huy động vốn",
-   "summary": "Đặt mục tiêu huy động 10 tỷ đồng tiền gửi mỗi ngày, Minh Anh đều đặn livestream trên TikTok, có ngày hút được 4 tỷ tiết kiệm nhờ kênh này.",
+   "category": "thoi-su",
+   "title": "Thủy lôi hình cầu dạt vào bờ biển Quảng Ngãi",
+   "summary": "Lực lượng quân sự, công an và biên phòng đang canh gác khu vực bờ biển thôn Phước Thiện, xã Khánh Cường, nơi quả thủy lôi dạt vào.",
    "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/nhan-vien-ngan-hang-lam-tiktoker-huy-dong-von-5150298.html",
-   "publishedAt": "2026-11-29T23:00:00.000Z"
+   "sourceUrl": "https://vnexpress.net/thuy-loi-hinh-cau-dat-vao-bo-bien-quang-ngai-5150385.html",
+   "publishedAt": "2026-11-30T02:39:02.000Z"
   },
   {
-   "id": "r1",
-   "category": "kinh-te",
-   "title": "Rục rịch sắm Tết sớm",
-   "summary": "Còn hơn hai tháng đến Tết Đinh Mùi 2027, người tiêu dùng bắt đầu chuẩn bị sắm trước áo dài, giỏ quà, vật dụng nhà cửa trên kênh online.",
+   "id": "r28",
+   "category": "cong-nghe",
+   "title": "Trải nghiệm MacBook Pro màn hình OLED cảm ứng",
+   "summary": "MacBook Pro PROLED XDR là laptop đầu tiên của Apple trang bị màn hình OLED cảm ứng đi cùng kích thước gọn nhẹ hơn, vi xử lý mạnh M5 Pro và M5 Max.",
    "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/ruc-rich-sam-tet-som-5149569.html",
-   "publishedAt": "2026-11-29T22:00:00.000Z"
+   "sourceUrl": "https://vnexpress.net/trai-nghiem-macbook-pro-man-hinh-oled-cam-ung-5150310.html",
+   "publishedAt": "2026-11-30T02:00:00.000Z"
   },
   {
-   "id": "r24",
+   "id": "r29",
+   "category": "cong-nghe",
+   "title": "Hầm cao tốc 6 làn xe đi xuyên dưới lòng sông Dương Tử",
+   "summary": "Trung Quốc đang xây hầm cao tốc Haitai với tốc độ thiết kế 100 km/h bên dưới sông Dương Tử, dự kiến thông xe năm 2028.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ham-cao-toc-6-lan-xe-di-xuyen-duoi-long-song-duong-tu-5150265.html",
+   "publishedAt": "2026-11-30T01:00:00.000Z"
+  },
+  {
+   "id": "r30",
    "category": "cong-nghe",
    "title": "Vụ Jensen Huang bộc lộ nỗi lo Mỹ mất nhân tài sang Trung Quốc",
    "summary": "Việc Jensen Huang trở lại làm CEO Nvidia được đánh giá thể hiện sự coi trọng nhân tài của Mỹ giữa lúc Trung Quốc tích cực lôi kéo chuyên gia AI.",
@@ -256,7 +250,7 @@
    "publishedAt": "2026-11-29T22:00:00.000Z"
   },
   {
-   "id": "r25",
+   "id": "r31",
    "category": "cong-nghe",
    "title": "Sinh viên phát triển kính phiên dịch cho người khiếm thính",
    "summary": "Nhóm sinh viên tại Đà Nẵng ứng dụng trí tuệ nhân tạo phát triển kính thực tế tăng cường phiên dịch lời nói thành ký hiệu cho người khiếm thính.",
@@ -265,93 +259,64 @@
    "publishedAt": "2026-11-29T17:00:00.000Z"
   },
   {
-   "id": "r26",
+   "id": "r32",
    "category": "cong-nghe",
-   "title": "Khởi công nhà máy chip bán dẫn và robot tại Hưng Yên",
-   "summary": "Tập đoàn Geleximco phối hợp với Tập đoàn Chery (Trung Quốc) khởi công xây dựng nhà máy sản xuất chip bán dẫn và robot tại Khu công nghiệp Hưng Phú (xã Hưng Phú, tỉnh Hưng Yên), ngày 29/11.",
+   "title": "Samsung sắp gia nhập thị trường robot hình người",
+   "summary": "Samsung được cho là đã trình diễn nguyên mẫu robot hình người trước hội đồng quản trị tuần trước và dự kiến công bố tại triển lãm CES tháng 1/2027.",
    "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/khoi-cong-nha-may-chip-ban-dan-va-robot-tai-hung-yen-5150263.html",
-   "publishedAt": "2026-11-29T14:26:36.000Z"
+   "sourceUrl": "https://vnexpress.net/samsung-sap-gia-nhap-thi-truong-robot-hinh-nguoi-5150283.html",
+   "publishedAt": "2026-11-30T03:30:33.000Z"
   },
   {
-   "id": "r27",
-   "category": "cong-nghe",
-   "title": "Đội robot hình người phân loại 1.500 bưu kiện mỗi giờ",
-   "summary": "45 robot hình người M7 tích hợp AI của công ty Trung Quốc Robotera làm việc tại trung tâm logistics của China Post ở Hàng Châu, giúp phân loại bưu kiện tăng 25%.",
+   "id": "r44",
+   "category": "the-gioi",
+   "title": "Iran xem xét phương án quân sự để phá vòng phong tỏa của Mỹ",
+   "summary": "Quan chức quốc phòng Iran cho biết nước này đang cân nhắc những phương án sử dụng biện pháp quân sự để phá vòng phong tỏa của Mỹ.",
    "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/doi-robot-hinh-nguoi-phan-loai-1-500-buu-kien-moi-gio-5150240.html",
-   "publishedAt": "2026-11-29T11:28:51.000Z"
+   "sourceUrl": "https://vnexpress.net/iran-xem-xet-phuong-an-quan-su-de-pha-vong-phong-toa-cua-my-5150421.html",
+   "publishedAt": "2026-11-30T03:48:37.000Z"
   },
   {
-   "id": "r28",
-   "category": "cong-nghe",
-   "title": "Startup bỏ kiểm tra tuyển dụng tại nhà vì ứng viên lạm dụng AI",
-   "summary": "Startup Mỹ Warp hiện tuyển dụng thông qua phỏng vấn trực tiếp và bỏ bài kiểm tra tại nhà vì ứng viên phụ thuộc vào AI, tạo ra các sản phẩm \"y hệt nhau\".",
+   "id": "r45",
+   "category": "the-gioi",
+   "title": "Nghi phạm giết người bị bắt sau khi tông trúng voi rừng",
+   "summary": "Sau khi sát hại một phụ nữ, nghi phạm dùng xe máy bỏ trốn, nhưng đâm phải một con voi rừng và bị cảnh sát bắt tại bệnh viện.",
    "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/startup-bo-kiem-tra-tuyen-dung-tai-nha-vi-ung-vien-lam-dung-ai-5150187.html",
-   "publishedAt": "2026-11-29T06:15:27.000Z"
+   "sourceUrl": "https://vnexpress.net/nghi-pham-giet-nguoi-bi-bat-sau-khi-tong-trung-voi-rung-5150379.html",
+   "publishedAt": "2026-11-30T03:17:30.000Z"
   },
   {
-   "id": "r30",
-   "category": "bat-dong-san",
-   "title": "Nhiều shop khối đế chung cư vắng khách thuê",
-   "summary": "Dù nằm dưới chân tòa chung cư đông dân, nhiều shophouse vẫn liên tục treo biển tìm khách do giá thuê cao, sức mua yếu và cạnh tranh ngày càng lớn.",
+   "id": "r46",
+   "category": "the-gioi",
+   "title": "Phó tổng thống Mỹ bất ngờ đến Florida chơi golf với ông Trump",
+   "summary": "Phó tổng thống Vance đến sân golf riêng của ông Trump, đánh dấu lần hiếm hoi hai người cùng chơi môn thể thao này.",
    "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/nhieu-shop-khoi-de-chung-cu-vang-khach-thue-5150229.html",
-   "publishedAt": "2026-11-29T23:00:00.000Z"
+   "sourceUrl": "https://vnexpress.net/pho-tong-thong-my-bat-ngo-den-florida-choi-golf-voi-ong-trump-5150352.html",
+   "publishedAt": "2026-11-30T01:52:52.000Z"
   },
   {
-   "id": "r99",
+   "id": "r47",
+   "category": "the-gioi",
+   "title": "Israel đồng ý cho lực lượng quốc tế triển khai thí điểm ở Gaza",
+   "summary": "Giới chức Israel đồng ý cho lực lượng gìn giữ hòa bình quốc tế triển khai thí điểm ở Dải Gaza để giải giáp nhóm vũ trang Hamas.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/israel-dong-y-cho-luc-luong-quoc-te-trien-khai-thi-diem-o-gaza-5150341.html",
+   "publishedAt": "2026-11-30T01:29:29.000Z"
+  },
+  {
+   "id": "r48",
    "category": "the-gioi",
    "title": "Đàm phán về chia sẻ quyền lực giữa Thủ tướng Israel và đối thủ 'đổ vỡ'",
    "summary": "Đàm phán giữa ông Netanyahu và đối thủ Eisenkot để hai người làm Thủ tướng Israel luân phiên được cho là đã sụp đổ.",
    "sourceName": "VnExpress",
    "sourceUrl": "https://vnexpress.net/dam-phan-ve-chia-se-quyen-luc-giua-thu-tuong-israel-va-doi-thu-do-vo-5150346.html",
    "publishedAt": "2026-11-30T01:08:07.000Z"
-  },
-  {
-   "id": "r100",
-   "category": "the-gioi",
-   "title": "SpaceX bác tin Iran sử dụng Starlink để tập kích lực lượng Mỹ",
-   "summary": "SpaceX của Elon Musk bác bỏ thông tin rằng công nghệ vệ tinh Starlink của họ đã bị Iran sử dụng để tấn công các mục tiêu quân sự Mỹ.",
-   "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/spacex-bac-tin-iran-su-dung-starlink-de-tap-kich-luc-luong-my-5150329.html",
-   "publishedAt": "2026-11-30T00:07:30.000Z"
-  },
-  {
-   "id": "r101",
-   "category": "the-gioi",
-   "title": "Tính toán của Nga - Ukraine khi tập kích cầu huyết mạch của nhau",
-   "summary": "Nga - Ukraine liên tiếp nhắm vào các cây cầu trọng yếu của nhau nhằm cản trở hoạt động tiếp tế quân sự và gây sức ép lên hậu phương đối thủ.",
-   "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/tinh-toan-cua-nga-ukraine-khi-tap-kich-cau-huyet-mach-cua-nhau-5149420.html",
-   "publishedAt": "2026-11-30T00:00:00.000Z"
-  },
-  {
-   "id": "r102",
-   "category": "the-gioi",
-   "title": "Phe cánh hữu chấm dứt 8 năm cầm quyền của Thủ tướng Tây Ban Nha",
-   "summary": "Đảng cánh tả của Thủ tướng Sanchez thất bại trong cuộc bầu cử sớm tại Tây Ban Nha, trong khi phe bảo thủ và cực hữu dự kiến nắm đa số tại quốc hội.",
-   "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/phe-canh-huu-cham-dut-8-nam-cam-quyen-cua-thu-tuong-tay-ban-nha-5150330.html",
-   "publishedAt": "2026-11-29T23:54:19.000Z"
-  },
-  {
-   "id": "r103",
-   "category": "the-gioi",
-   "title": "Cuộc sống ở Arab Saudi dưới những đòn tập kích của Houthi",
-   "summary": "Hàng trăm vụ tập kích từ Houthi đã gây hư hại nhiều công trình trọng yếu ở Riyadh, thách thức hình ảnh cường quốc an ninh của Arab Saudi.",
-   "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/cuoc-song-o-arab-saudi-duoi-nhung-don-tap-kich-cua-houthi-5149658.html",
-   "publishedAt": "2026-11-29T22:00:00.000Z"
   }
  ],
  "stats": {
-  "rawCollected": 406,
-  "afterDedupe": 280,
+  "rawCollected": 481,
+  "afterDedupe": 359,
   "legalDeepAnalyzed": 0,
   "durationSec": 12
- },
- "editorNote": "Tâm điểm hôm nay: từ 30/11/2026 QĐ 102/2026/QĐ-UBND có hiệu lực — nhà ở riêng lẻ dưới 7 tầng, sàn dưới 500 m² tại khu đã có quy chế kiến trúc/QH 1/500 được miễn GPXD, vẫn phải tuân thủ quy hoạch, PCCC và thông báo khởi công. Phường Cát Lái khởi động thu hồi khoảng 15,12 ha làm đường liên cảng, mục tiêu bàn giao mặt bằng trước 30/4/2027; không có văn bản mới thuộc 6 trụ cột ban hành trong 48 giờ qua.",
- "enrichedAt": "2026-11-30T01:36:13.084859Z"
+ }
 }
