@@ -2,12 +2,12 @@
  {
   "date": "2026-12-01",
   "generatedAt": "2026-12-01T01:33:13.208Z",
-  "enriched": false,
+  "enriched": true,
   "kpis": {
-   "totalNewDocs": 1,
+   "totalNewDocs": 0,
    "xpxdHoanCong": 0,
    "gcn": 0,
-   "tieuChuan": 1,
+   "tieuChuan": 0,
    "gpmb": 0,
    "nhaO": 0,
    "totalNews": 30
@@ -15,12 +15,12 @@
  },
  {
   "date": "2026-11-30",
-  "generatedAt": "2026-11-30T04:17:16.831Z",
-  "enriched": false,
+  "generatedAt": "2026-11-30T01:32:32.454Z",
+  "enriched": true,
   "kpis": {
-   "totalNewDocs": 1,
+   "totalNewDocs": 0,
    "xpxdHoanCong": 0,
-   "gcn": 1,
+   "gcn": 0,
    "tieuChuan": 0,
    "gpmb": 0,
    "nhaO": 0,

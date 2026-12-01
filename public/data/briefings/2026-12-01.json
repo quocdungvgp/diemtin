@@ -2,45 +2,38 @@
  "date": "2026-12-01",
  "generatedAt": "2026-12-01T01:33:13.208Z",
  "publishAt": "2026-12-01T02:00:00.000Z",
- "aiProvider": "none",
+ "aiProvider": "claude-task",
  "kpis": {
-  "totalNewDocs": 1,
+  "totalNewDocs": 0,
   "xpxdHoanCong": 0,
   "gcn": 0,
-  "tieuChuan": 1,
+  "tieuChuan": 0,
   "gpmb": 0,
   "nhaO": 0,
   "totalNews": 30
  },
- "legalDocuments": [
+ "legalDocuments": [],
+ "analyses": [
   {
-   "id": "doc-1",
-   "docNumber": "98/2026/QĐ-UBND",
-   "title": "Quyết định số 98/2026/QĐ-UBND Về phân cấp thẩm quyền quyết định giao quản lý, điều chuyển tài sản kết cấu hạ tầng đường bộ thuộc phạm vi quản lý của Thành phố Hồ Chí Minh cho cơ quan, đơn vị quản lý tài sản trên địa bàn Thành phố Hồ Chí Minh",
-   "docType": "Quyết định",
-   "issuer": "—",
-   "issueDate": null,
-   "effectiveDate": null,
-   "status": "dang-hieu-luc",
-   "isHot": false,
+   "id": "an-1",
+   "kind": "tin-nong",
    "pillars": [
-    "tieu-chuan"
+    "gcn",
+    "gpmb"
    ],
-   "summary": "16-11-2026 Quyết định số 98/2026/QĐ-UBND Về phân cấp thẩm quyền quyết định giao quản lý, điều chuyển tài sản kết cấu hạ tầng đường bộ thuộc phạm vi quản lý của Thành phố Hồ Chí Minh cho cơ quan, đơn vị quản lý tài sản trên địa bàn Thành phố Hồ Chí Minh 3",
-   "impactBullets": [
-    "16-11-2026 Quyết định số 98/2026/QĐ-UBND Về phân cấp thẩm quyền quyết định giao quản lý, điều chuyển tài sản kết cấu hạ tầng đường bộ thuộc "
+   "title": "Luật Đất đai (sửa đổi) 2026: những điểm mới cần biết",
+   "summary": "Luật Đất đai (sửa đổi) được Quốc hội khóa XVI thông qua ngày 21/11/2026 và có hiệu lực từ 01/7/2027; riêng quy định về bảng giá đất mới áp dụng từ 01/01/2028. Số hiệu chính thức của luật chưa được công bố — cần đối chiếu khi có lệnh công bố. Từ nay đến 30/6/2027 hồ sơ cấp GCN, đăng ký biến động, bồi thường vẫn áp dụng Luật Đất đai 2024 và các văn bản hướng dẫn hiện hành.",
+   "keyPoints": [
+    "Thông qua 21/11/2026 (Quốc hội khóa XVI); hiệu lực 01/7/2027",
+    "Bảng giá đất mới theo luật sửa đổi áp dụng từ 01/01/2028",
+    "Luật Nhà ở (sửa đổi) cũng thông qua 21/11/2026, hiệu lực 01/7/2027",
+    "Chưa có số hiệu chính thức — chờ lệnh công bố để cập nhật căn cứ pháp lý"
    ],
-   "relatedDocs": [],
-   "affectedSubjects": [],
-   "comparisons": [],
-   "actionItems": [],
-   "keyQuotes": [],
-   "sourceName": "Công báo TP.HCM",
-   "sourceUrl": "https://congbao.hochiminhcity.gov.vn/cong-bao/van-ban/quyet-dinh/so/98-2026-qd-ubnd/ngay/16-11-2026/noi-dung/50375/50395",
-   "enriched": false
+   "sourceName": "VTV",
+   "sourceUrl": "https://vtv.vn/infographic-luat-dat-dai-2026-nhung-diem-moi-can-biet-100261130113625548.htm",
+   "publishedAt": null
   }
  ],
- "analyses": [],
  "news": [
   {
    "id": "r84",
@@ -318,5 +311,7 @@
   "afterDedupe": 427,
   "legalDeepAnalyzed": 0,
   "durationSec": 20
- }
+ },
+ "editorNote": "Tâm điểm hôm nay: không có văn bản mới thuộc 6 trụ cột ban hành trong 48 giờ qua (QĐ 98/2026/QĐ-UBND về phân cấp tài sản hạ tầng đường bộ đã loại). Hồ sơ XPXD áp dụng QĐ 102/2026/QĐ-UBND (miễn GPXD mở rộng, hiệu lực từ 30/11/2026); Luật Đất đai và Luật Nhà ở sửa đổi đã thông qua 21/11/2026, hiệu lực 01/7/2027 — chưa công bố số hiệu.",
+ "enrichedAt": "2026-12-01T01:36:12.113587+00:00"
 }

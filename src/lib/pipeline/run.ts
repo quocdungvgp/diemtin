@@ -4,7 +4,7 @@ import type { DailyBriefing, LegalDocument, NewsItem, PillarAnalysis } from "../
 import { aiProvider, analyzeLegalDoc, deriveStatus, summarizeAnalysis, triage, writeEditorNote, type TriageResult } from "./ai";
 import { collectHtml, collectPlaywright, collectRss, DOC_NUMBER_RE, dedupe, fetchFullText, type RawArticle } from "./collect";
 import { DEFAULT_SOURCES } from "./sources";
-import { loadLegalRepo, loadSeen, saveBriefing, saveSeen } from "./storage";
+import { loadBriefing, loadLegalRepo, loadSeen, saveBriefing, saveSeen } from "./storage";
 
 export interface RunOptions {
   date?: string;
@@ -31,6 +31,13 @@ export async function runDailyBriefing(opts: RunOptions = {}): Promise<DailyBrie
   const t0 = Date.now();
   const date = opts.date ?? todayVN();
   const provider = aiProvider();
+
+  // Cron GitHub hay trễ vài tiếng: không ghi đè bản tin Claude đã bổ sung phiếu phân tích.
+  const existing = await loadBriefing(date);
+  if (existing?.aiProvider === "claude-task" && !process.env.FORCE_REBUILD) {
+    log(`Bỏ qua ${date}: đã có bản tin do Claude bổ sung (đặt FORCE_REBUILD=1 để chạy lại)`);
+    return existing;
+  }
 
   // ── Giai đoạn 1: Thu thập ──
   const sources = DEFAULT_SOURCES;
