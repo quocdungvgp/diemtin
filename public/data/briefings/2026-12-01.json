@@ -1,0 +1,322 @@
+{
+ "date": "2026-12-01",
+ "generatedAt": "2026-12-01T01:33:13.208Z",
+ "publishAt": "2026-12-01T02:00:00.000Z",
+ "aiProvider": "none",
+ "kpis": {
+  "totalNewDocs": 1,
+  "xpxdHoanCong": 0,
+  "gcn": 0,
+  "tieuChuan": 1,
+  "gpmb": 0,
+  "nhaO": 0,
+  "totalNews": 30
+ },
+ "legalDocuments": [
+  {
+   "id": "doc-1",
+   "docNumber": "98/2026/QĐ-UBND",
+   "title": "Quyết định số 98/2026/QĐ-UBND Về phân cấp thẩm quyền quyết định giao quản lý, điều chuyển tài sản kết cấu hạ tầng đường bộ thuộc phạm vi quản lý của Thành phố Hồ Chí Minh cho cơ quan, đơn vị quản lý tài sản trên địa bàn Thành phố Hồ Chí Minh",
+   "docType": "Quyết định",
+   "issuer": "—",
+   "issueDate": null,
+   "effectiveDate": null,
+   "status": "dang-hieu-luc",
+   "isHot": false,
+   "pillars": [
+    "tieu-chuan"
+   ],
+   "summary": "16-11-2026 Quyết định số 98/2026/QĐ-UBND Về phân cấp thẩm quyền quyết định giao quản lý, điều chuyển tài sản kết cấu hạ tầng đường bộ thuộc phạm vi quản lý của Thành phố Hồ Chí Minh cho cơ quan, đơn vị quản lý tài sản trên địa bàn Thành phố Hồ Chí Minh 3",
+   "impactBullets": [
+    "16-11-2026 Quyết định số 98/2026/QĐ-UBND Về phân cấp thẩm quyền quyết định giao quản lý, điều chuyển tài sản kết cấu hạ tầng đường bộ thuộc "
+   ],
+   "relatedDocs": [],
+   "affectedSubjects": [],
+   "comparisons": [],
+   "actionItems": [],
+   "keyQuotes": [],
+   "sourceName": "Công báo TP.HCM",
+   "sourceUrl": "https://congbao.hochiminhcity.gov.vn/cong-bao/van-ban/quyet-dinh/so/98-2026-qd-ubnd/ngay/16-11-2026/noi-dung/50375/50395",
+   "enriched": false
+  }
+ ],
+ "analyses": [],
+ "news": [
+  {
+   "id": "r84",
+   "category": "kinh-te",
+   "title": "Kế hoạch năm 2027: Kiên định mục tiêu, phấn đấu tăng trưởng 10% trở lên",
+   "summary": "Kết luận của Thủ tướng yêu cầu kiên định mục tiêu phấn đấu tăng trưởng kinh tế 10% trở lên gắn với giữ vững ổn định kinh tế vĩ mô, kiểm soát lạm phát, bảo đảm các cân đối lớn của nền kinh tế trong năm 2027.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/ke-hoach-nam-2027-kien-dinh-muc-tieu-phan-dau-tang-truong-10-tro-len-100261130192226376.htm",
+   "publishedAt": "2026-11-30T13:06:00.000Z"
+  },
+  {
+   "id": "r156",
+   "category": "thoi-su",
+   "title": "TP.HCM miễn giấy phép xây dựng nhà ở từ 30-11, chủ nhà cần làm thủ tục gì trước khi khởi công?",
+   "summary": "Từ 30-11-2026, nhà ở riêng lẻ của hộ gia đình, cá nhân, tổ chức trên địa bàn TP.HCM được miễn giấy phép xây dựng. Tuy nhiên quy mô xây dựng, thiết kế, thi công, thông báo khởi công ra sao là những điều chủ nhà cần lưu ý.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tphcm-mien-giay-phep-xay-dung-nha-o-tu-30-11-chu-nha-can-lam-thu-tuc-gi-truoc-khi-khoi-cong-100261130113154873.htm",
+   "publishedAt": "2026-11-30T06:24:00.000Z"
+  },
+  {
+   "id": "r333",
+   "category": "bat-dong-san",
+   "title": "Phát hiện nhà thầu Việt Nam từng đổ 17.000 m³ bê tông liên tục trong 41 giờ, huy động thêm 6.500 tấn thép để xây móng tòa tháp chọc trời cao nhất cả nước",
+   "summary": "Sau khi hoàn thành phần móng và tầng hầm, nhà thầu này tiếp tục triển khai kết cấu thân của công trình cao 461,3 m, gồm 81 tầng nổi.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/phat-hien-nha-thau-viet-nam-tung-do-17000-m-be-tong-lien-tuc-trong-41-gio-huy-dong-them-6500-tan-thep-de-xay-mong-toa-thap-choc-troi-cao-nhat-ca-nuoc-188261130142234319.chn",
+   "publishedAt": "2026-11-30T07:31:00.000Z"
+  },
+  {
+   "id": "r19",
+   "category": "thoi-su",
+   "title": "Chính sách nổi bật có hiệu lực từ tháng 12",
+   "summary": "Áp dụng cơ chế thi đề chung với khối cuối cấp, siết quy định an toàn cháy nổ với trụ sạc trong chung cư, mở rộng diện hỗ trợ với nhân lực AI, dữ liệu là những chính sách nổi bật có hiệu lực từ tháng 12.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/chinh-sach-noi-bat-co-hieu-luc-tu-thang-12-5150394.html",
+   "publishedAt": "2026-11-30T17:00:00.000Z"
+  },
+  {
+   "id": "r21",
+   "category": "thoi-su",
+   "title": "Hà Nội bàn giải pháp hỗ trợ người dân sau vụ nổ khí gas",
+   "summary": "Thành phố đang xây dựng phương án tái định cư cho các hộ dân nhà tập thể cũ E4, tạo điều kiện cho học sinh được chuyển trường, sau vụ nổ khí gas ngày 24/11.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ha-noi-ban-giai-phap-ho-tro-nguoi-dan-sau-vu-no-khi-gas-5150731.html",
+   "publishedAt": "2026-11-30T14:36:09.000Z"
+  },
+  {
+   "id": "r131",
+   "category": "thoi-su",
+   "title": "Vành đai 3 TP.HCM đoạn trên cao dài 17km chuẩn bị nghiệm thu đưa vào khai thác",
+   "summary": "Hội đồng Kiểm tra Nhà nước về công tác nghiệm thu công trình xây dựng chuẩn bị kiểm tra, nghiệm thu đoạn trên cao vành đai 3 TP.HCM dài 17km.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/vanh-dai-3-tphcm-doan-tren-cao-dai-17km-chuan-bi-nghiem-thu-dua-vao-khai-thac-100261130171631433.htm",
+   "publishedAt": "2026-11-30T10:36:00.000Z"
+  },
+  {
+   "id": "r143",
+   "category": "thoi-su",
+   "title": "Tây Ninh phát động 60 ngày đêm giải phóng mặt bằng đường Long An - Tân Ninh dài 74km",
+   "summary": "Với dự án đường Tân An - Bình Hiệp, UBND tỉnh Tây Ninh cũng yêu cầu các địa phương phải tập trung chi trả các trường hợp còn lại trong tháng 12-2026.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tay-ninh-phat-dong-60-ngay-dem-giai-phong-mat-bang-duong-long-an-tan-ninh-dai-74km-10026113015230982.htm",
+   "publishedAt": "2026-11-30T08:47:00.000Z"
+  },
+  {
+   "id": "r152",
+   "category": "thoi-su",
+   "title": "Nỗi niềm tấm biển 'Cấm xả rác'",
+   "summary": "Tôi là tấm biển \"Cấm đổ rác\" màu đỏ thường thấy khắp nơi, từ góc công viên, đầu con hẻm, khoảng trống vỉa hè đến miếng đất trống nào đó, kể cả những góc tường bên ngoài công sở, bệnh viện, trường học...",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/noi-niem-tam-bien-cam-xa-rac-100261130105051495.htm",
+   "publishedAt": "2026-11-30T07:45:00.000Z"
+  },
+  {
+   "id": "r253",
+   "category": "kinh-te",
+   "title": "Cước phí mới giảm cục bộ",
+   "summary": "Giá xăng dầu liên tiếp hạ nhiệt nhưng giá cước mới chỉ giảm cục bộ. Nếu cước vận tải được kéo xuống đồng bộ, mặt bằng giá cả hàng hóa sẽ có thêm dư địa giảm, kích thích nhu cầu mua sắm cuối năm.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/cuoc-phi-moi-giam-cuc-bo-185261130230551899.htm",
+   "publishedAt": "2026-11-30T23:36:00.000Z"
+  },
+  {
+   "id": "r254",
+   "category": "kinh-te",
+   "title": "Đất chưa có sổ hồng vẫn được tách thửa",
+   "summary": "Quy định mới của luật Đất đai sửa đổi có hiệu lực từ 1.7.2027 đã gỡ khó cho rất nhiều trường hợp hộ gia đình, cá nhân sử dụng đất ổn định, có nguồn gốc rõ ràng, không tranh chấp nhưng vì nhiều lý do chưa hoàn tất thủ tục",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/dat-chua-co-so-hong-van-duoc-tach-thua-18526113021461519.htm",
+   "publishedAt": "2026-11-30T23:36:00.000Z"
+  },
+  {
+   "id": "r263",
+   "category": "kinh-te",
+   "title": "Cá nâu được bảo hộ chỉ dẫn địa lý 'Cà Mau'",
+   "summary": "Cá nâu Cà Mau có thịt dày, săn chắc, vị béo và thơm. Đặc sản gắn với rừng ngập mặn này vừa được bảo hộ chỉ dẫn địa lý 'Cà Mau', giúp người mua nhận diện nguồn gốc và thêm cơ hội mở rộng thị trường.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/ca-nau-duoc-bao-ho-chi-dan-dia-ly-ca-mau-185261130134724296.htm",
+   "publishedAt": "2026-11-30T07:49:00.000Z"
+  },
+  {
+   "id": "r296",
+   "category": "kinh-te",
+   "title": "Giá đất quá cao, chủ đầu tư ở Bắc Ninh muốn trả lại dự án dù đã giải phóng mặt bằng",
+   "summary": "Một số dự án tại Bắc Ninh đã hoàn tất giải phóng mặt bằng nhưng doanh nghiệp vẫn tính chuyện trả lại vì giá đất quá cao, trong khi chi phí đầu tư thực tế có dự án chênh lệch tới 700 tỷ đồng so với suất vốn đầu tư.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/gia-dat-qua-cao-chu-dau-tu-o-bac-ninh-muon-tra-lai-du-an-du-da-giai-phong-mat-bang-188261130113711542.chn",
+   "publishedAt": "2026-11-30T04:37:00.000Z"
+  },
+  {
+   "id": "r311",
+   "category": "bat-dong-san",
+   "title": "Hà Nội 'chốt' tiến độ lập phương án cải tạo tập thể E3, E4 Vĩnh Hồ sau vụ nổ khí gas",
+   "summary": "Chủ tịch UBND TP Hà Nội Vũ Đại Thắng yêu cầu các đơn vị khẩn trương xây dựng quỹ nhà, bố trí tái định cư cho gần 130 hộ dân phải di dời sau vụ nổ khí gas tại khu tập thể Vĩnh Hồ, đồng thời hoàn thiện phương án cải tạo ha",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/ha-noi-chot-tien-do-lap-phuong-an-cai-tao-tap-the-e3-e4-vinh-ho-sau-vu-no-khi-gas-188261130204657911.chn",
+   "publishedAt": "2026-11-30T13:46:00.000Z"
+  },
+  {
+   "id": "r316",
+   "category": "bat-dong-san",
+   "title": "[Infographic] Luật Đất đai 2026: Những điểm mới cần biết",
+   "summary": "Luật Đất đai (sửa đổi) được Quốc hội khóa XVI thông qua ngày 21/11/2026 và chính thức có hiệu lực thi hành từ ngày 1/7/2027 (riêng bảng giá đất mới áp dụng từ 1/1/2028).",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/infographic-luat-dat-dai-2026-nhung-diem-moi-can-biet-188261130184118823.chn",
+   "publishedAt": "2026-11-30T12:24:00.000Z"
+  },
+  {
+   "id": "r318",
+   "category": "bat-dong-san",
+   "title": "Xã Hòa Phú: Gỡ nút thắt mặt bằng - tái khởi động dự án cải tạo, nâng cấp Tỉnh lộ 419",
+   "summary": "Dự án cải tạo Tỉnh lộ 419 (thuộc địa giới huyện Chương Mỹ - cũ) được thành phố Hà Nội giao cho UBND huyện Chương Mỹ trước đây, làm chủ đầu tư và đã được triển khai từ năm 2018, nhưng do vướng mắc về đền bù giải phóng mặt",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/xa-hoa-phu-go-nut-that-mat-bang-tai-khoi-dong-du-an-cai-tao-nang-cap-tinh-lo-419-188261130183317812.chn",
+   "publishedAt": "2026-11-30T11:53:00.000Z"
+  },
+  {
+   "id": "r324",
+   "category": "bat-dong-san",
+   "title": "Bcons Riverside bước vào thi công kết cấu phần thân, quý 1/2028 nhận nhà",
+   "summary": "Ngày 26/11/2026, tại phường Phú Định, TP.HCM, Tập đoàn Bcons đã làm Lễ khởi công phần thân Dự án Khu nhà ở Thương mại Phú Định Riverside (Bcons Riverside).",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/bcons-riverside-buoc-vao-thi-cong-ket-cau-phan-than-quy-1-2028-nhan-nha-188261130150323762.chn",
+   "publishedAt": "2026-11-30T09:00:00.000Z"
+  },
+  {
+   "id": "r343",
+   "category": "bat-dong-san",
+   "title": "Thêm 4 dự án bất động sản TPHCM được bán cho người nước ngoài",
+   "summary": "UBND TPHCM vừa công bố danh mục các dự án đầu tư xây dựng nhà ở trên địa bàn thuộc khu vực tổ chức, cá nhân nước ngoài được phép sở hữu nhà ở.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/them-4-du-an-bat-dong-san-tphcm-duoc-ban-cho-nguoi-nuoc-ngoai-188261130111835176.chn",
+   "publishedAt": "2026-11-30T05:16:00.000Z"
+  },
+  {
+   "id": "r0",
+   "category": "kinh-te",
+   "title": "Gần trăm cổ phiếu mất hơn một nửa giá trị từ đầu năm",
+   "summary": "Đến cuối tháng 11, có 91 cổ phiếu trên thị trường chứng khoán giảm hơn 50% so với cuối năm ngoái, trong đó nhiều mã mất trên 80% giá trị.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/gan-tram-co-phieu-mat-hon-mot-nua-gia-tri-tu-dau-nam-5150751.html",
+   "publishedAt": "2026-11-30T22:42:23.000Z"
+  },
+  {
+   "id": "r47",
+   "category": "the-gioi",
+   "title": "Iran cảnh báo gây 'khủng hoảng kinh tế tồi tệ nhất' nếu Mỹ tái chiến",
+   "summary": "Quan chức an ninh hàng đầu Iran Mohsen Rezaei tuyên bố sẽ gây ra \"cuộc khủng hoảng kinh tế tồi tệ nhất thế kỷ\" nếu Mỹ nối lại tấn công nước này.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/iran-canh-bao-gay-khung-hoang-kinh-te-toi-te-nhat-neu-my-tai-chien-5150772.html",
+   "publishedAt": "2026-12-01T01:04:55.000Z"
+  },
+  {
+   "id": "r48",
+   "category": "the-gioi",
+   "title": "Thẩm phán Mỹ chặn vụ xử bắn cựu thiếu tá lục quân",
+   "summary": "Thẩm phán liên bang ra lệnh hoãn vụ xử bắn cựu thiếu tá lục quân Nidal Hasan, người bị kết án tử hình vì xả súng giết đồng đội.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tham-phan-my-chan-vu-xu-ban-cuu-thieu-ta-luc-quan-5150769.html",
+   "publishedAt": "2026-12-01T00:18:17.000Z"
+  },
+  {
+   "id": "r49",
+   "category": "the-gioi",
+   "title": "Ông Kim Jong-un đi tàu bọc thép tới Bắc Kinh",
+   "summary": "Lãnh đạo Triều Tiên Kim Jong-un đang đi tàu tới Bắc Kinh, thực hiện chuyến thăm cấp nhà nước Trung Quốc theo lời mời từ Chủ tịch Tập Cận Bình.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ong-kim-jong-un-di-tau-boc-thep-toi-bac-kinh-5150766.html",
+   "publishedAt": "2026-11-30T23:43:26.000Z"
+  },
+  {
+   "id": "r50",
+   "category": "the-gioi",
+   "title": "'Xa lộ tử thần' với tài xế Nga sau khi cầu Crimea bị đánh sập",
+   "summary": "Làn đường bộ cầu Crimea bị đánh sập buộc tài xế Nga phải đặt cược tính mạng trên tuyến cao tốc thay thế qua miền nam Ukraine, nơi thường xuyên bị tập kích.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/xa-lo-tu-than-voi-tai-xe-nga-sau-khi-cau-crimea-bi-danh-sap-5150587.html",
+   "publishedAt": "2026-11-30T22:00:00.000Z"
+  },
+  {
+   "id": "r51",
+   "category": "the-gioi",
+   "title": "Phi công Mỹ bị tịch thu máy bay vì chở bia đến ngôi làng Alaska",
+   "summary": "Phi công Jouppi theo đuổi vụ kiện suốt 14 năm qua để đòi lại chiếc máy bay bị tịch thu vì cảnh sát phát hiện bia trên khoang đến ngôi làng ở Alaska.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/phi-cong-my-bi-tich-thu-may-bay-vi-cho-bia-den-ngoi-lang-alaska-5150430.html",
+   "publishedAt": "2026-11-30T19:00:00.000Z"
+  },
+  {
+   "id": "r52",
+   "category": "the-gioi",
+   "title": "Tham vọng lãnh đạo Liên Hợp Quốc của người đứng đầu cơ quan hạt nhân",
+   "summary": "Tổng giám đốc IAEA Rafael Grossi được đánh giá cao về năng lực chuyên môn, nhưng đối mặt nhiều trở ngại trong cuộc đua trở thành Tổng thư ký Liên Hợp Quốc.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tham-vong-lanh-dao-lien-hop-quoc-cua-nguoi-dung-dau-co-quan-hat-nhan-5146151.html",
+   "publishedAt": "2026-11-30T18:00:00.000Z"
+  },
+  {
+   "id": "r69",
+   "category": "cong-nghe",
+   "title": "Làng người già ở Trung Quốc thu hút nhân tài AI",
+   "summary": "Nhiều địa phương nông thôn tại Trung Quốc đang lột xác thành trung tâm thu hút nhân tài AI với các chính sách ưu đãi nhằm thúc đẩy kinh tế và tạo không gian làm việc cho lao động công nghệ.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/lang-nguoi-gia-o-trung-quoc-thu-hut-nhan-tai-ai-5150632.html",
+   "publishedAt": "2026-11-30T22:00:00.000Z"
+  },
+  {
+   "id": "r70",
+   "category": "cong-nghe",
+   "title": "So sánh hai siêu tên lửa giúp Mỹ trở lại Mặt Trăng",
+   "summary": "Siêu tên lửa SLS (NASA) và Starship (SpaceX) có thiết kế và năng lực khác biệt, nhưng cùng đóng vai trò quan trọng trong chương trình Mặt Trăng Artemis.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/so-sanh-hai-sieu-ten-lua-giup-my-tro-lai-mat-trang-5150723.html",
+   "publishedAt": "2026-11-30T16:01:45.000Z"
+  },
+  {
+   "id": "r71",
+   "category": "cong-nghe",
+   "title": "Apple hồi sinh dòng sản phẩm (RED) với 5 thiết bị mới",
+   "summary": "Sau hơn ba năm, Apple đưa thương hiệu (RED) trở lại trên AirPods, Apple Watch, HomePod và AirTag nhân kỷ niệm 20 năm hợp tác chống HIV/AIDS.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/apple-hoi-sinh-dong-san-pham-red-voi-5-thiet-bi-moi-5150735.html",
+   "publishedAt": "2026-11-30T13:47:31.000Z"
+  },
+  {
+   "id": "r72",
+   "category": "cong-nghe",
+   "title": "'TP HCM nên phát huy lợi thế fintech thay vì chạy theo xu hướng'",
+   "summary": "StartupBlink khuyến nghị TP HCM tập trung phát triển lĩnh vực đã hình thành lợi thế cạnh tranh như fintech, gaming thay vì chạy theo các ngành đang là xu hướng toàn cầu khi nguồn lực chưa đủ.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tp-hcm-nen-phat-huy-loi-the-fintech-thay-vi-chay-theo-xu-huong-5150717.html",
+   "publishedAt": "2026-11-30T13:03:52.000Z"
+  },
+  {
+   "id": "r73",
+   "category": "cong-nghe",
+   "title": "Techfest 2026 sẽ trình diễn công nghệ tại phố đi bộ hồ Gươm",
+   "summary": "Ngày hội khởi nghiệp sáng tạo quốc gia (Techfest 2026) sẽ trình diễn 400 gian hàng giới thiệu dịch vụ, sản phẩm công nghệ tại phố đi bộ hồ Hoàn Kiếm.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/techfest-2026-se-trinh-dien-cong-nghe-tai-pho-di-bo-ho-guom-5150715.html",
+   "publishedAt": "2026-11-30T11:53:30.000Z"
+  },
+  {
+   "id": "r74",
+   "category": "cong-nghe",
+   "title": "Kỹ sư Anthropic gây hoang mang về an ninh mạng AI",
+   "summary": "Kỹ sư bảo mật tại Anthropic hứng chỉ trích khi đăng dòng tin mơ hồ khiến mọi người lo sợ AI làm đảo lộn an ninh mạng.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ky-su-anthropic-gay-hoang-mang-ve-an-ninh-mang-ai-5150470.html",
+   "publishedAt": "2026-11-30T09:04:08.000Z"
+  }
+ ],
+ "stats": {
+  "rawCollected": 555,
+  "afterDedupe": 427,
+  "legalDeepAnalyzed": 0,
+  "durationSec": 20
+ }
+}
