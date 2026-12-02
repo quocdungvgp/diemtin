@@ -1,0 +1,323 @@
+{
+ "date": "2026-12-03",
+ "generatedAt": "2026-12-02T18:17:53.926Z",
+ "publishAt": "2026-12-03T02:00:00.000Z",
+ "aiProvider": "none",
+ "kpis": {
+  "totalNewDocs": 0,
+  "xpxdHoanCong": 0,
+  "gcn": 0,
+  "tieuChuan": 0,
+  "gpmb": 0,
+  "nhaO": 0,
+  "totalNews": 30
+ },
+ "legalDocuments": [],
+ "analyses": [
+  {
+   "id": "an-1",
+   "kind": "chi-dao",
+   "pillars": [
+    "xpxd",
+    "nha-o"
+   ],
+   "title": "Triển khai miễn giấy phép xây dựng, Sở Xây dựng TP.HCM đề nghị xã, phường không đặt thêm thủ tục",
+   "summary": "Sở Xây dựng TP.HCM hướng dẫn các địa phương xác định điều kiện miễn giấy phép xây dựng, không đặt ra thêm các thủ tục, giấy tờ cho người dân.",
+   "keyPoints": [],
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/trien-khai-mien-giay-phep-xay-dung-so-xay-dung-tphcm-de-nghi-xa-phuong-khong-dat-them-thu-tuc-100261130160613028.htm",
+   "publishedAt": "2026-12-02T06:25:00.000Z"
+  },
+  {
+   "id": "an-2",
+   "kind": "phan-tich",
+   "pillars": [
+    "nha-o"
+   ],
+   "title": "Nhóm thanh thiếu niên rượt đuổi, cầm kiếm chém người ở Huế",
+   "summary": "Trong cuộc rượt đuổi qua nhiều tuyến đường, Nguyên dùng kiếm chém một người trong nhóm đối phương.",
+   "keyPoints": [],
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nhom-thanh-thieu-nien-ruot-duoi-cam-kiem-chem-nguoi-o-hue-5151542.html",
+   "publishedAt": "2026-12-02T12:15:51.000Z"
+  }
+ ],
+ "news": [
+  {
+   "id": "r229",
+   "category": "kinh-te",
+   "title": "Thêm hàng loạt chung cư được gỡ vướng cấp sổ hồng",
+   "summary": "Chiều 2.12, Tổ Công tác 1645 tiếp tục làm việc với hàng loạt chủ đầu tư để tháo gỡ vướng mắc cấp giấy chứng nhận (sổ hồng) cho người mua nhà tại các chung cư.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/them-hang-loat-chung-cu-duoc-go-vuong-cap-so-hong-18526120216342071.htm",
+   "publishedAt": "2026-12-02T10:13:00.000Z"
+  },
+  {
+   "id": "r386",
+   "category": "kinh-te",
+   "title": "Thông báo mới từ cơ quan Thuế: Tất cả những cá nhân có tên sau đây có thể bị tạm hoãn xuất cảnh ngay trong tháng này",
+   "summary": "Cơ quan thuế tại Vĩnh Long thông báo sẽ áp dụng biện pháp tạm hoãn xuất cảnh đối với 22 người đại diện theo pháp luật của doanh nghiệp và 20 chủ hộ kinh doanh nếu người nộp thuế chưa xử lý tình trạng mã số thuế hoặc khoả",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/thong-bao-moi-tu-co-quan-thue-tat-ca-nhung-ca-nhan-co-ten-sau-day-co-the-bi-tam-hoan-xuat-canh-ngay-trong-thang-nay-188261202105437537.chn",
+   "publishedAt": "2026-12-02T04:16:00.000Z"
+  },
+  {
+   "id": "r21",
+   "category": "kinh-te",
+   "title": "Bổ sung gần 50.000 tỷ đồng hỗ trợ thanh khoản ngân hàng cuối năm",
+   "summary": "Ngân hàng Nhà nước thông báo hoán đổi thêm 2 tỷ USD kỳ hạn 6 tháng, tương ứng đưa gần 50.000 tỷ đồng ra thị trường để hỗ trợ các ngân hàng cân đối vốn dịp cuối năm.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/bo-sung-gan-50-000-ty-dong-ho-tro-thanh-khoan-ngan-hang-cuoi-nam-5151637.html",
+   "publishedAt": "2026-12-02T14:28:48.000Z"
+  },
+  {
+   "id": "r105",
+   "category": "thoi-su",
+   "title": "Hãng ô tô bắt tay với xe công nghệ: Cuộc chiến giành thị phần xe dịch vụ qua app thêm nóng?",
+   "summary": "Thêm một hãng sản xuất ô tô đã bắt tay với doanh nghiệp cung ứng dịch vụ xe công nghệ. Liệu cuộc đua cạnh tranh trên thị trường xe công nghệ có thêm nóng hơn khi hàng loạt các chính sách ưu đãi, chiết khấu được các hãng ",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/hang-o-to-bat-tay-voi-xe-cong-nghe-cuoc-chien-gianh-thi-phan-xe-dich-vu-qua-app-them-nong-100261202170616806.htm",
+   "publishedAt": "2026-12-02T11:06:00.000Z"
+  },
+  {
+   "id": "r107",
+   "category": "thoi-su",
+   "title": "Vùng ngọt hóa Gò Công có thêm nguồn nước thô, cung cấp cho 71.000 hộ dân",
+   "summary": "Trạm bơm và hệ thống ống với tổng vốn 15 tỉ đồng dẫn nước thô từ rạch Vàm Giồng về Nhà máy nước Gò Công, góp phần bảo đảm nguồn nước sinh hoạt cho hơn 71.000 hộ dân.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/vung-ngot-hoa-go-cong-co-them-nguon-nuoc-tho-cung-cap-cho-71000-ho-dan-100261202163456116.htm",
+   "publishedAt": "2026-12-02T10:39:00.000Z"
+  },
+  {
+   "id": "r115",
+   "category": "thoi-su",
+   "title": "Bộ Y tế khuyến cáo phòng bệnh đậu mùa khỉ sau khi ghi nhận thêm ca mắc mới",
+   "summary": "Từ đầu năm 2026 đến nay, Việt Nam tiếp tục ghi nhận rải rác các trường hợp mắc và nghi mắc Mpox (đậu mùa khỉ), gần đây xuất hiện thêm ca bệnh tại khu vực phía Bắc và miền Trung.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/bo-y-te-khuyen-cao-phong-benh-dau-mua-khi-sau-khi-ghi-nhan-them-ca-mac-moi-1002612021606315.htm",
+   "publishedAt": "2026-12-02T09:26:00.000Z"
+  },
+  {
+   "id": "r127",
+   "category": "thoi-su",
+   "title": "Phó Bí thư thường trực Nguyễn Văn Được: Phường Hiệp Bình cần tăng tốc giải phóng mặt bằng mở rộng quốc lộ 13, metro 2",
+   "summary": "Phó Bí thư thường trực Thành ủy TP.HCM Nguyễn Văn Được đề nghị phường Hiệp Bình tập trung tháo gỡ các điểm nghẽn về giải phóng mặt bằng, đẩy nhanh đầu tư công, quản lý tốt đô thị để tạo động lực phát triển kinh tế - xã h",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/pho-bi-thu-thuong-truc-nguyen-van-duoc-phuong-hiep-binh-can-tang-toc-giai-phong-mat-bang-mo-rong-quoc-lo-13-metro-2-10026120210173866.htm",
+   "publishedAt": "2026-12-02T05:50:00.000Z"
+  },
+  {
+   "id": "r131",
+   "category": "thoi-su",
+   "title": "Sau Vietnam Airlines, thêm hai hãng đề xuất lùi mốc khai thác sân bay Long Thành",
+   "summary": "Vietjet và Vietravel Airlines kiến nghị xem xét lại mốc mở sân bay Long Thành ngày 24-12. Hai hãng lo đường từ TP.HCM ra sân bay chưa thuận tiện, một số công trình còn dang dở và việc bố trí chỗ ăn nghỉ cho khách sẽ khó ",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/sau-vietnam-airlines-them-hai-hang-de-xuat-lui-moc-khai-thac-san-bay-long-thanh-100261202102036705.htm",
+   "publishedAt": "2026-12-02T04:48:00.000Z"
+  },
+  {
+   "id": "r155",
+   "category": "kinh-te",
+   "title": "Tài sản một tỉ phú Việt tăng thêm 1,2 tỉ USD, ba người trong gia đình có gần 1,16 triệu tỉ đồng",
+   "summary": "Tài sản ròng của tỉ phú Phạm Nhật Vượng - Chủ tịch Tập đoàn Vingroup - vừa tăng thêm 1,2 tỉ USD, lên 36,7 tỉ USD, đưa ông vào nhóm 60 người giàu nhất hành tinh.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tai-san-mot-ti-phu-viet-tang-them-12-ti-usd-ba-nguoi-trong-gia-dinh-co-gan-116-trieu-ti-dong-100261202175200443.htm",
+   "publishedAt": "2026-12-02T11:33:00.000Z"
+  },
+  {
+   "id": "r164",
+   "category": "kinh-te",
+   "title": "Đất chưa sổ đỏ vẫn được tách thửa: Tháo gỡ ‘điểm nghẽn’, vẫn lo nguy cơ biến tướng",
+   "summary": "Từ ngày 1-7-2027, đất chưa có sổ đỏ nhưng đủ điều kiện cấp giấy chứng nhận vẫn được làm thủ tục tách thửa, hợp thửa.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/dat-chua-so-do-van-duoc-tach-thua-thao-go-diem-nghen-van-lo-nguy-co-bien-tuong-100261202153520145.htm",
+   "publishedAt": "2026-12-02T09:19:00.000Z"
+  },
+  {
+   "id": "r165",
+   "category": "kinh-te",
+   "title": "Video về cháo lòng chợ Đệm, phá lấu thơm lừng, ốc ngon mê ly... được trao giải",
+   "summary": "Từ những gánh hàng rong, quán ăn trong hẻm đến các không gian ẩm thực hiện đại, 30 video clip được trao giải tại cuộc thi \"Thành phố Hồ Chí Minh - Chạm vị ẩm thực, kể chuyện muôn phương\" năm 2026, ghi lại nhiều lát cắt v",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/video-ve-chao-long-cho-dem-pha-lau-thom-lung-oc-ngon-me-ly-duoc-trao-giai-100261202154716225.htm",
+   "publishedAt": "2026-12-02T09:17:00.000Z"
+  },
+  {
+   "id": "r213",
+   "category": "the-gioi",
+   "title": "Lithuania thông báo điều binh sĩ đến biên giới giáp vùng Kaliningrad của Nga",
+   "summary": "Tổng thống Lithuania Gitanas Nauseda thông báo nước này triển khai thêm binh sĩ đến khu vực biên giới giáp vùng Kaliningrad của Nga, nhằm ứng phó với nguy cơ Nga có hành động khiêu khích.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/lithuania-thong-bao-dieu-binh-si-den-bien-gioi-giap-vung-kaliningrad-cua-nga-10026120210310953.htm",
+   "publishedAt": "2026-12-02T04:04:00.000Z"
+  },
+  {
+   "id": "r246",
+   "category": "thoi-su",
+   "title": "Cụ ông 85 tuổi kể chuyện được em gái Shark Thủy biếu quà, dụ dỗ giao nhà",
+   "summary": "Tin lời em gái Shark Thủy rằng cho mượn nhà vẫn được ở, kinh doanh và có thêm thu nhập, cụ ông 85 tuổi ký hợp đồng giao tài sản trị giá hàng chục tỉ đồng, nay đối mặt nguy cơ mất nhà.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/cu-ong-85-tuoi-ke-chuyen-duoc-em-gai-shark-thuy-bieu-qua-du-do-giao-nha-18526120219304757.htm",
+   "publishedAt": "2026-12-02T13:15:00.000Z"
+  },
+  {
+   "id": "r292",
+   "category": "the-gioi",
+   "title": "Phát hiện 23 hố đen 'ngủ yên' và loạt bí ẩn của Dải Ngân hà",
+   "summary": "Kho dữ liệu khổng lồ từ kính viễn vọng không gian Gaia giúp các nhà thiên văn phát hiện thêm 23 hố đen 'ngủ yên', cùng hàng nghìn hành tinh tiềm năng ngoài hệ mặt trời.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/phat-hien-23-ho-den-ngu-yen-va-loat-bi-an-cua-dai-ngan-ha-185261202200654417.htm",
+   "publishedAt": "2026-12-02T13:15:00.000Z"
+  },
+  {
+   "id": "r293",
+   "category": "the-gioi",
+   "title": "Lộ diện UAV tàng hình bí ẩn của Trung Quốc",
+   "summary": "Một mẫu máy bay không người lái (UAV) tàng hình chưa từng được công bố của Trung Quốc xuất hiện trước thềm triển lãm hàng không Chu Hải.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/lo-dien-uav-tang-hinh-bi-an-cua-trung-quoc-185261202194825492.htm",
+   "publishedAt": "2026-12-02T13:15:00.000Z"
+  },
+  {
+   "id": "r323",
+   "category": "bat-dong-san",
+   "title": "Bảo đảm sinh kế cho người dân sau thu hồi đất",
+   "summary": "Đồng thuận với chủ trương phát triển, sẵn sàng bàn giao mặt bằng thực hiện dự án, song cử tri xã Thiên Lộc mong muốn chính sách bồi thường, hỗ trợ, tái định cư cho những hộ có đất diện giải phóng mặt bằng (GPMB) sát thực",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/bao-dam-sinh-ke-cho-nguoi-dan-sau-thu-hoi-dat-188261202210123924.chn",
+   "publishedAt": "2026-12-02T14:45:00.000Z"
+  },
+  {
+   "id": "r329",
+   "category": "bat-dong-san",
+   "title": "Xem xét cấp sổ hồng cho nhiều dự án nhà ở thương mại",
+   "summary": "Chiều 2-12, Tổ công tác 1645 do Giám đốc Sở NN-MT TPHCM Nguyễn Toàn Thắng chủ trì làm việc với các chủ đầu tư để xem xét cấp giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất (sổ hồng) cho người mu",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/xem-xet-cap-so-hong-cho-nhieu-du-an-nha-o-thuong-mai-188261202204113558.chn",
+   "publishedAt": "2026-12-02T13:36:00.000Z"
+  },
+  {
+   "id": "r334",
+   "category": "bat-dong-san",
+   "title": "Diễn biến mới nhất về hầm xuyên núi đặc biệt qua đèo dài nhất Việt Nam, rút ngắn thời gian di chuyển 22km xuống còn 11 phút do Đèo Cả thi công",
+   "summary": "Dự án có hầm chính dài khoảng 2,63km, hầm phụ dài 2,65km. Công tác giải phóng mặt bằng phía Lai Châu cơ bản hoàn thành, kế hoạch vốn năm 2026 đã giải ngân 100%.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/dien-bien-moi-nhat-ve-ham-xuyen-nui-dac-biet-qua-deo-dai-nhat-viet-nam-rut-ngan-thoi-gian-di-chuyen-22km-xuong-con-11-phut-do-deo-ca-thi-cong-188261202141139439.chn",
+   "publishedAt": "2026-12-02T11:12:00.000Z"
+  },
+  {
+   "id": "r338",
+   "category": "bat-dong-san",
+   "title": "Chủ tịch Hà Nội yêu cầu tiếp thu ý kiến nhân dân tại dự án Safari Ba Vì và đô thị Vĩnh Hưng",
+   "summary": "Làm việc với Tập đoàn Sun Group về tiến độ 7 dự án trên địa bàn, Chủ tịch UBND thành phố Hà Nội Vũ Đại Thắng yêu cầu rà soát, giải trình đầy đủ ý kiến của người dân đối với dự án Safari Ba Vì và dự án cải tạo, chỉnh tran",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/chu-tich-ha-noi-yeu-cau-tiep-thu-y-kien-nhan-dan-tai-du-an-safari-ba-vi-va-do-thi-vinh-hung-188261202161620426.chn",
+   "publishedAt": "2026-12-02T10:15:00.000Z"
+  },
+  {
+   "id": "r339",
+   "category": "bat-dong-san",
+   "title": "21 dự án của Sun Group và FLC tại một tỉnh đặc biệt đón tin vui",
+   "summary": "12 dự án của Sun Group cùng 9 dự án FLC, FLC Faros có tên trong danh sách 62 dự án trọng điểm được áp dụng cơ chế “luồng xanh” tại Quảng Trị. Một số thủ tục đầu tư được rút thời gian xử lý xuống còn 7 ngày làm việc.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/21-du-an-cua-sun-group-va-flc-tai-mot-tinh-dac-biet-don-tin-vui-188261202154053493.chn",
+   "publishedAt": "2026-12-02T09:25:00.000Z"
+  },
+  {
+   "id": "r345",
+   "category": "bat-dong-san",
+   "title": "Nhiều hãng hàng không đề xuất lùi khai thác thương mại sân bay Long Thành",
+   "summary": "Vietnam Airlines, Vietjet và Vietravel Airlines cùng kiến nghị lùi thời điểm khai thác thương mại sân bay Long Thành giai đoạn 1. Các hãng cho rằng cần thêm thời gian hoàn thiện hạ tầng kỹ thuật, quy trình vận hành, dịch",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/nhieu-hang-hang-khong-de-xuat-lui-khai-thac-thuong-mai-san-bay-long-thanh-188261202134045511.chn",
+   "publishedAt": "2026-12-02T07:40:00.000Z"
+  },
+  {
+   "id": "r49",
+   "category": "cong-nghe",
+   "title": "Đế chế công nghệ của Elon Musk",
+   "summary": "Những công ty của Elon Musk bao gồm Tesla và SpaceX có mạng lưới hợp tác chặt chẽ và sâu rộng, tạo thành một hệ sinh thái hoàn chỉnh.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/de-che-cong-nghe-cua-elon-musk-5151096.html",
+   "publishedAt": "2026-12-02T17:00:00.000Z"
+  },
+  {
+   "id": "r50",
+   "category": "cong-nghe",
+   "title": "Trung Quốc hoàn thành vành đai xanh quanh sa mạc lớn nhất nước",
+   "summary": "Chính quyền ở khu tự trị Tân Cương trồng xong đoạn cuối của vành đai xanh chắn cát dài 3.046 km bao quanh sa mạc Taklimakan có biệt danh \"Biển Chết\".",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/trung-quoc-hoan-thanh-vanh-dai-xanh-quanh-sa-mac-lon-nhat-nuoc-5151578.html",
+   "publishedAt": "2026-12-02T15:35:40.000Z"
+  },
+  {
+   "id": "r51",
+   "category": "cong-nghe",
+   "title": "'Phát triển đô thị thông minh cần gắn với mục tiêu tăng trưởng kinh tế'",
+   "summary": "Lãnh đạo Cục chuyển đổi số quốc gia cho rằng các địa phương khi phát triển đô thị thông minh cần gắn với mục tiêu tăng trưởng, đánh giá hiệu quả bằng sự hài lòng của người dân.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/phat-trien-do-thi-thong-minh-can-gan-voi-muc-tieu-tang-truong-kinh-te-5151502.html",
+   "publishedAt": "2026-12-02T13:57:54.000Z"
+  },
+  {
+   "id": "r52",
+   "category": "cong-nghe",
+   "title": "Nhà khoa học bàn giải pháp thu hồi nguyên liệu nhựa đã sử dụng",
+   "summary": "Các nhà khoa học đề xuất nhiều giải pháp tái chế trong đó có thu hồi thành phần hóa học dùng để sản xuất nhựa, hạn chế tác động ra môi trường.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nha-khoa-hoc-ban-giai-phap-thu-hoi-nguyen-lieu-nhua-da-su-dung-5151620.html",
+   "publishedAt": "2026-12-02T13:04:19.000Z"
+  },
+  {
+   "id": "r53",
+   "category": "cong-nghe",
+   "title": "'Slopaganda' là Từ của năm 2026",
+   "summary": "Nhà xuất bản Đại học Oxford công bố \"slopaganda\", kết hợp giữa \"slop\" (nội dung rác) và \"propaganda\" (tuyên truyền), là Từ của năm 2026.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/slopaganda-la-tu-cua-nam-2026-5151544.html",
+   "publishedAt": "2026-12-02T09:15:36.000Z"
+  },
+  {
+   "id": "r54",
+   "category": "cong-nghe",
+   "title": "Nvidia ra mắt siêu máy tính cho trung tâm dữ liệu không gian",
+   "summary": "Hệ thống siêu máy tính Kyber Galaxy của Nvidia đóng vai trò \"bộ não\" của vệ tinh Starmind, trung tâm dữ liệu AI trên quỹ đạo Trái Đất mà SpaceX đang phát triển.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nvidia-ra-mat-sieu-may-tinh-cho-trung-tam-du-lieu-khong-gian-5151415.html",
+   "publishedAt": "2026-12-02T08:00:00.000Z"
+  },
+  {
+   "id": "r60",
+   "category": "the-gioi",
+   "title": "Toàn bộ nghị sĩ Quebec không tuyên thệ trung thành với Vua Anh",
+   "summary": "127 nghị sĩ tỉnh Quebec nhậm chức mà không tuyên thệ trung thành với Vua Charles III, đi ngược lại quy định trong hiến pháp quốc gia.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/toan-bo-nghi-si-quebec-khong-tuyen-the-trung-thanh-voi-vua-anh-5151649.html",
+   "publishedAt": "2026-12-02T15:52:51.000Z"
+  },
+  {
+   "id": "r61",
+   "category": "the-gioi",
+   "title": "Sĩ quan Malaysia dùng máy bay quân sự vận chuyển ma túy",
+   "summary": "Nhiều sĩ quan không quân Malaysia bị bắt với cáo buộc tiếp tay cho đường dây buôn lậu hàng tấn ma túy, trong đó có vận chuyển chất cấm bằng vận tải cơ.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/si-quan-malaysia-dung-may-bay-quan-su-van-chuyen-ma-tuy-5151626.html",
+   "publishedAt": "2026-12-02T12:58:56.000Z"
+  },
+  {
+   "id": "r62",
+   "category": "the-gioi",
+   "title": "Mỹ cảnh báo nguy cơ chiến sự Ukraine 'di căn' sang châu Âu",
+   "summary": "Ngoại trưởng Mỹ cảnh báo cuộc chiến Ukraine có nguy cơ \"di căn, lan rộng\" và bắt đầu tác động tới những quốc gia khác ở châu Âu.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/my-canh-bao-nguy-co-chien-su-ukraine-di-can-sang-chau-au-5151598.html",
+   "publishedAt": "2026-12-02T12:05:28.000Z"
+  }
+ ],
+ "stats": {
+  "rawCollected": 562,
+  "afterDedupe": 474,
+  "legalDeepAnalyzed": 0,
+  "durationSec": 12
+ }
+}
