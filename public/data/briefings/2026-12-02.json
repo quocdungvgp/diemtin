@@ -1,0 +1,295 @@
+{
+ "date": "2026-12-02",
+ "generatedAt": "2026-12-02T01:32:18.279Z",
+ "publishAt": "2026-12-02T02:00:00.000Z",
+ "aiProvider": "none",
+ "kpis": {
+  "totalNewDocs": 0,
+  "xpxdHoanCong": 0,
+  "gcn": 0,
+  "tieuChuan": 0,
+  "gpmb": 0,
+  "nhaO": 0,
+  "totalNews": 30
+ },
+ "legalDocuments": [],
+ "analyses": [],
+ "news": [
+  {
+   "id": "r274",
+   "category": "kinh-te",
+   "title": "Tin vui cho người dân TP.HCM khi xây nhà",
+   "summary": "Phó chủ tịch UBND TP.HCM Hoàng Nguyên Dinh đã ký quyết định quy định công trình được miễn giấy phép xây dựng trên địa bàn thành phố có hiệu lực từ ngày 30.11. Quyết định của TP.HCM mở rộng diện miễn giấy phép xây dựng đố",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/tin-vui-cho-nguoi-dan-tphcm-khi-xay-nha-185261201120247285.htm",
+   "publishedAt": "2026-12-01T05:07:00.000Z"
+  },
+  {
+   "id": "r10",
+   "category": "thoi-su",
+   "title": "Đặc công vận khí uốn cong sắt",
+   "summary": "Sĩ quan Đặc công vận khí công uốn cong cùng lúc hai thanh sắt thành ba vòng quấn quanh cổ, chịu lực đập của sáu cây gậy gỗ trong lễ sơ duyệt Triển lãm Quốc phòng quốc tế, sáng 1/12.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/dac-cong-van-khi-uon-cong-sat-5150982.html",
+   "publishedAt": "2026-12-01T07:28:31.000Z"
+  },
+  {
+   "id": "r44",
+   "category": "bat-dong-san",
+   "title": "Xây nhà không cần giấy phép ở TP HCM vẫn phải thông báo khởi công",
+   "summary": "Nhà ở dưới 7 tầng được miễn giấy phép xây dựng tại TP HCM vẫn phải thông báo khởi công, tuân thủ quy hoạch và chịu giám sát, kiểm tra trong suốt quá trình thi công.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/xay-nha-khong-can-giay-phep-o-tp-hcm-van-phai-thong-bao-khoi-cong-5151184.html",
+   "publishedAt": "2026-12-01T14:11:55.000Z"
+  },
+  {
+   "id": "r48",
+   "category": "bat-dong-san",
+   "title": "Bất động sản ven sông khu Nam TP HCM hưởng lợi từ hạ tầng",
+   "summary": "Dự án mở rộng đường Nguyễn Tất Thành, xây cầu Thủ Thiêm 4 và nâng cấp đường Đào Trí giúp cải thiện khả năng kết nối khu Nam TP HCM, mở thêm dư địa bất động sản khu vực.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/bat-dong-san-ven-song-khu-nam-tp-hcm-huong-loi-tu-ha-tang-5150810.html",
+   "publishedAt": "2026-12-01T02:00:00.000Z"
+  },
+  {
+   "id": "r56",
+   "category": "cong-nghe",
+   "title": "Sắp có thêm tuyến cáp quang biển tư nhân tại Việt Nam",
+   "summary": "Tuyến cáp quang biển MViSTA do Stavian tham gia đầu tư sẽ kết nối Việt Nam với Thái Lan, Malaysia và Singapore, dự kiến đưa vào khai thác năm 2029.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/sap-co-them-tuyen-cap-quang-bien-tu-nhan-tai-viet-nam-5150960.html",
+   "publishedAt": "2026-12-01T06:04:42.000Z"
+  },
+  {
+   "id": "r93",
+   "category": "kinh-te",
+   "title": "Quảng Ninh chạy đua giải phóng mặt bằng các dự án trọng điểm",
+   "summary": "Quảng Ninh đã bàn giao 84% mặt bằng dự án đường sắt tốc độ cao Hà Nội - Quảng Ninh. Trong khi đó, 4 khu công nghiệp trọng điểm mới đạt hơn 57% diện tích giải phóng mặt bằng.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/quang-ninh-chay-dua-giai-phong-mat-bang-cac-du-an-trong-diem-100261201185900754.htm",
+   "publishedAt": "2026-12-01T13:20:00.000Z"
+  },
+  {
+   "id": "r95",
+   "category": "kinh-te",
+   "title": "Tập đoàn Temasek muốn đưa thêm nhiều dự án trung tâm dữ liệu đến Việt Nam",
+   "summary": "Tập đoàn Temasek muốn mở rộng đầu tư trung tâm dữ liệu tại Việt Nam.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tap-doan-temasek-muon-dua-them-nhieu-du-an-trung-tam-du-lieu-den-viet-nam-100261201184915735.htm",
+   "publishedAt": "2026-12-01T12:37:00.000Z"
+  },
+  {
+   "id": "r97",
+   "category": "kinh-te",
+   "title": "Đường ra Long Thành chưa thuận tiện, Vietnam Airlines ủng hộ lùi lịch bay",
+   "summary": "Giao thông kết nối sân bay Long Thành với TP.HCM và các khu vực lân cận cần được hoàn thiện thêm để hành khách đi lại thuận lợi. Đây là một trong những lý do Vietnam Airlines ủng hộ đề xuất của ACV về việc lùi thời điểm ",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/duong-ra-long-thanh-chua-thuan-tien-vietnam-airlines-ung-ho-lui-lich-bay-100261201174149693.htm",
+   "publishedAt": "2026-12-01T12:24:00.000Z"
+  },
+  {
+   "id": "r146",
+   "category": "the-gioi",
+   "title": "Australia thu phí thêm 1.000 USD với loạt thị thực để siết nhập cư",
+   "summary": "Australia bắt đầu áp dụng khoản phí 1.000 USD với các hồ sơ xin cấp 9 loại visa nộp tại nước này, nhằm kiểm soát làn sóng nhập cư.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/australia-thu-phi-them-1-000-usd-voi-loat-thi-thuc-de-siet-nhap-cu-5151045.html",
+   "publishedAt": "2026-12-01T09:44:20.000Z"
+  },
+  {
+   "id": "r171",
+   "category": "thoi-su",
+   "title": "Vụ 2 con chó cắn chết 700 con gà: Chó gây thiệt hại, chủ phải bồi thường",
+   "summary": "Luật sư đưa ra góc nhìn pháp lý liên quan đến vụ việc 2 con chó xông vào trang trại cắn chết 700 con gà sắp xuất chuồng tại xã Cam Hồng (tỉnh Quảng Trị)",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/vu-2-con-cho-can-chet-700-con-ga-cho-gay-thiet-hai-chu-phai-boi-thuong-100261201195932615.htm",
+   "publishedAt": "2026-12-01T14:09:00.000Z"
+  },
+  {
+   "id": "r176",
+   "category": "thoi-su",
+   "title": "Phường Bình Hòa chọn nhà thầu tư vấn bồi thường dự án metro số 2 Thủ Dầu Một - TP.HCM",
+   "summary": "Phường Bình Hòa (TP.HCM) đã phê duyệt kết quả lựa chọn nhà thầu hai gói tư vấn phục vụ công tác bồi thường, giải phóng mặt bằng dự án metro số 2 (TP Thủ Dầu Một - TP.HCM).",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/phuong-binh-hoa-chon-nha-thau-tu-van-boi-thuong-du-an-metro-so-2-thu-dau-mot-tphcm-100261201172527946.htm",
+   "publishedAt": "2026-12-01T12:47:00.000Z"
+  },
+  {
+   "id": "r177",
+   "category": "thoi-su",
+   "title": "Thêm nhiều hiệu trưởng và một hiệu phó ở Huế xin từ chức",
+   "summary": "Hai Hiệu trưởng Trường tiểu học Quang Trung và Trường mầm non Hoa Nắng ở phường Thuận Hóa, TP Huế, đã gửi đơn xin từ chức.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/them-nhieu-hieu-truong-va-mot-hieu-pho-o-hue-xin-tu-chuc-100261201192217141.htm",
+   "publishedAt": "2026-12-01T12:35:00.000Z"
+  },
+  {
+   "id": "r228",
+   "category": "the-gioi",
+   "title": "Estonia dựng 'răng rồng' bịt kín các cửa khẩu giáp Nga",
+   "summary": "Estonia triển khai thêm các biện pháp nhằm ngăn chặn hoạt động qua lại tại các cửa khẩu giữa hai nước.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/estonia-dung-rang-rong-bit-kin-cac-cua-khau-giap-nga-100261201184327441.htm",
+   "publishedAt": "2026-12-01T12:14:00.000Z"
+  },
+  {
+   "id": "r238",
+   "category": "the-gioi",
+   "title": "Bỏ phiếu 10 vòng vẫn chưa tìm ra Tổng thư ký LHQ, Mỹ 'dọa' phương án 'tạm quyền'",
+   "summary": "Ứng viên Costa Rica tiếp tục dẫn đầu vòng bỏ phiếu thứ 10, trong khi ứng viên UAE giành thêm ủng hộ từ các nước có quyền phủ quyết.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/bo-phieu-10-vong-van-chua-tim-ra-tong-thu-ky-lhq-my-doa-phuong-an-tam-quyen-100261201111645149.htm",
+   "publishedAt": "2026-12-01T08:40:00.000Z"
+  },
+  {
+   "id": "r273",
+   "category": "kinh-te",
+   "title": "Vietcombank dành 1.360 vé Fan Meeting và đặc quyền Soundcheck tại TP.HCM cho khách hàng",
+   "summary": "Chi tiêu qua thẻ Vietcombank Visa Haha Collection hoặc gia tăng số dư tiền gửi, khách hàng có cơ hội góp mặt tại Hội làng Haha chặng phía nam và nhận vé độc quyền tham gia buổi Soundcheck trước thềm Fan Meeting.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/vietcombank-danh-1360-ve-fan-meeting-va-dac-quyen-soundcheck-tai-tphcm-cho-khach-hang-185261201142133096.htm",
+   "publishedAt": "2026-12-01T07:12:00.000Z"
+  },
+  {
+   "id": "r324",
+   "category": "thoi-su",
+   "title": "TP.HCM thông báo thu hồi đất xây cầu gần 22.000 tỉ đồng kết nối sân bay Long Thành",
+   "summary": "Phường Phú Thuận công khai danh sách 127 trường hợp bị ảnh hưởng bởi dự án cầu Phú Mỹ 2, công trình kết nối khu nam TP.HCM với Đồng Nai và sân bay Long Thành.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/tphcm-thong-bao-thu-hoi-dat-xay-cau-gan-22000-ti-dong-ket-noi-san-bay-long-thanh-185261201151803821.htm",
+   "publishedAt": "2026-12-01T21:45:00.000Z"
+  },
+  {
+   "id": "r340",
+   "category": "thoi-su",
+   "title": "Vụ 2 con chó cắn làm chết 700 con gà: Chủ chó có phải bồi thường?",
+   "summary": "Liên quan đến vụ 2 con chó tấn công trang trại, làm chết gần 700 con gà ở xã Cam Hồng (Quảng Trị), luật sư đã có những phân tích pháp lý về trách nhiệm các bên liên quan.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/vu-2-con-cho-can-lam-chet-700-con-ga-chu-cho-co-phai-boi-thuong-185261201164806452.htm",
+   "publishedAt": "2026-12-01T10:47:00.000Z"
+  },
+  {
+   "id": "r364",
+   "category": "kinh-te",
+   "title": "Yên Nghĩa rốt ráo tháo gỡ vướng mắc, đẩy nhanh GPMB Quốc lộ 6",
+   "summary": "Giải phóng mặt bằng (GPMB) Quốc lộ 6 qua phường Yên Nghĩa đã đạt nhiều kết quả, song phía sau những diện tích đất đã bàn giao vẫn còn những việc cần giải quyết. Bí thư Đảng ủy, Chủ tịch HĐND phường Yên Nghĩa Nguyễn Nguyê",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/yen-nghia-rot-rao-thao-go-vuong-mac-day-nhanh-gpmb-quoc-lo-6-188261201235919926.chn",
+   "publishedAt": "2026-12-02T00:20:00.000Z"
+  },
+  {
+   "id": "r393",
+   "category": "bat-dong-san",
+   "title": "Việt Nam sắp có thêm hệ thống cáp treo 4 tuyến tại khu du lịch tâm linh 35.000 tỷ đồng, nơi đang xây một công trình cao nhất thế giới, vượt kỷ lục Trung Quốc",
+   "summary": "Một hệ thống cáp treo gồm 4 tuyến đang được triển khai tại quần thể du lịch tâm linh và di tích lịch sử Am Tiên (Thanh Hóa), nơi có tổng vốn đầu tư dự kiến hơn 35.000 tỷ đồng. Trong giai đoạn đầu, dự án sẽ xây dựng 2 tuy",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/viet-nam-sap-co-them-he-thong-cap-treo-4-tuyen-tai-khu-du-lich-tam-linh-35000-ty-dong-noi-dang-xay-mot-cong-trinh-cao-nhat-the-gioi-vuot-ky-luc-trung-quoc-188261201161633563.chn",
+   "publishedAt": "2026-12-02T00:27:00.000Z"
+  },
+  {
+   "id": "r403",
+   "category": "bat-dong-san",
+   "title": "Nút giao Vành đai 3,5 – Đại lộ Thăng Long đề xuất lùi tiến độ sang 2027",
+   "summary": "Do vướng mắc giải phóng mặt bằng và di chuyển hạ tầng kỹ thuật, dự án nút giao khác mức Vành đai 3,5 với Đại lộ Thăng Long mới đạt khoảng 37% khối lượng và được Sở Xây dựng Hà Nội đề xuất kéo dài thời gian thực hiện đến ",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/nut-giao-vanh-dai-35-dai-lo-thang-long-de-xuat-lui-tien-do-sang-2027-188261201212132471.chn",
+   "publishedAt": "2026-12-01T14:21:00.000Z"
+  },
+  {
+   "id": "r406",
+   "category": "bat-dong-san",
+   "title": "Xã Kim Anh: Tháo gỡ vướng mắc, đẩy nhanh giải phóng mặt bằng Khu công nghiệp sạch Sóc Sơn",
+   "summary": "Sau quá trình tập trung tháo gỡ vướng mắc, xã Kim Anh đã phê duyệt phương án bồi thường, hỗ trợ, tái định cư đối với 68,8ha đất thuộc Dự án đầu tư xây dựng hạ tầng kỹ thuật Khu công nghiệp sạch Sóc Sơn, đạt 66,93% diện t",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/xa-kim-anh-thao-go-vuong-mac-day-nhanh-giai-phong-mat-bang-khu-cong-nghiep-sach-soc-son-188261201185209773.chn",
+   "publishedAt": "2026-12-01T11:47:00.000Z"
+  },
+  {
+   "id": "r421",
+   "category": "bat-dong-san",
+   "title": "21 dự án trọng điểm nào đang được triển khai tại Phú Quốc để đón APEC 2027?",
+   "summary": "Sân bay mở rộng, trung tâm hội nghị, tuyến tàu điện gần 18km cùng hàng loạt đại lộ, hồ chứa nước, hạ tầng đô thị đang được triển khai đồng loạt tại Phú Quốc để kịp đón APEC 2027.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/21-du-an-trong-diem-nao-dang-duoc-trien-khai-tai-phu-quoc-de-don-apec-2027-188261201141255237.chn",
+   "publishedAt": "2026-12-01T07:12:09.000Z"
+  },
+  {
+   "id": "r51",
+   "category": "cong-nghe",
+   "title": "Jensen Huang lần đầu nhắc đến 'những mối quan hệ ngoài luồng'",
+   "summary": "Trước phiên điều trần với Quốc hội Mỹ, CEO Nvidia Jensen Huang cho biết bản thân có những mối quan hệ ngoài hôn nhân.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/jensen-huang-lan-dau-nhac-den-nhung-moi-quan-he-ngoai-luong-5151229.html",
+   "publishedAt": "2026-12-02T00:48:29.000Z"
+  },
+  {
+   "id": "r52",
+   "category": "cong-nghe",
+   "title": "Giới an ninh mạng kiệt sức vì AI",
+   "summary": "Nhiều công ty an ninh mạng hiện quá tải, phải từ chối hỗ trợ nạn nhân trong bối cảnh các cuộc tấn công bằng trí tuệ nhân tạo gia tăng.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/gioi-an-ninh-mang-kiet-suc-vi-ai-5151057.html",
+   "publishedAt": "2026-12-01T22:00:00.000Z"
+  },
+  {
+   "id": "r53",
+   "category": "cong-nghe",
+   "title": "AI có thể chinh phục vật lý sau toán học?",
+   "summary": "Cộng đồng vật lý đang đón nhận AI với nhiều phản ứng trái ngược sau khi các mô hình tiên tiến tạo ra nhiều đột phá làm chao đảo giới toán học.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ai-co-the-chinh-phuc-vat-ly-sau-toan-hoc-5150924.html",
+   "publishedAt": "2026-12-01T17:00:00.000Z"
+  },
+  {
+   "id": "r54",
+   "category": "cong-nghe",
+   "title": "CEO Anthropic: 'Cần giảm tốc để AI đi theo hướng an toàn'",
+   "summary": "Trong bài luận hơn 4.300 từ, CEO Anthropic Dario Amodei đánh giá quá trình phát triển AI đang ở mức nguy hiểm, đồng thời kêu gọi kìm hãm.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ceo-anthropic-can-giam-toc-de-ai-di-theo-huong-an-toan-5151003.html",
+   "publishedAt": "2026-12-01T12:00:00.000Z"
+  },
+  {
+   "id": "r55",
+   "category": "cong-nghe",
+   "title": "Robot hình người Trung Quốc làm 8 tiếng, thay pin 30 giây",
+   "summary": "Công ty UBTech ra mắt Walker S3, robot hình người công nghiệp thế hệ mới với hệ thống cơ khí và nền tảng điện toán được nâng cấp.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/robot-hinh-nguoi-trung-quoc-lam-8-tieng-thay-pin-30-giay-5150973.html",
+   "publishedAt": "2026-12-01T08:50:11.000Z"
+  },
+  {
+   "id": "r134",
+   "category": "the-gioi",
+   "title": "Đối thủ của ông Netanyahu tự tin sắp trở thành Thủ tướng Israel",
+   "summary": "Cựu tư lệnh quân đội Eisenkot tự tin sẽ sớm thành lập chính phủ để thay thế Thủ tướng Netanyahu, sau khi đạt thỏa thuận với đối tác liên minh.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/doi-thu-cua-ong-netanyahu-tu-tin-sap-tro-thanh-thu-tuong-israel-5151224.html",
+   "publishedAt": "2026-12-02T00:12:42.000Z"
+  },
+  {
+   "id": "r135",
+   "category": "the-gioi",
+   "title": "Ông Trump: Jensen Huang rất 'thành thật' với quốc hội Mỹ",
+   "summary": "Tổng thống Trump cho rằng phát biểu của Jensen Huang trước quốc hội Mỹ \"rất thành thật\", khi CEO Nvidia nói không tin Alice Huang là gián điệp.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ong-trump-jensen-huang-rat-thanh-that-voi-quoc-hoi-my-5151222.html",
+   "publishedAt": "2026-12-01T23:51:46.000Z"
+  },
+  {
+   "id": "r136",
+   "category": "the-gioi",
+   "title": "Vụ xử bắn lính đào ngũ bị quân đội Mỹ giữ kín suốt nhiều năm",
+   "summary": "Slovik là quân nhân Mỹ đầu tiên và duy nhất bị xử bắn vì đào ngũ kể từ Nội chiến, trong vụ án gây tranh cãi về tính công bằng và mục đích răn đe.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/vu-xu-ban-linh-dao-ngu-bi-quan-doi-my-giu-kin-suot-nhieu-nam-5151034.html",
+   "publishedAt": "2026-12-01T22:00:00.000Z"
+  }
+ ],
+ "stats": {
+  "rawCollected": 614,
+  "afterDedupe": 522,
+  "legalDeepAnalyzed": 0,
+  "durationSec": 11
+ }
+}
