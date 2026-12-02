@@ -2,18 +2,175 @@
  "date": "2026-12-02",
  "generatedAt": "2026-12-02T01:32:18.279Z",
  "publishAt": "2026-12-02T02:00:00.000Z",
- "aiProvider": "none",
+ "aiProvider": "claude-task",
  "kpis": {
-  "totalNewDocs": 0,
-  "xpxdHoanCong": 0,
+  "totalNewDocs": 1,
+  "xpxdHoanCong": 1,
   "gcn": 0,
   "tieuChuan": 0,
   "gpmb": 0,
-  "nhaO": 0,
+  "nhaO": 1,
   "totalNews": 30
  },
- "legalDocuments": [],
- "analyses": [],
+ "legalDocuments": [
+  {
+   "id": "doc-1",
+   "docNumber": "81/2026/QĐ-UBND",
+   "title": "Quyết định ban hành Quy chế quản lý kiến trúc đô thị Thành phố Hồ Chí Minh",
+   "docType": "Quyết định",
+   "issuer": "UBND TP.HCM",
+   "issueDate": null,
+   "effectiveDate": "2026-10-29",
+   "status": "dang-hieu-luc",
+   "isHot": true,
+   "pillars": [
+    "nha-o",
+    "xpxd"
+   ],
+   "summary": "Quy chế quản lý kiến trúc đô thị mới của TP.HCM (thay QĐ 56/2021/QĐ-UBND và QĐ 64/2025/QĐ-UBND của BR-VT cũ) đang được báo chí phổ biến từ 30/11–02/12. Điểm đáng chú ý: rút gọn khung lộ giới, nhà ở riêng lẻ trên lô đạt chuẩn có lộ giới từ 16m được tối đa 6 tầng (quy chế cũ chỉ từ lộ giới 25m); mật độ xây dựng 100% với lô ≤50m² giảm dần về 40% với lô ≥1.000m². Đây là căn cứ để xác định điều kiện miễn GPXD theo QĐ 102/2026/QĐ-UBND. Ngày ký chưa đối chiếu được với bản gốc (nguồn thứ cấp ghi 19/10/2026; hiệu lực 29/10/2026) — cần đối chiếu Công báo TP.",
+   "impactBullets": [
+    "Lộ giới ≥16m: tối đa 6 tầng (trước đây phải ≥25m) — rà lại phương án thiết kế đang lập",
+    "Lô dưới 36m² hoặc mặt tiền/chiều sâu dưới 3m: khống chế chiều cao đỉnh mái ~11,6–13,6m",
+    "Khoảng lùi sau theo chiều sâu lô: <12m không bắt buộc; 12–18m ≥1m; ≥18m ≥2m (cần đối chiếu)"
+   ],
+   "relatedDocs": [
+    {
+     "docNumber": "56/2021/QĐ-UBND",
+     "relation": "thay-the",
+     "note": "Quy chế quản lý kiến trúc TP.HCM cũ (28/12/2021)"
+    },
+    {
+     "docNumber": "64/2025/QĐ-UBND",
+     "relation": "thay-the",
+     "note": "Của UBND tỉnh Bà Rịa – Vũng Tàu cũ (khu vực đô thị Vũng Tàu)"
+    },
+    {
+     "docNumber": "102/2026/QĐ-UBND",
+     "relation": "dan-chieu",
+     "note": "Miễn GPXD nhà ở riêng lẻ trong khu vực đã có quy chế quản lý kiến trúc"
+    }
+   ],
+   "affectedSubjects": [
+    "Hộ gia đình, cá nhân xây nhà ở riêng lẻ tại TP.HCM",
+    "Đơn vị tư vấn thiết kế",
+    "UBND phường/xã (cấp phép, kiểm tra trật tự xây dựng)",
+    "Sở Quy hoạch – Kiến trúc, Sở Xây dựng"
+   ],
+   "comparisons": [
+    {
+     "topic": "Tầng cao tối đa nhà ở riêng lẻ theo lộ giới",
+     "oldRule": "QĐ 56/2021: 5 mốc lộ giới; mức 6 tầng chỉ cho lộ giới từ 25m trở lên",
+     "newRule": "Lộ giới ≥16m: 6 tầng (cao tối đa ~27m theo báo chí); 6m–<16m: 4 tầng (+1 nếu có yếu tố tăng thêm); 3,5m–<6m: 3 tầng (+1); <3,5m: 3 tầng. Không vượt quy hoạch phân khu đã duyệt",
+     "article": "Cần đối chiếu điều khoản trong Quy chế"
+    },
+    {
+     "topic": "Mật độ xây dựng nhà ở riêng lẻ",
+     "oldRule": "Chưa xác định từ nội dung văn bản",
+     "newRule": "≤50m²: 100%; 100m²: 90%; 200m²: 70%; 300m²: 60%; 500m²: 50%; ≥1.000m²: 40%; nội suy giá trị trung gian",
+     "article": "Bảng 15-1, 15-2 (theo nguồn thứ cấp)"
+    },
+    {
+     "topic": "Tầng hầm, tầng lửng",
+     "oldRule": "Chưa xác định từ nội dung văn bản",
+     "newRule": "Tối đa 01 tầng hầm nơi chưa có quy định; ram dốc cách ranh lộ giới ≥3m. Tối đa 01 tầng lửng, không tính tầng khi ≤65% sàn tầng dưới",
+     "article": "Cần đối chiếu"
+    }
+   ],
+   "actionItems": [
+    {
+     "action": "Tải bản gốc QĐ 81/2026 từ Công báo TP, đối chiếu bảng tầng cao, mật độ, khoảng lùi trước khi áp dụng",
+     "target": "Đơn vị tư vấn / cán bộ thẩm định"
+    },
+    {
+     "action": "Cập nhật mẫu thuyết minh, bản vẽ xin phép và hồ sơ kiểm tra điều kiện miễn GPXD theo khung lộ giới mới",
+     "target": "Đơn vị tư vấn thiết kế, UBND phường"
+    },
+    {
+     "action": "Rà hồ sơ đang lập theo QĐ 56/2021 (chưa cấp phép) để tận dụng tầng cao tăng thêm hoặc điều chỉnh khoảng lùi",
+     "target": "Chủ đầu tư, đơn vị tư vấn"
+    }
+   ],
+   "keyQuotes": [],
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/nha-o-tai-tphcm-co-lo-gioi-tu-16m-tro-len-duoc-phep-xay-toi-da-6-tang-100261130175434907.htm",
+   "enriched": true
+  }
+ ],
+ "analyses": [
+  {
+   "id": "an-1",
+   "kind": "tin-nong",
+   "pillars": [
+    "xpxd",
+    "hoan-cong"
+   ],
+   "title": "Xây nhà không cần giấy phép ở TP.HCM vẫn phải thông báo khởi công",
+   "summary": "QĐ 102/2026/QĐ-UBND (hiệu lực 30/11/2026) miễn GPXD cho nhà ở riêng lẻ dưới 7 tầng, tổng sàn dưới 500m² nằm trong khu vực đã có quy chế quản lý kiến trúc, quy hoạch 1/500 hoặc thiết kế đô thị riêng được duyệt. Miễn phép không miễn nghĩa vụ: chủ nhà vẫn phải thông báo khởi công, tuân thủ quy hoạch, kiến trúc, PCCC và chịu kiểm tra trong suốt quá trình thi công. Ngoài nhà ở, công trình tạm và trụ sạc/tủ đổi pin cũng thuộc diện miễn.",
+   "keyPoints": [
+    "Nhà ở riêng lẻ <7 tầng và tổng sàn <500m² trong khu vực có quy chế kiến trúc/QH 1/500 được miễn GPXD",
+    "Được làm tối đa 01 tầng hầm nếu hồ sơ pháp lý không quy định khác, phải bảo đảm an toàn công trình lân cận",
+    "Vẫn phải thông báo khởi công và chịu kiểm tra trật tự xây dựng",
+    "Miễn phép không miễn nghĩa vụ đất đai, quy hoạch, kiến trúc, PCCC, môi trường"
+   ],
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/xay-nha-khong-can-giay-phep-o-tp-hcm-van-phai-thong-bao-khoi-cong-5151184.html",
+   "publishedAt": "2026-12-01T14:11:55.000Z"
+  },
+  {
+   "id": "an-2",
+   "kind": "phan-tich",
+   "pillars": [
+    "nha-o",
+    "xpxd"
+   ],
+   "title": "Nhà ở tại TP.HCM có lộ giới từ 16m trở lên được phép xây tối đa 6 tầng",
+   "summary": "Quy chế quản lý kiến trúc đô thị theo QĐ 81/2026/QĐ-UBND rút gọn khung lộ giới: lô đạt chuẩn (≥36m², mặt tiền và chiều sâu ≥3m) trên lộ giới từ 16m được 6 tầng, thay vì phải từ 25m như quy chế cũ. Lộ giới 6m–dưới 16m được 4 tầng, 3,5m–dưới 6m được 3 tầng, đều có thể cộng 1 tầng nếu có yếu tố tăng thêm. Số tầng không được vượt quy hoạch phân khu đã duyệt.",
+   "keyPoints": [
+    "Lộ giới ≥16m: 6 tầng (cũ: ≥25m)",
+    "6m–<16m: 4 tầng; 3,5m–<6m: 3 tầng; +1 tầng nếu có yếu tố tăng thêm",
+    "Lô không đạt chuẩn: chiều cao đến đỉnh mái khoảng 11,6–13,6m",
+    "Mật độ 100% (lô ≤50m²) giảm dần về 40% (lô ≥1.000m²)",
+    "Không vượt quy hoạch phân khu đã duyệt"
+   ],
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/nha-o-tai-tphcm-co-lo-gioi-tu-16m-tro-len-duoc-phep-xay-toi-da-6-tang-100261130175434907.htm",
+   "publishedAt": null
+  },
+  {
+   "id": "an-3",
+   "kind": "chi-dao",
+   "pillars": [
+    "gpmb"
+   ],
+   "title": "TP.HCM thông báo thu hồi đất xây cầu Phú Mỹ 2 kết nối sân bay Long Thành",
+   "summary": "UBND phường Phú Thuận công khai danh sách 127 trường hợp bị ảnh hưởng bởi dự án cầu Phú Mỹ 2 (gần 22.000 tỉ đồng), nối khu Nam TP.HCM với Đồng Nai và sân bay Long Thành. Đây là bước thông báo thu hồi đất, mở đầu cho kiểm đếm, lập phương án bồi thường, hỗ trợ, tái định cư.",
+   "keyPoints": [
+    "Phường Phú Thuận: 127 trường hợp trong danh sách thông báo thu hồi đất",
+    "Dự án cầu Phú Mỹ 2, vốn gần 22.000 tỉ đồng",
+    "Hộ bị ảnh hưởng cần chuẩn bị giấy tờ nguồn gốc đất, nhà để phục vụ kiểm đếm"
+   ],
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/tphcm-thong-bao-thu-hoi-dat-xay-cau-gan-22000-ti-dong-ket-noi-san-bay-long-thanh-185261201151803821.htm",
+   "publishedAt": "2026-12-01T21:45:00.000Z"
+  },
+  {
+   "id": "an-4",
+   "kind": "chi-dao",
+   "pillars": [
+    "gpmb"
+   ],
+   "title": "Phường Bình Hòa chọn nhà thầu tư vấn bồi thường dự án metro số 2 Thủ Dầu Một – TP.HCM",
+   "summary": "Phường Bình Hòa (TP.HCM) đã phê duyệt kết quả lựa chọn nhà thầu cho hai gói tư vấn phục vụ bồi thường, giải phóng mặt bằng tuyến metro số 2 (Thủ Dầu Một – TP.HCM). Công tác đo đạc, kiểm đếm và lập phương án bồi thường sẽ được triển khai tiếp theo.",
+   "keyPoints": [
+    "Đã chọn nhà thầu 2 gói tư vấn phục vụ bồi thường, GPMB",
+    "Tuyến metro số 2 Thủ Dầu Một – TP.HCM qua phường Bình Hòa",
+    "Bước tiếp theo: đo đạc, kiểm đếm, lập phương án BT-HT-TĐC"
+   ],
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/phuong-binh-hoa-chon-nha-thau-tu-van-boi-thuong-du-an-metro-so-2-thu-dau-mot-tphcm-100261201172527946.htm",
+   "publishedAt": "2026-12-01T12:47:00.000Z"
+  }
+ ],
  "news": [
   {
    "id": "r274",
@@ -291,5 +448,7 @@
   "afterDedupe": 522,
   "legalDeepAnalyzed": 0,
   "durationSec": 11
- }
+ },
+ "editorNote": "Tâm điểm hôm nay: không có văn bản mới thuộc 6 trụ cột ban hành trong 48 giờ qua; báo chí tập trung vào Quy chế quản lý kiến trúc QĐ 81/2026/QĐ-UBND (lộ giới ≥16m được 6 tầng) — căn cứ để xác định nhà được miễn GPXD theo QĐ 102/2026/QĐ-UBND (hiệu lực 30/11). Miễn phép vẫn phải thông báo khởi công; số hiệu, ngày ký QĐ 81 cần đối chiếu Công báo TP trước khi dẫn trong hồ sơ.",
+ "enrichedAt": "2026-12-02T01:45:41.000Z"
 }
