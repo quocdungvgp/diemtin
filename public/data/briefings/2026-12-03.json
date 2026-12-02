@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "generatedAt": "2026-12-02T18:17:53.926Z",
+ "generatedAt": "2026-12-02T18:19:34.279Z",
  "publishAt": "2026-12-03T02:00:00.000Z",
  "aiProvider": "none",
  "kpis": {
@@ -44,7 +44,7 @@
  ],
  "news": [
   {
-   "id": "r229",
+   "id": "r278",
    "category": "kinh-te",
    "title": "Thêm hàng loạt chung cư được gỡ vướng cấp sổ hồng",
    "summary": "Chiều 2.12, Tổ Công tác 1645 tiếp tục làm việc với hàng loạt chủ đầu tư để tháo gỡ vướng mắc cấp giấy chứng nhận (sổ hồng) cho người mua nhà tại các chung cư.",
@@ -53,7 +53,7 @@
    "publishedAt": "2026-12-02T10:13:00.000Z"
   },
   {
-   "id": "r386",
+   "id": "r336",
    "category": "kinh-te",
    "title": "Thông báo mới từ cơ quan Thuế: Tất cả những cá nhân có tên sau đây có thể bị tạm hoãn xuất cảnh ngay trong tháng này",
    "summary": "Cơ quan thuế tại Vĩnh Long thông báo sẽ áp dụng biện pháp tạm hoãn xuất cảnh đối với 22 người đại diện theo pháp luật của doanh nghiệp và 20 chủ hộ kinh doanh nếu người nộp thuế chưa xử lý tình trạng mã số thuế hoặc khoả",
@@ -152,7 +152,7 @@
    "publishedAt": "2026-12-02T04:04:00.000Z"
   },
   {
-   "id": "r246",
+   "id": "r223",
    "category": "thoi-su",
    "title": "Cụ ông 85 tuổi kể chuyện được em gái Shark Thủy biếu quà, dụ dỗ giao nhà",
    "summary": "Tin lời em gái Shark Thủy rằng cho mượn nhà vẫn được ở, kinh doanh và có thêm thu nhập, cụ ông 85 tuổi ký hợp đồng giao tài sản trị giá hàng chục tỉ đồng, nay đối mặt nguy cơ mất nhà.",
@@ -179,7 +179,7 @@
    "publishedAt": "2026-12-02T13:15:00.000Z"
   },
   {
-   "id": "r323",
+   "id": "r369",
    "category": "bat-dong-san",
    "title": "Bảo đảm sinh kế cho người dân sau thu hồi đất",
    "summary": "Đồng thuận với chủ trương phát triển, sẵn sàng bàn giao mặt bằng thực hiện dự án, song cử tri xã Thiên Lộc mong muốn chính sách bồi thường, hỗ trợ, tái định cư cho những hộ có đất diện giải phóng mặt bằng (GPMB) sát thực",
@@ -188,7 +188,7 @@
    "publishedAt": "2026-12-02T14:45:00.000Z"
   },
   {
-   "id": "r329",
+   "id": "r375",
    "category": "bat-dong-san",
    "title": "Xem xét cấp sổ hồng cho nhiều dự án nhà ở thương mại",
    "summary": "Chiều 2-12, Tổ công tác 1645 do Giám đốc Sở NN-MT TPHCM Nguyễn Toàn Thắng chủ trì làm việc với các chủ đầu tư để xem xét cấp giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất (sổ hồng) cho người mu",
@@ -197,7 +197,7 @@
    "publishedAt": "2026-12-02T13:36:00.000Z"
   },
   {
-   "id": "r334",
+   "id": "r380",
    "category": "bat-dong-san",
    "title": "Diễn biến mới nhất về hầm xuyên núi đặc biệt qua đèo dài nhất Việt Nam, rút ngắn thời gian di chuyển 22km xuống còn 11 phút do Đèo Cả thi công",
    "summary": "Dự án có hầm chính dài khoảng 2,63km, hầm phụ dài 2,65km. Công tác giải phóng mặt bằng phía Lai Châu cơ bản hoàn thành, kế hoạch vốn năm 2026 đã giải ngân 100%.",
@@ -206,7 +206,7 @@
    "publishedAt": "2026-12-02T11:12:00.000Z"
   },
   {
-   "id": "r338",
+   "id": "r384",
    "category": "bat-dong-san",
    "title": "Chủ tịch Hà Nội yêu cầu tiếp thu ý kiến nhân dân tại dự án Safari Ba Vì và đô thị Vĩnh Hưng",
    "summary": "Làm việc với Tập đoàn Sun Group về tiến độ 7 dự án trên địa bàn, Chủ tịch UBND thành phố Hà Nội Vũ Đại Thắng yêu cầu rà soát, giải trình đầy đủ ý kiến của người dân đối với dự án Safari Ba Vì và dự án cải tạo, chỉnh tran",
@@ -215,7 +215,7 @@
    "publishedAt": "2026-12-02T10:15:00.000Z"
   },
   {
-   "id": "r339",
+   "id": "r385",
    "category": "bat-dong-san",
    "title": "21 dự án của Sun Group và FLC tại một tỉnh đặc biệt đón tin vui",
    "summary": "12 dự án của Sun Group cùng 9 dự án FLC, FLC Faros có tên trong danh sách 62 dự án trọng điểm được áp dụng cơ chế “luồng xanh” tại Quảng Trị. Một số thủ tục đầu tư được rút thời gian xử lý xuống còn 7 ngày làm việc.",
@@ -224,7 +224,7 @@
    "publishedAt": "2026-12-02T09:25:00.000Z"
   },
   {
-   "id": "r345",
+   "id": "r391",
    "category": "bat-dong-san",
    "title": "Nhiều hãng hàng không đề xuất lùi khai thác thương mại sân bay Long Thành",
    "summary": "Vietnam Airlines, Vietjet và Vietravel Airlines cùng kiến nghị lùi thời điểm khai thác thương mại sân bay Long Thành giai đoạn 1. Các hãng cho rằng cần thêm thời gian hoàn thiện hạ tầng kỹ thuật, quy trình vận hành, dịch",
@@ -318,6 +318,6 @@
   "rawCollected": 562,
   "afterDedupe": 474,
   "legalDeepAnalyzed": 0,
-  "durationSec": 12
+  "durationSec": 11
  }
 }
