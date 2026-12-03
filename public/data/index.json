@@ -2,10 +2,10 @@
  {
   "date": "2026-12-03",
   "generatedAt": "2026-12-02T18:19:34.279Z",
-  "enriched": false,
+  "enriched": true,
   "kpis": {
-   "totalNewDocs": 0,
-   "xpxdHoanCong": 0,
+   "totalNewDocs": 1,
+   "xpxdHoanCong": 1,
    "gcn": 0,
    "tieuChuan": 0,
    "gpmb": 0,

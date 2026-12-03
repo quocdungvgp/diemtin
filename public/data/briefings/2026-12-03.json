@@ -2,17 +2,99 @@
  "date": "2026-12-03",
  "generatedAt": "2026-12-02T18:19:34.279Z",
  "publishAt": "2026-12-03T02:00:00.000Z",
- "aiProvider": "none",
+ "aiProvider": "claude-task",
  "kpis": {
-  "totalNewDocs": 0,
-  "xpxdHoanCong": 0,
+  "totalNewDocs": 1,
+  "xpxdHoanCong": 1,
   "gcn": 0,
   "tieuChuan": 0,
   "gpmb": 0,
   "nhaO": 0,
   "totalNews": 30
  },
- "legalDocuments": [],
+ "legalDocuments": [
+  {
+   "id": "doc-1",
+   "docNumber": "Công văn Sở Xây dựng TP.HCM ngày 01/12/2026 (chưa rõ số hiệu — cần đối chiếu)",
+   "title": "Hướng dẫn triển khai Quyết định 102/2026/QĐ-UBND về công trình được miễn giấy phép xây dựng trên địa bàn TP.HCM",
+   "docType": "Công văn",
+   "issuer": "Sở Xây dựng TP.HCM",
+   "issueDate": "2026-12-01",
+   "effectiveDate": null,
+   "status": "moi-ban-hanh",
+   "isHot": true,
+   "pillars": [
+    "xpxd",
+    "hoan-cong"
+   ],
+   "summary": "Văn bản Sở Xây dựng TP.HCM (báo SGGP ghi ngày 01/12/2026; số hiệu chưa công bố trên báo — cần đối chiếu bản gốc) hướng dẫn UBND phường, xã, đặc khu Côn Đảo, BQL Khu Công nghệ cao, BQL các KCX-KCN, BQL Khu Nông nghiệp CNC triển khai QĐ 102/2026/QĐ-UBND (ký 20/11, hiệu lực 30/11/2026). Yêu cầu công khai, chuẩn hoá dữ liệu quy hoạch làm căn cứ xác định diện miễn phép; tiếp nhận thông báo khởi công đúng tính chất quản lý, không phát sinh thủ tục chấp thuận/xác nhận; kiểm tra trật tự xây dựng suốt quá trình thi công; báo cáo tháng trước ngày 5.",
+   "impactBullets": [
+    "Nhà miễn phép: chỉ nộp thông báo khởi công, phường không được đòi 'xác nhận đủ điều kiện miễn'",
+    "Tra quy hoạch, chỉ giới, quy chế kiến trúc tại phường/nền tảng quy hoạch TP để tự xác định diện miễn",
+    "Công trình trên 2 xã/phường: gửi thông báo khởi công cho cả hai UBND"
+   ],
+   "relatedDocs": [
+    {
+     "docNumber": "102/2026/QĐ-UBND",
+     "relation": "huong-dan",
+     "note": "QĐ UBND TP.HCM ngày 20/11/2026 về công trình được miễn GPXD, hiệu lực 30/11/2026"
+    },
+    {
+     "docNumber": "81/2026/QĐ-UBND",
+     "relation": "dan-chieu",
+     "note": "Quy chế quản lý kiến trúc đô thị TP.HCM — căn cứ xác định diện miễn (cần đối chiếu việc dẫn chiếu trong văn bản gốc)"
+    }
+   ],
+   "affectedSubjects": [
+    "Hộ gia đình, cá nhân xây nhà ở riêng lẻ thuộc diện miễn GPXD",
+    "UBND phường, xã, đặc khu Côn Đảo (tiếp nhận thông báo khởi công, quản lý trật tự xây dựng)",
+    "BQL Khu Công nghệ cao, BQL các KCX-KCN, BQL Khu Nông nghiệp CNC",
+    "Chủ đầu tư, nhà thầu, đơn vị tư vấn thiết kế"
+   ],
+   "comparisons": [
+    {
+     "topic": "Tiếp nhận công trình miễn GPXD tại cấp xã",
+     "oldRule": "Chưa xác định từ nội dung văn bản",
+     "newRule": "Chỉ tiếp nhận, cập nhật, lưu trữ thông báo khởi công và chuyển bộ phận trật tự xây dựng; không phát sinh thủ tục chấp thuận, xác nhận đủ điều kiện miễn GPXD",
+     "article": "Cần đối chiếu bản gốc (theo SGGP, Báo Xây dựng 01–02/12/2026)"
+    },
+    {
+     "topic": "Công khai thông tin quy hoạch",
+     "oldRule": "Chưa xác định từ nội dung văn bản",
+     "newRule": "Niêm yết, đăng trang điện tử địa phương và nền tảng quy hoạch TP: QH phân khu, QH chi tiết, chỉ giới đường đỏ, chỉ giới xây dựng, quy chế kiến trúc, thiết kế đô thị riêng; bố trí đầu mối hỗ trợ tra cứu",
+     "article": "Cần đối chiếu bản gốc"
+    }
+   ],
+   "actionItems": [
+    {
+     "action": "Lập mẫu thông báo khởi công kèm bản vẽ/thông tin quy hoạch cho hồ sơ nhà ở miễn phép; bỏ bước xin 'xác nhận đủ điều kiện miễn'",
+     "target": "Đơn vị tư vấn, chủ nhà"
+    },
+    {
+     "action": "Phân công cán bộ tiếp nhận thông báo khởi công, công khai quy hoạch–chỉ giới, phối hợp Sở QH-KT chuẩn hoá dữ liệu và cắm mốc",
+     "target": "UBND phường, xã, đặc khu Côn Đảo"
+    },
+    {
+     "action": "Gửi báo cáo tháng về Sở Xây dựng và cơ quan thống kê, tách riêng công trình miễn GPXD",
+     "target": "UBND cấp xã, các BQL",
+     "deadline": "Trước ngày 5 tháng sau"
+    }
+   ],
+   "keyQuotes": [
+    {
+     "article": "Trích theo SGGP 01/12/2026 (chưa đối chiếu bản gốc)",
+     "text": "việc tiếp nhận thông báo khởi công phải đúng tính chất, mục đích quản lý nhà nước, không làm phát sinh thủ tục chấp thuận, xác nhận đủ điều kiện miễn GPXD hoặc các thủ tục hành chính khác ngoài quy định pháp luật"
+    },
+    {
+     "article": "Trích theo Báo Xây dựng 02/12/2026 (chưa đối chiếu bản gốc)",
+     "text": "không đồng nghĩa với việc được miễn tuân thủ các quy định pháp luật về đất đai, xây dựng, quy hoạch"
+    }
+   ],
+   "sourceName": "SGGP",
+   "sourceUrl": "https://www.sggp.org.vn/tphcm-trien-khai-quy-dinh-moi-ve-mien-giay-phep-xay-dung-post884634.html",
+   "enriched": true
+  }
+ ],
  "analyses": [
   {
    "id": "an-1",
@@ -22,24 +104,16 @@
     "nha-o"
    ],
    "title": "Triển khai miễn giấy phép xây dựng, Sở Xây dựng TP.HCM đề nghị xã, phường không đặt thêm thủ tục",
-   "summary": "Sở Xây dựng TP.HCM hướng dẫn các địa phương xác định điều kiện miễn giấy phép xây dựng, không đặt ra thêm các thủ tục, giấy tờ cho người dân.",
-   "keyPoints": [],
+   "summary": "Ngày 01/12/2026, Sở Xây dựng TP.HCM có văn bản gửi UBND phường, xã, đặc khu Côn Đảo và các ban quản lý khu chức năng hướng dẫn triển khai QĐ 102/2026/QĐ-UBND về công trình được miễn GPXD (hiệu lực 30/11). Trọng tâm: công khai quy hoạch, chỉ giới, quy chế kiến trúc để người dân tự xác định diện miễn; cấp xã chỉ tiếp nhận thông báo khởi công, không phát sinh thủ tục chấp thuận hay xác nhận đủ điều kiện miễn phép. Miễn phép không miễn nghĩa vụ tuân thủ đất đai, quy hoạch, xây dựng; trật tự xây dựng được kiểm tra từ khi nhận thông báo đến khi bàn giao.",
+   "keyPoints": [
+    "Xã/phường không được đòi thêm giấy tờ hay 'xác nhận đủ điều kiện miễn GPXD' ngoài quy định",
+    "Phải công khai QH phân khu, QH chi tiết, chỉ giới đường đỏ/xây dựng, quy chế kiến trúc trên web và nền tảng quy hoạch TP",
+    "Công trình nằm trên 2 xã/phường: gửi thông báo khởi công cho cả hai nơi",
+    "Báo cáo hằng tháng trước ngày 5, thống kê tách riêng công trình miễn phép"
+   ],
    "sourceName": "Tuổi Trẻ",
    "sourceUrl": "https://tuoitre.vn/trien-khai-mien-giay-phep-xay-dung-so-xay-dung-tphcm-de-nghi-xa-phuong-khong-dat-them-thu-tuc-100261130160613028.htm",
    "publishedAt": "2026-12-02T06:25:00.000Z"
-  },
-  {
-   "id": "an-2",
-   "kind": "phan-tich",
-   "pillars": [
-    "nha-o"
-   ],
-   "title": "Nhóm thanh thiếu niên rượt đuổi, cầm kiếm chém người ở Huế",
-   "summary": "Trong cuộc rượt đuổi qua nhiều tuyến đường, Nguyên dùng kiếm chém một người trong nhóm đối phương.",
-   "keyPoints": [],
-   "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/nhom-thanh-thieu-nien-ruot-duoi-cam-kiem-chem-nguoi-o-hue-5151542.html",
-   "publishedAt": "2026-12-02T12:15:51.000Z"
   }
  ],
  "news": [
@@ -319,5 +393,7 @@
   "afterDedupe": 474,
   "legalDeepAnalyzed": 0,
   "durationSec": 11
- }
+ },
+ "editorNote": "Tâm điểm hôm nay: Sở Xây dựng TP.HCM ra văn bản (01/12) triển khai QĐ 102/2026 — nhà thuộc diện miễn GPXD chỉ cần thông báo khởi công, phường không được đòi thêm giấy tờ hay 'xác nhận đủ điều kiện miễn'. Số hiệu văn bản chưa được công bố trên báo, cần đối chiếu bản gốc trước khi dẫn trong hồ sơ.",
+ "enrichedAt": "2026-12-03T01:39:02.646556Z"
 }
