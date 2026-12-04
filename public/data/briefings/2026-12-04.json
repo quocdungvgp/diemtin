@@ -2,7 +2,7 @@
  "date": "2026-12-04",
  "generatedAt": "2026-12-03T22:09:27.150Z",
  "publishAt": "2026-12-04T02:00:00.000Z",
- "aiProvider": "none",
+ "aiProvider": "claude-task",
  "kpis": {
   "totalNewDocs": 0,
   "xpxdHoanCong": 0,
@@ -18,27 +18,59 @@
    "id": "an-1",
    "kind": "phan-tich",
    "pillars": [
-    "gpmb"
+    "xpxd",
+    "hoan-cong"
    ],
-   "title": "Bị hại đề nghị Shark Thủy dừng 'đóng vai người đáng thương'",
-   "summary": "Nghe Shark Thủy trình bày đã phá sản, chỉ còn lại trí tuệ, không có gì bồi thường, nhiều bị hại đề nghị ông dừng \"đóng vai người đáng thương\", yêu cầu tòa truy xuất dòng tiền, làm rõ nghi vấn giấu tiền.",
-   "keyPoints": [],
-   "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/bi-hai-de-nghi-shark-thuy-dung-dong-vai-nguoi-dang-thuong-5151972.html",
-   "publishedAt": "2026-12-03T09:16:52.000Z"
+   "title": "Miễn GPXD nhà ở riêng lẻ tại TP.HCM: lưu ý trước, trong và sau khi xây",
+   "summary": "Từ 30/11/2026, QĐ 102/2026/QĐ-UBND về công trình được miễn GPXD có hiệu lực, cụ thể hoá Luật Phát triển đô thị 18/2026/QH16. Nhà ở riêng lẻ dưới 7 tầng, tổng diện tích sàn dưới 500 m², nằm trong khu vực đã có quy chế kiến trúc, QHCT 1/500 hoặc thiết kế đô thị riêng được duyệt thì được miễn phép, chỉ cần gửi thông báo khởi công cho UBND phường/xã/đặc khu. Miễn phép không miễn tuân thủ: vẫn phải đúng quy hoạch, kiến trúc, PCCC, môi trường, hạ tầng; trật tự xây dựng được quản lý từ khi nhận thông báo đến khi nghiệm thu, bàn giao. Các bài báo chưa đề cập thủ tục hoàn công/cấp GCN sau khi xây — cần đối chiếu văn bản gốc.",
+   "keyPoints": [
+    "Diện miễn: nhà riêng lẻ <7 tầng, sàn <500 m², khu vực đã có quy chế kiến trúc/QHCT 1/500/TKĐT riêng; tối đa 1 tầng hầm nếu hồ sơ quy hoạch không quy định",
+    "Gửi thông báo khởi công trước khi thi công; công trình nằm trên 2 xã/phường phải gửi cả hai nơi",
+    "Phường không được phát sinh thủ tục 'chấp thuận/xác nhận đủ điều kiện miễn GPXD'",
+    "Tự tra quy hoạch, chỉ giới đường đỏ, chỉ giới xây dựng, QĐ 81/2026 (quy chế kiến trúc) trước khi lập thiết kế",
+    "Hoàn công, cấp GCN cho nhà miễn phép: báo chưa nêu — cần đối chiếu QĐ 102/2026 và hướng dẫn Sở Xây dựng"
+   ],
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/mien-giay-phep-xay-dung-nha-o-rieng-le-tai-tphcm-nhung-dieu-can-luu-y-truoc-va-sau-khi-xay-nha-100261203180008035.htm",
+   "publishedAt": "2026-12-03T11:38:00.000Z"
   },
   {
    "id": "an-2",
    "kind": "chi-dao",
    "pillars": [
-    "gpmb"
+    "gpmb",
+    "gcn"
    ],
-   "title": "Chỉ đạo nóng về siêu sân bay lớn nhất miền Bắc, vốn 8 tỷ USD, rộng gần 2.000 ha, cách Hà Nội 40 km, sẽ hoàn thành một khâu quan trọng ngay trong tháng này",
-   "summary": "Sân bay Gia Bình dự kiến hoàn thành giải phóng mặt bằng toàn bộ trong tháng 12/2026. Tuyến đường 10 làn xe kết nối Hà Nội cũng đang được triển khai với 15 mũi thi công.",
-   "keyPoints": [],
+   "title": "TP.HCM khảo sát hơn 7.500 tuyến đường để điều chỉnh bảng giá đất 2027",
+   "summary": "TP.HCM chi hơn 1,74 tỷ đồng khảo sát khoảng 27.000 phiếu giá đất trên 7.505 tuyến, đoạn đường, làm cơ sở sửa đổi bảng giá đất áp dụng từ năm 2027. Bảng giá đất là căn cứ tính tiền sử dụng đất khi cấp GCN, chuyển mục đích, và tham chiếu trong bồi thường khi thu hồi đất. Số hiệu văn bản phê duyệt khảo sát chưa được nêu trên báo — cần đối chiếu.",
+   "keyPoints": [
+    "7.505 tuyến, đoạn đường; mỗi vị trí đất khảo sát 3 phiếu (~27.000 phiếu)",
+    "Kết quả dùng để điều chỉnh bảng giá đất từ năm 2027",
+    "Hồ sơ cấp GCN/chuyển mục đích nộp cuối 2026 vẫn tính theo bảng giá hiện hành — cân nhắc thời điểm nộp",
+    "Phương án bồi thường lập sang 2027 cần theo dõi giá mới để dự toán"
+   ],
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tp-hcm-khao-sat-hon-7-500-tuyen-duong-de-dieu-chinh-bang-gia-dat-2027-5152006.html",
+   "publishedAt": "2026-12-03T08:58:17.000Z"
+  },
+  {
+   "id": "an-3",
+   "kind": "phan-tich",
+   "pillars": [
+    "gcn"
+   ],
+   "title": "Đất không giấy tờ trước 01/7/2014: điểm mới về cấp GCN theo Luật Đất đai (sửa đổi)",
+   "summary": "Luật Đất đai (sửa đổi) được Quốc hội thông qua ngày 21/11/2026, dự kiến hiệu lực từ 01/7/2027, mở rộng các trường hợp hộ gia đình, cá nhân được xem xét cấp GCN. Theo báo chí, gồm đất sử dụng không có giấy tờ trước 01/7/2014, đất lấn chiếm trước 01/7/2014 phù hợp quy hoạch, đất giao sai thẩm quyền trước 01/8/2024, nhận chuyển nhượng giấy tay trước 01/8/2024 chưa sang tên. Số hiệu luật và số điều chưa công bố — cần đối chiếu toàn văn trước khi dẫn trong hồ sơ.",
+   "keyPoints": [
+    "Hiệu lực dự kiến 01/7/2027; đến lúc đó vẫn áp dụng Luật Đất đai 2024 và văn bản hướng dẫn",
+    "Mở thêm diện xem xét cấp GCN: đất không giấy tờ/lấn chiếm trước 01/7/2014, giao sai thẩm quyền trước 01/8/2024",
+    "Mua bán giấy tay trước 01/8/2024 chưa sang tên có thể được cấp GCN nếu đủ điều kiện",
+    "Thửa đang tranh chấp: phần không tranh chấp có thể được cấp nếu đủ điều kiện tách thửa",
+    "Rà lại hồ sơ hộ dân đang vướng xác nhận nguồn gốc đất trong các dự án GPMB"
+   ],
    "sourceName": "CafeF",
-   "sourceUrl": "https://cafef.vn/chi-dao-nong-ve-sieu-san-bay-lon-nhat-mien-bac-von-8-ty-usd-rong-gan-2000-ha-cach-ha-noi-40-km-se-hoan-thanh-mot-khau-quan-trong-ngay-trong-thang-nay-188261203222622569.chn",
-   "publishedAt": "2026-12-03T17:01:00.000Z"
+   "sourceUrl": "https://cafef.vn/nguoi-dan-dang-su-dung-dat-khong-co-giay-to-truoc-01-7-2014-can-luu-y-quy-dinh-moi-ve-cap-so-do-188261203225939742.chn",
+   "publishedAt": "2026-12-03T17:00:00.000Z"
   }
  ],
  "news": [
@@ -318,5 +350,7 @@
   "afterDedupe": 432,
   "legalDeepAnalyzed": 0,
   "durationSec": 20
- }
+ },
+ "editorNote": "Tâm điểm hôm nay: không có văn bản pháp lý mới thuộc 6 trụ cột trong 48 giờ qua; trọng tâm là áp dụng QĐ 102/2026 (miễn GPXD nhà riêng lẻ <7 tầng, <500 m² — chỉ nộp thông báo khởi công) và chuẩn bị cho bảng giá đất 2027 khi TP.HCM bắt đầu khảo sát 7.505 tuyến đường.",
+ "enrichedAt": "2026-12-04T01:38:53Z"
 }

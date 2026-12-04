@@ -2,7 +2,7 @@
  {
   "date": "2026-12-04",
   "generatedAt": "2026-12-03T22:09:27.150Z",
-  "enriched": false,
+  "enriched": true,
   "kpis": {
    "totalNewDocs": 0,
    "xpxdHoanCong": 0,
