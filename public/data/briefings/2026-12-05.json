@@ -2,7 +2,7 @@
  "date": "2026-12-05",
  "generatedAt": "2026-12-05T01:32:15.166Z",
  "publishAt": "2026-12-05T02:00:00.000Z",
- "aiProvider": "none",
+ "aiProvider": "claude-task",
  "kpis": {
   "totalNewDocs": 0,
   "xpxdHoanCong": 0,
@@ -16,42 +16,23 @@
  "analyses": [
   {
    "id": "an-1",
-   "kind": "phan-tich",
+   "kind": "tin-nong",
    "pillars": [
+    "xpxd",
     "nha-o"
    ],
-   "title": "15 người bị bắt sau vụ chém nhầm người ở Long Hải",
-   "summary": "Mang hung khí đi tìm đối thủ để trả thù sau mâu thuẫn, nhóm thanh thiếu niên ở Long Hải nhận nhầm người, lao vào tấn công 6 thiếu niên, khiến một em bị thương.",
-   "keyPoints": [],
-   "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/chem-nguoi-o-xa-long-hai-5152553.html",
-   "publishedAt": "2026-12-04T17:00:00.000Z"
-  },
-  {
-   "id": "an-2",
-   "kind": "phan-tich",
-   "pillars": [
-    "gpmb"
+   "title": "Xin phép xây dựng trực tuyến có thể không phải nộp bản sao sổ đỏ",
+   "summary": "Tại tọa đàm chuyển đổi số ngày 4/12/2026, đại diện Trung tâm CNTT Bộ Xây dựng cho biết hệ thống giải quyết TTHC của Bộ đã kết nối Cơ sở dữ liệu quốc gia về đất đai. Khi xin GPXD trực tuyến, nếu thông tin thửa đất đã có và khai thác được từ CSDL thì người dân không phải nộp lại bản sao GCN có chứng thực. Đây là phát biểu định hướng, không phải văn bản pháp luật mới; quy định thành phần hồ sơ TTHC hiện hành chưa thay đổi.",
+   "keyPoints": [
+    "Chưa có văn bản sửa thành phần hồ sơ GPXD — mới là phát biểu tại tọa đàm 4/12/2026.",
+    "Nguyên tắc: dữ liệu đất đai đã có trên CSDL thì không bắt nộp lại bản sao GCN.",
+    "Dữ liệu lịch sử chưa số hoá đủ — cán bộ có thể nhập bổ sung khi thiếu.",
+    "Đăng nhập VNeID: biểu mẫu điện tử tự điền thông tin định danh.",
+    "Người làm hồ sơ vẫn nên chuẩn bị bản sao GCN đến khi TTHC được công bố lại."
    ],
-   "title": "Shark Thủy: 'Có chiếc Rolex cũng tháo ra trả nhà đầu tư khi bị đòi tiền'",
-   "summary": "Bị chất vấn vì trước khi bị bắt vẫn đeo đồng hồ Rolex đắt tiền, nhưng nay khai không còn tài sản bồi thường, Shark Thủy nói đã tháo đồng hồ đưa cho một nhà đầu tư đến đòi tiền.",
-   "keyPoints": [],
    "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/shark-thuy-co-chiec-rolex-cung-thao-ra-tra-nha-dau-tu-khi-bi-doi-tien-5152497.html",
-   "publishedAt": "2026-12-04T10:57:24.000Z"
-  },
-  {
-   "id": "an-3",
-   "kind": "chi-dao",
-   "pillars": [
-    "gpmb"
-   ],
-   "title": "Siêu đường sắt tốc độ cao 5,6 tỷ USD, tốc độ 350km/h của tỷ phú Phạm Nhật Vượng nhận chỉ đạo từ thành phố được ví như Việt Nam thu nhỏ",
-   "summary": "Chủ tịch UBND thành phố Quảng Ninh yêu cầu các sở, ngành, địa phương xác định công tác GPMB các dự án trọng điểm là nhiệm vụ ưu tiên, cần tập trung lãnh đạo, chỉ đạo với quyết tâm cao. Trong đó có dự án đường sắt tốc độ cao Hà Nội - Quảng Ninh.",
-   "keyPoints": [],
-   "sourceName": "CafeF",
-   "sourceUrl": "https://cafef.vn/sieu-duong-sat-toc-do-cao-56-ty-usd-toc-do-350km-h-cua-ty-phu-pham-nhat-vuong-nhan-chi-dao-tu-thanh-pho-duoc-vi-nhu-viet-nam-thu-nho-188261204151108265.chn",
-   "publishedAt": "2026-12-04T08:28:00.000Z"
+   "sourceUrl": "https://vnexpress.net/xin-phep-xay-dung-truc-tuyen-co-the-khong-phai-nop-ban-sao-so-do-5152563.html",
+   "publishedAt": "2026-12-04T14:52:46.000Z"
   }
  ],
  "news": [
@@ -331,5 +312,7 @@
   "afterDedupe": 502,
   "legalDeepAnalyzed": 0,
   "durationSec": 6
- }
+ },
+ "editorNote": "Tâm điểm hôm nay: 48 giờ qua không có văn bản pháp lý mới thuộc 6 trụ cột; trọng tâm vẫn là áp dụng QĐ 102/2026 (miễn GPXD nhà riêng lẻ dưới 7 tầng, tổng sàn dưới 500 m² — có hiệu lực từ 30/11). Bộ Xây dựng định hướng bỏ yêu cầu nộp bản sao GCN khi xin GPXD trực tuyến nếu CSDL đất đai đã có dữ liệu, nhưng chưa có văn bản sửa thành phần hồ sơ.",
+ "enrichedAt": "2026-12-05T01:39:14Z"
 }
