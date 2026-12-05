@@ -1,0 +1,335 @@
+{
+ "date": "2026-12-05",
+ "generatedAt": "2026-12-05T01:32:15.166Z",
+ "publishAt": "2026-12-05T02:00:00.000Z",
+ "aiProvider": "none",
+ "kpis": {
+  "totalNewDocs": 0,
+  "xpxdHoanCong": 0,
+  "gcn": 0,
+  "tieuChuan": 0,
+  "gpmb": 0,
+  "nhaO": 0,
+  "totalNews": 30
+ },
+ "legalDocuments": [],
+ "analyses": [
+  {
+   "id": "an-1",
+   "kind": "phan-tich",
+   "pillars": [
+    "nha-o"
+   ],
+   "title": "15 người bị bắt sau vụ chém nhầm người ở Long Hải",
+   "summary": "Mang hung khí đi tìm đối thủ để trả thù sau mâu thuẫn, nhóm thanh thiếu niên ở Long Hải nhận nhầm người, lao vào tấn công 6 thiếu niên, khiến một em bị thương.",
+   "keyPoints": [],
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/chem-nguoi-o-xa-long-hai-5152553.html",
+   "publishedAt": "2026-12-04T17:00:00.000Z"
+  },
+  {
+   "id": "an-2",
+   "kind": "phan-tich",
+   "pillars": [
+    "gpmb"
+   ],
+   "title": "Shark Thủy: 'Có chiếc Rolex cũng tháo ra trả nhà đầu tư khi bị đòi tiền'",
+   "summary": "Bị chất vấn vì trước khi bị bắt vẫn đeo đồng hồ Rolex đắt tiền, nhưng nay khai không còn tài sản bồi thường, Shark Thủy nói đã tháo đồng hồ đưa cho một nhà đầu tư đến đòi tiền.",
+   "keyPoints": [],
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/shark-thuy-co-chiec-rolex-cung-thao-ra-tra-nha-dau-tu-khi-bi-doi-tien-5152497.html",
+   "publishedAt": "2026-12-04T10:57:24.000Z"
+  },
+  {
+   "id": "an-3",
+   "kind": "chi-dao",
+   "pillars": [
+    "gpmb"
+   ],
+   "title": "Siêu đường sắt tốc độ cao 5,6 tỷ USD, tốc độ 350km/h của tỷ phú Phạm Nhật Vượng nhận chỉ đạo từ thành phố được ví như Việt Nam thu nhỏ",
+   "summary": "Chủ tịch UBND thành phố Quảng Ninh yêu cầu các sở, ngành, địa phương xác định công tác GPMB các dự án trọng điểm là nhiệm vụ ưu tiên, cần tập trung lãnh đạo, chỉ đạo với quyết tâm cao. Trong đó có dự án đường sắt tốc độ cao Hà Nội - Quảng Ninh.",
+   "keyPoints": [],
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/sieu-duong-sat-toc-do-cao-56-ty-usd-toc-do-350km-h-cua-ty-phu-pham-nhat-vuong-nhan-chi-dao-tu-thanh-pho-duoc-vi-nhu-viet-nam-thu-nho-188261204151108265.chn",
+   "publishedAt": "2026-12-04T08:28:00.000Z"
+  }
+ ],
+ "news": [
+  {
+   "id": "r273",
+   "category": "kinh-te",
+   "title": "Làm sao để được miễn giấy phép xây dựng khi xây nhà ở riêng lẻ?",
+   "summary": "Từ 30.11, quyết định của UBND TP.HCM miễn giấy phép xây dựng đối với nhà ở riêng lẻ có hiệu lực. Quyết định này đã nhận được sự quan tâm rất lớn từ người dân. Vậy quy trình, thủ tục như thế nào để được miễn giấy phép xây",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/lam-sao-de-duoc-mien-giay-phep-xay-dung-khi-xay-nha-o-rieng-le-185261205074633973.htm",
+   "publishedAt": "2026-12-05T01:18:00.000Z"
+  },
+  {
+   "id": "r334",
+   "category": "bat-dong-san",
+   "title": "Luật sư của bị hại truy hỏi Shark Thuỷ về chiêu dụ nhà đầu tư bán nhà mua cổ phần",
+   "summary": "Luật sư đặt ra hàng loạt câu hỏi với Shark Thủy: \"Nếu cổ phần là thật ông có góp vốn thật không? Ông chỉ đưa tiền vào công ty nhưng lại rút tiền, bản chất đúng của ông là có nộp tiền nâng vốn không?\". Trước hàng loạt câu",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/luat-su-cua-bi-hai-truy-hoi-shark-thuy-ve-chieu-du-nha-dau-tu-ban-nha-mua-co-phan-188261205065555933.chn",
+   "publishedAt": "2026-12-05T00:36:00.000Z"
+  },
+  {
+   "id": "r24",
+   "category": "the-gioi",
+   "title": "Moskva phóng thêm loạt vệ tinh cho mạng lưới 'Starlink của Nga'",
+   "summary": "Nga phóng lô vệ tinh Rassvet mới, củng cố hệ thống thay thế Starlink và được đánh giá đủ sức gây \"thảm họa lớn\" cho quân đội Ukraine.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/moskva-phong-them-loat-ve-tinh-cho-mang-luoi-starlink-cua-nga-5152158.html",
+   "publishedAt": "2026-12-04T03:13:33.000Z"
+  },
+  {
+   "id": "r30",
+   "category": "bat-dong-san",
+   "title": "Xin phép xây dựng trực tuyến có thể không phải nộp bản sao sổ đỏ",
+   "summary": "Người dân xin cấp phép xây dựng trực tuyến không phải nộp lại bản sao sổ đỏ nếu thông tin đã có và khai thác được từ cơ sở dữ liệu đất đai, theo đại diện Bộ Xây dựng.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/xin-phep-xay-dung-truc-tuyen-co-the-khong-phai-nop-ban-sao-so-do-5152563.html",
+   "publishedAt": "2026-12-04T14:52:46.000Z"
+  },
+  {
+   "id": "r67",
+   "category": "thoi-su",
+   "title": "Tường nứt toác, mái đổ sập do nghi nổ khí gas ở TP HCM",
+   "summary": "Căn nhà nứt toác, cửa kính, bàn ghế, khung thép văng tung toé mặt đường do sức ép vụ nổ nghi rò rỉ khí gas, trong hẻm đường Xô Viết Nghệ Tĩnh, phường Thạnh Mỹ Tây, sáng 5/12.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tuong-nut-toac-mai-do-sap-do-nghi-no-khi-gas-o-tp-hcm-5152600.html",
+   "publishedAt": "2026-12-05T01:01:08.000Z"
+  },
+  {
+   "id": "r74",
+   "category": "thoi-su",
+   "title": "Bộ Giáo dục và Đà Nẵng tìm cách gỡ vướng dự án khu đô thị đại học 300 ha",
+   "summary": "Giải phóng mặt bằng theo phân kỳ và hỗ trợ chênh lệch giá đất tái định cư là hai giải pháp được đề xuất để thúc đẩy dự án Khu đô thị Đại học Đà Nẵng.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/bo-giao-duc-va-da-nang-tim-cach-go-vuong-du-an-khu-do-thi-dai-hoc-300-ha-5152464.html",
+   "publishedAt": "2026-12-04T15:17:38.000Z"
+  },
+  {
+   "id": "r122",
+   "category": "the-gioi",
+   "title": "TP.HCM mong muốn kết nối thêm với viện nghiên cứu, chuyên gia Đức",
+   "summary": "Ủy viên Ban Thường vụ Thành ủy, Phó chủ tịch thường trực UBND TP.HCM Nguyễn Lộc Hà làm việc với Viện KAS của Đức.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tphcm-mong-muon-ket-noi-them-voi-vien-nghien-cuu-chuyen-gia-duc-100261204153335893.htm",
+   "publishedAt": "2026-12-04T09:56:00.000Z"
+  },
+  {
+   "id": "r153",
+   "category": "thoi-su",
+   "title": "Quảng Trị dự kiến có thêm 12 phường trong 2 năm tới",
+   "summary": "Lao Bảo, Phong Nha, Cửa Việt cùng 9 xã khác được Quảng Trị chọn để tập trung đầu tư, nâng cấp thành phường trong năm 2027 - 2028.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/quang-tri-du-kien-co-them-12-phuong-trong-2-nam-toi-100261204181859096.htm",
+   "publishedAt": "2026-12-04T11:59:00.000Z"
+  },
+  {
+   "id": "r159",
+   "category": "thoi-su",
+   "title": "34 xã phường nào tại Quảng Trị được tăng thêm một phó chủ tịch?",
+   "summary": "Tỉnh ủy Quảng Trị vừa thống nhất danh sách 8 phường và 26 xã được tăng thêm một phó chủ tịch UBND. Đó là những xã phường nào?",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/34-xa-phuong-nao-tai-quang-tri-duoc-tang-them-mot-pho-chu-tich-100261204153210311.htm",
+   "publishedAt": "2026-12-04T10:11:00.000Z"
+  },
+  {
+   "id": "r162",
+   "category": "thoi-su",
+   "title": "Festival OCOP Việt Nam 2026 kéo dài giờ mua sắm đến 23h30 ngày 6-12",
+   "summary": "Trước sức hút từ những ngày đầu diễn ra Festival OCOP Việt Nam 2026 tại phố đi bộ Nguyễn Huệ (TP.HCM), ban tổ chức quyết định kéo dài thời gian hoạt động của các gian hàng thêm 6 tiếng trong ngày cuối.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/festival-ocop-viet-nam-2026-keo-dai-gio-mua-sam-den-23h30-ngay-6-12-10026120416071855.htm",
+   "publishedAt": "2026-12-04T09:33:00.000Z"
+  },
+  {
+   "id": "r175",
+   "category": "thoi-su",
+   "title": "TP.HCM phát hiện nhiều thiếu sót về phòng cháy tại cơ sở kinh doanh gas",
+   "summary": "Qua kiểm tra một cơ sở kinh doanh gas trên đường Đào Trí (phường Phú Thuận, TP.HCM), lực lượng chức năng ghi nhận nhiều thiếu sót về an toàn phòng cháy chữa cháy, trong đó có việc lối thoát hiểm bị chặn.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tphcm-phat-hien-nhieu-thieu-sot-ve-phong-chay-tai-co-so-kinh-doanh-gas-100261204113151108.htm",
+   "publishedAt": "2026-12-04T05:51:00.000Z"
+  },
+  {
+   "id": "r184",
+   "category": "kinh-te",
+   "title": "Nhiều sản phẩm OCOP có giá không rẻ, nhưng người mua không ngại chi, vì sao?",
+   "summary": "Để nâng cao giá trị đặc sản địa phương, nhiều doanh nghiệp, hợp tác xã chấp nhận đầu tư thêm chi phí, thay đổi phương thức sản xuất và đáp ứng những tiêu chuẩn khắt khe, kỳ vọng mở rộng thị trường trong và ngoài nước.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/nhieu-san-pham-ocop-co-gia-khong-re-nhung-nguoi-mua-khong-ngai-chi-vi-sao-100261204211930565.htm",
+   "publishedAt": "2026-12-04T14:29:00.000Z"
+  },
+  {
+   "id": "r191",
+   "category": "kinh-te",
+   "title": "Chạm vào di sản gốm sứ, sơn mài trong khuôn khổ Festival OCOP 2026",
+   "summary": "Trong khuôn khổ Festival OCOP Việt Nam 2026, du khách được trải nghiệm thực tế tại các cơ sở sơn mài Định Hòa, lò gốm cổ Nắng Ceramics và Bảo tàng Gốm sứ Minh Long.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/cham-vao-di-san-gom-su-son-mai-trong-khuon-kho-festival-ocop-2026-100261204174329125.htm",
+   "publishedAt": "2026-12-04T12:28:00.000Z"
+  },
+  {
+   "id": "r197",
+   "category": "kinh-te",
+   "title": "Người dân TP.HCM 'săn' ưu đãi mua sắm cuối năm ngay trên điện thoại",
+   "summary": "Từ mua đặc sản vùng miền tại phố đi bộ Nguyễn Huệ đến mua sắm tại các trung tâm thương mại, người dân và du khách tại TP.HCM có thêm cơ hội tiết kiệm chi tiêu thông qua các voucher điện tử trong mùa mua sắm cuối năm.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/nguoi-dan-tphcm-san-uu-dai-mua-sam-cuoi-nam-ngay-tren-dien-thoai-10026120418484786.htm",
+   "publishedAt": "2026-12-04T11:53:00.000Z"
+  },
+  {
+   "id": "r211",
+   "category": "kinh-te",
+   "title": "Đón cơ hội bán dẫn tỉ USD, Việt Nam cần thêm nhiều nữ kỹ sư",
+   "summary": "Năng lực chuyên môn của đội ngũ kỹ sư sẽ là lợi thế cạnh tranh của Việt Nam trong thu hút đầu tư bán dẫn. Trong đó, nữ giới là nguồn nhân lực cần được khuyến khích tham gia nhiều hơn.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/don-co-hoi-ban-dan-ti-usd-viet-nam-can-them-nhieu-nu-ky-su-100261204110456805.htm",
+   "publishedAt": "2026-12-04T08:49:00.000Z"
+  },
+  {
+   "id": "r221",
+   "category": "kinh-te",
+   "title": "Hiến kế phát triển TP.HCM: Từ 'bước chân chạm metro' đến đô thị đáng sống",
+   "summary": "Với người dân TP.HCM, giá trị của một tuyến metro không nằm ở tốc độ di chuyển hay quy mô vốn đầu tư ngàn tỉ, mà ở việc mỗi ngày bà con tiết kiệm được bao nhiêu thời gian, giảm bớt bao nhiêu áp lực kẹt xe và có thêm bao ",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/hien-ke-phat-trien-tphcm-tu-buoc-chan-cham-metro-den-do-thi-dang-song-100261204113358763.htm",
+   "publishedAt": "2026-12-04T07:04:00.000Z"
+  },
+  {
+   "id": "r318",
+   "category": "the-gioi",
+   "title": "Thủ tướng Israel có thêm nhượng bộ",
+   "summary": "Thủ tướng Israel Benjamin Netanyahu hôm nay 4.12 đã đưa ra một loạt nhượng bộ nhằm duy trì quyền lực thông qua một liên minh với ông Gadi Eisenkot, người đang tiến gần đến việc thành lập chính phủ mới.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/thu-tuong-israel-co-them-nhuong-bo-18526120421024057.htm",
+   "publishedAt": "2026-12-04T14:29:00.000Z"
+  },
+  {
+   "id": "r330",
+   "category": "bat-dong-san",
+   "title": "Hiện trường vụ nổ lớn giữa đêm ở hẻm Xô Viết Nghệ Tĩnh",
+   "summary": "Hiện trường vụ nổ trong con hẻm ở TPHCM ngổn ngang gạch đá, kính vỡ. Cửa cuốn của căn nhà bị hất văng xa khoảng 5 m, nhiều nhà xung quanh hư hỏng, nhiều người bị thương.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/hien-truong-vu-no-lon-giua-dem-o-hem-xo-viet-nghe-tinh-188261205072614616.chn",
+   "publishedAt": "2026-12-05T01:27:00.000Z"
+  },
+  {
+   "id": "r336",
+   "category": "bat-dong-san",
+   "title": "Chủ tịch Hà Nội kiểm tra tiến độ di dời 3 khu tập thể để mở rộng Quốc lộ 1A",
+   "summary": "Kiểm tra thực địa công tác giải phóng mặt bằng Dự án Trục không gian Quốc lộ 1A, Chủ tịch UBND TP Hà Nội Vũ Đại Thắng yêu cầu tập trung tháo gỡ vướng mắc liên quan đến các hộ dân tại 3 khu tập thể H1, H2, E1B; bảo đảm cô",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/chu-tich-ha-noi-kiem-tra-tien-do-di-doi-3-khu-tap-the-de-mo-rong-quoc-lo-1a-188261205063927323.chn",
+   "publishedAt": "2026-12-05T00:18:00.000Z"
+  },
+  {
+   "id": "r359",
+   "category": "bat-dong-san",
+   "title": "Kỳ dị mảnh đất tam giác 1,7m² còn lại sau giải phóng mặt bằng đường Vành đai 2,5",
+   "summary": "Sau giải phóng mặt bằng đường Vành đai 2,5, mảnh đất hình tam giác rộng 1,7m² ở Hà Nội gây xôn xao với thông tin được rao bán hàng trăm triệu đồng.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/ky-di-manh-dat-tam-giac-17m-con-lai-sau-giai-phong-mat-bang-duong-vanh-dai-25-18826120415165512.chn",
+   "publishedAt": "2026-12-04T08:16:00.000Z"
+  },
+  {
+   "id": "r371",
+   "category": "bat-dong-san",
+   "title": "Tỷ phú Phạm Nhật Vượng dùng loạt công nghệ đặc biệt để thi công siêu trụ bê tông cao 72m tại SVĐ 135.000 chỗ ngồi lớn nhất hành tinh: Cốp pha trượt hơn 2m/ngày, cảm biến nhiệt và hệ thống giải nhiệt Cooling Pipe",
+   "summary": "Sân vận động VinFast Trống Đồng vừa hoàn thành toàn bộ 8 siêu trụ bê tông chịu lực chính, mỗi trụ cao 72m, có kích thước 10x13m. Để thi công những cấu kiện khổng lồ này, VinCons sử dụng đồng thời công nghệ cốp pha trượt,",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/ty-phu-pham-nhat-vuong-dung-loat-cong-nghe-dac-biet-de-thi-cong-sieu-tru-be-tong-cao-72m-tai-svd-135000-cho-ngoi-lon-nhat-hanh-tinh-cop-pha-truot-hon-2m-ngay-cam-bien-nhiet-va-he-thong-giai-nhiet-cooling-pipe-18826120412342292.chn",
+   "publishedAt": "2026-12-04T06:03:00.000Z"
+  },
+  {
+   "id": "r0",
+   "category": "the-gioi",
+   "title": "Tiêm kích F-16 Mỹ rơi ở Hormuz, có khả năng bị Iran bắn hạ",
+   "summary": "Tiêm kích F-16 Mỹ rơi xuống eo biển Hormuz khi làm nhiệm vụ tuần tra mà chưa rõ nguyên nhân, phi công được giải cứu thành công.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tiem-kich-f-16-my-roi-o-hormuz-co-kha-nang-bi-iran-ban-ha-5152586.html",
+   "publishedAt": "2026-12-05T00:33:03.000Z"
+  },
+  {
+   "id": "r1",
+   "category": "the-gioi",
+   "title": "Jensen Huang sắp điều trần trước Ủy ban Tình báo Hạ viện Mỹ",
+   "summary": "Jensen Huang dự kiến điều trần kín trước Ủy ban Tình báo Hạ viện Mỹ vào ngày 10/12, với chủ đề chính là an ninh quốc gia.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/jensen-huang-sap-dieu-tran-truoc-uy-ban-tinh-bao-ha-vien-my-5152581.html",
+   "publishedAt": "2026-12-04T23:59:50.000Z"
+  },
+  {
+   "id": "r2",
+   "category": "the-gioi",
+   "title": "Ukraine phát triển chiến thuật Phalanx để phá thế bế tắc chiến trường",
+   "summary": "Hai chỉ huy Ukraine phát triển chiến thuật Phalanx kết hợp drone yểm trợ với xe tăng tấn công nhằm phá vỡ thế bế tắc trên chiến trường.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ukraine-phat-trien-chien-thuat-phalanx-de-pha-the-be-tac-chien-truong-5152406.html",
+   "publishedAt": "2026-12-04T22:00:00.000Z"
+  },
+  {
+   "id": "r92",
+   "category": "cong-nghe",
+   "title": "'Nữ hoàng biển sâu' 91 tuổi trọn đời thám hiểm đại dương",
+   "summary": "Với biệt danh \"Nữ hoàng biển sâu\", TS Sylvia A. Earle có nhiều đóng góp nền tảng cho thám hiểm, khoa học đại dương cùng thế giới sinh vật biển, là một trong sáu nhà khoa học thắng giải chính VinFuture 2026 trị giá 3 triệ",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nu-hoang-bien-sau-91-tuoi-tron-doi-tham-hiem-dai-duong-5151203.html",
+   "publishedAt": "2026-12-04T17:04:22.000Z"
+  },
+  {
+   "id": "r93",
+   "category": "cong-nghe",
+   "title": "Bốn công trình thắng giải VinFuture 2026",
+   "summary": "Sáu nhà nghiên cứu đại dương giành Giải thưởng chính VinFuture 2026, ba giải đặc biệt thuộc về các công trình chăm sóc bà mẹ và trẻ em, phát triển pin sạc nhanh và nghiên cứu hệ vi sinh đường ruột.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/bon-cong-trinh-thang-giai-vinfuture-2026-5152243.html",
+   "publishedAt": "2026-12-04T15:40:08.000Z"
+  },
+  {
+   "id": "r94",
+   "category": "cong-nghe",
+   "title": "VinFuture 2026 trao giải 3 triệu USD cho nghiên cứu đại dương",
+   "summary": "Giải chính VinFuture trị giá 3 triệu USD thuộc về sáu nhà khoa học với những đóng góp tiên phong trong khoa học liên ngành giúp đánh giá sức khỏe đại dương và bảo vệ nguồn cá.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/trao-giai-vinfuture-2026-5152442-tong-thuat.html",
+   "publishedAt": "2026-12-04T12:59:40.000Z"
+  },
+  {
+   "id": "r95",
+   "category": "cong-nghe",
+   "title": "Jensen Huang coi hành vi 'chưng cất' AI là cạnh tranh",
+   "summary": "CEO Nvidia Jensen Huang cho rằng các công ty phát triển AI đều sẽ \"chưng cất\" mô hình sản phẩm đối thủ ở \"mức độ nào đó\".",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/jensen-huang-coi-hanh-vi-chung-cat-ai-la-canh-tranh-5152407.html",
+   "publishedAt": "2026-12-04T11:00:00.000Z"
+  },
+  {
+   "id": "r96",
+   "category": "cong-nghe",
+   "title": "Nhiều dàn âm thanh chục tỷ đồng hội tụ tại triển lãm ở Hà Nội",
+   "summary": "Dàn phối ghép hơn 32 tỷ đồng hay các hệ thống âm thanh từ thương hiệu Việt như Thi Văn Labs, LiOA, được giới thiệu tại AV Show Hà Nội 2026.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nhieu-dan-am-thanh-chuc-ty-dong-hoi-tu-tai-trien-lam-o-ha-noi-5152344.html",
+   "publishedAt": "2026-12-04T06:30:00.000Z"
+  },
+  {
+   "id": "r97",
+   "category": "cong-nghe",
+   "title": "Startup dùng AI xác định giới tính phôi gà nhận thưởng 160 triệu đồng",
+   "summary": "EggVision ứng dụng trí tuệ nhân tạo xác định giới tính phôi gà từ ngày ấp thứ tư, không phá vỏ trứng, giành giải nhất bảng B cuộc thi khởi nghiệp nông nghiệp công nghệ cao TP HCM.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/startup-dung-ai-xac-dinh-gioi-tinh-phoi-ga-nhan-thuong-160-trieu-dong-5152520.html",
+   "publishedAt": "2026-12-04T16:00:00.000Z"
+  }
+ ],
+ "stats": {
+  "rawCollected": 575,
+  "afterDedupe": 502,
+  "legalDeepAnalyzed": 0,
+  "durationSec": 6
+ }
+}
