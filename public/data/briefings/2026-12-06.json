@@ -2,59 +2,159 @@
  "date": "2026-12-06",
  "generatedAt": "2026-12-06T01:32:19.748Z",
  "publishAt": "2026-12-06T02:00:00.000Z",
- "aiProvider": "none",
+ "aiProvider": "claude-task",
  "kpis": {
-  "totalNewDocs": 1,
+  "totalNewDocs": 2,
   "xpxdHoanCong": 0,
-  "gcn": 0,
+  "gcn": 1,
   "tieuChuan": 0,
   "gpmb": 1,
-  "nhaO": 0,
+  "nhaO": 1,
   "totalNews": 30
  },
  "legalDocuments": [
   {
    "id": "doc-1",
-   "docNumber": "Luật Đất đai 2026: Bảng giá đất được quyết định 3 năm một lầ",
-   "title": "Luật Đất đai 2026: Bảng giá đất được quyết định 3 năm một lần từ 2028",
+   "docNumber": "47/2026/QH16",
+   "title": "Luật Đất đai (sửa đổi) năm 2026",
    "docType": "Luật",
-   "issuer": "—",
-   "issueDate": null,
-   "effectiveDate": null,
-   "status": "dang-hieu-luc",
-   "isHot": false,
+   "issuer": "Quốc hội khóa XVI",
+   "issueDate": "2026-11-21",
+   "effectiveDate": "2027-07-01",
+   "status": "sap-hieu-luc",
+   "isHot": true,
    "pillars": [
+    "gcn",
     "gpmb"
    ],
-   "summary": "Luật Đất đai 2026: Bảng giá đất được quyết định 3 năm một lần từ 2028",
+   "summary": "Luật Đất đai số 47/2026/QH16 (13 chương, 112 điều) được Quốc hội thông qua ngày 21/11/2026, thay thế Luật Đất đai 31/2024/QH15 từ 01/7/2027. Bỏ cơ chế xác định giá đất cụ thể từng trường hợp; HĐND cấp tỉnh quyết định bảng giá đất và hệ số điều chỉnh giá đất định kỳ 3 năm một lần, áp dụng từ 01/01/2028, làm căn cứ tính thu tài chính từ đất, giá khởi điểm đấu giá và tiền bồi thường khi thu hồi đất. Bổ sung trường hợp cấp GCN cho đất đã nhận chuyển quyền nhưng chưa hoàn tất thủ tục; bồi thường, tái định cư chuyển hướng sang bảo đảm nơi ở, việc làm, sinh kế.",
    "impactBullets": [
-    "Luật Đất đai 2026: Bảng giá đất được quyết định 3 năm một lần từ 2028"
+    "Tiền bồi thường tính theo bảng giá đất × hệ số, bỏ định giá cụ thể từng dự án",
+    "Bảng giá đất HĐND quyết định 3 năm/lần, áp dụng từ 01/01/2028",
+    "Mở thêm diện cấp GCN cho đất nhận chuyển nhượng chưa sang tên"
    ],
-   "relatedDocs": [],
-   "affectedSubjects": [],
-   "comparisons": [],
-   "actionItems": [],
+   "relatedDocs": [
+    {
+     "docNumber": "31/2024/QH15",
+     "relation": "thay-the",
+     "note": "Luật Đất đai 2024 hết hiệu lực từ 01/7/2027"
+    },
+    {
+     "docNumber": "254/2025/QH15",
+     "relation": "dan-chieu",
+     "note": "Bảng giá đất do HĐND cấp tỉnh quyết định theo NQ 254 tiếp tục dùng đến 01/01/2028 (theo bài tổng hợp, cần đối chiếu toàn văn)"
+    },
+    {
+     "docNumber": "87/2025/NQ-HĐND",
+     "relation": "dan-chieu",
+     "note": "Bảng giá đất TP.HCM năm 2026 đang áp dụng"
+    }
+   ],
+   "affectedSubjects": [
+    "Hộ gia đình, cá nhân bị thu hồi đất trong các dự án tại TP.HCM",
+    "Ban QLDA, tổ BT-HT-TĐC, UBND phường/xã",
+    "Người nhận chuyển nhượng bằng giấy tay chưa sang tên",
+    "Văn phòng/Chi nhánh đăng ký đất đai TP.HCM",
+    "Sở Tài chính, Sở Nông nghiệp và Môi trường TP.HCM (xây dựng bảng giá đất)"
+   ],
+   "comparisons": [
+    {
+     "topic": "Chu kỳ bảng giá đất",
+     "oldRule": "Bảng giá đất được điều chỉnh hằng năm, công bố và áp dụng từ ngày 01/01 của năm tiếp theo",
+     "newRule": "HĐND cấp tỉnh quyết định bảng giá đất và hệ số điều chỉnh giá đất định kỳ 3 năm một lần; áp dụng từ 01/01/2028; được điều chỉnh trong kỳ khi hạ tầng, quy hoạch, địa giới thay đổi",
+     "article": "Khoản 3 Điều 159 Luật 2024 ↔ Điều 75 Luật 2026 (theo LSVN, cần đối chiếu toàn văn)"
+    },
+    {
+     "topic": "Giá đất tính bồi thường khi thu hồi",
+     "oldRule": "Giá đất cụ thể do UBND cấp có thẩm quyền quyết định theo từng dự án",
+     "newRule": "Dùng bảng giá đất và hệ số điều chỉnh giá đất; bỏ cơ chế xác định giá đất cụ thể từng trường hợp",
+     "article": "Điều 76 Luật 2026 (theo LSVN)"
+    },
+    {
+     "topic": "Cơ quan chủ trì xây dựng bảng giá đất",
+     "oldRule": "Cơ quan nông nghiệp và môi trường (tài nguyên và môi trường) cấp tỉnh chủ trì",
+     "newRule": "Cơ quan tài chính cấp tỉnh chủ trì, phối hợp cơ quan nông nghiệp và môi trường, cơ quan xây dựng; UBND thẩm định, trình HĐND quyết định",
+     "article": null
+    },
+    {
+     "topic": "Cấp GCN đất nhận chuyển quyền chưa làm thủ tục",
+     "oldRule": "Chưa xác định từ nội dung văn bản",
+     "newRule": "Bổ sung trường hợp đất đã nhận chuyển quyền nhưng chưa hoàn tất thủ tục chuyển quyền được cấp GCN (điều kiện chờ toàn văn và nghị định)",
+     "article": null
+    }
+   ],
+   "actionItems": [
+    {
+     "action": "Rà soát danh mục dự án BT-HT-TĐC: xác định hồ sơ phê duyệt phương án trước/sau 01/7/2027 để áp dụng quy định chuyển tiếp",
+     "target": "Ban QLDA, tổ công tác BT-HT-TĐC",
+     "deadline": "2027-07-01"
+    },
+    {
+     "action": "Theo dõi nghị định hướng dẫn về cấp GCN đất nhận chuyển nhượng chưa sang tên; chuẩn bị bộ giấy tờ chứng minh nhận chuyển quyền cho các hộ",
+     "target": "Người làm hồ sơ cấp GCN, UBND phường"
+    },
+    {
+     "action": "Lấy toàn văn Luật 47/2026/QH16 (công báo) để đối chiếu Điều 75, 76 và Điều 109 (chuyển tiếp) trước khi áp dụng",
+     "target": "Bộ phận pháp chế"
+    }
+   ],
    "keyQuotes": [],
-   "sourceName": "LuatVietnam — Văn bản mới",
+   "sourceName": "LuatVietnam; LSVN; Báo Lào Cai; luatdatdai.com.vn",
    "sourceUrl": "https://luatvietnam.vn/tin-van-ban-moi/luat-dat-dai-2026-bang-gia-dat-duoc-quyet-dinh-3-nam-mot-lan-tu-2028-186-116751-article.html",
-   "enriched": false
-  }
- ],
- "analyses": [
+   "enriched": true
+  },
   {
-   "id": "an-1",
-   "kind": "chi-dao",
+   "id": "doc-2",
+   "docNumber": "56/2026/QH16",
+   "title": "Luật Nhà ở năm 2026",
+   "docType": "Luật",
+   "issuer": "Quốc hội khóa XVI",
+   "issueDate": "2026-11-21",
+   "effectiveDate": "2027-07-01",
+   "status": "sap-hieu-luc",
+   "isHot": false,
    "pillars": [
     "nha-o"
    ],
-   "title": "Quảng Trị dự kiến lập 12 phường, tăng thêm 34 phó chủ tịch UBND cấp xã",
-   "summary": "Quảng Trị đặt mục tiêu đến năm 2028 phát triển 12 xã thành phường. Cùng với kế hoạch mở rộng không gian đô thị, Ban Thường vụ Tỉnh ủy thống nhất chủ trương tăng thêm một phó chủ tịch UBND tại mỗi đơn vị trong số 34 xã, phường.",
-   "keyPoints": [],
-   "sourceName": "CafeF",
-   "sourceUrl": "https://cafef.vn/quang-tri-du-kien-lap-12-phuong-tang-them-34-pho-chu-tich-ubnd-cap-xa-188261205094352196.chn",
-   "publishedAt": "2026-12-05T04:43:00.000Z"
+   "summary": "Luật Nhà ở số 56/2026/QH16 được Quốc hội thông qua ngày 21/11/2026, có hiệu lực 01/7/2027 (theo LuatVietnam). Luật xác lập 4 loại nhà ở được Nhà nước hỗ trợ phát triển (Điều 6): nhà ở thương mại, nhà ở công vụ, nhà ở cho thuê, nhà ở chính sách (gồm nhà ở xã hội, nhà ở lực lượng vũ trang, nhà ở tái định cư). Ở đô thị, nhà ở phát triển chủ yếu theo dự án, ưu tiên chung cư cho thuê tại khu TOD, khu công nghiệp.",
+   "impactBullets": [
+    "Nhà ở tái định cư được xếp vào nhóm nhà ở chính sách",
+    "Đô thị ưu tiên phát triển nhà ở theo dự án, chung cư cho thuê gần TOD",
+    "Quy định nhà ở riêng lẻ của cá nhân: cần đối chiếu toàn văn"
+   ],
+   "relatedDocs": [
+    {
+     "docNumber": "27/2023/QH15",
+     "relation": "thay-the",
+     "note": "Luật Nhà ở 2023 — cần đối chiếu điều khoản thi hành"
+    }
+   ],
+   "affectedSubjects": [
+    "Chủ đầu tư dự án nhà ở tại TP.HCM",
+    "Hộ dân thuộc diện tái định cư",
+    "Cá nhân xây nhà ở riêng lẻ (chờ toàn văn)"
+   ],
+   "comparisons": [
+    {
+     "topic": "Phân loại nhà ở được Nhà nước hỗ trợ",
+     "oldRule": "Chưa xác định từ nội dung văn bản",
+     "newRule": "4 loại: nhà ở thương mại, công vụ, cho thuê, chính sách (nhà ở xã hội, lực lượng vũ trang, tái định cư)",
+     "article": "Điều 6"
+    }
+   ],
+   "actionItems": [
+    {
+     "action": "Lấy toàn văn để rà quy định về nhà ở riêng lẻ, căn hộ trong nhà ở riêng lẻ và nhà ở tái định cư",
+     "target": "Bộ phận pháp chế / tư vấn hồ sơ"
+    }
+   ],
+   "keyQuotes": [],
+   "sourceName": "LuatVietnam — Văn bản mới",
+   "sourceUrl": "https://luatvietnam.vn/tin-van-ban-moi/da-co-luat-nha-o-2026-so-56-2026-qh16-186-116742-article.html",
+   "enriched": true
   }
  ],
+ "analyses": [],
  "news": [
   {
    "id": "r275",
@@ -332,5 +432,7 @@
   "afterDedupe": 383,
   "legalDeepAnalyzed": 0,
   "durationSec": 10
- }
+ },
+ "editorNote": "Tâm điểm hôm nay: Luật Đất đai 47/2026/QH16 (hiệu lực 01/7/2027) bỏ định giá đất cụ thể — tiền bồi thường sẽ tính theo bảng giá đất × hệ số do HĐND quyết định 3 năm/lần từ 01/01/2028, và mở diện cấp GCN cho đất nhận chuyển nhượng chưa sang tên. Hồ sơ BT-HT-TĐC kéo dài qua mốc 7/2027 cần theo dõi điều khoản chuyển tiếp (Điều 109).",
+ "enrichedAt": "2026-12-06T01:40:05+00:00"
 }
