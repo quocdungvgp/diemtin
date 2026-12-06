@@ -1,0 +1,336 @@
+{
+ "date": "2026-12-06",
+ "generatedAt": "2026-12-06T01:32:19.748Z",
+ "publishAt": "2026-12-06T02:00:00.000Z",
+ "aiProvider": "none",
+ "kpis": {
+  "totalNewDocs": 1,
+  "xpxdHoanCong": 0,
+  "gcn": 0,
+  "tieuChuan": 0,
+  "gpmb": 1,
+  "nhaO": 0,
+  "totalNews": 30
+ },
+ "legalDocuments": [
+  {
+   "id": "doc-1",
+   "docNumber": "Luật Đất đai 2026: Bảng giá đất được quyết định 3 năm một lầ",
+   "title": "Luật Đất đai 2026: Bảng giá đất được quyết định 3 năm một lần từ 2028",
+   "docType": "Luật",
+   "issuer": "—",
+   "issueDate": null,
+   "effectiveDate": null,
+   "status": "dang-hieu-luc",
+   "isHot": false,
+   "pillars": [
+    "gpmb"
+   ],
+   "summary": "Luật Đất đai 2026: Bảng giá đất được quyết định 3 năm một lần từ 2028",
+   "impactBullets": [
+    "Luật Đất đai 2026: Bảng giá đất được quyết định 3 năm một lần từ 2028"
+   ],
+   "relatedDocs": [],
+   "affectedSubjects": [],
+   "comparisons": [],
+   "actionItems": [],
+   "keyQuotes": [],
+   "sourceName": "LuatVietnam — Văn bản mới",
+   "sourceUrl": "https://luatvietnam.vn/tin-van-ban-moi/luat-dat-dai-2026-bang-gia-dat-duoc-quyet-dinh-3-nam-mot-lan-tu-2028-186-116751-article.html",
+   "enriched": false
+  }
+ ],
+ "analyses": [
+  {
+   "id": "an-1",
+   "kind": "chi-dao",
+   "pillars": [
+    "nha-o"
+   ],
+   "title": "Quảng Trị dự kiến lập 12 phường, tăng thêm 34 phó chủ tịch UBND cấp xã",
+   "summary": "Quảng Trị đặt mục tiêu đến năm 2028 phát triển 12 xã thành phường. Cùng với kế hoạch mở rộng không gian đô thị, Ban Thường vụ Tỉnh ủy thống nhất chủ trương tăng thêm một phó chủ tịch UBND tại mỗi đơn vị trong số 34 xã, phường.",
+   "keyPoints": [],
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/quang-tri-du-kien-lap-12-phuong-tang-them-34-pho-chu-tich-ubnd-cap-xa-188261205094352196.chn",
+   "publishedAt": "2026-12-05T04:43:00.000Z"
+  }
+ ],
+ "news": [
+  {
+   "id": "r275",
+   "category": "bat-dong-san",
+   "title": "Novaland đưa nhà đầu tư tham quan thực tế loạt dự án tại TP.HCM",
+   "summary": "Lần đầu tiên, sau giai đoạn nỗ lực phục hồi, Novaland tổ chức chương trình tham quan chuỗi dự án trọng điểm tại TP.HCM với chủ đề “Từ tầm nhìn đến giá trị hiện hữu”, tạo điều kiện để cổ đông, nhà đầu tư trực tiếp tham qu",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/novaland-dua-nha-dau-tu-tham-quan-thuc-te-loat-du-an-tai-tphcm-188261206053033652.chn",
+   "publishedAt": "2026-12-06T01:00:00.000Z"
+  },
+  {
+   "id": "r3",
+   "category": "kinh-te",
+   "title": "Mỗi lượng vàng miếng tăng 2,5 triệu đồng",
+   "summary": "Các thương hiệu tăng giá bán vàng miếng thêm 2,5 triệu đồng, lên 138 triệu đồng một lượng, theo đà đi lên của giá thế giới.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/moi-luong-vang-mieng-tang-2-5-trieu-dong-5152645.html",
+   "publishedAt": "2026-12-05T03:01:40.000Z"
+  },
+  {
+   "id": "r25",
+   "category": "thoi-su",
+   "title": "Nhà nứt toác, mái đổ sập sau vụ cháy nổ ở TP HCM",
+   "summary": "Căn nhà nứt toác, cửa kính, bàn ghế, khung thép văng tung toé mặt đường do sức ép vụ nổ nghi rò rỉ khí gas, trong hẻm gần vòng xoay Hàng Xanh, phường Thạnh Mỹ Tây, sáng 5/12.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nha-nut-toac-mai-do-sap-sau-vu-chay-no-o-tp-hcm-5152600.html",
+   "publishedAt": "2026-12-05T01:01:08.000Z"
+  },
+  {
+   "id": "r31",
+   "category": "bat-dong-san",
+   "title": "Novaland tổ chức tham quan thực tế ba dự án tại TP HCM",
+   "summary": "Novaland tổ chức cho cổ đông, nhà đầu tư trực tiếp tham quan công trường, căn hộ mẫu và khu nhà ở đã bàn giao tại ba dự án trọng điểm ở TP HCM, ngày 5/12.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/novaland-to-chuc-tham-quan-thuc-te-ba-du-an-tai-tp-hcm-5152796.html",
+   "publishedAt": "2026-12-05T12:00:00.000Z"
+  },
+  {
+   "id": "r80",
+   "category": "kinh-te",
+   "title": "Da, mỡ và vụn cá tra có thể làm ra những sản phẩm gì?",
+   "summary": "Từ nhà máy chế biến đến quầy hàng sân bay, nhà hàng quốc tế, sản phẩm cá tra được kỳ vọng có thêm nhiều không gian tiếp cận người tiêu dùng.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/da-mo-va-vun-ca-tra-co-the-lam-ra-nhung-san-pham-gi-10026120518202773.htm",
+   "publishedAt": "2026-12-05T12:16:00.000Z"
+  },
+  {
+   "id": "r91",
+   "category": "kinh-te",
+   "title": "Ngày của Phở 2026: Săn voucher phở 0 đồng, giảm giá 50%",
+   "summary": "Voucher Ngày của Phở 2026 có giá 50.000 đồng, đổi một tô phở. Người mua sớm qua Tuổi Trẻ Hub có cơ hội nhận thêm voucher miễn phí, quà tặng và săn vé 0 đồng.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/ngay-cua-pho-2026-san-voucher-pho-0-dong-giam-gia-50-10026120514111214.htm",
+   "publishedAt": "2026-12-05T08:46:00.000Z"
+  },
+  {
+   "id": "r113",
+   "category": "kinh-te",
+   "title": "TP.HCM dồn lực cho mục tiêu tăng trưởng 2 con số",
+   "summary": "Dẫn đầu cả nước về thu hút vốn ngoại, tăng tốc đầu tư công, TP.HCM đang có thêm động lực tăng trưởng. Song dư địa để huy động và phát huy hiệu quả các nguồn lực đầu tư phục vụ mục tiêu tăng trưởng hai con số vẫn còn rất ",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tphcm-don-luc-cho-muc-tieu-tang-truong-2-con-so-100261205085714867.htm",
+   "publishedAt": "2026-12-05T02:45:00.000Z"
+  },
+  {
+   "id": "r120",
+   "category": "thoi-su",
+   "title": "Phường lớn nhất Quảng Trị được lập thêm 2 phòng chuyên môn, 40 xã giữ nguyên 4 phòng",
+   "summary": "Đồng Hới - phường lớn nhất tỉnh Quảng Trị - được thành lập thêm 2 phòng Xây dựng - Nông nghiệp và Nội vụ - Tư pháp, bên cạnh 4 phòng có sẵn.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/phuong-lon-nhat-quang-tri-duoc-lap-them-2-phong-chuyen-mon-40-xa-giu-nguyen-4-phong-10026120519274446.htm",
+   "publishedAt": "2026-12-05T13:00:00.000Z"
+  },
+  {
+   "id": "r131",
+   "category": "thoi-su",
+   "title": "Phường Cầu Ông Lãnh dự kiến lắp camera có loa nhắc nhở gây ồn sau 22h",
+   "summary": "Với mô hình 'Tuyến hẻm thông minh', phường Cầu Ông Lãnh dự kiến có hệ thống camera với đèn chiếu sáng, loa cảnh báo để nhắc nhở, xử lý kịp thời tình trạng bỏ rác không đúng quy định, gây ồn sau 22h, dắt vật nuôi không rọ",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/phuong-cau-ong-lanh-du-kien-lap-camera-co-loa-nhac-nho-gay-on-sau-22h-100261205140247993.htm",
+   "publishedAt": "2026-12-05T07:13:00.000Z"
+  },
+  {
+   "id": "r138",
+   "category": "thoi-su",
+   "title": "Nguyên nhân vụ cháy nổ quán ăn khiến nhà cửa bị đổ sập ở TP.HCM",
+   "summary": "Vụ cháy nổ xảy ra tại quán ăn trong hẻm đường Xô Viết Nghệ Tĩnh (phường Thạnh Mỹ Tây, TP.HCM) khiến hai người bị thương, ảnh hưởng đến bốn căn nhà xung quanh. Nguyên nhân bước đầu xác định do người dân bất cẩn trong việc",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/nguyen-nhan-vu-chay-no-quan-an-khien-nha-cua-bi-do-sap-o-tphcm-100261205125110801.htm",
+   "publishedAt": "2026-12-05T06:01:00.000Z"
+  },
+  {
+   "id": "r151",
+   "category": "thoi-su",
+   "title": "Trụ sở trạm kiểm dịch xây xong 5 năm vẫn chưa hoạt động vì không có đường vào",
+   "summary": "Trụ sở làm việc trạm kiểm dịch động vật được xây dựng xong 5 năm qua, song đến nay vẫn chưa đi vào hoạt động vì chưa có đường vào. Để tháo gỡ vướng mắc, tỉnh Hà Tĩnh đã đầu tư thêm một số công trình, hạng mục để “giải cứ",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tru-so-tram-kiem-dich-xay-xong-5-nam-van-chua-hoat-dong-vi-khong-co-duong-vao-100261205092844185.htm",
+   "publishedAt": "2026-12-05T03:08:00.000Z"
+  },
+  {
+   "id": "r154",
+   "category": "thoi-su",
+   "title": "Công an TP.HCM thông tin vụ nổ gây sập nhà: Mang 5 bình gas loại 45kg và 12kg ra ngoài",
+   "summary": "Vụ cháy xảy ra tại hộ kinh doanh ăn uống trong hẻm đường Xô Viết Nghệ Tĩnh (TP.HCM) khiến nhiều người bị thương, lực lượng chức năng đã di chuyển 5 bình gas lớn ra khỏi khu vực nguy hiểm.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/cong-an-tphcm-thong-tin-vu-no-gay-sap-nha-mang-5-binh-gas-loai-45kg-va-12kg-ra-ngoai-100261205090927714.htm",
+   "publishedAt": "2026-12-05T02:47:00.000Z"
+  },
+  {
+   "id": "r178",
+   "category": "the-gioi",
+   "title": "TSMC đầu tư thêm 100 tỉ USD vào Mỹ, Tổng thống Trump cầm xẻng xúc đất khởi công",
+   "summary": "Hình ảnh được chia sẻ cho thấy Tổng thống Trump đứng cạnh CEO TSMC, cầm xẻng xúc đất trong lễ động thổ xây dựng nhà máy của 'gã khổng lồ' chip Đài Loan tại thành phố Phoenix, Mỹ.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tsmc-dau-tu-them-100-ti-usd-vao-my-tong-thong-trump-cam-xeng-xuc-dat-khoi-cong-100261205084209282.htm",
+   "publishedAt": "2026-12-05T02:59:00.000Z"
+  },
+  {
+   "id": "r233",
+   "category": "kinh-te",
+   "title": "Giá USD hôm nay 6.12.2026: Tăng cao đẩy euro, bảng Anh sụt giảm",
+   "summary": "Giá USD ghi nhận thêm một tuần tăng cao đẩy các ngoại tệ khác đi xuống khi nhà đầu tư vẫn tin rằng Mỹ sẽ có nhiều đợt tăng lãi suất.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/gia-usd-hom-nay-6122026-tang-cao-day-euro-bang-anh-sut-giam-185261205175716843.htm",
+   "publishedAt": "2026-12-06T00:24:00.000Z"
+  },
+  {
+   "id": "r259",
+   "category": "the-gioi",
+   "title": "Thắng sít sao tại Minnesota, đảng Dân chủ Mỹ chạm mốc 260 ghế Hạ viện",
+   "summary": "Đảng Dân chủ Mỹ giành thêm một ghế tại Hạ viện sau cuộc kiểm phiếu lại ở bang Minnesota, nâng tổng số ghế lên 260, mức cao nhất của đảng này trong hơn 30 năm.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/thang-sit-sao-tai-minnesota-dang-dan-chu-my-cham-moc-260-ghe-ha-vien-185261205095108227.htm",
+   "publishedAt": "2026-12-05T04:10:00.000Z"
+  },
+  {
+   "id": "r272",
+   "category": "bat-dong-san",
+   "title": "Thái Nguyên đề xuất bổ sung bảng giá đất: Nơi cao nhất 34 triệu đồng/m²",
+   "summary": "UBND tỉnh Thái Nguyên vừa đề xuất bổ sung Bảng giá đất lần đầu năm 2026, trong đó giá đất ở tại tuyến đường quy hoạch phía sau trụ sở UBND tỉnh cao nhất 34 triệu đồng/m². Trong khi đó, tại Khu ổn định dân cư thôn Kim Vân",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/thai-nguyen-de-xuat-bo-sung-bang-gia-dat-noi-cao-nhat-34-trieu-dong-m-188261206082321394.chn",
+   "publishedAt": "2026-12-06T01:23:00.000Z"
+  },
+  {
+   "id": "r287",
+   "category": "bat-dong-san",
+   "title": "Nhà cửa nứt toác, mái đổ sập sau vụ cháy nổ kinh hoàng ở TPHCM",
+   "summary": "Sức ép từ vụ nổ nghi rò rỉ khí gas khiến căn nhà đổ sập, nhiều căn nhà lân cận nứt toác, gạch đá, mái tôn văng khắp con hẻm ở TPHCM.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/nha-cua-nut-toac-mai-do-sap-sau-vu-chay-no-kinh-hoang-o-tphcm-188261205141042856.chn",
+   "publishedAt": "2026-12-05T07:42:00.000Z"
+  },
+  {
+   "id": "r288",
+   "category": "bat-dong-san",
+   "title": "Hơn trăm căn nhà thấp tầng được gỡ vướng để cấp sổ",
+   "summary": "100 căn nhà ở Khu đô thị đường 3-2, 424 căn hộ và 75 căn nhà Khu dân cư Phú Long - phân khu 15B, 5 căn nhà Khu dân cư Gia Hòa 1 và Khu dân cư Gia Hòa 2 được Tổ Công tác 1645 tháo gỡ vướng mắc và cấp giấy chứng nhận cho n",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/hon-tram-can-nha-thap-tang-duoc-go-vuong-de-cap-so-188261205124630663.chn",
+   "publishedAt": "2026-12-05T06:46:00.000Z"
+  },
+  {
+   "id": "r295",
+   "category": "bat-dong-san",
+   "title": "Tổng hợp đầy đủ nguyện vọng của người dân về Dự án Trục đại lộ cảnh quan sông Hồng",
+   "summary": "Trước các kiến nghị về chính sách bồi thường, tái định cư tại chỗ và bảo đảm sinh kế khi triển khai Dự án Trục đại lộ cảnh quan sông Hồng, lãnh đạo phường Hồng Hà khẳng định sẽ tổng hợp đầy đủ tâm tư, nguyện vọng để báo ",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/tong-hop-day-du-nguyen-vong-cua-nguoi-dan-ve-du-an-truc-dai-lo-canh-quan-song-hong-188261205094217863.chn",
+   "publishedAt": "2026-12-05T03:51:00.000Z"
+  },
+  {
+   "id": "r307",
+   "category": "kinh-te",
+   "title": "Có cần xây thêm tượng đài trong Thành cổ Quảng Trị?",
+   "summary": "Hội Khoa học Lịch sử Quảng Trị không đồng ý xây thêm tượng đài trước nhà trưng bày Thành cổ, cho rằng công trình có thể làm xáo trộn cảnh quan và phân tán điểm nhấn của Đài tưởng niệm trung tâm. Trong khi đó, Hiệp hội Do",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/co-can-xay-them-tuong-dai-trong-thanh-co-quang-tri-188261205164336995.chn",
+   "publishedAt": "2026-12-05T10:25:00.000Z"
+  },
+  {
+   "id": "r377",
+   "category": "the-gioi",
+   "title": "EU siết chặt thị thực cho công dân Nga",
+   "summary": "VTV.vn - Liên minh châu Âu (EU) đã nhất trí siết thêm việc cấp thị thực cho công dân Nga, đặc biệt là du lịch.",
+   "sourceName": "VTV",
+   "sourceUrl": "https://vtv.vn/eu-siet-chat-thi-thuc-cho-cong-dan-nga-100261205065042935.htm",
+   "publishedAt": "2026-12-05T06:33:00.000Z"
+  },
+  {
+   "id": "r33",
+   "category": "cong-nghe",
+   "title": "Mũ đội đầu giúp tăng 10% tốc độ học tập",
+   "summary": "Các nhà nghiên cứu Trung Quốc phát triển loại mũ giúp tăng tốc độ học tập, đồng thời giảm triệu chứng trầm cảm nhẹ trong thử nghiệm.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/mu-doi-dau-giup-tang-10-toc-do-hoc-tap-5152089.html",
+   "publishedAt": "2026-12-05T22:00:00.000Z"
+  },
+  {
+   "id": "r34",
+   "category": "cong-nghe",
+   "title": "AI thời tiết giúp trung tâm dữ liệu Trung Quốc giảm chi phí điện",
+   "summary": "Mô hình AI Tianji có thể đưa ra dự báo chính xác biến năng lượng gió thành nguồn điện giá rẻ dồi dào cho các trung tâm dữ liệu.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ai-thoi-tiet-giup-trung-tam-du-lieu-trung-quoc-giam-chi-phi-dien-5151605.html",
+   "publishedAt": "2026-12-05T19:00:00.000Z"
+  },
+  {
+   "id": "r35",
+   "category": "cong-nghe",
+   "title": "Lính robot tác chiến cùng bầy sói máy",
+   "summary": "Mẫu lính robot của công ty Norinco (Trung Quốc) có thể thay con người trong những nhiệm vụ nguy hiểm với khả năng di chuyển và phối hợp hành động cùng robot 4 chân.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/linh-robot-tac-chien-cung-bay-soi-may-5152521.html",
+   "publishedAt": "2026-12-05T17:00:00.000Z"
+  },
+  {
+   "id": "r36",
+   "category": "cong-nghe",
+   "title": "Nữ giáo sư Cambridge đặt nền móng công nghệ pin sạc siêu tốc",
+   "summary": "Giáo sư người Anh Dame Clare Philomena Grey góp phần khai mở kỷ nguyên pin thế hệ mới với nhiều nghiên cứu đột phá, vừa thắng giải đặc biệt ViFuture 2026 trị giá 500.000 USD.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nu-giao-su-cambridge-dat-nen-mong-cong-nghe-pin-sac-sieu-toc-5151154.html",
+   "publishedAt": "2026-12-05T15:29:12.000Z"
+  },
+  {
+   "id": "r37",
+   "category": "cong-nghe",
+   "title": "Elon Musk: Phiên điều trần Jensen Huang là trò giả dối",
+   "summary": "Elon Musk lên tiếng bênh vực Jensen Huang, ủng hộ ý kiến rằng cuộc điều trần là \"màn phô trương\" của các nghị sĩ.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/elon-musk-phien-dieu-tran-jensen-huang-la-tro-gia-doi-5152768.html",
+   "publishedAt": "2026-12-05T10:26:06.000Z"
+  },
+  {
+   "id": "r38",
+   "category": "cong-nghe",
+   "title": "Starlink giảm một nửa giá thiết bị tại Việt Nam",
+   "summary": "Người dùng tại Việt Nam có thể bắt đầu sử dụng Internet vệ tinh Starlink với chi phí gần 5 triệu đồng, sau khi SpaceX giảm nửa giá hai thiết bị tại Việt Nam.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/starlink-giam-mot-nua-gia-thiet-bi-tai-viet-nam-5152698.html",
+   "publishedAt": "2026-12-05T06:07:16.000Z"
+  },
+  {
+   "id": "r45",
+   "category": "the-gioi",
+   "title": "Màn đấu khẩu tại Thượng viện biến tỷ phú hàng không Mỹ thành 'người hùng'",
+   "summary": "Cách đáp trả gay gắt khi điều trần trước Thượng viện Mỹ năm 1947 đã giúp tỷ phú Howard Hughes đảo ngược thế cờ, biến ông thành \"người hùng\" của dư luận.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/man-dau-khau-tai-thuong-vien-bien-ty-phu-hang-khong-my-thanh-nguoi-hung-5152612.html",
+   "publishedAt": "2026-12-06T00:01:09.000Z"
+  },
+  {
+   "id": "r46",
+   "category": "the-gioi",
+   "title": "Mỹ xử bắn cựu thiếu tá thảm sát 13 người",
+   "summary": "Quân đội Mỹ thi hành vụ xử bắn Hasan tại căn cứ Fort Hood, nơi cựu thiếu tá này đã sát hại 13 người trong vụ xả súng năm 2009.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/my-xu-ban-cuu-thieu-ta-tham-sat-13-nguoi-5152859.html",
+   "publishedAt": "2026-12-05T23:55:05.000Z"
+  },
+  {
+   "id": "r47",
+   "category": "the-gioi",
+   "title": "Đặc vụ ICE bắn trọng thương người nhập cư",
+   "summary": "Người đàn ông gốc Honduras phải nhập viện phẫu thuật sau khi bị đặc vụ di trú Mỹ bắn ở bang Texas.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/dac-vu-ice-ban-trong-thuong-nguoi-nhap-cu-5152681.html",
+   "publishedAt": "2026-12-05T18:00:00.000Z"
+  }
+ ],
+ "stats": {
+  "rawCollected": 436,
+  "afterDedupe": 383,
+  "legalDeepAnalyzed": 0,
+  "durationSec": 10
+ }
+}
