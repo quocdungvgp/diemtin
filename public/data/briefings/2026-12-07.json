@@ -2,7 +2,7 @@
  "date": "2026-12-07",
  "generatedAt": "2026-12-07T01:32:12.073Z",
  "publishAt": "2026-12-07T02:00:00.000Z",
- "aiProvider": "none",
+ "aiProvider": "claude-task",
  "kpis": {
   "totalNewDocs": 0,
   "xpxdHoanCong": 0,
@@ -13,7 +13,27 @@
   "totalNews": 30
  },
  "legalDocuments": [],
- "analyses": [],
+ "analyses": [
+  {
+   "id": "a-1",
+   "kind": "chi-dao",
+   "pillars": [
+    "gcn"
+   ],
+   "title": "UBND TP.HCM trình HĐND chỉ tiêu sử dụng đất đến 2030 và phí, lệ phí cấp Giấy chứng nhận",
+   "summary": "UBND TP.HCM trình HĐND Thành phố tại kỳ họp thứ 8 (khóa XI, dự kiến 8–9/12/2026) ba tờ trình liên quan đất đai. Tờ trình 1880/TTr-UBND đề nghị chỉ tiêu sử dụng đất đến 2030, trong đó đất ở 86.123 ha, tăng 34.499 ha so với hiện trạng 2025. Tờ trình 1802/TTr-UBND đề xuất nghị quyết mới về phí thẩm định hồ sơ cấp GCN, Tờ trình 1773/TTr-UBND đề xuất lệ phí cấp GCN. Đây mới là đề xuất, chưa được HĐND thông qua.",
+   "keyPoints": [
+    "Đất ở đến 2030: 86.123 ha (tăng 34.499 ha); đất nông nghiệp giảm 117.507 ha.",
+    "Phí thẩm định hồ sơ giao đất, cho thuê đất đề xuất 25.000–500.000 đ/hồ sơ (cá nhân), 2–5 triệu đ/hồ sơ (tổ chức).",
+    "Phí thẩm định hồ sơ đăng ký, cấp GCN chia 4 bậc theo giá trị tài sản.",
+    "Lệ phí cấp GCN sẽ có nghị quyết riêng (Tờ trình 1773/TTr-UBND) — chưa công bố mức cụ thể trong bài.",
+    "Theo dõi kết quả kỳ họp 8–9/12 để cập nhật biểu phí khi tư vấn hồ sơ cấp GCN."
+   ],
+   "sourceName": "Tiền Phong",
+   "sourceUrl": "https://tienphong.vn/dien-tich-dat-o-tphcm-du-kien-tang-manh-post1900576.tpo",
+   "publishedAt": "2026-12-07T01:29:00.000Z"
+  }
+ ],
  "news": [
   {
    "id": "r299",
@@ -136,7 +156,7 @@
    "id": "r219",
    "category": "kinh-te",
    "title": "Việt Nam đặt mục tiêu khởi công cây cầu 2 tầng, tổng vốn trên 26.000 tỷ đồng, kết cấu 5 nhịp vòm thép uốn lượn trong vài tháng tháng tới",
-   "summary": "Đây là cây cầu có nhiều điểm đặc biệt.",
+   "summary": "Dự án cầu 2 tầng, tổng vốn trên 26.000 tỷ đồng, kết cấu 5 nhịp vòm thép, đặt mục tiêu khởi công trong vài tháng tới.",
    "sourceName": "CafeF",
    "sourceUrl": "https://cafef.vn/viet-nam-dat-muc-tieu-khoi-cong-cay-cau-2-tang-tong-von-tren-26000-ty-dong-ket-cau-5-nhip-vom-thep-uon-luon-trong-vai-thang-thang-toi-188261206191550286.chn",
    "publishedAt": "2026-12-06T13:33:00.000Z"
@@ -291,5 +311,7 @@
   "afterDedupe": 328,
   "legalDeepAnalyzed": 0,
   "durationSec": 8
- }
+ },
+ "editorNote": "Tâm điểm hôm nay: 48 giờ qua chưa có văn bản pháp lý mới thuộc 6 trụ cột; cần theo dõi kỳ họp HĐND TP.HCM 8–9/12 — UBND trình nghị quyết mới về phí thẩm định hồ sơ và lệ phí cấp GCN (phí thẩm định cấp GCN chia 4 bậc theo giá trị tài sản) cùng chỉ tiêu đất ở đến 2030 tăng 34.499 ha. Tiếp tục áp dụng QĐ 102/2026 (miễn GPXD nhà riêng lẻ dưới 7 tầng, dưới 500 m² sàn).",
+ "enrichedAt": "2026-12-07T01:44:26.000Z"
 }
