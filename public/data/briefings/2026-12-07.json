@@ -1,0 +1,295 @@
+{
+ "date": "2026-12-07",
+ "generatedAt": "2026-12-07T01:32:12.073Z",
+ "publishAt": "2026-12-07T02:00:00.000Z",
+ "aiProvider": "none",
+ "kpis": {
+  "totalNewDocs": 0,
+  "xpxdHoanCong": 0,
+  "gcn": 0,
+  "tieuChuan": 0,
+  "gpmb": 0,
+  "nhaO": 0,
+  "totalNews": 30
+ },
+ "legalDocuments": [],
+ "analyses": [],
+ "news": [
+  {
+   "id": "r299",
+   "category": "thoi-su",
+   "title": "Chủ động nguồn cung vật liệu cho các dự án trọng điểm",
+   "summary": "VTV.vn - Khi nguồn vật liệu xây dựng được khơi thông, các dự án đầu tư công có thêm điều kiện tăng tốc thi công, thúc đẩy giải ngân và hoàn thiện hạ tầng.",
+   "sourceName": "VTV",
+   "sourceUrl": "https://vtv.vn/chu-dong-nguon-cung-vat-lieu-cho-cac-du-an-trong-diem-100261206052043788.htm",
+   "publishedAt": "2026-12-06T03:00:00.000Z"
+  },
+  {
+   "id": "r1",
+   "category": "thoi-su",
+   "title": "Người dân sẽ lần đầu trải nghiệm 'lái' MiG-21 tại triển lãm quốc phòng",
+   "summary": "Ngoài chiêm ngưỡng khí tài hiện đại của Quân đội Việt Nam và các nước, người dân còn được trải nghiệm thực tế ảo lái tiêm kích MiG-21, bắn súng mô phỏng tại triển lãm Quốc phòng quốc tế 2026.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nguoi-dan-se-lan-dau-trai-nghiem-lai-mig-21-tai-trien-lam-quoc-phong-5152890.html",
+   "publishedAt": "2026-12-06T21:00:16.000Z"
+  },
+  {
+   "id": "r30",
+   "category": "bat-dong-san",
+   "title": "Nhà ống 55 m2 trong hẻm mở nhiều hướng đón sáng",
+   "summary": "Giải pháp bố trí khoảng thông tầng, mảng xanh giúp tối ưu ánh sáng và lưu thông không khí cho không gian sống.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nha-ong-55-m2-trong-hem-mo-nhieu-huong-don-sang-5152932.html",
+   "publishedAt": "2026-12-06T20:06:18.000Z"
+  },
+  {
+   "id": "r36",
+   "category": "cong-nghe",
+   "title": "Sẽ thay đổi cách đánh giá chương trình khoa học",
+   "summary": "Hiệu quả của chương trình khoa học và công nghệ không chỉ tính bằng số nhiệm vụ triển khai, hội thảo tổ chức hay báo cáo nghiệm thu, theo Thứ trưởng Lê Xuân Định.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/se-thay-doi-cach-danh-gia-chuong-trinh-khoa-hoc-5153049.html",
+   "publishedAt": "2026-12-06T23:12:02.000Z"
+  },
+  {
+   "id": "r75",
+   "category": "thoi-su",
+   "title": "Đặc sản OCOP đắt khách ở phố Nguyễn Huệ, làm sao để sớm lên kệ siêu thị?",
+   "summary": "Sức mua tại Festival OCOP Việt Nam 2026 vượt kỳ vọng, doanh nghiệp mong muốn có thêm nhiều ký kết đưa hàng lên kệ bán lẻ hiện đại và xuất khẩu.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/dac-san-ocop-dat-khach-o-pho-nguyen-hue-lam-sao-de-som-len-ke-sieu-thi-100261206210000584.htm",
+   "publishedAt": "2026-12-06T16:03:00.000Z"
+  },
+  {
+   "id": "r86",
+   "category": "thoi-su",
+   "title": "Cơ quan chức năng lên tiếng về thông tin tạm dừng hàng loạt hồ sơ đo đạc đất đai ở Khánh Hòa",
+   "summary": "Chi nhánh Văn phòng Đăng ký đất đai Ninh Hòa (tỉnh Khánh Hòa) khẳng định không có chủ trương hay văn bản chỉ đạo nào về việc tạm dừng tiếp nhận, giải quyết hồ sơ đo đạc của người dân trên hệ thống.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/co-quan-chuc-nang-len-tieng-ve-thong-tin-tam-dung-hang-loat-ho-so-do-dac-dat-dai-o-khanh-hoa-100261206145933649.htm",
+   "publishedAt": "2026-12-06T10:01:00.000Z"
+  },
+  {
+   "id": "r87",
+   "category": "thoi-su",
+   "title": "Những người lo bữa ăn cho chim trời",
+   "summary": "Giữa nhịp sống hối hả của TP.HCM, những đàn bồ câu sà xuống công viên, len lỏi giữa các góc phố từ lâu đã trở thành hình ảnh thân thuộc, mang đến thêm cảm giác bình yên giữa phố thị. Được gọi là ‘chim trời’ vì chúng dườn",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/nhung-nguoi-lo-bua-an-cho-chim-troi-100261206113131439.htm",
+   "publishedAt": "2026-12-06T09:48:00.000Z"
+  },
+  {
+   "id": "r102",
+   "category": "thoi-su",
+   "title": "Kiểm soát 'bom nổ chậm' ở đô thị - Kỳ 1: Kiểm tra hơn 1.700 cơ sở kinh doanh LPG",
+   "summary": "Qua kiểm tra, lực lượng chức năng phát hiện nhiều vi phạm về điều kiện kinh doanh, an toàn phòng cháy chữa cháy.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/kiem-soat-bom-no-cham-o-do-thi-ky-1-kiem-tra-hon-1700-co-so-kinh-doanh-lpg-100261205154727892.htm",
+   "publishedAt": "2026-12-06T03:05:00.000Z"
+  },
+  {
+   "id": "r116",
+   "category": "kinh-te",
+   "title": "Festival OCOP: Trời mưa khách vẫn đến trải nghiệm, địa phương hào hứng vì thành công chung",
+   "summary": "Ngày cuối Festival OCOP, bất chấp trời mưa, khách vẫn đổ về trải nghiệm và tìm mua hàng hóa. Nhiều địa phương khẳng định sự thành công về doanh thu, quảng bá lần này sẽ tiếp thêm động lực rất lớn cho những chủ thể OCOP v",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/festival-ocop-troi-mua-khach-van-den-trai-nghiem-dia-phuong-hao-hung-vi-thanh-cong-chung-100261206185336903.htm",
+   "publishedAt": "2026-12-06T12:25:00.000Z"
+  },
+  {
+   "id": "r147",
+   "category": "the-gioi",
+   "title": "Những gót chân Achilles của gã khổng lồ Nvidia",
+   "summary": "Nvidia thông báo chậm nộp báo cáo tài chính quý do phát hiện 'những điểm yếu quan trọng' trong hệ thống kiểm soát nội bộ, khiến cuộc khủng hoảng từ bê bối ngoại tình của CEO Jensen Huang thêm trầm trọng.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/nhung-got-chan-achilles-cua-ga-khong-lo-nvidia-100261206092102777.htm",
+   "publishedAt": "2026-12-06T02:48:00.000Z"
+  },
+  {
+   "id": "r180",
+   "category": "kinh-te",
+   "title": "Dữ liệu chưa đồng bộ, phập phồng sổ hồng điện tử",
+   "summary": "Theo luật Đất đai sửa đổi, từ 1.7.2027, giấy chứng nhận quyền sử dụng đất được thực hiện theo 2 hình thức dạng giấy hoặc điện tử và có giá trị pháp lý như nhau. Tuy nhiên, dữ liệu đến nay vẫn chưa đồng bộ, nên nếu không ",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/du-lieu-chua-dong-bo-phap-phong-so-hong-dien-tu-18526120619095556.htm",
+   "publishedAt": "2026-12-06T23:00:00.000Z"
+  },
+  {
+   "id": "r181",
+   "category": "kinh-te",
+   "title": "Vé tàu tết đắt ngang ngửa hàng không",
+   "summary": "Cao tốc Bắc - Nam nối dài, đường sắt nâng cấp đội tàu và bầu trời thêm nhiều đường bay mới. Thế nhưng, người lao động xa quê vẫn chật vật trong mùa vé tết 2027.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/ve-tau-tet-dat-ngang-ngua-hang-khong-18526120619035067.htm",
+   "publishedAt": "2026-12-06T23:00:00.000Z"
+  },
+  {
+   "id": "r192",
+   "category": "the-gioi",
+   "title": "Đô đốc Mỹ thông tin thêm về 'vũ khí không gian' của Trung Quốc",
+   "summary": "Tư lệnh Mỹ cho biết Trung Quốc đã lần đầu tiên thử nghiệm thành công việc sử dụng 'vũ khí không gian'.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/do-doc-my-thong-tin-them-ve-vu-khi-khong-gian-cua-trung-quoc-185261207071332884.htm",
+   "publishedAt": "2026-12-07T00:34:00.000Z"
+  },
+  {
+   "id": "r219",
+   "category": "kinh-te",
+   "title": "Việt Nam đặt mục tiêu khởi công cây cầu 2 tầng, tổng vốn trên 26.000 tỷ đồng, kết cấu 5 nhịp vòm thép uốn lượn trong vài tháng tháng tới",
+   "summary": "Đây là cây cầu có nhiều điểm đặc biệt.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/viet-nam-dat-muc-tieu-khoi-cong-cay-cau-2-tang-tong-von-tren-26000-ty-dong-ket-cau-5-nhip-vom-thep-uon-luon-trong-vai-thang-thang-toi-188261206191550286.chn",
+   "publishedAt": "2026-12-06T13:33:00.000Z"
+  },
+  {
+   "id": "r223",
+   "category": "kinh-te",
+   "title": "Diện mạo Khu công nghiệp lâu đời nhất Việt Nam sau 3 năm giải phóng mặt bằng",
+   "summary": "Sau gần 3 năm triển khai công tác giải phóng mặt bằng tại khu công nghiệp Biên Hòa 1 (KCN Biên Hòa 1) để thực hiện dự án xây dựng khu đô thị - thương mại - dịch vụ và khu trung tâm hành chính TP Đồng Nai đến nay nhà đầu ",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/dien-mao-khu-cong-nghiep-lau-doi-nhat-viet-nam-sau-3-nam-giai-phong-mat-bang-188261206145920272.chn",
+   "publishedAt": "2026-12-06T09:15:00.000Z"
+  },
+  {
+   "id": "r224",
+   "category": "kinh-te",
+   "title": "Hà Nội: Cần xử lý dứt điểm các sân pickleball xây dựng trái phép, gây ô nhiễm tiếng ồn",
+   "summary": "Một số cụm sân pickleball tại Hà Nội đang khiến người dân sống xung quanh phải chịu cảnh ô nhiễm tiếng ồn kéo dài. Đáng chú ý, có những sân được xây dựng trên đất cây xanh, không đúng quy hoạch, nhưng vẫn tổ chức hoạt độ",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/ha-noi-can-xu-ly-dut-diem-cac-san-pickleball-xay-dung-trai-phep-gay-o-nhiem-tieng-on-188261206105106492.chn",
+   "publishedAt": "2026-12-06T08:47:00.000Z"
+  },
+  {
+   "id": "r258",
+   "category": "bat-dong-san",
+   "title": "Bảo vệ quyền lợi người mua nhà, xử lý trách nhiệm chủ đầu tư sai phạm",
+   "summary": "Việc cấp giấy chứng nhận cho người mua nhà tại các dự án là một trong những vấn đề được người dân quan tâm. Phóng viên Báo SGGP đã có cuộc trao đổi với Giám đốc Sở NN-MT TPHCM Nguyễn Toàn Thắng về kết quả tháo gỡ vướng m",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/bao-ve-quyen-loi-nguoi-mua-nha-xu-ly-trach-nhiem-chu-dau-tu-sai-pham-188261206143442841.chn",
+   "publishedAt": "2026-12-06T08:34:00.000Z"
+  },
+  {
+   "id": "r267",
+   "category": "bat-dong-san",
+   "title": "Sổ đỏ không ghi nguồn gốc đất, làm sao để chuyển nhượng?",
+   "summary": "Bà Phạm Thị Hồng Hạnh (Hà Nội) nộp 1 bộ hồ sơ chuyển nhượng quyền sử dụng đất lên Chi nhánh Văn phòng đăng ký đất đai. Tuy nhiên, do Giấy chứng nhận quyền sử dụng đất của bà cấp năm 2008 không ghi thông tin về nguồn gốc ",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/so-do-khong-ghi-nguon-goc-dat-lam-sao-de-chuyen-nhuong-188261206082507839.chn",
+   "publishedAt": "2026-12-06T02:35:00.000Z"
+  },
+  {
+   "id": "r29",
+   "category": "bat-dong-san",
+   "title": "Hai cao ốc 38 tầng bên vịnh Nha Trang dang dở nhiều năm",
+   "summary": "Hai tòa cao ốc 38 tầng thuộc dự án gần 5.000 tỷ đồng ở phường Bắc Nha Trang xây dựng dang dở nhiều năm, nay nằm trong nhóm công trình được tỉnh Khánh Hòa tập trung tháo gỡ vướng mắc.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/hai-cao-oc-38-tang-ben-vinh-nha-trang-dang-do-nhieu-nam-5153025.html",
+   "publishedAt": "2026-12-06T22:00:00.000Z"
+  },
+  {
+   "id": "r31",
+   "category": "bat-dong-san",
+   "title": "Vlasta Premier - Phú Hội kết hợp không gian an cư và kinh doanh",
+   "summary": "Nằm đối diện khu phố Tây, Vlasta Premier - Phú Hội phát triển nhà phố kết hợp kinh doanh và căn hộ hướng tầm nhìn về sông Hương, Kinh thành Huế, đáp ứng nhu cầu an cư và khai thác thương mại.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/vlasta-premier-phu-hoi-ket-hop-khong-gian-an-cu-va-kinh-doanh-5152767.html",
+   "publishedAt": "2026-12-07T01:00:00.000Z"
+  },
+  {
+   "id": "r32",
+   "category": "bat-dong-san",
+   "title": "Nhà xưởng, kho công nghiệp miền Nam kín khách thuê",
+   "summary": "Tỷ lệ lấp đầy nhà xưởng, nhà kho xây sẵn tại miền Nam đạt khoảng 92%, trong bối cảnh dòng vốn sản xuất tăng và doanh nghiệp ngày càng yêu cầu cao về chất lượng mặt bằng.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nha-xuong-kho-cong-nghiep-mien-nam-kin-khach-thue-5152894.html",
+   "publishedAt": "2026-12-06T06:46:26.000Z"
+  },
+  {
+   "id": "r37",
+   "category": "cong-nghe",
+   "title": "Robot hình người 'quản gia' phô diễn khả năng lộn ngược",
+   "summary": "NEO, robot hình người giúp việc nhà của 1X Technologies, có thể thực hiện cú nhảy lộn ngược, cho thấy khả năng giữ thăng bằng và độ nhanh nhẹn.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/robot-hinh-nguoi-quan-gia-pho-dien-kha-nang-lon-nguoc-5152846.html",
+   "publishedAt": "2026-12-06T22:00:00.000Z"
+  },
+  {
+   "id": "r38",
+   "category": "cong-nghe",
+   "title": "Startup Việt AI Hay gọi vốn tổng cộng hơn 26 triệu USD",
+   "summary": "AI Hay, startup có trụ sở tại TP HCM hoàn tất vòng gọi vốn mới, nâng tổng vốn huy động lên hơn 26 triệu USD, đặt mục tiêu phát triển ra quốc tế.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/startup-viet-ai-hay-goi-von-tong-cong-hon-26-trieu-usd-5152920.html",
+   "publishedAt": "2026-12-07T00:25:51.000Z"
+  },
+  {
+   "id": "r39",
+   "category": "cong-nghe",
+   "title": "Gấu nước có thể sống 1.000 năm trên Sao Hỏa",
+   "summary": "Nghiên cứu mới của các nhà khoa học Mỹ cho thấy gấu nước có thể tồn tại trên Sao Hỏa trong một thiên niên kỷ nếu duy trì trạng thái ngủ đông và sống trong điều kiện phù hợp.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/gau-nuoc-co-the-song-1-000-nam-tren-sao-hoa-5152326.html",
+   "publishedAt": "2026-12-06T17:00:00.000Z"
+  },
+  {
+   "id": "r40",
+   "category": "cong-nghe",
+   "title": "Dreame H16 Pro TriForce - máy hút bụi lau nhà 3 trong 1",
+   "summary": "H16 Pro TriForce với thân mỏng 9,85 cm là máy lau sàn đầu tiên có đồng thời ba cơ chế làm sạch gồm hơi nước 200°C, nước nóng 90°C và bọt tuyết.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/dreame-h16-pro-triforce-may-hut-bui-lau-nha-3-trong-1-5153054.html",
+   "publishedAt": "2026-12-07T00:40:17.000Z"
+  },
+  {
+   "id": "r41",
+   "category": "cong-nghe",
+   "title": "Công nghệ dựng hình ảnh lòng mạch hỗ trợ đặt stent",
+   "summary": "Trí tuệ nhân tạo (AI) phân tích hình ảnh siêu âm trong lòng mạch, giúp bác sĩ đánh giá tổn thương, lựa chọn kích thước stent và kiểm tra kết quả sau đặt.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/cong-nghe-dung-hinh-anh-long-mach-ho-tro-dat-stent-5152425.html",
+   "publishedAt": "2026-12-07T01:00:00.000Z"
+  },
+  {
+   "id": "r48",
+   "category": "the-gioi",
+   "title": "Máy bay chính phủ Mỹ xuất hiện tại Moskva",
+   "summary": "Chiếc Boeing 757-200 thuộc sở hữu của chính phủ Mỹ đáp xuống Moskva và rời đi hơn một giờ sau đó, chưa rõ ai có mặt trên phi cơ.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/may-bay-chinh-phu-my-xuat-hien-tai-moskva-5153072.html",
+   "publishedAt": "2026-12-07T00:36:08.000Z"
+  },
+  {
+   "id": "r49",
+   "category": "the-gioi",
+   "title": "Mỹ xác nhận F-16 bị đồng đội 'nhắm sai mục tiêu' ở Hormuz",
+   "summary": "Đánh giá sơ bộ của quân đội Mỹ cho thấy máy bay nước này đã nhắm sai mục tiêu, khiến tiêm kích F-16 rơi trên eo biển Hormuz.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/my-xac-nhan-f-16-bi-dong-doi-nham-sai-muc-tieu-o-hormuz-5153068.html",
+   "publishedAt": "2026-12-07T00:13:33.000Z"
+  },
+  {
+   "id": "r50",
+   "category": "the-gioi",
+   "title": "Houthi đánh trúng tòa nhà biểu tượng của Arab Saudi",
+   "summary": "Houthi tấn công tòa nhà chọc trời Al Faisaliah ở trung tâm thủ đô Riyadh, khiến công trình bị hư hại.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/houthi-danh-trung-toa-nha-bieu-tuong-cua-arab-saudi-5153069.html",
+   "publishedAt": "2026-12-06T23:24:33.000Z"
+  },
+  {
+   "id": "r51",
+   "category": "the-gioi",
+   "title": "Biệt đội 'Dơi chiến' chuyên truy lùng trùm ma túy Mexico",
+   "summary": "\"Dơi chiến\" là đội đặc nhiệm Mexico được ví như Delta Force của Mỹ, chuyên thực hiện những cuộc đột kích nhằm vào các trùm ma túy nguy hiểm nhất nước này.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/biet-doi-doi-chien-chuyen-truy-lung-trum-ma-tuy-mexico-5152156.html",
+   "publishedAt": "2026-12-06T22:00:00.000Z"
+  }
+ ],
+ "stats": {
+  "rawCollected": 392,
+  "afterDedupe": 328,
+  "legalDeepAnalyzed": 0,
+  "durationSec": 8
+ }
+}
