@@ -1,0 +1,387 @@
+{
+ "date": "2026-12-08",
+ "generatedAt": "2026-12-08T01:32:23.508Z",
+ "publishAt": "2026-12-08T02:00:00.000Z",
+ "aiProvider": "none",
+ "kpis": {
+  "totalNewDocs": 0,
+  "xpxdHoanCong": 0,
+  "gcn": 0,
+  "tieuChuan": 0,
+  "gpmb": 0,
+  "nhaO": 0,
+  "totalNews": 30
+ },
+ "legalDocuments": [],
+ "analyses": [
+  {
+   "id": "an-1",
+   "kind": "phan-tich",
+   "pillars": [
+    "gpmb"
+   ],
+   "title": "Người được Shark Thủy xin bồi thường thay vừa nộp tiền gấp đôi Shark Thủy",
+   "summary": "Nguyễn Mạnh Phú - cấp dưới của Shark Thủy, vừa nộp 5,1 tỷ đồng khắc phục hậu quả, trong khi ông Thủy mới vay được 2,02 tỷ đồng để nộp, còn xin bồi thường thay Phú 1.241 tỷ.",
+   "keyPoints": [],
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nguoi-duoc-shark-thuy-xin-boi-thuong-thay-vua-nop-tien-gap-doi-shark-thuy-5153444.html",
+   "publishedAt": "2026-12-07T23:00:00.000Z"
+  },
+  {
+   "id": "an-2",
+   "kind": "phan-tich",
+   "pillars": [
+    "nha-o"
+   ],
+   "title": "Lời nói dối của ba bạn học trong vụ nữ sinh mất tích hơn 30 năm",
+   "summary": "Sau khi cô gái 15 tuổi Kiplyn Davis biến mất ở trường, ba người bạn học liên tục đưa ra những lời khai bất nhất, nhiều năm sau mới thú nhận đã chôn thiếu nữ ở hẻm núi.",
+   "keyPoints": [],
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/loi-noi-doi-cua-ba-ban-hoc-trong-vu-nu-sinh-mat-tich-hon-30-nam-5153433.html",
+   "publishedAt": "2026-12-07T17:01:48.000Z"
+  },
+  {
+   "id": "an-3",
+   "kind": "phan-tich",
+   "pillars": [
+    "gpmb"
+   ],
+   "title": "Hàng xóm xây nhà làm nứt nhà tôi, chủ hay thợ phải bồi thường?",
+   "summary": "Hàng xóm từng hứa sửa chữa hư hỏng cho nhà tôi, nhưng khi xây xong lại cho rằng trách nhiệm thuộc về đội thợ thi công.",
+   "keyPoints": [],
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/hang-xom-xay-nha-lam-nut-nha-toi-chu-hay-tho-phai-boi-thuong-5153434.html",
+   "publishedAt": "2026-12-07T17:00:00.000Z"
+  },
+  {
+   "id": "an-4",
+   "kind": "phan-tich",
+   "pillars": [
+    "nha-o"
+   ],
+   "title": "49 người bị khởi tố trong vụ 'cấp mã số sầu riêng'",
+   "summary": "C03 Bộ Công an vừa khởi tố thêm 10 người, nâng tổng số bị can lên 49 trong vụ án lợi dụng chức vụ quyền hạn để tạo giấy phép con khi cấp mã số sầu riêng.",
+   "keyPoints": [],
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/49-nguoi-bi-khoi-to-trong-vu-cap-ma-so-sau-rieng-5153112.html",
+   "publishedAt": "2026-12-07T12:00:23.000Z"
+  },
+  {
+   "id": "an-5",
+   "kind": "phan-tich",
+   "pillars": [
+    "gpmb"
+   ],
+   "title": "Phán quyết trái ngược khiến cựu trưởng phòng 'vuột' khoản bồi thường 1,9 tỷ đồng",
+   "summary": "Cho rằng bị công ty chấm dứt hợp đồng trái luật, bà Lưu kiện đòi bồi thường 1,9 tỷ đồng và được tòa sơ thẩm chấp nhận, song quan điểm của cấp phúc thẩm lại khác.",
+   "keyPoints": [],
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/phan-quyet-trai-nguoc-khien-cuu-truong-phong-vuot-khoan-boi-thuong-1-9-ty-dong-5153326.html",
+   "publishedAt": "2026-12-07T09:39:20.000Z"
+  },
+  {
+   "id": "an-6",
+   "kind": "phan-tich",
+   "pillars": [
+    "gpmb"
+   ],
+   "title": "Shark Thủy tính khởi nghiệp trong tù, lãi 300-400 tỷ đồng mỗi năm",
+   "summary": "Dù chỉ có 2 tỷ đồng đi vay để khắc phục việc bị cáo buộc gây thiệt hại hơn 5.700 tỷ đồng, Shark Thủy vẫn xin bồi thường thay nhân viên, nói sẽ dựng lại cơ nghiệp từ trong tù.",
+   "keyPoints": [],
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/shark-thuy-tinh-khoi-nghiep-trong-tu-lai-300-400-ty-dong-moi-nam-5153312.html",
+   "publishedAt": "2026-12-07T08:24:31.000Z"
+  },
+  {
+   "id": "an-7",
+   "kind": "phan-tich",
+   "pillars": [
+    "gpmb"
+   ],
+   "title": "Tại sao Shark Thủy chỉ phải bồi thường 68% hậu quả vụ án?",
+   "summary": "VKS không chấp nhận việc Shark Thủy xin một mình khắc phục hậu quả mà yêu cầu cả dàn nhân viên liên đới bồi thường; đồng thời kiến nghị không trả lại 23 bất động sản cho bị hại.",
+   "keyPoints": [],
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tai-sao-shark-thuy-chi-phai-boi-thuong-68-hau-qua-vu-an-5153228.html",
+   "publishedAt": "2026-12-07T04:48:04.000Z"
+  }
+ ],
+ "news": [
+  {
+   "id": "r90",
+   "category": "cong-nghe",
+   "title": "Luật Sở hữu trí tuệ sửa đổi góp phần rút ngắn thời gian xử lý hồ sơ",
+   "summary": "Luật Sở hữu trí tuệ 2026 có nhiều điểm mới, trong đó bãi bỏ 18 thủ tục hành chính, cắt giảm 5 điều kiện kinh doanh, tạo thuận lợi cho người dân và doanh nghiệp.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/luat-so-huu-tri-tue-sua-doi-gop-phan-rut-ngan-thoi-gian-xu-ly-ho-so-5153453.html",
+   "publishedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "r376",
+   "category": "bat-dong-san",
+   "title": "Thông tin mới nhất về đại đô thị hơn 9.100 ha của Vingroup, sở hữu sân vận động lớn nhất thế giới, thi công mái che 65.000 tấn đạt 70% kết cấu",
+   "summary": "Dự án Khu đô thị trung tâm Thể thao quốc tế - Vinhomes Global Centre đang triển khai đồng loạt tại 4 phân khu. Công tác giải phóng mặt bằng đã đạt hơn 62%, trong khi sân vận động VinFast đã hoàn thành khoảng 70% khối lượ",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/thong-tin-moi-nhat-ve-dai-do-thi-hon-9100-ha-cua-vingroup-so-huu-san-van-dong-lon-nhat-the-gioi-thi-cong-mai-che-65000-tan-dat-70-ket-cau-188261207104444274.chn",
+   "publishedAt": "2026-12-07T03:46:00.000Z"
+  },
+  {
+   "id": "r0",
+   "category": "bat-dong-san",
+   "title": "Vì sao bất động sản TP HCM khó giảm sâu?",
+   "summary": "Nhu cầu nhà ở lớn, nguồn cung căn hộ mới hạn chế giúp bất động sản TP HCM có thêm lực đỡ, dù thị trường vẫn đối mặt áp lực về giá và dòng vốn.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/vi-sao-bat-dong-san-tp-hcm-kho-giam-sau-5151027.html",
+   "publishedAt": "2026-12-07T23:16:10.000Z"
+  },
+  {
+   "id": "r1",
+   "category": "bat-dong-san",
+   "title": "Nhà trong ngõ nhỏ lấy sáng từ mái ngói đan xen kính",
+   "summary": "Công trình cải tạo ưu tiên tận dụng kết cấu sẵn có, tối ưu ánh sáng tự nhiên và giữ lại những đặc trưng của kiến trúc truyền thống.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nha-trong-ngo-nho-lay-sang-tu-mai-ngoi-dan-xen-kinh-5153333.html",
+   "publishedAt": "2026-12-07T17:00:00.000Z"
+  },
+  {
+   "id": "r65",
+   "category": "thoi-su",
+   "title": "Vòng xoáy tuyển dụng, giữ người giữa áp lực chi phí",
+   "summary": "Chưa đến 10h, nhóm thợ hàn đã than mệt khiến ông Nhật vội đi mua nước tăng lực, động viên cố làm thêm một chút, chiều sẽ cho nghỉ sớm.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/vong-xoay-tuyen-dung-giu-nguoi-giua-ap-luc-chi-phi-5152115.html",
+   "publishedAt": "2026-12-07T23:00:00.000Z"
+  },
+  {
+   "id": "r86",
+   "category": "thoi-su",
+   "title": "Thủ tướng Cộng hòa Czech trải nghiệm thiền cà phê Việt Nam",
+   "summary": "Thủ tướng Cộng hòa Czech Andrej Babiš cùng phái đoàn trải nghiệm thưởng thức thiền cà phê tại Hà Nội, chiều 6/12.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/thu-tuong-cong-hoa-czech-trai-nghiem-thien-ca-phe-viet-nam-5153047.html",
+   "publishedAt": "2026-12-07T02:00:00.000Z"
+  },
+  {
+   "id": "r101",
+   "category": "thoi-su",
+   "title": "Đổi mới tư duy cho tăng trưởng: Ba thông điệp cho năm 2027 của TP.HCM",
+   "summary": "Năm 2026, tăng trưởng GRDP của TP.HCM ước đạt 10,12%, thu ngân sách vượt 1 triệu tỉ đồng. Thế nhưng, điều làm nên khác biệt cho năm 2027 có lẽ không nằm ở thêm vốn hay thêm cơ chế, mà ở cách chúng ta nghĩ và cách chúng t",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/doi-moi-tu-duy-cho-tang-truong-ba-thong-diep-cho-nam-2027-cua-tphcm-100261207223453441.htm",
+   "publishedAt": "2026-12-07T23:30:00.000Z"
+  },
+  {
+   "id": "r113",
+   "category": "thoi-su",
+   "title": "1.216 hài cốt liệt sĩ đã được tìm thấy ở công viên Lê Thị Riêng, tính đến ngày 7-12",
+   "summary": "Trong ngày 7-12, các lực lượng tiếp tục làm nhiệm vụ và phát hiện thêm 5 bộ hài cốt liệt sĩ ở công viên Lê Thị Riêng. Như vậy đến nay đã có 1.216 bộ hài cốt được tìm thấy ở công viên này.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/1216-hai-cot-liet-si-da-duoc-tim-thay-o-cong-vien-le-thi-rieng-tinh-den-ngay-7-12-100261207192618938.htm",
+   "publishedAt": "2026-12-07T12:31:00.000Z"
+  },
+  {
+   "id": "r118",
+   "category": "thoi-su",
+   "title": "Thêm 10 hài cốt liệt sĩ được tìm thấy, tổ chức an táng trang trọng tại TP Đà Nẵng",
+   "summary": "Từ nguồn tin do người dân địa phương cung cấp, lực lượng chức năng TP Đà Nẵng đã tìm kiếm, quy tập được 10 hài cốt liệt sĩ tại hai thôn Phước Hội và Thạch Bích, xã Quế Phước.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/them-10-hai-cot-liet-si-duoc-tim-thay-to-chuc-an-tang-trang-trong-tai-tp-da-nang-10026120717432266.htm",
+   "publishedAt": "2026-12-07T10:59:00.000Z"
+  },
+  {
+   "id": "r135",
+   "category": "thoi-su",
+   "title": "Hãng bay mở rộng khung giờ đêm dịp Tết: Thêm chỗ nhưng chưa chắc giá rẻ",
+   "summary": "Gần 4.900 chuyến bay đêm đã nằm trong kế hoạch cao điểm Tết Đinh Mùi 2027 và các hãng vẫn đang xin thêm lượt khai thác vào cả khung giờ khuya. Hành khách mua vé Tết ngay hay đợi hãng mở bán thêm các chuyến bay đêm?",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/hang-bay-mo-rong-khung-gio-dem-dip-tet-them-cho-nhung-chua-chac-gia-re-100261207151134141.htm",
+   "publishedAt": "2026-12-07T08:28:00.000Z"
+  },
+  {
+   "id": "r154",
+   "category": "kinh-te",
+   "title": "Đọc nhanh 8-12: CII cần tăng thêm 12.000 tỉ đồng vốn chủ sở hữu; Kosy có tổng giám đốc mới",
+   "summary": "Nhóm cổ phiếu công nghệ gây áp lực lên chứng khoán Mỹ. Trong nước, CII cho biết cần bổ sung gần 12.000 tỉ đồng vốn chủ sở hữu để đủ điều kiện tham gia đấu thầu dự án cao tốc.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/doc-nhanh-8-12-cii-can-tang-them-12000-ti-dong-von-chu-so-huu-kosy-co-tong-giam-doc-moi-100261208065858625.htm",
+   "publishedAt": "2026-12-08T00:26:00.000Z"
+  },
+  {
+   "id": "r155",
+   "category": "kinh-te",
+   "title": "Thêm phường tại TP.HCM tổ chức tưng bừng các hoạt động giảm giá, kích cầu",
+   "summary": "Tối 7-12, tại Trung tâm thương mại Menas Mall Saigon Airport (phường Tân Sơn Hòa, TP.HCM), UBND phường phối hợp các đơn vị tổ chức Chương trình hưởng ứng Shopping Season 2026 và Lễ thắp sáng cây thông Giáng sinh năm 2026",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/them-phuong-tai-tphcm-to-chuc-tung-bung-cac-hoat-dong-giam-gia-kich-cau-100261207222103796.htm",
+   "publishedAt": "2026-12-08T00:23:00.000Z"
+  },
+  {
+   "id": "r156",
+   "category": "kinh-te",
+   "title": "Giá vàng hôm nay 8-12: Vàng thế giới bật tăng hơn 40 USD trong đêm, SJC bán giá 137 triệu/lượng",
+   "summary": "Giá vàng thế giới phục hồi hơn 40 USD/ounce trong rạng sáng 8-12 (giờ Việt Nam), tiến sát mốc 3.800 USD/ounce trước thềm cuộc họp chính sách tiền tệ cuối cùng trong năm của Fed.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/gia-vang-hom-nay-8-12-vang-the-gioi-bat-tang-hon-40-usd-trong-dem-sjc-ban-gia-137-trieu-luong-100261208064833593.htm",
+   "publishedAt": "2026-12-08T00:06:00.000Z"
+  },
+  {
+   "id": "r160",
+   "category": "kinh-te",
+   "title": "Cựu CEO lương 20 triệu đồng/tháng thua kiện công ty",
+   "summary": "Cho rằng bị chấm dứt hợp đồng lao động trái pháp luật khi đang nghỉ phép chữa bệnh, ông Phùng Viết Quyến - cựu Tổng giám đốc Địa ốc Dầu khí (PVL) - đã khởi kiện công ty, yêu cầu thanh toán tiền lương và bồi thường. Mức l",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/cuu-ceo-luong-20-trieu-dong-thang-thua-kien-cong-ty-100261207173918393.htm",
+   "publishedAt": "2026-12-07T11:52:00.000Z"
+  },
+  {
+   "id": "r174",
+   "category": "kinh-te",
+   "title": "VN-Index hồi sức cuối phiên, khối ngoại có thêm phiên mua ròng",
+   "summary": "Có lúc mất hơn 12 điểm, VN-Index kết phiên 7-12 chỉ còn giảm 1,75 điểm. Khối ngoại mua ròng phiên thứ hai liên tiếp, với giá trị hơn 97 tỉ đồng trên ba sàn.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/vn-index-hoi-suc-cuoi-phien-khoi-ngoai-co-them-phien-mua-rong-100261207153850034.htm",
+   "publishedAt": "2026-12-07T09:07:00.000Z"
+  },
+  {
+   "id": "r176",
+   "category": "kinh-te",
+   "title": "Tự chủ công nghệ lõi giúp startup AI Việt hút thêm triệu USD từ quỹ ngoại",
+   "summary": "Startup công nghệ AI Hay vừa gọi vốn thành công trong vòng đầu tư mới do quỹ Gentree Fund (Singapore) dẫn dắt, nâng tổng vốn huy động lên hơn 26 triệu USD.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tu-chu-cong-nghe-loi-giup-startup-ai-viet-hut-them-trieu-usd-tu-quy-ngoai-10026120715144011.htm",
+   "publishedAt": "2026-12-07T09:02:00.000Z"
+  },
+  {
+   "id": "r203",
+   "category": "the-gioi",
+   "title": "Ông Hun Sen giải thích chi tiết về số tiền 1 tỉ USD mua vũ khí cho Campuchia",
+   "summary": "Ngày 7-12, Chủ tịch Thượng viện Campuchia Hun Sen thông tin thêm về việc nước này đã chi hơn 1 tỉ USD để mua sắm trang thiết bị quân sự, trong đó khoảng 90% số vũ khí và đạn dược đã được bàn giao.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/ong-hun-sen-giai-thich-chi-tiet-ve-so-tien-1-ti-usd-mua-vu-khi-cho-campuchia-100261207194941033.htm",
+   "publishedAt": "2026-12-07T13:45:00.000Z"
+  },
+  {
+   "id": "r290",
+   "category": "the-gioi",
+   "title": "Ông Trump dọa rút quân từ nhiều nước nếu chính phủ Mỹ thiếu ngân sách, đóng cửa",
+   "summary": "Tổng thống Mỹ Donald Trump cảnh báo sẽ rút binh sĩ tại nhiều châu lục và cắt giảm thêm viện trợ cho Ukraine nếu chính phủ Mỹ không tránh được tình trạng đóng cửa.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/ong-trump-doa-rut-quan-tu-nhieu-nuoc-neu-chinh-phu-my-thieu-ngan-sach-dong-cua-185261208071603799.htm",
+   "publishedAt": "2026-12-08T00:43:00.000Z"
+  },
+  {
+   "id": "r294",
+   "category": "the-gioi",
+   "title": "Chưa có lối thoát cho xung đột ở Trung Đông",
+   "summary": "Trong khi các bên tiếp tục tìm hướng giải quyết bằng con đường ngoại giao cho xung đột Iran, những cuộc không kích trả đũa giữa Ả Rập Xê Út và Houthi đang làm tình hình khu vực thêm căng thẳng.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/chua-co-loi-thoat-cho-xung-dot-o-trung-dong-185261207222628984.htm",
+   "publishedAt": "2026-12-07T23:00:00.000Z"
+  },
+  {
+   "id": "r318",
+   "category": "cong-nghe",
+   "title": "Internet vệ tinh Starlink giải bài toán kết nối nào?",
+   "summary": "Việc Viettel cung cấp dịch vụ internet vệ tinh Starlink tại Việt Nam bổ sung thêm phương thức kết nối, đặc biệt tại những khu vực gặp khó khăn về hạ tầng viễn thông mặt đất.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/internet-ve-tinh-starlink-giai-bai-toan-ket-noi-nao-185261207173904025.htm",
+   "publishedAt": "2026-12-07T10:09:00.000Z"
+  },
+  {
+   "id": "r331",
+   "category": "bat-dong-san",
+   "title": "Xu hướng dịch chuyển không gian sống: Cơ hội cho các khu đô thị cửa ngõ Thanh Hóa",
+   "summary": "Không nhất thiết phải sống giữa trung tâm mới có thể tận hưởng những tiện ích của đô thị. Sự phát triển của hạ tầng giao thông và không gian đô thị Thanh Hóa đang mở ra thêm lựa chọn an cư tại các khu vực cửa ngõ, nơi có",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/xu-huong-dich-chuyen-khong-gian-song-co-hoi-cho-cac-khu-do-thi-cua-ngo-thanh-hoa-188261207173921839.chn",
+   "publishedAt": "2026-12-08T01:00:00.000Z"
+  },
+  {
+   "id": "r337",
+   "category": "bat-dong-san",
+   "title": "Hà Nội quy hoạch thêm 11 cầu vượt sông Hồng",
+   "summary": "Hà Nội quy hoạch bổ sung 11 cầu vượt sông Hồng, bên cạnh 9 cầu đang khai thác và 7 cầu đang xây dựng, nhằm tăng kết nối giao thông, giảm áp lực cho các cầu hiện hữu.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/ha-noi-quy-hoach-them-11-cau-vuot-song-hong-188261208054218365.chn",
+   "publishedAt": "2026-12-07T22:42:00.000Z"
+  },
+  {
+   "id": "r338",
+   "category": "bat-dong-san",
+   "title": "Khối mái thép nặng 18.500 tấn, gấp 1,8 lần tháp Eiffel được nâng lên độ cao 40m, trở thành điểm nhấn kiến trúc của công trình 7,8 tỷ USD tại sân bay rộng gấp 2,2 lần Nội Bài",
+   "summary": "Để dựng nên mái vòm khổng lồ cho nhà ga T5 tại sân bay Heathrow, các kỹ sư Anh đã sử dụng 16 kích cáp nâng từng nhóm kết cấu thép nặng hàng nghìn tấn lên độ cao gần 40m.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/khoi-mai-thep-nang-18500-tan-gap-18-lan-thap-eiffel-duoc-nang-len-do-cao-40m-tro-thanh-diem-nhan-kien-truc-cua-cong-trinh-78-ty-usd-tai-san-bay-rong-gap-22-lan-noi-bai-188261207160143378.chn",
+   "publishedAt": "2026-12-07T22:39:00.000Z"
+  },
+  {
+   "id": "r39",
+   "category": "the-gioi",
+   "title": "Canh bạc giờ chót của cựu tướng Israel để lật ghế ông Netanyahu",
+   "summary": "Cựu tư lệnh quân đội Eisenkot thông báo lập được chính phủ thiểu số vào những giờ cuối cùng, trong nỗ lực lật ghế Thủ tướng Netanyahu bằng mọi giá.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/canh-bac-gio-chot-cua-cuu-tuong-israel-de-lat-ghe-ong-netanyahu-5153329.html",
+   "publishedAt": "2026-12-07T22:00:00.000Z"
+  },
+  {
+   "id": "r40",
+   "category": "the-gioi",
+   "title": "Tù nhân vượt ngục bằng cách tráo quần áo với con gái",
+   "summary": "Jessica Lancini, 44 tuổi, đang thụ án vì tội giết người, đã trốn khỏi trại giam ở Brussels bằng cách tráo quần áo với cô con gái 15 tuổi.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tu-nhan-vuot-nguc-bang-cach-trao-quan-ao-voi-con-gai-5153478.html",
+   "publishedAt": "2026-12-07T15:30:04.000Z"
+  },
+  {
+   "id": "r41",
+   "category": "the-gioi",
+   "title": "'Kẻ sát nhân đi bụi' chết trong nhà tù Pháp",
+   "summary": "Francis Heaulme, kẻ giết người hàng loạt khét tiếng nước Pháp, chết trong nhà tù trong lúc đang chờ phiên xét xử mới.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ke-sat-nhan-di-bui-chet-trong-nha-tu-phap-5153454.html",
+   "publishedAt": "2026-12-07T14:20:47.000Z"
+  },
+  {
+   "id": "r87",
+   "category": "cong-nghe",
+   "title": "Cách tắt thông báo 'Ảnh tức thì' trên Messenger",
+   "summary": "Tính năng Ảnh tức thì (Instants) trên Messenger liên tục gửi thông báo khiến nhiều người dùng cảm thấy phiền khi sử dụng.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/cach-tat-thong-bao-anh-tuc-thi-tren-messenger-5153479.html",
+   "publishedAt": "2026-12-07T23:00:00.000Z"
+  },
+  {
+   "id": "r88",
+   "category": "cong-nghe",
+   "title": "Bàn tay robot xoay bút liên tục hơn 20 phút",
+   "summary": "Giải pháp RoboPSer của Galbot cho phép bàn tay robot quay bút với tỷ lệ thành công 98% trong hàng trăm lần thử nghiệm.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ban-tay-robot-xoay-but-lien-tuc-hon-20-phut-5153158.html",
+   "publishedAt": "2026-12-07T22:00:00.000Z"
+  },
+  {
+   "id": "r89",
+   "category": "cong-nghe",
+   "title": "Trung Quốc phát hiện vành đai tungsten khổng lồ",
+   "summary": "Các nhà nghiên cứu phát hiện vành đai tungsten (vonfram) trải dài qua hai tỉnh Giang Tây và An Huy có thể góp phần tăng gấp đôi trữ lượng kim loại của Trung Quốc.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/trung-quoc-phat-hien-vanh-dai-tungsten-khong-lo-5153291.html",
+   "publishedAt": "2026-12-07T17:00:00.000Z"
+  },
+  {
+   "id": "r91",
+   "category": "cong-nghe",
+   "title": "Chiến thuật đánh cắp dữ liệu, chờ thời giải mã của hacker",
+   "summary": "Chiến thuật \"thu thập ngay - giải mã sau\" từ lâu được hacker dùng lưu trữ dữ liệu đánh cắp, âm thầm chờ công nghệ tiến bộ để giải mã.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/chien-thuat-danh-cap-du-lieu-cho-thoi-giai-ma-cua-hacker-5153428.html",
+   "publishedAt": "2026-12-07T13:00:00.000Z"
+  }
+ ],
+ "stats": {
+  "rawCollected": 539,
+  "afterDedupe": 493,
+  "legalDeepAnalyzed": 0,
+  "durationSec": 5
+ }
+}
