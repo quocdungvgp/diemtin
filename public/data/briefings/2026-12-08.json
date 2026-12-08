@@ -2,108 +2,140 @@
  "date": "2026-12-08",
  "generatedAt": "2026-12-08T01:32:23.508Z",
  "publishAt": "2026-12-08T02:00:00.000Z",
- "aiProvider": "none",
+ "aiProvider": "claude-task",
  "kpis": {
-  "totalNewDocs": 0,
+  "totalNewDocs": 1,
   "xpxdHoanCong": 0,
-  "gcn": 0,
+  "gcn": 1,
   "tieuChuan": 0,
-  "gpmb": 0,
+  "gpmb": 1,
   "nhaO": 0,
   "totalNews": 30
  },
- "legalDocuments": [],
+ "legalDocuments": [
+  {
+   "id": "doc-1",
+   "docNumber": "7972/QĐ-UBND",
+   "title": "Quyết định phê duyệt dự án Sửa đổi, bổ sung Bảng giá đất trên địa bàn Thành phố Hồ Chí Minh áp dụng từ ngày 01/01/2027",
+   "docType": "Quyết định",
+   "issuer": "UBND TP.HCM (KT. Chủ tịch – PCT Bùi Minh Thạnh)",
+   "issueDate": "2026-12-01",
+   "effectiveDate": "2026-12-01",
+   "status": "moi-ban-hanh",
+   "isHot": true,
+   "pillars": [
+    "gpmb",
+    "gcn"
+   ],
+   "summary": "UBND TP.HCM phê duyệt dự án điều tra, khảo sát giá đất thị trường để sửa đổi, bổ sung Bảng giá đất ban hành kèm NQ 87/2025/NQ-HĐND, áp dụng từ 01/01/2027. Sở Nông nghiệp và Môi trường chủ trì, thực hiện khoảng 27.000 phiếu điều tra trên 7.505 tuyến đường, đoạn đường toàn thành phố; kinh phí 1.744.738.840 đồng ngân sách TP; thời gian thực hiện đến 31/12/2026. Kết quả là cơ sở để UBND trình HĐND nghị quyết sửa đổi bảng giá đất — căn cứ tính tiền sử dụng đất khi cấp GCN/chuyển mục đích và tiền bồi thường khi thu hồi đất. Ngày ký lấy theo thuộc tính trên LuatVietnam (dòng ký trong bản quét để trống ngày) — cần đối chiếu bản gốc.",
+   "impactBullets": [
+    "Bảng giá đất TP.HCM sẽ được sửa đổi, áp dụng từ 01/01/2027",
+    "Tiền bồi thường, tiền sử dụng đất hồ sơ sau 01/01/2027 có thể thay đổi",
+    "Khảo sát 7.505 tuyến đường, bổ sung tuyến mới chưa có trong bảng giá"
+   ],
+   "relatedDocs": [
+    {
+     "docNumber": "87/2025/NQ-HĐND",
+     "relation": "sua-doi",
+     "note": "Bảng giá đất TP.HCM áp dụng từ 01/01/2026 — đối tượng sửa đổi, bổ sung (qua nghị quyết HĐND sắp tới)"
+    },
+    {
+     "docNumber": "254/2025/QH15",
+     "relation": "dan-chieu",
+     "note": "Căn cứ ban hành"
+    },
+    {
+     "docNumber": "49/2026/NĐ-CP",
+     "relation": "dan-chieu",
+     "note": "Căn cứ ban hành"
+    },
+    {
+     "docNumber": "71/2024/NĐ-CP",
+     "relation": "dan-chieu",
+     "note": "Quy định về giá đất — căn cứ ban hành"
+    }
+   ],
+   "affectedSubjects": [
+    "Hộ gia đình, cá nhân bị thu hồi đất trong các dự án BT-HT-TĐC tại TP.HCM",
+    "Ban QLDA, tổ công tác bồi thường, UBND phường/xã (phối hợp điều tra giá)",
+    "Người làm hồ sơ cấp GCN, chuyển mục đích sử dụng đất (nghĩa vụ tài chính)",
+    "Sở Nông nghiệp và Môi trường, Sở Tài chính, Sở Tư pháp TP.HCM"
+   ],
+   "comparisons": [
+    {
+     "topic": "Bảng giá đất áp dụng tại TP.HCM",
+     "oldRule": "Bảng giá đất ban hành kèm NQ 87/2025/NQ-HĐND, áp dụng từ 01/01/2026",
+     "newRule": "Triển khai dự án sửa đổi, bổ sung bảng giá đất để áp dụng từ 01/01/2027 (mức giá cụ thể chờ HĐND quyết định)",
+     "article": "Điều 1 QĐ 7972/QĐ-UBND"
+    },
+    {
+     "topic": "Phạm vi tuyến đường trong bảng giá",
+     "oldRule": "Chưa xác định từ nội dung văn bản",
+     "newRule": "Điều tra ~27.000 phiếu trên 7.505 tuyến đường, đoạn đường; cập nhật tuyến đường mới",
+     "article": "Điều 1 QĐ 7972/QĐ-UBND"
+    }
+   ],
+   "actionItems": [
+    {
+     "action": "Rà soát hồ sơ BT-HT-TĐC dự kiến phê duyệt phương án sau 01/01/2027 để lường trước chênh lệch giá đất; ưu tiên hoàn tất hồ sơ đã đủ điều kiện trong năm 2026",
+     "target": "Ban QLDA, tổ công tác BT-HT-TĐC",
+     "deadline": "2026-12-31"
+    },
+    {
+     "action": "Phối hợp Sở NN&MT cung cấp thông tin giao dịch, tuyến đường mới trên địa bàn phường khi được đề nghị điều tra giá",
+     "target": "UBND phường/xã",
+     "deadline": "2026-12-31"
+    },
+    {
+     "action": "Theo dõi dự thảo nghị quyết HĐND sửa đổi NQ 87/2025 để cập nhật đơn giá tính tiền sử dụng đất, bồi thường",
+     "target": "Người làm hồ sơ GCN, bồi thường"
+    }
+   ],
+   "keyQuotes": [],
+   "sourceName": "LuatVietnam; CafeF",
+   "sourceUrl": "https://luatvietnam.vn/dat-dai/quyet-dinh-7972-qd-ubnd-tp-ho-chi-minh-2026-phe-duyet-du-an-bang-gia-dat-moi-459051-d2.html",
+   "enriched": true
+  }
+ ],
  "analyses": [
   {
-   "id": "an-1",
-   "kind": "phan-tich",
+   "id": "an-8",
+   "kind": "tin-nong",
    "pillars": [
-    "gpmb"
-   ],
-   "title": "Người được Shark Thủy xin bồi thường thay vừa nộp tiền gấp đôi Shark Thủy",
-   "summary": "Nguyễn Mạnh Phú - cấp dưới của Shark Thủy, vừa nộp 5,1 tỷ đồng khắc phục hậu quả, trong khi ông Thủy mới vay được 2,02 tỷ đồng để nộp, còn xin bồi thường thay Phú 1.241 tỷ.",
-   "keyPoints": [],
-   "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/nguoi-duoc-shark-thuy-xin-boi-thuong-thay-vua-nop-tien-gap-doi-shark-thuy-5153444.html",
-   "publishedAt": "2026-12-07T23:00:00.000Z"
-  },
-  {
-   "id": "an-2",
-   "kind": "phan-tich",
-   "pillars": [
+    "gcn",
+    "gpmb",
     "nha-o"
    ],
-   "title": "Lời nói dối của ba bạn học trong vụ nữ sinh mất tích hơn 30 năm",
-   "summary": "Sau khi cô gái 15 tuổi Kiplyn Davis biến mất ở trường, ba người bạn học liên tục đưa ra những lời khai bất nhất, nhiều năm sau mới thú nhận đã chôn thiếu nữ ở hẻm núi.",
-   "keyPoints": [],
-   "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/loi-noi-doi-cua-ba-ban-hoc-trong-vu-nu-sinh-mat-tich-hon-30-nam-5153433.html",
-   "publishedAt": "2026-12-07T17:01:48.000Z"
+   "title": "HĐND TP.HCM khai mạc Kỳ họp thứ 8 (8–9/12): hơn 100 nội dung, dự kiến thông qua nghị quyết chiều 9/12",
+   "summary": "Sáng 8/12 HĐND TP.HCM khóa XI khai mạc kỳ họp thường lệ cuối năm 2026, kéo dài 2 ngày; chiều 9/12 dự kiến biểu quyết thông qua các dự thảo nghị quyết. Kỳ họp xem xét hơn 100 nội dung, trong đó có chính sách cải tạo, xây dựng lại chung cư và tháo gỡ vướng mắc cho dự án chậm triển khai. Theo dõi các nghị quyết về phí thẩm định hồ sơ, lệ phí cấp GCN và chỉ tiêu sử dụng đất đã được UBND trình trước kỳ họp.",
+   "keyPoints": [
+    "Lịch: khai mạc sáng 8/12, chất vấn sáng 9/12, biểu quyết chiều 9/12",
+    "Có nội dung chính sách cải tạo, xây dựng lại chung cư cũ",
+    "Nghị quyết phí/lệ phí cấp GCN (nếu thông qua) sẽ thay đổi dự toán chi phí hồ sơ cho người dân",
+    "Cần lấy toàn văn nghị quyết sau bế mạc để cập nhật biểu phí"
+   ],
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/hdnd-tphcm-ban-sap-xep-so-xem-xet-hon-100-noi-dung-tai-ky-hop-cuoi-nam-185261207181603368.htm",
+   "publishedAt": "2026-12-07T21:30:00.000Z"
   },
   {
    "id": "an-3",
    "kind": "phan-tich",
    "pillars": [
-    "gpmb"
+    "hoan-cong",
+    "nha-o"
    ],
    "title": "Hàng xóm xây nhà làm nứt nhà tôi, chủ hay thợ phải bồi thường?",
-   "summary": "Hàng xóm từng hứa sửa chữa hư hỏng cho nhà tôi, nhưng khi xây xong lại cho rằng trách nhiệm thuộc về đội thợ thi công.",
-   "keyPoints": [],
+   "summary": "Bạn đọc hỏi: hàng xóm xây nhà làm nứt nhà mình, ban đầu chủ nhà hứa sửa chữa nhưng xây xong lại đẩy trách nhiệm cho đội thợ thi công. Bài tư vấn pháp lý trên VnExpress phân tích ai phải bồi thường thiệt hại cho công trình liền kề. Tình huống thường gặp khi thi công nhà ở riêng lẻ trong hẻm, nhất là từ khi TP.HCM miễn GPXD nhà dưới 7 tầng.",
+   "keyPoints": [
+    "Thiệt hại công trình liền kề là tranh chấp phổ biến khi xây nhà phố, nhà hẻm",
+    "Nên lập biên bản hiện trạng nhà liền kề trước khi khởi công, có xác nhận hai bên",
+    "Cam kết bảo đảm an toàn công trình liền kề nên ghi rõ trách nhiệm chủ nhà và nhà thầu",
+    "Căn cứ pháp lý cụ thể trong bài cần đối chiếu bản gốc (chưa đọc được toàn văn)"
+   ],
    "sourceName": "VnExpress",
    "sourceUrl": "https://vnexpress.net/hang-xom-xay-nha-lam-nut-nha-toi-chu-hay-tho-phai-boi-thuong-5153434.html",
    "publishedAt": "2026-12-07T17:00:00.000Z"
-  },
-  {
-   "id": "an-4",
-   "kind": "phan-tich",
-   "pillars": [
-    "nha-o"
-   ],
-   "title": "49 người bị khởi tố trong vụ 'cấp mã số sầu riêng'",
-   "summary": "C03 Bộ Công an vừa khởi tố thêm 10 người, nâng tổng số bị can lên 49 trong vụ án lợi dụng chức vụ quyền hạn để tạo giấy phép con khi cấp mã số sầu riêng.",
-   "keyPoints": [],
-   "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/49-nguoi-bi-khoi-to-trong-vu-cap-ma-so-sau-rieng-5153112.html",
-   "publishedAt": "2026-12-07T12:00:23.000Z"
-  },
-  {
-   "id": "an-5",
-   "kind": "phan-tich",
-   "pillars": [
-    "gpmb"
-   ],
-   "title": "Phán quyết trái ngược khiến cựu trưởng phòng 'vuột' khoản bồi thường 1,9 tỷ đồng",
-   "summary": "Cho rằng bị công ty chấm dứt hợp đồng trái luật, bà Lưu kiện đòi bồi thường 1,9 tỷ đồng và được tòa sơ thẩm chấp nhận, song quan điểm của cấp phúc thẩm lại khác.",
-   "keyPoints": [],
-   "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/phan-quyet-trai-nguoc-khien-cuu-truong-phong-vuot-khoan-boi-thuong-1-9-ty-dong-5153326.html",
-   "publishedAt": "2026-12-07T09:39:20.000Z"
-  },
-  {
-   "id": "an-6",
-   "kind": "phan-tich",
-   "pillars": [
-    "gpmb"
-   ],
-   "title": "Shark Thủy tính khởi nghiệp trong tù, lãi 300-400 tỷ đồng mỗi năm",
-   "summary": "Dù chỉ có 2 tỷ đồng đi vay để khắc phục việc bị cáo buộc gây thiệt hại hơn 5.700 tỷ đồng, Shark Thủy vẫn xin bồi thường thay nhân viên, nói sẽ dựng lại cơ nghiệp từ trong tù.",
-   "keyPoints": [],
-   "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/shark-thuy-tinh-khoi-nghiep-trong-tu-lai-300-400-ty-dong-moi-nam-5153312.html",
-   "publishedAt": "2026-12-07T08:24:31.000Z"
-  },
-  {
-   "id": "an-7",
-   "kind": "phan-tich",
-   "pillars": [
-    "gpmb"
-   ],
-   "title": "Tại sao Shark Thủy chỉ phải bồi thường 68% hậu quả vụ án?",
-   "summary": "VKS không chấp nhận việc Shark Thủy xin một mình khắc phục hậu quả mà yêu cầu cả dàn nhân viên liên đới bồi thường; đồng thời kiến nghị không trả lại 23 bất động sản cho bị hại.",
-   "keyPoints": [],
-   "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/tai-sao-shark-thuy-chi-phai-boi-thuong-68-hau-qua-vu-an-5153228.html",
-   "publishedAt": "2026-12-07T04:48:04.000Z"
   }
  ],
  "news": [
@@ -383,5 +415,7 @@
   "afterDedupe": 493,
   "legalDeepAnalyzed": 0,
   "durationSec": 5
- }
+ },
+ "editorNote": "Tâm điểm hôm nay: UBND TP.HCM duyệt dự án sửa đổi Bảng giá đất áp dụng từ 01/01/2027 (QĐ 7972/QĐ-UBND, khảo sát 7.505 tuyến đường) — hồ sơ bồi thường, cấp GCN có nghĩa vụ tài chính sau mốc này có thể tính theo giá mới. HĐND TP khai mạc Kỳ họp thứ 8 sáng nay, chiều 9/12 biểu quyết các nghị quyết (có phí, lệ phí cấp GCN) — theo dõi để cập nhật biểu phí.",
+ "enrichedAt": "2026-12-08T01:39:52.251330Z"
 }
