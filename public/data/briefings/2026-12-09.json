@@ -2,44 +2,17 @@
  "date": "2026-12-09",
  "generatedAt": "2026-12-09T01:32:20.107Z",
  "publishAt": "2026-12-09T02:00:00.000Z",
- "aiProvider": "none",
+ "aiProvider": "claude-task",
  "kpis": {
-  "totalNewDocs": 1,
+  "totalNewDocs": 0,
   "xpxdHoanCong": 0,
   "gcn": 0,
   "tieuChuan": 0,
   "gpmb": 0,
-  "nhaO": 1,
+  "nhaO": 0,
   "totalNews": 30
  },
- "legalDocuments": [
-  {
-   "id": "doc-1",
-   "docNumber": "Nghị quyết 16 - Động lực mới để du lịch Điện Biên bứt phá",
-   "title": "Nghị quyết 16 - Động lực mới để du lịch Điện Biên bứt phá",
-   "docType": "Nghị quyết",
-   "issuer": "—",
-   "issueDate": "2026-12-08",
-   "effectiveDate": null,
-   "status": "moi-ban-hanh",
-   "isHot": false,
-   "pillars": [
-    "nha-o"
-   ],
-   "summary": "VTV.vn - Với hệ thống chính sách hỗ trợ đồng bộ, Nghị quyết 16/2026/NQ-HĐND mở thêm nguồn lực phát triển sản phẩm, quảng bá điểm đến, đưa du lịch Điện Biên bứt phá.",
-   "impactBullets": [
-    "VTV.vn - Với hệ thống chính sách hỗ trợ đồng bộ, Nghị quyết 16/2026/NQ-HĐND mở thêm nguồn lực phát triển sản phẩm, quảng bá điểm đến, đưa du"
-   ],
-   "relatedDocs": [],
-   "affectedSubjects": [],
-   "comparisons": [],
-   "actionItems": [],
-   "keyQuotes": [],
-   "sourceName": "VTV",
-   "sourceUrl": "https://vtv.vn/nghi-quyet-16-dong-luc-moi-de-du-lich-dien-bien-but-pha-100261126232403006.htm",
-   "enriched": false
-  }
- ],
+ "legalDocuments": [],
  "analyses": [
   {
    "id": "an-1",
@@ -49,11 +22,55 @@
     "nha-o"
    ],
    "title": "Giám đốc Sở Nông nghiệp và Môi trường TP.HCM nói về gỡ vướng tách thửa",
-   "summary": "Giám đốc Sở Nông nghiệp và Môi trường TP.HCM Nguyễn Toàn Thắng cho biết sẽ nghiên cứu sửa quy định theo hướng thửa đất có cả đất ở và đất nông nghiệp chỉ cần đáp ứng điều kiện diện tích tối thiểu của một trong hai loại đất là được tách thửa.",
-   "keyPoints": [],
+   "summary": "Tại phiên thảo luận tổ Kỳ họp thứ tám HĐND TP.HCM chiều 8/12, Giám đốc Sở NN&MT Nguyễn Toàn Thắng tiếp thu kiến nghị sửa Quyết định 67 của UBND TP về tách thửa. Hiện thửa có cả đất ở và đất nông nghiệp phải đáp ứng đồng thời diện tích tối thiểu của cả hai loại (đất ở 36–100 m², đất nông nghiệp 500–1.000 m² tùy khu vực), khiến nhiều trường hợp tặng cho, thừa kế bị chặn. Sở đang tổng hợp ý kiến, có thể sửa theo hướng chỉ cần đáp ứng một trong hai loại đất, kèm rà soát để tránh phân lô bán nền trá hình. Chưa có dự thảo hay mốc thời gian cụ thể.",
+   "keyPoints": [
+    "Quyết định 67 (hợp nhất quy định tách thửa TP.HCM, Bình Dương, Bà Rịa–Vũng Tàu cũ) đang được đề nghị sửa",
+    "Hiện hành: thửa hỗn hợp phải đạt tối thiểu cả đất ở lẫn đất nông nghiệp",
+    "Hướng sửa: đạt tối thiểu một trong hai loại đất là được tách",
+    "Vướng phổ biến ở khu vực Bình Dương cũ: phần đất nông nghiệp 60–80 m² không đủ tách",
+    "Chưa có văn bản/mốc thời gian — hồ sơ tách thửa hỗn hợp vẫn áp dụng quy định hiện hành"
+   ],
    "sourceName": "Tuổi Trẻ",
    "sourceUrl": "https://tuoitre.vn/giam-doc-so-nong-nghiep-va-moi-truong-tphcm-noi-ve-go-vuong-tach-thua-100261208171921267.htm",
    "publishedAt": "2026-12-08T10:56:00.000Z"
+  },
+  {
+   "id": "an-2",
+   "kind": "tin-nong",
+   "pillars": [
+    "gcn",
+    "nha-o"
+   ],
+   "title": "Hai năm, TP.HCM tháo gỡ vướng mắc cho 363 dự án, hơn 230.000 căn nhà sẽ được cấp sổ hồng",
+   "summary": "Tổ Công tác liên ngành theo Quyết định 1645 của UBND TP.HCM (do Giám đốc Sở NN&MT làm Tổ trưởng) đã tháo gỡ vướng mắc cho 363 dự án, tương đương 230.119 căn nhà đủ điều kiện giải quyết cấp GCN, gấp hơn 6 lần chỉ tiêu 60 dự án ban đầu. Đến nay đã cấp 80.186 GCN cho người mua nhà. Sở cho rằng phần vướng mắc còn lại chủ yếu thuộc trách nhiệm chủ đầu tư, không phải lỗi người mua.",
+   "keyPoints": [
+    "363 dự án / 230.119 căn đã được tháo gỡ để cấp GCN",
+    "Đã cấp 80.186 GCN cho người mua nhà",
+    "Tổ Công tác theo QĐ 1645 của UBND TP, lập 11/2024, kiện toàn 9/2025",
+    "Vướng mắc còn lại chủ yếu thuộc trách nhiệm chủ đầu tư"
+   ],
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/hai-nam-tphcm-thao-go-vuong-mac-cho-363-du-an-hon-230000-can-nha-se-duoc-cap-so-hong-100261209074412322.htm",
+   "publishedAt": "2026-12-09T00:44:00.000Z"
+  },
+  {
+   "id": "an-3",
+   "kind": "chi-dao",
+   "pillars": [
+    "gpmb"
+   ],
+   "title": "Dự thảo sửa Quyết định 11/2026: thưởng bàn giao mặt bằng sớm, trần hỗ trợ tái định cư bằng tiền",
+   "summary": "UBND TP.HCM đang lấy ý kiến dự thảo sửa đổi, bổ sung một số điều của Quy định bồi thường, hỗ trợ, tái định cư ban hành kèm Quyết định 11/2026 (chưa có số hiệu, chưa ban hành). Dự thảo giữ mức thưởng bàn giao mặt bằng sớm: thu hồi toàn bộ — hộ gia đình, cá nhân 50 triệu đồng, tổ chức (trừ cơ quan nhà nước, đơn vị sự nghiệp công lập) 100 triệu đồng; thu hồi một phần bằng 50%; tổng thưởng không vượt tiền bồi thường, hỗ trợ về đất. Bổ sung hỗ trợ tái định cư bằng tiền khi chưa đủ quỹ nhà, đất TĐC, tính bằng giá đất ở trong bảng giá nhân diện tích tối thiểu tách thửa, trần theo 4 khu vực (KV I ≤ 6 tỷ, KV II 3,5 tỷ, KV III 1,5 tỷ, KV IV 1 tỷ đồng).",
+   "keyPoints": [
+    "Mới là dự thảo lấy ý kiến — chưa áp dụng cho phương án BT-HT-TĐC",
+    "Thưởng bàn giao sớm: hộ 50 triệu, tổ chức 100 triệu (thu hồi một phần: 50%)",
+    "Hỗ trợ TĐC bằng tiền = giá đất ở bảng giá × diện tích tối thiểu tách thửa",
+    "Trần hỗ trợ: KV I 6 tỷ, KV II 3,5 tỷ, KV III 1,5 tỷ, KV IV 1 tỷ đồng",
+    "Cần đối chiếu toàn văn dự thảo khi Sở NN&MT công bố"
+   ],
+   "sourceName": "Tiền Phong",
+   "sourceUrl": "https://tienphong.vn/boi-thuong-giai-toa-va-tai-dinh-cu-o-tphcm-thuong-ho-tro-cao-ban-giao-mat-bang-som-post1900851.tpo",
+   "publishedAt": "2026-12-08T10:21:00.000Z"
   }
  ],
  "news": [
@@ -333,5 +350,7 @@
   "afterDedupe": 498,
   "legalDeepAnalyzed": 0,
   "durationSec": 16
- }
+ },
+ "editorNote": "Tâm điểm hôm nay: không có văn bản pháp lý mới thuộc 6 trụ cột trong 48h qua. Đáng chú ý là Sở NN&MT đề xuất sửa QĐ 67 cho phép tách thửa hỗn hợp chỉ cần đạt tối thiểu một trong hai loại đất, và dự thảo sửa QĐ 11/2026 bổ sung hỗ trợ tái định cư bằng tiền (trần 1–6 tỷ theo khu vực) — chiều nay 9/12 HĐND TP biểu quyết các nghị quyết của Kỳ họp thứ 8, theo dõi để cập nhật.",
+ "enrichedAt": "2026-12-09T01:39:49Z"
 }
