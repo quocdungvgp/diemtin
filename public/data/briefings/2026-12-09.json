@@ -1,0 +1,337 @@
+{
+ "date": "2026-12-09",
+ "generatedAt": "2026-12-09T01:32:20.107Z",
+ "publishAt": "2026-12-09T02:00:00.000Z",
+ "aiProvider": "none",
+ "kpis": {
+  "totalNewDocs": 1,
+  "xpxdHoanCong": 0,
+  "gcn": 0,
+  "tieuChuan": 0,
+  "gpmb": 0,
+  "nhaO": 1,
+  "totalNews": 30
+ },
+ "legalDocuments": [
+  {
+   "id": "doc-1",
+   "docNumber": "Nghị quyết 16 - Động lực mới để du lịch Điện Biên bứt phá",
+   "title": "Nghị quyết 16 - Động lực mới để du lịch Điện Biên bứt phá",
+   "docType": "Nghị quyết",
+   "issuer": "—",
+   "issueDate": "2026-12-08",
+   "effectiveDate": null,
+   "status": "moi-ban-hanh",
+   "isHot": false,
+   "pillars": [
+    "nha-o"
+   ],
+   "summary": "VTV.vn - Với hệ thống chính sách hỗ trợ đồng bộ, Nghị quyết 16/2026/NQ-HĐND mở thêm nguồn lực phát triển sản phẩm, quảng bá điểm đến, đưa du lịch Điện Biên bứt phá.",
+   "impactBullets": [
+    "VTV.vn - Với hệ thống chính sách hỗ trợ đồng bộ, Nghị quyết 16/2026/NQ-HĐND mở thêm nguồn lực phát triển sản phẩm, quảng bá điểm đến, đưa du"
+   ],
+   "relatedDocs": [],
+   "affectedSubjects": [],
+   "comparisons": [],
+   "actionItems": [],
+   "keyQuotes": [],
+   "sourceName": "VTV",
+   "sourceUrl": "https://vtv.vn/nghi-quyet-16-dong-luc-moi-de-du-lich-dien-bien-but-pha-100261126232403006.htm",
+   "enriched": false
+  }
+ ],
+ "analyses": [
+  {
+   "id": "an-1",
+   "kind": "chi-dao",
+   "pillars": [
+    "gcn",
+    "nha-o"
+   ],
+   "title": "Giám đốc Sở Nông nghiệp và Môi trường TP.HCM nói về gỡ vướng tách thửa",
+   "summary": "Giám đốc Sở Nông nghiệp và Môi trường TP.HCM Nguyễn Toàn Thắng cho biết sẽ nghiên cứu sửa quy định theo hướng thửa đất có cả đất ở và đất nông nghiệp chỉ cần đáp ứng điều kiện diện tích tối thiểu của một trong hai loại đất là được tách thửa.",
+   "keyPoints": [],
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/giam-doc-so-nong-nghiep-va-moi-truong-tphcm-noi-ve-go-vuong-tach-thua-100261208171921267.htm",
+   "publishedAt": "2026-12-08T10:56:00.000Z"
+  }
+ ],
+ "news": [
+  {
+   "id": "r265",
+   "category": "thoi-su",
+   "title": "Luật sư: Shark Thủy lừa cả tiền, cả nhà của bị hại",
+   "summary": "Luật sư cho rằng Shark Thủy cùng đồng phạm đã lừa đảo chiếm đoạt nhà của các bị hại chứ không đơn thuần chỉ là huy động vốn, nên đề nghị trả lại nhà cho họ.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/luat-su-shark-thuy-lua-ca-tien-ca-nha-cua-bi-hai-185261208154451503.htm",
+   "publishedAt": "2026-12-08T09:17:00.000Z"
+  },
+  {
+   "id": "r353",
+   "category": "bat-dong-san",
+   "title": "Luật Đất đai năm 2026: Đánh thức nguồn lực, chặn lãng phí đất đai",
+   "summary": "Luật Đất đai năm 2026 điều chỉnh cách xử lý đất bỏ hoang, mở rộng quyền lựa chọn cho người dân và đặt yêu cầu đổi mới chính sách tài chính.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/luat-dat-dai-nam-2026-danh-thuc-nguon-luc-chan-lang-phi-dat-dai-188261208165831259.chn",
+   "publishedAt": "2026-12-08T14:41:00.000Z"
+  },
+  {
+   "id": "r401",
+   "category": "kinh-te",
+   "title": "Thông báo mới từ cơ quan Thuế: 2 tuần nữa, loạt cá nhân sau đây dự kiến sẽ bị tạm hoãn xuất cảnh",
+   "summary": "Thuế cơ sở 4 TP Cần Thơ thông báo sẽ áp dụng biện pháp tạm hoãn xuất cảnh đối với 51 cá nhân kinh doanh, chủ hộ kinh doanh nếu sau 30 ngày kể từ ngày ban hành thông báo, người nộp thuế chưa xử lý tình trạng mã số thuế và",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/thong-bao-moi-tu-co-quan-thue-2-tuan-nua-loat-ca-nhan-sau-day-du-kien-se-bi-tam-hoan-xuat-canh-188261208111731427.chn",
+   "publishedAt": "2026-12-08T04:17:00.000Z"
+  },
+  {
+   "id": "r5",
+   "category": "kinh-te",
+   "title": "PNJ bỏ lựa chọn nhận tiền trong chương trình thu đổi mới",
+   "summary": "Khách mua kim cương trước tháng 12 được hướng dẫn giữ sản phẩm cộng thêm voucher hoặc đổi sang món khác, PNJ không đề cập thu lại bằng tiền mặt.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/pnj-bo-lua-chon-nhan-tien-trong-chuong-trinh-thu-doi-moi-5153868.html",
+   "publishedAt": "2026-12-08T11:33:25.000Z"
+  },
+  {
+   "id": "r34",
+   "category": "thoi-su",
+   "title": "Đề xuất tăng vốn, kéo dài tiến độ đường vượt biển Cần Giờ - Vũng Tàu",
+   "summary": "TP HCM đề xuất nâng vốn dự án đường vượt biển Cần Giờ - Vũng Tàu lên 110.217 (tăng hơn 17.000 tỷ đồng), kéo dài thời gian thi công thêm 6 tháng.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/de-xuat-tang-von-keo-dai-tien-do-duong-vuot-bien-can-gio-vung-tau-5153651.html",
+   "publishedAt": "2026-12-08T04:10:02.000Z"
+  },
+  {
+   "id": "r62",
+   "category": "the-gioi",
+   "title": "New York tăng cường lực lượng tuần tra sau vụ đầu bếp gốc Hoa bị đánh chết",
+   "summary": "Thêm cảnh sát, lính vệ binh được điều động tuần tra hệ thống tàu điện ngầm ở New York, sau vụ đầu bếp Jacky Liang Jiecai bị đánh chết.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/new-york-tang-cuong-luc-luong-tuan-tra-sau-vu-dau-bep-goc-hoa-bi-danh-chet-5153955.html",
+   "publishedAt": "2026-12-09T00:48:45.000Z"
+  },
+  {
+   "id": "r69",
+   "category": "the-gioi",
+   "title": "Thêm người tử vong tại nhà ga từng xảy ra vụ sát hại nữ sinh Nhật",
+   "summary": "Một người phụ nữ bị tàu đâm tại nhà ga Bakurocho, hơn một tuần sau khi một nữ sinh bị đẩy xuống đường ray và thiệt mạng.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/them-nguoi-tu-vong-tai-nha-ga-tung-xay-ra-vu-sat-hai-nu-sinh-nhat-5153926.html",
+   "publishedAt": "2026-12-08T15:29:04.000Z"
+  },
+  {
+   "id": "r96",
+   "category": "thoi-su",
+   "title": "Tin tức sáng 9-12: TP.HCM phê duyệt danh mục 10 sản phẩm, hàng hóa ưu tiên triển khai truy xuất nguồn gốc",
+   "summary": "Một số tin tức đáng chú ý: Vốn hóa cổ phiếu 'ông lớn' ngân hàng Vietcombank 'bốc hơi' 230.000 tỉ đồng; TP.HCM điều chuyển 13 căn hộ và 12 nền đất phục vụ tái định cư dự án đường Vĩnh Lộc; Sở Y tế TP.HCM cảnh báo thuốc gi",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tin-tuc-sang-9-12-gia-chao-ban-can-ho-tai-tphcm-giam-39-thuc-hu-ra-sao-100261208190407012.htm",
+   "publishedAt": "2026-12-08T21:40:00.000Z"
+  },
+  {
+   "id": "r132",
+   "category": "thoi-su",
+   "title": "Khách du lịch mê mẩn Bãi Sao, Bãi Khem và Hòn Thơm ở Phú Quốc",
+   "summary": "Hiện nay Bãi Sao, Bãi Khem ở khu vực nam đảo An Thới (đặc khu Phú Quốc, tỉnh An Giang) vào mùa du lịch đẹp nhất và thu hút đông đúc du khách đến vui chơi, tắm biển.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/khach-du-lich-me-man-bai-sao-bai-khem-va-hon-thom-o-phu-quoc-100261208124808607.htm",
+   "publishedAt": "2026-12-08T07:08:00.000Z"
+  },
+  {
+   "id": "r136",
+   "category": "thoi-su",
+   "title": "Người dân rạch Ông Bé ở TP.HCM vui mừng nhận tiền bồi thường, sẵn sàng bàn giao mặt bằng",
+   "summary": "Phường Chánh Hưng (TP.HCM) triển khai chi trả tiền bồi thường, hỗ trợ cho 100 hộ dân đầu tiên thuộc dự án cải tạo rạch Ông Bé và rạch nhánh, đặt mục tiêu chi trả cho 1.000 hộ dân trước Tết Nguyên đán 2027.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/nguoi-dan-rach-ong-be-o-tphcm-vui-mung-nhan-tien-boi-thuong-san-sang-ban-giao-mat-bang-100261208123922146.htm",
+   "publishedAt": "2026-12-08T07:03:00.000Z"
+  },
+  {
+   "id": "r138",
+   "category": "thoi-su",
+   "title": "TP.HCM đề xuất thêm 84 phó chủ tịch cấp xã",
+   "summary": "UBND TP.HCM trình HĐND TP.HCM tại kỳ họp thứ tám ngày 8-12 về phương án nâng khung bình quân lên 3 phó chủ tịch mỗi phường, xã, đặc khu, tăng thêm 84 người so với hiện nay và không làm tăng tổng biên chế chung của thành ",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tphcm-de-xuat-them-84-pho-chu-tich-cap-xa-100261208113917351.htm",
+   "publishedAt": "2026-12-08T05:56:00.000Z"
+  },
+  {
+   "id": "r170",
+   "category": "kinh-te",
+   "title": "Nguồn cung nhà ở xã hội tăng, thêm cơ hội an cư khi TP.HCM hoàn thiện TOD",
+   "summary": "Phát triển đô thị gắn với giao thông công cộng (TOD) được kỳ vọng mở rộng không gian đô thị, khai thác quỹ đất quanh nhà ga để phát triển thêm nhà ở xã hội và nhà ở giá phù hợp.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/nguon-cung-nha-o-xa-hoi-tang-gia-nha-se-giam-khi-tphcm-hoan-thien-tod-100261208083656973.htm",
+   "publishedAt": "2026-12-08T02:11:00.000Z"
+  },
+  {
+   "id": "r177",
+   "category": "cong-nghe",
+   "title": "Việt Nam có thêm hai trung tâm dữ liệu AI",
+   "summary": "Hai trung tâm dữ liệu của Viettel tại Hà Nội và TP HCM đi vào hoạt động, bổ sung 60 MW công suất, cung cấp năng lực tính toán chuyên biệt cho AI.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/viet-nam-co-them-hai-trung-tam-du-lieu-ai-5153894.html",
+   "publishedAt": "2026-12-08T12:26:01.000Z"
+  },
+  {
+   "id": "r212",
+   "category": "the-gioi",
+   "title": "Trung - Nhật khẩu chiến sau vụ nữ sinh bị đẩy xuống đường ray ở Tokyo",
+   "summary": "Quan hệ Trung Quốc - Nhật Bản thêm căng thẳng, sau vụ một nữ sinh 19 tuổi người Nhật bị đẩy xuống đường ray và thiệt mạng hồi cuối tháng 11.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/trung-nhat-khau-chien-sau-vu-nu-sinh-bi-day-xuong-duong-ray-o-tokyo-100261208165152337.htm",
+   "publishedAt": "2026-12-08T10:23:00.000Z"
+  },
+  {
+   "id": "r217",
+   "category": "the-gioi",
+   "title": "New York Times kiện công ty của Elon Musk, tố dùng hàng triệu bài báo để huấn luyện AI",
+   "summary": "New York Times đòi bồi thường hàng tỉ USD vì cho rằng SpaceXSI dùng trái phép các bài báo để huấn luyện AI.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/new-york-times-kien-cong-ty-cua-elon-musk-to-dung-hang-trieu-bai-bao-de-huan-luyen-ai-100261208143129105.htm",
+   "publishedAt": "2026-12-08T07:59:00.000Z"
+  },
+  {
+   "id": "r304",
+   "category": "kinh-te",
+   "title": "Quy định mới về ghi tên trên sổ đỏ theo luật Đất đai năm 2026",
+   "summary": "Luật Đất đai năm 2026 đặt ra yêu cầu cao bảo đảm an toàn pháp lý cho người dân khi giao dịch bất động sản, trong đó quy định ghi tên vợ chồng trên sổ đỏ (giấy chứng nhận quyền sử dụng đất).",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/quy-dinh-moi-ve-ghi-ten-tren-so-do-theo-luat-dat-dai-nam-2026-185261208183425158.htm",
+   "publishedAt": "2026-12-08T11:59:00.000Z"
+  },
+  {
+   "id": "r305",
+   "category": "kinh-te",
+   "title": "Doanh nghiệp được hưởng lợi gì khi đầu tư vào Gia Lai?",
+   "summary": "Từ giảm giá thuê mặt bằng đến rút ngắn thủ tục hành chính, Gia Lai kỳ vọng tạo môi trường thuận lợi, thu hút thêm nhiều nhà đầu tư.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/doanh-nghiep-duoc-huong-loi-gi-khi-dau-tu-vao-gia-lai-185261208181326756.htm",
+   "publishedAt": "2026-12-08T11:53:00.000Z"
+  },
+  {
+   "id": "r335",
+   "category": "cong-nghe",
+   "title": "Hack trước giải mã sau: Thêm nỗi lo về AI và máy tính lượng tử",
+   "summary": "AI và công nghệ lượng tử có thể mở khóa những kho dữ liệu bí mật từng bị đánh cắp nhưng chưa được giải mã, đây mới là điều người dùng internet lo lắng.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/hack-truoc-giai-ma-sau-them-noi-lo-ve-ai-va-may-tinh-luong-tu-185261208060628604.htm",
+   "publishedAt": "2026-12-08T03:00:00.000Z"
+  },
+  {
+   "id": "r350",
+   "category": "bat-dong-san",
+   "title": "Chỉ ít ngày nữa, tuyến cao tốc gần 30.000 tỷ đồng, dài hơn 82km nối Thái Nguyên - Cao Bằng sẽ chính thức khởi công đúng dịp đặc biệt",
+   "summary": "Dự án cao tốc Bắc Kạn - Cao Bằng dự kiến khởi công ngày 22/12/2026, sau khi hoàn thành lựa chọn nhà thầu và ký hợp đồng EPC. Công tác giải phóng mặt bằng đoạn qua Cao Bằng đã bàn giao được 67,4% chiều dài tuyến.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/chi-it-ngay-nua-tuyen-cao-toc-gan-30000-ty-dong-dai-hon-82km-noi-thai-nguyen-cao-bang-se-chinh-thuc-khoi-cong-dung-dip-dac-biet-188261208235538025.chn",
+   "publishedAt": "2026-12-08T17:13:00.000Z"
+  },
+  {
+   "id": "r354",
+   "category": "bat-dong-san",
+   "title": "Vì sao mặt cầu đi bộ hình lá dừa nước qua sông Sài Gòn cần công nghệ đặc biệt?",
+   "summary": "Theo thiết kế, lớp bê tông nhựa đường trên mặt cầu đi bộ qua sông Sài Gòn có độ dày chỉ 3cm nhằm đáp ứng yêu cầu về tải trọng lên kết cấu thép. Điều này đòi hỏi nhiều yêu cầu kỹ thuật về độ bám dính, chịu nhiệt và chống ",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/vi-sao-mat-cau-di-bo-hinh-la-dua-nuoc-qua-song-sai-gon-can-cong-nghe-dac-biet-188261208164936584.chn",
+   "publishedAt": "2026-12-08T14:04:00.000Z"
+  },
+  {
+   "id": "r356",
+   "category": "bat-dong-san",
+   "title": "TPHCM: Bất ngờ nhận tiền bồi thường 'ting ting' vào tài khoản",
+   "summary": "Tham gia ngày hội và nhận quà từ UBND phường Chánh Hưng (TPHCM), nhiều hộ dân chưa kịp rời sân khấu đã bất ngờ khi nghe điện thoại “ting ting”, thông báo tiền bồi thường nhà đất đã vào tài khoản.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/tphcm-bat-ngo-nhan-tien-boi-thuong-ting-ting-vao-tai-khoan-188261208164346808.chn",
+   "publishedAt": "2026-12-08T13:05:00.000Z"
+  },
+  {
+   "id": "r359",
+   "category": "bat-dong-san",
+   "title": "Chuẩn sống mới tại trung tâm Vinh: 10.650m2 không gian xanh, 37 tiện ích và hơn thế nữa",
+   "summary": "Nhiều người vẫn giữ định kiến chung cư là những khối cao tầng với các căn hộ kín cửa, thiếu không gian sống thoáng đãng. Tại trung tâm Vinh, Sun Glory Residence với mật độ xây dựng chỉ 24% và 10.650 m² mảng xanh đang dần",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/chuan-song-moi-tai-trung-tam-vinh-10650m2-khong-gian-xanh-37-tien-ich-va-hon-the-nua-188261208185603058.chn",
+   "publishedAt": "2026-12-08T12:30:00.000Z"
+  },
+  {
+   "id": "r393",
+   "category": "kinh-te",
+   "title": "Hà Nội điều chỉnh chủ trương đầu tư dự án đường kết nối sân bay Gia Bình",
+   "summary": "Sáng 8-12, tại kỳ họp thứ tám, HĐND thành phố Hà Nội đã thông qua Nghị quyết phê duyệt điều chỉnh chủ trương đầu tư dự án thu hồi đất, bồi thường, hỗ trợ tái định cư, giải phóng mặt bằng phục vụ xây dựng tuyến đường kết ",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/ha-noi-dieu-chinh-chu-truong-dau-tu-du-an-duong-ket-noi-san-bay-gia-binh-188261208134816196.chn",
+   "publishedAt": "2026-12-08T08:25:00.000Z"
+  },
+  {
+   "id": "r487",
+   "category": "the-gioi",
+   "title": "Anh cam kết viện trợ thêm tên lửa cho Ukraine",
+   "summary": "VTV.vn - Anh cam kết tiếp tục cung cấp tên lửa hành trình tầm xa Storm Shadow cho Ukraine nhằm hỗ trợ nước này tăng cường năng lực phòng thủ.",
+   "sourceName": "VTV",
+   "sourceUrl": "https://vtv.vn/anh-cam-ket-vien-tro-them-ten-lua-cho-ukraine-100261208084334144.htm",
+   "publishedAt": "2026-12-08T08:03:00.000Z"
+  },
+  {
+   "id": "r39",
+   "category": "bat-dong-san",
+   "title": "Căn hộ kiểu Pháp với phòng khách hình tròn 72 m2",
+   "summary": "Thiết kế căn hộ khai thác những đường cong đặc trưng của kiến trúc Pháp, đồng thời tổ chức lại mặt bằng nhằm tăng tính riêng tư cho từng thành viên.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/can-ho-kieu-phap-voi-phong-khach-hinh-tron-72-m2-5153779.html",
+   "publishedAt": "2026-12-08T17:05:00.000Z"
+  },
+  {
+   "id": "r63",
+   "category": "the-gioi",
+   "title": "Nhà chọc trời tại thủ đô Arab Saudi bị Houthi tập kích",
+   "summary": "Một tòa nhà chọc trời tại thủ đô Riyadh của Arab Saudi bị Houthi tấn công, được cho là công trình biểu tượng Kingdom Tower.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nha-choc-troi-tai-thu-do-arab-saudi-bi-houthi-tap-kich-5153964.html",
+   "publishedAt": "2026-12-09T00:43:32.000Z"
+  },
+  {
+   "id": "r173",
+   "category": "cong-nghe",
+   "title": "Elon Musk ngừng 'món ăn sáng ngon nhất' vì sợ béo",
+   "summary": "Tỷ phú Elon Musk cho biết ông đặc biệt thích món Breakfast Crunchwrap của Taco Bell, nhưng hiện ngừng sử dụng do sợ tăng cân.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/elon-musk-ngung-mon-an-sang-ngon-nhat-vi-so-beo-5153593.html",
+   "publishedAt": "2026-12-09T00:00:00.000Z"
+  },
+  {
+   "id": "r174",
+   "category": "cong-nghe",
+   "title": "Chip Nvidia góp mặt trong những sản phẩm nào?",
+   "summary": "Nvidia là một trong những công ty nổi tiếng nhất thế giới với sản phẩm hiện diện trong nhiều thiết bị và công nghệ, từ ôtô đến mô hình AI.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/chip-nvidia-gop-mat-trong-nhung-san-pham-nao-5153430.html",
+   "publishedAt": "2026-12-08T22:00:25.000Z"
+  },
+  {
+   "id": "r175",
+   "category": "cong-nghe",
+   "title": "Techfest 2026 bàn cách giữ chân kỳ lân công nghệ Việt",
+   "summary": "Techfest 2026 dự kiến bàn giải pháp giữ chân các kỳ lân công nghệ Việt, thương mại hóa nghiên cứu, thu hút vốn đầu tư và ứng dụng AI vào các bài toán thực tiễn địa phương.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/techfest-2026-ban-cach-giu-chan-ky-lan-cong-nghe-viet-5153213.html",
+   "publishedAt": "2026-12-08T17:00:00.000Z"
+  },
+  {
+   "id": "r176",
+   "category": "cong-nghe",
+   "title": "Ba nhà khoa học nữ Việt Nam nhận học bổng L’Oréal - UNESCO",
+   "summary": "Ba nhà khoa học nhận học bổng 150 triệu đồng để theo đuổi các dự án tận dụng phụ phẩm làm sữa chua, kê đơn thuốc theo đặc điểm di truyền và thiết kế vật liệu cho pin ion natri.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ba-nha-khoa-hoc-nu-viet-nam-nhan-hoc-bong-l-oreal-unesco-5153906.html",
+   "publishedAt": "2026-12-08T13:34:54.000Z"
+  }
+ ],
+ "stats": {
+  "rawCollected": 553,
+  "afterDedupe": 498,
+  "legalDeepAnalyzed": 0,
+  "durationSec": 16
+ }
+}
