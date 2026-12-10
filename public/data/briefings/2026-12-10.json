@@ -1,0 +1,362 @@
+{
+ "date": "2026-12-10",
+ "generatedAt": "2026-12-10T01:32:10.432Z",
+ "publishAt": "2026-12-10T02:00:00.000Z",
+ "aiProvider": "none",
+ "kpis": {
+  "totalNewDocs": 2,
+  "xpxdHoanCong": 0,
+  "gcn": 0,
+  "tieuChuan": 0,
+  "gpmb": 1,
+  "nhaO": 1,
+  "totalNews": 30
+ },
+ "legalDocuments": [
+  {
+   "id": "doc-1",
+   "docNumber": "Luật sư đề nghị trả hồ sơ để điều tra Shark Thủy 'đang để ng",
+   "title": "Luật sư đề nghị trả hồ sơ để điều tra Shark Thủy 'đang để ngàn tỉ ở đâu'",
+   "docType": "Luật",
+   "issuer": "—",
+   "issueDate": "2026-12-09",
+   "effectiveDate": null,
+   "status": "moi-ban-hanh",
+   "isHot": false,
+   "pillars": [
+    "gpmb"
+   ],
+   "summary": "Luật sư đề nghị trả hồ sơ để điều tra hàng ngàn tỉ đồng mà Shark Thủy cùng đồng phạm chiếm đoạt hiện đang ở đâu, từ đó truy thu, bồi thường cho bị hại.",
+   "impactBullets": [
+    "Luật sư đề nghị trả hồ sơ để điều tra hàng ngàn tỉ đồng mà Shark Thủy cùng đồng phạm chiếm đoạt hiện đang ở đâu, từ đó truy thu, bồi thường "
+   ],
+   "relatedDocs": [],
+   "affectedSubjects": [],
+   "comparisons": [],
+   "actionItems": [],
+   "keyQuotes": [],
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/luat-su-de-nghi-tra-ho-so-de-dieu-tra-shark-thuy-dang-de-ngan-ti-o-dau-185261209142356657.htm",
+   "enriched": false
+  },
+  {
+   "id": "doc-2",
+   "docNumber": "Luật Nhà ở sửa đổi mở rộng dư địa khai thác căn hộ: Thêm giá",
+   "title": "Luật Nhà ở sửa đổi mở rộng dư địa khai thác căn hộ: Thêm giá trị cho bất động sản đô thị",
+   "docType": "Luật",
+   "issuer": "—",
+   "issueDate": "2026-12-09",
+   "effectiveDate": null,
+   "status": "moi-ban-hanh",
+   "isHot": false,
+   "pillars": [
+    "nha-o"
+   ],
+   "summary": "VTV.vn - Luật Nhà ở sửa đổi mở rộng quyền cho thuê căn hộ chung cư để lưu trú, mở ra cơ hội khai thác tài sản tại các đô thị.",
+   "impactBullets": [
+    "VTV.vn - Luật Nhà ở sửa đổi mở rộng quyền cho thuê căn hộ chung cư để lưu trú, mở ra cơ hội khai thác tài sản tại các đô thị."
+   ],
+   "relatedDocs": [],
+   "affectedSubjects": [],
+   "comparisons": [],
+   "actionItems": [],
+   "keyQuotes": [],
+   "sourceName": "VTV",
+   "sourceUrl": "https://vtv.vn/luat-nha-o-sua-doi-mo-rong-du-dia-khai-thac-can-ho-them-gia-tri-cho-bat-dong-san-do-thi-100261208172017665.htm",
+   "enriched": false
+  }
+ ],
+ "analyses": [
+  {
+   "id": "an-1",
+   "kind": "chi-dao",
+   "pillars": [
+    "nha-o"
+   ],
+   "title": "Chủ tịch UBND TP.HCM Lê Quốc Phong: Năm 2027 phấn đấu tăng trưởng ít nhất 10,4%, gỡ vướng 415 dự án",
+   "summary": "Trong ngày làm việc thứ hai (9-12) kỳ họp thứ tám HĐND TP.HCM, Ủy viên Trung ương Đảng, Phó Bí thư Thành ủy, Chủ tịch UBND TP.HCM Lê Quốc Phong đã làm rõ thêm nhiều vấn đề liên quan đến nội dung mà các đại biểu đã thảo luận.",
+   "keyPoints": [],
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/chu-tich-ubnd-tphcm-le-quoc-phong-nam-2027-phan-dau-tang-truong-it-nhat-104-go-vuong-415-du-an-100261209123207596.htm",
+   "publishedAt": "2026-12-09T06:40:00.000Z"
+  }
+ ],
+ "news": [
+  {
+   "id": "r366",
+   "category": "bat-dong-san",
+   "title": "TPHCM xem xét nới điều kiện tách thửa đất",
+   "summary": "Ông Nguyễn Toàn Thắng - Giám đốc Sở Nông nghiệp và Môi trường TPHCM cho biết, đang tổng hợp ý kiến, có thể sửa theo hướng một trong hai loại đất ở hoặc đất nông nghiệp đủ điều kiện thì sẽ được tách thửa nhằm đáp ứng nhu ",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/tphcm-xem-xet-noi-dieu-kien-tach-thua-dat-188261209144707039.chn",
+   "publishedAt": "2026-12-09T09:47:00.000Z"
+  },
+  {
+   "id": "r0",
+   "category": "kinh-te",
+   "title": "Fed tăng lãi suất",
+   "summary": "Cục Dự trữ Liên bang Mỹ (Fed) vừa nâng lãi suất thêm 25 điểm cơ bản lần thứ 2 trong năm nay, theo đúng dự báo của thị trường.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/fed-tang-lai-suat-5154410.html",
+   "publishedAt": "2026-12-09T19:06:20.000Z"
+  },
+  {
+   "id": "r41",
+   "category": "bat-dong-san",
+   "title": "TP HCM sẽ giải quyết sổ hồng cho 69.000 căn hộ trong năm tới",
+   "summary": "Thành phố sẽ tập trung tháo gỡ việc cấp sổ hồng cho khoảng 69.000 căn hộ thuộc 85 dự án vào năm tới, theo Giám đốc sở Nông nghiệp và Môi trường TP HCM.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tp-hcm-se-giai-quyet-so-hong-cho-69-000-can-ho-trong-nam-toi-5154076.html",
+   "publishedAt": "2026-12-09T08:31:39.000Z"
+  },
+  {
+   "id": "r42",
+   "category": "bat-dong-san",
+   "title": "Nha Trang có thêm khu đô thị hơn 1,8 tỷ USD do Sun Group đầu tư",
+   "summary": "UBND tỉnh Khánh Hòa vừa duyệt kết quả lựa chọn nhà đầu tư khu đô thị hỗn hợp Vĩnh Lương với Công ty TNHH Mặt Trời Khánh Hòa - thành viên của Sun Group.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nha-trang-co-them-khu-do-thi-hon-1-8-ty-usd-do-sun-group-dau-tu-5154020.html",
+   "publishedAt": "2026-12-09T03:35:27.000Z"
+  },
+  {
+   "id": "r44",
+   "category": "bat-dong-san",
+   "title": "Hạ tầng, du lịch tạo dư địa cho thị trường địa ốc Quy Nhơn",
+   "summary": "Việc mở rộng sân bay Phù Cát, triển khai cao tốc Quy Nhơn - Pleiku cùng đà tăng trưởng du lịch tạo thêm dư địa phát triển thị trường nhà ở tại Quy Nhơn.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ha-tang-du-lich-tao-du-dia-cho-thi-truong-dia-oc-quy-nhon-5153833.html",
+   "publishedAt": "2026-12-09T02:00:00.000Z"
+  },
+  {
+   "id": "r46",
+   "category": "cong-nghe",
+   "title": "Trải nghiệm hệ điều hành OriginOS 7: Mượt hơn, thêm trợ lý AI",
+   "summary": "OriginOS 7 dựa trên nền tảng Android 17 của điện thoại Vivo có giao diện cá nhân hóa, tăng tốc mở ứng dụng, thêm tính năng, trợ lý AI cùng khả năng kết nối thiết bị Apple.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/trai-nghiem-he-dieu-hanh-originos-7-muot-hon-them-tro-ly-ai-5154310.html",
+   "publishedAt": "2026-12-09T22:00:00.000Z"
+  },
+  {
+   "id": "r68",
+   "category": "kinh-te",
+   "title": "Gián đoạn xuất khẩu, doanh nghiệp Mỹ kiến nghị tháo gỡ vướng mắc cấp C/O",
+   "summary": "Việc tạm dừng cấp giấy chứng nhận xuất xứ hàng hóa (C/O) đối với một số trường hợp khiến lượng hàng hóa trị giá ước tính 14,4 triệu USD bị đình trệ mỗi tháng, phát sinh hàng triệu USD chi phí cho doanh nghiệp, theo Hiệp ",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/gian-doan-xuat-khau-doanh-nghiep-my-kien-nghi-thao-go-vuong-mac-cap-c-o-100261209184110646.htm",
+   "publishedAt": "2026-12-09T12:31:00.000Z"
+  },
+  {
+   "id": "r77",
+   "category": "kinh-te",
+   "title": "TP.HCM thông qua danh mục 40 công trình, dự án phải thu hồi đất vì lợi ích quốc gia, công cộng",
+   "summary": "Tại kỳ họp thứ tám chiều 9-12, HĐND TP.HCM chính thức thông qua danh mục 40 công trình, dự án phải thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng trên thành phố năm 2026 (đợt 4).",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tphcm-thong-qua-danh-muc-40-cong-trinh-du-an-phai-thu-hoi-dat-vi-loi-ich-quoc-gia-cong-cong-100261209152453917.htm",
+   "publishedAt": "2026-12-09T10:16:00.000Z"
+  },
+  {
+   "id": "r80",
+   "category": "kinh-te",
+   "title": "Quy định mới về lắp điện mặt trời trên mái nhà xưởng: EVN nói sẽ gắn trách nhiệm nếu gây phiền hà, chậm trễ",
+   "summary": "Tập đoàn Điện lực Việt Nam (EVN) vừa ban hành Quyết định số 1382 về yêu cầu kỹ thuật và quy trình nghiệm thu kết nối nguồn điện mặt trời mái nhà đấu nối tại cấp điện áp từ trung áp trở lên và có bán lên lưới",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/quy-dinh-moi-ve-lap-dien-mat-troi-tren-mai-nha-xuong-evn-noi-se-gan-trach-nhiem-neu-gay-phien-ha-cham-tre-100261209151714052.htm",
+   "publishedAt": "2026-12-09T09:04:00.000Z"
+  },
+  {
+   "id": "r94",
+   "category": "kinh-te",
+   "title": "TP.HCM tăng vốn 1.382 tỉ đồng cho Tập đoàn Becamex để làm cao tốc",
+   "summary": "Tập đoàn Becamex (vốn nhà nước chiếm trên 95% thuộc UBND TP.HCM) được đề xuất tăng vốn góp của Nhà nước thêm hơn 1.382 tỉ đồng, giữ nguyên tỉ lệ góp vốn, nhằm tăng vốn điều lệ triển khai các dự án cao tốc trọng điểm.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tphcm-tang-von-1382-ti-dong-cho-tap-doan-becamex-de-lam-cao-toc-100261209111946725.htm",
+   "publishedAt": "2026-12-09T04:36:00.000Z"
+  },
+  {
+   "id": "r106",
+   "category": "kinh-te",
+   "title": "Quán cà phê đi vào hẻm để tìm khách hàng riêng",
+   "summary": "Giữa những tuyến phố sầm uất ở trung tâm TP.HCM, khách nước ngoài vẫn kiên nhẫn dò bản đồ, len vào hẻm nhỏ để khám phá những hương vị cà phê đặc trưng của Việt Nam và tìm một khoảng lặng giữa nhịp sống phố thị.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/quan-ca-phe-di-vao-hem-de-tim-khach-hang-rieng-100261208191255316.htm",
+   "publishedAt": "2026-12-09T01:31:00.000Z"
+  },
+  {
+   "id": "r121",
+   "category": "thoi-su",
+   "title": "Dân nộp tiền 18 năm chưa được giao đất giãn dân, đại biểu HĐND TP Hà Nội truy trách nhiệm",
+   "summary": "Nộp tiền gần hai thập kỷ chưa được giao đất giãn dân, nhà tái định cư chậm bàn giao, hàng ngàn căn hộ chưa được cấp sổ đỏ... là những vấn đề được đại biểu HĐND TP Hà Nội đưa ra tại phiên chất vấn.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/dan-nop-tien-18-nam-chua-duoc-giao-dat-gian-dan-dai-bieu-hdnd-tp-ha-noi-truy-trach-nhiem-100261209163402661.htm",
+   "publishedAt": "2026-12-09T10:47:00.000Z"
+  },
+  {
+   "id": "r198",
+   "category": "the-gioi",
+   "title": "Pháp công bố kế hoạch phục hưng điện hạt nhân lớn nhất châu Âu",
+   "summary": "Pháp sẽ xây dựng thêm tám lò phản ứng hạt nhân trong những thập kỷ tới, ngoài sáu lò đang được triển khai.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/phap-cong-bo-ke-hoach-phuc-hung-dien-hat-nhan-lon-nhat-chau-au-10026120912352658.htm",
+   "publishedAt": "2026-12-09T06:51:00.000Z"
+  },
+  {
+   "id": "r203",
+   "category": "the-gioi",
+   "title": "Thêm một biểu tượng chọc trời của Saudi Arabia trúng đòn Houthi",
+   "summary": "Tòa nhà Kingdom biểu tượng với thiết kế giống đồ khui bia trúng mảnh vỡ tên lửa Houthi, đánh dấu tòa tháp thứ ba tại quận Olaya sầm uất của Riyadh trúng đòn trong 6 ngày.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/them-mot-bieu-tuong-choc-troi-cua-saudi-arabia-trung-don-houthi-100261209103633895.htm",
+   "publishedAt": "2026-12-09T03:57:00.000Z"
+  },
+  {
+   "id": "r265",
+   "category": "thoi-su",
+   "title": "Doanh nghiệp lưu ý gì khi sử dụng lao động nước ngoài được miễn giấy phép?",
+   "summary": "Theo Công an TP.HCM, từ ngày 5.12, có 18 nhóm đối tượng người lao động nước ngoài không thuộc diện cấp giấy phép lao động, nhưng không đồng nghĩa với việc được miễn toàn bộ thủ tục hành chính liên quan.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/doanh-nghiep-luu-y-gi-khi-su-dung-lao-dong-duoc-mien-giay-phep-185261209141937938.htm",
+   "publishedAt": "2026-12-10T00:06:00.000Z"
+  },
+  {
+   "id": "r267",
+   "category": "thoi-su",
+   "title": "Sau 23 năm, đường Nguyễn Hữu Cảnh ở khu trung tâm Chí Linh có mặt bằng sạch",
+   "summary": "Sau 23 năm vướng mắc giải phóng mặt bằng, 5 hộ dân cuối cùng trên tuyến đường Nguyễn Hữu Cảnh, phường Tam Thắng (TP.HCM) đã đồng thuận bàn giao đất.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/sau-23-nam-duong-nguyen-huu-canh-o-khu-trung-tam-chi-linh-co-mat-bang-sach-185261209153104616.htm",
+   "publishedAt": "2026-12-09T22:54:00.000Z"
+  },
+  {
+   "id": "r273",
+   "category": "thoi-su",
+   "title": "Đà Nẵng có 82 mỏ khoáng sản vẫn không đủ vật liệu, nguyên nhân do đâu?",
+   "summary": "Dù có khoảng 82 mỏ khoáng sản đang được cấp phép khai thác, thành phố Đà Nẵng vẫn đối mặt tình trạng thiếu hụt nghiêm trọng đất, đá, cát phục vụ các công trình, dự án và đang tính đấu giá thêm 60 khu vực khoáng sản, đẩy ",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/da-nang-co-82-mo-khoang-san-van-khong-du-vat-lieu-nguyen-nhan-do-dau-185261209183429594.htm",
+   "publishedAt": "2026-12-09T12:04:00.000Z"
+  },
+  {
+   "id": "r282",
+   "category": "thoi-su",
+   "title": "Công nhận Lý Sơn là đô thị loại 3",
+   "summary": "Việc công nhận Lý Sơn (Quảng Ngãi) là đô thị loại 3 sẽ tạo cơ sở huy động nguồn lực đầu tư hoàn thiện kết cấu hạ tầng, nâng cao chất lượng đô thị, phát huy tiềm năng, lợi thế phát triển du lịch biển đảo.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/cong-nhan-ly-son-la-do-thi-loai-3-18526120918010369.htm",
+   "publishedAt": "2026-12-09T11:24:00.000Z"
+  },
+  {
+   "id": "r310",
+   "category": "cong-nghe",
+   "title": "Công cụ miễn phí giúp Windows 11 giải phóng tới 6,2 GB RAM",
+   "summary": "ZeroHook có thể giải phóng 6,2 GB RAM, giảm tiến trình nền và tiết kiệm thêm bộ nhớ đồ họa trên máy tính Windows 11.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/cong-cu-mien-phi-giup-windows-11-giai-phong-toi-62-gb-ram-185261210015645182.htm",
+   "publishedAt": "2026-12-10T01:10:00.000Z"
+  },
+  {
+   "id": "r376",
+   "category": "bat-dong-san",
+   "title": "Quốc lộ 6 đoạn Ba La - Xuân Mai: Tăng tốc thi công sau khi hoàn thành giải phóng mặt bằng",
+   "summary": "Trên mặt bằng được bàn giao, các nhà thầu tập trung thi công nền đường, cầu và hạ tầng kỹ thuật; sản lượng đạt khoảng 29,9%.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/quoc-lo-6-doan-ba-la-xuan-mai-tang-toc-thi-cong-sau-khi-hoan-thanh-giai-phong-mat-bang-188261209140648525.chn",
+   "publishedAt": "2026-12-09T08:10:00.000Z"
+  },
+  {
+   "id": "r377",
+   "category": "bat-dong-san",
+   "title": "Hoàn thành xén hè, mở rộng phố Hoàng Đạo Thúy trước Tết",
+   "summary": "Lòng đường Hoàng Đạo Thúy mở rộng thêm trung bình 3,5m trên chiều dài hơn 1km. Công trình dự kiến hoàn thành trước Tết Nguyên đán 2027.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/hoan-thanh-xen-he-mo-rong-pho-hoang-dao-thuy-truoc-tet-188261209141801828.chn",
+   "publishedAt": "2026-12-09T07:55:00.000Z"
+  },
+  {
+   "id": "r13",
+   "category": "thoi-su",
+   "title": "Nhà máy giấy 3.400 tỷ đồng hoang phế sau hai thập kỷ",
+   "summary": "Tháp hóa chất hoen gỉ, dây chuyền phủ bụi, cây dại bao trùm Nhà máy bột giấy Phương Nam sau hơn 20 năm đầu tư bất thành.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nha-may-giay-3-400-ty-dong-hoang-phe-sau-hai-thap-ky-5154369.html",
+   "publishedAt": "2026-12-09T23:00:00.000Z"
+  },
+  {
+   "id": "r45",
+   "category": "cong-nghe",
+   "title": "'Mặt Trời nhân tạo' Trung Quốc lập kỷ lục duy trì plasma hơn 3 giờ",
+   "summary": "Lò phản ứng HH70 của công ty Energy Singularity giữ plasma siêu nóng trong thời gian kỷ lục 11.339 giây, tiến gần hơn đến thương mại hóa năng lượng nhiệt hạch.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/mat-troi-nhan-tao-trung-quoc-lap-ky-luc-duy-tri-plasma-hon-3-gio-5154349.html",
+   "publishedAt": "2026-12-10T00:00:00.000Z"
+  },
+  {
+   "id": "r47",
+   "category": "cong-nghe",
+   "title": "Những bước tiến của công nghệ 'cải lão hoàn đồng'",
+   "summary": "Năm 2026 giới nghiên cứu đã trẻ hóa thành công tế bào trong phòng thí nghiệm, chuyển đổi tế bào máu thành tế bào gốc thần kinh và bắt đầu thử liệu pháp gene ở người.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nhung-buoc-tien-cua-cong-nghe-cai-lao-hoan-dong-5153408.html",
+   "publishedAt": "2026-12-09T17:00:00.000Z"
+  },
+  {
+   "id": "r48",
+   "category": "cong-nghe",
+   "title": "iPhone chiếm một nửa doanh thu smartphone toàn cầu",
+   "summary": "Doanh thu iPhone trong quý III/2026 tăng 17% so với cùng kỳ năm trước và chiếm 50% tổng doanh thu điện thoại thông minh toàn cầu, theo Counterpoint.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/iphone-chiem-mot-nua-doanh-thu-smartphone-toan-cau-5154261.html",
+   "publishedAt": "2026-12-09T11:00:00.000Z"
+  },
+  {
+   "id": "r49",
+   "category": "cong-nghe",
+   "title": "Claude vượt ChatGPT trong bảng xu hướng tìm kiếm tại Việt Nam",
+   "summary": "Claude đứng thứ tư, cao hơn ChatGPT trong danh sách xu hướng tìm kiếm Google tại Việt Nam năm 2026.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/claude-vuot-chatgpt-trong-bang-xu-huong-tim-kiem-tai-viet-nam-5154290.html",
+   "publishedAt": "2026-12-09T13:00:00.000Z"
+  },
+  {
+   "id": "r144",
+   "category": "the-gioi",
+   "title": "Biểu tình trước quốc hội Israel phản đối lật ghế ông Netanyahu",
+   "summary": "Hàng trăm người ủng hộ Thủ tướng Benjamin Netanyahu biểu tình bên ngoài quốc hội Israel trong đêm 9/12, phản đối liên minh của Gadi Eisenkot.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/bieu-tinh-truoc-quoc-hoi-israel-phan-doi-lat-ghe-ong-netanyahu-5154422.html",
+   "publishedAt": "2026-12-10T00:48:26.000Z"
+  },
+  {
+   "id": "r145",
+   "category": "the-gioi",
+   "title": "Giám đốc FBI 'âm thầm tới Moskva'",
+   "summary": "Giám đốc FBI Kash Patel gần đây đã thực hiện chuyến thăm không báo trước tới Moskva, lần đầu tiên kể từ năm 2013, truyền thông Mỹ đưa tin.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/giam-doc-fbi-am-tham-toi-moskva-5154420.html",
+   "publishedAt": "2026-12-10T00:13:08.000Z"
+  },
+  {
+   "id": "r146",
+   "category": "the-gioi",
+   "title": "Tổng thống Colombia bị drone tập kích hụt",
+   "summary": "Trực thăng của Tổng thống Colombia Espriella bị drone tấn công khi ông đang thị sát ở miền nam đất nước, khiến một người thiệt mạng và một người bị thương nặng.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tong-thong-colombia-bi-drone-tap-kich-hut-5154417.html",
+   "publishedAt": "2026-12-09T23:54:29.000Z"
+  },
+  {
+   "id": "r147",
+   "category": "the-gioi",
+   "title": "Sống chông chênh ở Syria hai năm sau khi chính quyền Assad sụp đổ",
+   "summary": "Người dân Syria thời kỳ hậu Assad vẫn tin tưởng về tương lai, nhưng thực tế nghèo đói, bất ổn và khủng hoảng kinh tế đang bào mòn dần hy vọng của họ.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/song-chong-chenh-o-syria-hai-nam-sau-khi-chinh-quyen-assad-sup-do-5153985.html",
+   "publishedAt": "2026-12-09T22:00:00.000Z"
+  }
+ ],
+ "stats": {
+  "rawCollected": 576,
+  "afterDedupe": 485,
+  "legalDeepAnalyzed": 0,
+  "durationSec": 7
+ }
+}
