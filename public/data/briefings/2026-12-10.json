@@ -2,68 +2,84 @@
  "date": "2026-12-10",
  "generatedAt": "2026-12-10T01:32:10.432Z",
  "publishAt": "2026-12-10T02:00:00.000Z",
- "aiProvider": "none",
+ "aiProvider": "claude-task",
  "kpis": {
-  "totalNewDocs": 2,
+  "totalNewDocs": 1,
   "xpxdHoanCong": 0,
   "gcn": 0,
   "tieuChuan": 0,
-  "gpmb": 1,
+  "gpmb": 0,
   "nhaO": 1,
   "totalNews": 30
  },
  "legalDocuments": [
   {
-   "id": "doc-1",
-   "docNumber": "Luật sư đề nghị trả hồ sơ để điều tra Shark Thủy 'đang để ng",
-   "title": "Luật sư đề nghị trả hồ sơ để điều tra Shark Thủy 'đang để ngàn tỉ ở đâu'",
-   "docType": "Luật",
-   "issuer": "—",
-   "issueDate": "2026-12-09",
-   "effectiveDate": null,
-   "status": "moi-ban-hanh",
-   "isHot": false,
-   "pillars": [
-    "gpmb"
-   ],
-   "summary": "Luật sư đề nghị trả hồ sơ để điều tra hàng ngàn tỉ đồng mà Shark Thủy cùng đồng phạm chiếm đoạt hiện đang ở đâu, từ đó truy thu, bồi thường cho bị hại.",
-   "impactBullets": [
-    "Luật sư đề nghị trả hồ sơ để điều tra hàng ngàn tỉ đồng mà Shark Thủy cùng đồng phạm chiếm đoạt hiện đang ở đâu, từ đó truy thu, bồi thường "
-   ],
-   "relatedDocs": [],
-   "affectedSubjects": [],
-   "comparisons": [],
-   "actionItems": [],
-   "keyQuotes": [],
-   "sourceName": "Thanh Niên",
-   "sourceUrl": "https://thanhnien.vn/luat-su-de-nghi-tra-ho-so-de-dieu-tra-shark-thuy-dang-de-ngan-ti-o-dau-185261209142356657.htm",
-   "enriched": false
-  },
-  {
    "id": "doc-2",
-   "docNumber": "Luật Nhà ở sửa đổi mở rộng dư địa khai thác căn hộ: Thêm giá",
-   "title": "Luật Nhà ở sửa đổi mở rộng dư địa khai thác căn hộ: Thêm giá trị cho bất động sản đô thị",
+   "docNumber": "56/2026/QH16",
+   "title": "Luật Nhà ở năm 2026 (sửa đổi) — điểm mới về thời hạn sử dụng chung cư và khai thác căn hộ",
    "docType": "Luật",
-   "issuer": "—",
-   "issueDate": "2026-12-09",
-   "effectiveDate": null,
-   "status": "moi-ban-hanh",
+   "issuer": "Quốc hội khóa XVI",
+   "issueDate": "2026-11-21",
+   "effectiveDate": "2027-07-01",
+   "status": "sap-hieu-luc",
    "isHot": false,
    "pillars": [
     "nha-o"
    ],
-   "summary": "VTV.vn - Luật Nhà ở sửa đổi mở rộng quyền cho thuê căn hộ chung cư để lưu trú, mở ra cơ hội khai thác tài sản tại các đô thị.",
+   "summary": "Luật Nhà ở (sửa đổi) gồm 13 chương, 129 điều, được Quốc hội thông qua sáng 21/11/2026 (467/485 đại biểu tán thành), hiệu lực 01/7/2027. Theo báo chí, luật tách thời hạn sử dụng nhà chung cư (tuổi thọ công trình) khỏi quyền sở hữu căn hộ: hết thời hạn thiết kế thì kiểm định, còn an toàn được tiếp tục sử dụng, chỉ phá dỡ khi không thể gia cố, cải tạo. Luật cũng mở rộng quyền cho thuê căn hộ để lưu trú, giao UBND cấp tỉnh quyết định tỷ lệ đất ở dự án thương mại dành cho nhà ở cho thuê/NOXH, cho phép bán lại NOXH sau 5 năm cho đúng đối tượng mà không nộp tiền sử dụng đất. Phiếu ngày 06/12 đã giới thiệu luật; nội dung dưới đây bổ sung theo bài VTV 08/12 và báo chí, cần đối chiếu toàn văn.",
    "impactBullets": [
-    "VTV.vn - Luật Nhà ở sửa đổi mở rộng quyền cho thuê căn hộ chung cư để lưu trú, mở ra cơ hội khai thác tài sản tại các đô thị."
+    "Chung cư hết niên hạn thiết kế: kiểm định, còn an toàn thì tiếp tục sử dụng",
+    "Cải tạo chung cư: nhà trước 1994 chọn bồi thường bằng nhà TĐC, NOXH, tiền hoặc đất",
+    "Hiệu lực 01/7/2027 — hồ sơ hiện hành vẫn theo Luật Nhà ở 2023"
    ],
-   "relatedDocs": [],
-   "affectedSubjects": [],
-   "comparisons": [],
-   "actionItems": [],
+   "relatedDocs": [
+    {
+     "docNumber": "27/2023/QH15",
+     "relation": "thay-the",
+     "note": "Luật Nhà ở 2023 — cần đối chiếu điều khoản thi hành"
+    }
+   ],
+   "affectedSubjects": [
+    "Chủ sở hữu căn hộ chung cư cũ tại TP.HCM",
+    "Chủ đầu tư dự án nhà ở thương mại, NOXH",
+    "Ban quản trị, đơn vị quản lý vận hành nhà chung cư",
+    "Người mua/bán lại nhà ở xã hội"
+   ],
+   "comparisons": [
+    {
+     "topic": "Thời hạn sử dụng nhà chung cư",
+     "oldRule": "Chưa xác định từ nội dung văn bản",
+     "newRule": "Xác định theo thời hạn sử dụng công trình; hết hạn thì kiểm định, còn an toàn được tiếp tục sử dụng, chỉ phá dỡ khi không thể gia cố, cải tạo (theo báo chí — cần đối chiếu điều khoản)",
+     "article": null
+    },
+    {
+     "topic": "Bán lại nhà ở xã hội",
+     "oldRule": "Chưa xác định từ nội dung văn bản",
+     "newRule": "Sau 5 năm được bán lại cho đúng đối tượng NOXH, giá do các bên thỏa thuận, không phải nộp tiền sử dụng đất",
+     "article": null
+    },
+    {
+     "topic": "Quỹ đất nhà ở cho thuê/NOXH trong dự án thương mại",
+     "oldRule": "Chưa xác định từ nội dung văn bản",
+     "newRule": "UBND cấp tỉnh quyết định việc chủ đầu tư phải dành một phần diện tích đất ở; Chính phủ quy định quy mô dự án và tỷ lệ",
+     "article": null
+    }
+   ],
+   "actionItems": [
+    {
+     "action": "Lấy toàn văn luật để đối chiếu điều khoản về chung cư hết niên hạn, cải tạo – xây dựng lại chung cư cũ",
+     "target": "Bộ phận pháp chế / tư vấn hồ sơ"
+    },
+    {
+     "action": "Theo dõi nghị định hướng dẫn và quyết định của UBND TP về tỷ lệ đất ở dành cho nhà ở cho thuê/NOXH",
+     "target": "Chủ đầu tư dự án nhà ở",
+     "deadline": "2027-07-01"
+    }
+   ],
    "keyQuotes": [],
-   "sourceName": "VTV",
+   "sourceName": "VTV; Báo Xây dựng; LuatVietnam",
    "sourceUrl": "https://vtv.vn/luat-nha-o-sua-doi-mo-rong-du-dia-khai-thac-can-ho-them-gia-tri-cho-bat-dong-san-do-thi-100261208172017665.htm",
-   "enriched": false
+   "enriched": true
   }
  ],
  "analyses": [
@@ -71,14 +87,74 @@
    "id": "an-1",
    "kind": "chi-dao",
    "pillars": [
-    "nha-o"
+    "gpmb",
+    "gcn"
    ],
    "title": "Chủ tịch UBND TP.HCM Lê Quốc Phong: Năm 2027 phấn đấu tăng trưởng ít nhất 10,4%, gỡ vướng 415 dự án",
-   "summary": "Trong ngày làm việc thứ hai (9-12) kỳ họp thứ tám HĐND TP.HCM, Ủy viên Trung ương Đảng, Phó Bí thư Thành ủy, Chủ tịch UBND TP.HCM Lê Quốc Phong đã làm rõ thêm nhiều vấn đề liên quan đến nội dung mà các đại biểu đã thảo luận.",
-   "keyPoints": [],
+   "summary": "Chiều 9/12 tại Kỳ họp thứ 8 HĐND TP.HCM, Chủ tịch UBND TP Lê Quốc Phong giải trình các vấn đề đại biểu nêu, đặt mục tiêu tăng trưởng năm 2027 ít nhất 10,4% và tiếp tục gỡ vướng cho 415 dự án. Đối với người làm hồ sơ, việc gỡ vướng dự án gắn trực tiếp với tiến độ GPMB, giao đất và cấp GCN cho người mua nhà trong dự án.",
+   "keyPoints": [
+    "Mục tiêu tăng trưởng 2027: ít nhất 10,4%",
+    "Tiếp tục tháo gỡ vướng mắc cho 415 dự án",
+    "Chi tiết giải pháp từng nhóm dự án: cần đọc bài gốc"
+   ],
    "sourceName": "Tuổi Trẻ",
    "sourceUrl": "https://tuoitre.vn/chu-tich-ubnd-tphcm-le-quoc-phong-nam-2027-phan-dau-tang-truong-it-nhat-104-go-vuong-415-du-an-100261209123207596.htm",
    "publishedAt": "2026-12-09T06:40:00.000Z"
+  },
+  {
+   "id": "an-2",
+   "kind": "tin-nong",
+   "pillars": [
+    "gpmb"
+   ],
+   "title": "HĐND TP.HCM thông qua danh mục 40 công trình, dự án phải thu hồi đất năm 2026 (đợt 4)",
+   "summary": "Chiều 9/12, HĐND TP.HCM thông qua danh mục 40 công trình, dự án phải thu hồi đất vì lợi ích quốc gia, công cộng (đợt 4 năm 2026), tổng khoảng 2.211 ha. 35 dự án vốn ngân sách (~236 ha, phần lớn là giao thông), 5 dự án vốn ngoài ngân sách (~1.975 ha, chủ yếu khu Cái Mép Hạ). Cùng phiên, HĐND thông qua đợt 3 danh mục 23 khu đất thí điểm nhà ở thương mại theo NQ 171/2024/QH15 (hơn 407.000 m²). Số hiệu nghị quyết chưa công bố — cần đối chiếu khi đăng công báo.",
+   "keyPoints": [
+    "40 dự án, ~2.211 ha thu hồi đất (đợt 4/2026)",
+    "35 dự án vốn ngân sách ~236 ha: 25 giao thông, 3 giáo dục, 2 thủy lợi…",
+    "Cái Mép Hạ (khu thương mại tự do) hơn 1.942 ha",
+    "23 khu đất thí điểm nhà ở thương mại theo NQ 171/2024/QH15, ~91.100 m² đất lúa chuyển mục đích",
+    "Số hiệu NQ: chưa công bố, cần đối chiếu"
+   ],
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tphcm-thong-qua-danh-muc-40-cong-trinh-du-an-phai-thu-hoi-dat-vi-loi-ich-quoc-gia-cong-cong-100261209152453917.htm",
+   "publishedAt": "2026-12-09T10:16:00.000Z"
+  },
+  {
+   "id": "an-3",
+   "kind": "chi-dao",
+   "pillars": [
+    "gcn"
+   ],
+   "title": "Sở NN&MT TP.HCM nghiên cứu nới điều kiện tách thửa thửa đất hỗn hợp",
+   "summary": "Tại thảo luận tổ Kỳ họp thứ 8 (8/12), đại biểu phản ánh thửa có cả đất ở và đất nông nghiệp phải đồng thời đạt diện tích tối thiểu cả hai loại mới được tách (đất ở 36–100 m², đất nông nghiệp 500–1.000 m² tùy khu vực), khiến nhiều hồ sơ tặng cho, thừa kế bị chặn. Giám đốc Sở NN&MT Nguyễn Toàn Thắng cho biết có thể sửa theo hướng chỉ cần đáp ứng một trong hai loại đất, kèm khảo sát tại xã và biện pháp chống phân lô. Đây mới là định hướng, quy định hiện hành (QĐ 67/2026/QĐ-UBND) chưa thay đổi.",
+   "keyPoints": [
+    "Vướng: thửa hỗn hợp phải đạt đồng thời 2 điều kiện diện tích tối thiểu",
+    "Hướng sửa: đạt một trong hai loại đất là được tách",
+    "Chống lợi dụng tách thửa để phân lô bán nền",
+    "Đồng thời phản ánh khu dân cư tự phát Bình Dương cũ chưa được cấp GCN",
+    "Chưa có văn bản sửa đổi — hồ sơ hiện vẫn theo QĐ 67/2026/QĐ-UBND"
+   ],
+   "sourceName": "SGGP Đầu tư Tài chính",
+   "sourceUrl": "https://dttc.sggp.org.vn/vuong-mac-trong-tach-thua-se-nghien-cuu-chinh-sua-post139965.html",
+   "publishedAt": "2026-12-08T10:00:00.000Z"
+  },
+  {
+   "id": "an-4",
+   "kind": "chi-dao",
+   "pillars": [
+    "gcn"
+   ],
+   "title": "TP.HCM đặt mục tiêu gỡ vướng sổ hồng cho khoảng 69.000 căn hộ trong năm 2027",
+   "summary": "Theo Giám đốc Sở NN&MT TP.HCM, năm tới thành phố tập trung tháo gỡ cấp GCN cho khoảng 69.000 căn hộ thuộc 85 dự án. Đây là nhóm hồ sơ tồn đọng lớn; đơn vị làm hồ sơ cấp GCN cho người mua nhà dự án nên theo dõi danh sách dự án được gỡ vướng và văn bản hướng dẫn kèm theo.",
+   "keyPoints": [
+    "~69.000 căn hộ, 85 dự án",
+    "Thời gian: năm 2027",
+    "Chờ văn bản hướng dẫn cụ thể của UBND TP/Sở NN&MT"
+   ],
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tp-hcm-se-giai-quyet-so-hong-cho-69-000-can-ho-trong-nam-toi-5154076.html",
+   "publishedAt": "2026-12-09T08:31:39.000Z"
   }
  ],
  "news": [
@@ -358,5 +434,7 @@
   "afterDedupe": 485,
   "legalDeepAnalyzed": 0,
   "durationSec": 7
- }
+ },
+ "editorNote": "Tâm điểm hôm nay: không có văn bản QPPL mới thuộc 6 trụ cột trong 48h qua (Công báo TP mới nhất vẫn là QĐ 102/2026/QĐ-UBND ngày 20/11 về công trình miễn GPXD). HĐND TP bế mạc Kỳ họp thứ 8 ngày 9/12 với hơn 100 nghị quyết — trong đó danh mục 40 dự án thu hồi đất (~2.211 ha) — nhưng số hiệu chưa đăng; theo dõi Công báo để cập nhật, nhất là nghị quyết bồi thường nhà đất giấy tay và hướng nới tách thửa đất hỗn hợp.",
+ "enrichedAt": "2026-12-10T01:50:47.817231Z"
 }
