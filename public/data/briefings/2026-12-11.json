@@ -2,7 +2,7 @@
  "date": "2026-12-11",
  "generatedAt": "2026-12-11T01:32:25.836Z",
  "publishAt": "2026-12-11T02:00:00.000Z",
- "aiProvider": "none",
+ "aiProvider": "claude-task",
  "kpis": {
   "totalNewDocs": 0,
   "xpxdHoanCong": 0,
@@ -16,42 +16,41 @@
  "analyses": [
   {
    "id": "an-1",
-   "kind": "phan-tich",
+   "kind": "chi-dao",
    "pillars": [
+    "gcn",
     "nha-o"
    ],
-   "title": "Người phụ nữ 5 lần chuyển 38 triệu đồng để gặp bạn trai qua mạng",
-   "summary": "Bị dụ tham gia chương trình ghép đôi trên mạng, người phụ nữ 65 tuổi chuyển 38 triệu đồng phí bốc thăm và suýt mất thêm 50 triệu đồng.",
-   "keyPoints": [],
-   "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/nguoi-phu-nu-5-lan-chuyen-38-trieu-dong-de-gap-ban-trai-qua-mang-5154812.html",
-   "publishedAt": "2026-12-10T15:21:56.000Z"
+   "title": "TP.HCM xem xét nới điều kiện tách thửa đất có phần đất ở và đất nông nghiệp",
+   "summary": "Tại tổ thảo luận Kỳ họp thứ 8 HĐND TP, Giám đốc Sở Nông nghiệp và Môi trường cho biết TP đang xem xét cho tách thửa khi chỉ cần phần đất ở hoặc phần đất nông nghiệp đạt diện tích tối thiểu, thay vì cả hai như hiện nay. Đối tượng sửa là Quyết định 67/2026/QĐ-UBND (ký 28/8). Sở cũng tính gộp ba quyết định tách thửa của TP.HCM, Bình Dương, Bà Rịa – Vũng Tàu cũ thành một quy định thống nhất. Hiện mới ở bước tổng hợp ý kiến, chưa có dự thảo hay mốc hiệu lực.",
+   "keyPoints": [
+    "Đề xuất: chỉ cần phần đất ở HOẶC phần đất nông nghiệp đạt diện tích tối thiểu là được tách thửa",
+    "Văn bản dự kiến sửa: QĐ 67/2026/QĐ-UBND ngày 28/8/2026",
+    "Hướng gộp 3 quyết định tách thửa (TP.HCM, Bình Dương, BR-VT cũ) thành 1",
+    "Sở NN&MT đang tổng hợp ý kiến — chưa có dự thảo, chưa có ngày hiệu lực",
+    "Hồ sơ tách thửa đất hỗn hợp đang vướng: theo dõi, chưa nên hứa hẹn với khách"
+   ],
+   "sourceName": "Tiền Phong",
+   "sourceUrl": "https://tienphong.vn/tphcm-xem-xet-noi-dieu-kien-tach-thua-dat-post1901507.tpo",
+   "publishedAt": "2026-12-09T07:27:00.000Z"
   },
   {
    "id": "an-2",
-   "kind": "phan-tich",
+   "kind": "chi-dao",
    "pillars": [
     "gpmb"
    ],
-   "title": "Vụ đòi bồi thường vì bị cắt nước: Cư dân bất ngờ thua ở phúc thẩm",
-   "summary": "Cấp sơ thẩm tuyên bà Trang được bồi thường 131 triệu đồng vì bị Ban quản trị cắt nước sinh hoạt, song bất ngờ thua ở phúc thẩm khi tòa xác định bị đơn làm đúng quy định.",
-   "keyPoints": [],
-   "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/vu-doi-boi-thuong-vi-bi-cat-nuoc-cu-dan-bat-ngo-thua-o-phuc-tham-5154607.html",
-   "publishedAt": "2026-12-10T06:49:25.000Z"
-  },
-  {
-   "id": "an-3",
-   "kind": "phan-tich",
-   "pillars": [
-    "nha-o"
+   "title": "TP.HCM áp dụng 'luồng xanh' đẩy nhanh di dời 40.700 nhà trên, ven kênh rạch",
+   "summary": "TP.HCM đặt mục tiêu trong năm 2027 hoàn thành di dời hơn 12.500 nhà thuộc đề án di dời hơn 40.700 nhà trên và ven kênh rạch. Nhiều giải pháp 'luồng xanh' được đưa ra để rút ngắn thủ tục pháp lý, giải phóng mặt bằng và tạo quỹ nhà tái định cư. Khối lượng hồ sơ bồi thường, xác nhận nguồn gốc đất cho nhà ven kênh tại các phường sẽ tăng mạnh trong 2027.",
+   "keyPoints": [
+    "Mục tiêu 2027: di dời xong hơn 12.500 nhà",
+    "Tổng đề án: hơn 40.700 nhà trên/ven kênh rạch",
+    "'Luồng xanh' cho thủ tục pháp lý, GPMB và tạo quỹ nhà tái định cư",
+    "Chưa nêu số hiệu văn bản chỉ đạo — cần đối chiếu khi UBND TP ban hành"
    ],
-   "title": "Kết luận 134-KL/TW: Không tự đặt thêm tiêu chuẩn, điều kiện, thủ tục kết nạp Đảng",
-   "summary": "Kết luận 134-KL/TW: Không tự đặt thêm tiêu chuẩn, điều kiện, thủ tục kết nạp Đảng",
-   "keyPoints": [],
-   "sourceName": "LuatVietnam — Văn bản mới",
-   "sourceUrl": "https://luatvietnam.vn/tin-van-ban-moi/ket-luan-134-kl-tw-khong-tu-dat-them-tieu-chuan-dieu-kien-thu-tuc-ket-nap-dang-186-117061-article.html",
-   "publishedAt": null
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tphcm-nhieu-giai-phap-luong-xanh-de-day-nhanh-di-doi-40700-nha-ven-kenh-rach-100261210180748604.htm",
+   "publishedAt": "2026-12-10T11:31:00.000Z"
   }
  ],
  "news": [
@@ -331,5 +330,7 @@
   "afterDedupe": 326,
   "legalDeepAnalyzed": 0,
   "durationSec": 23
- }
+ },
+ "editorNote": "Tâm điểm hôm nay: không có văn bản QPPL mới thuộc 6 trụ cột trong 48h qua (nghị quyết Kỳ họp thứ 8 HĐND TP vẫn chưa đăng Công báo). Đáng chú ý: Sở NN&MT đang xem xét sửa QĐ 67/2026/QĐ-UBND theo hướng chỉ cần phần đất ở hoặc phần nông nghiệp đạt diện tích tối thiểu là được tách thửa, và TP đẩy 'luồng xanh' di dời 12.500 nhà ven kênh trong 2027 — chuẩn bị khối lượng hồ sơ bồi thường lớn.",
+ "enrichedAt": "2026-12-11T01:42:54Z"
 }
