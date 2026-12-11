@@ -1,0 +1,335 @@
+{
+ "date": "2026-12-11",
+ "generatedAt": "2026-12-11T01:32:25.836Z",
+ "publishAt": "2026-12-11T02:00:00.000Z",
+ "aiProvider": "none",
+ "kpis": {
+  "totalNewDocs": 0,
+  "xpxdHoanCong": 0,
+  "gcn": 0,
+  "tieuChuan": 0,
+  "gpmb": 0,
+  "nhaO": 0,
+  "totalNews": 30
+ },
+ "legalDocuments": [],
+ "analyses": [
+  {
+   "id": "an-1",
+   "kind": "phan-tich",
+   "pillars": [
+    "nha-o"
+   ],
+   "title": "Người phụ nữ 5 lần chuyển 38 triệu đồng để gặp bạn trai qua mạng",
+   "summary": "Bị dụ tham gia chương trình ghép đôi trên mạng, người phụ nữ 65 tuổi chuyển 38 triệu đồng phí bốc thăm và suýt mất thêm 50 triệu đồng.",
+   "keyPoints": [],
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nguoi-phu-nu-5-lan-chuyen-38-trieu-dong-de-gap-ban-trai-qua-mang-5154812.html",
+   "publishedAt": "2026-12-10T15:21:56.000Z"
+  },
+  {
+   "id": "an-2",
+   "kind": "phan-tich",
+   "pillars": [
+    "gpmb"
+   ],
+   "title": "Vụ đòi bồi thường vì bị cắt nước: Cư dân bất ngờ thua ở phúc thẩm",
+   "summary": "Cấp sơ thẩm tuyên bà Trang được bồi thường 131 triệu đồng vì bị Ban quản trị cắt nước sinh hoạt, song bất ngờ thua ở phúc thẩm khi tòa xác định bị đơn làm đúng quy định.",
+   "keyPoints": [],
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/vu-doi-boi-thuong-vi-bi-cat-nuoc-cu-dan-bat-ngo-thua-o-phuc-tham-5154607.html",
+   "publishedAt": "2026-12-10T06:49:25.000Z"
+  },
+  {
+   "id": "an-3",
+   "kind": "phan-tich",
+   "pillars": [
+    "nha-o"
+   ],
+   "title": "Kết luận 134-KL/TW: Không tự đặt thêm tiêu chuẩn, điều kiện, thủ tục kết nạp Đảng",
+   "summary": "Kết luận 134-KL/TW: Không tự đặt thêm tiêu chuẩn, điều kiện, thủ tục kết nạp Đảng",
+   "keyPoints": [],
+   "sourceName": "LuatVietnam — Văn bản mới",
+   "sourceUrl": "https://luatvietnam.vn/tin-van-ban-moi/ket-luan-134-kl-tw-khong-tu-dat-them-tieu-chuan-dieu-kien-thu-tuc-ket-nap-dang-186-117061-article.html",
+   "publishedAt": null
+  }
+ ],
+ "news": [
+  {
+   "id": "r26",
+   "category": "kinh-te",
+   "title": "Giá USD ngân hàng đảo chiều tăng khi Fed nâng lãi suất",
+   "summary": "Sau nhiều phiên giảm liên tiếp từ khi lập kỷ lục, giá USD hôm nay đảo chiều tăng theo quyết định nâng lãi suất thêm 25 điểm cơ bản của Cục Dự trữ Liên bang Mỹ (Fed).",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/gia-usd-ngan-hang-dao-chieu-tang-khi-fed-nang-lai-suat-5154704.html",
+   "publishedAt": "2026-12-10T08:54:52.000Z"
+  },
+  {
+   "id": "r29",
+   "category": "kinh-te",
+   "title": "Làn sóng IPO có thể mang về 47,5 tỷ USD cho chứng khoán Việt Nam",
+   "summary": "Theo SHS, chứng khoán có thể đón thêm các đợt IPO từ Long Châu, Highlands Coffee, Momo, Bách Hóa Xanh, WinMart… trong 2 năm tới, mang về 47,5 tỷ USD.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/lan-song-ipo-co-the-mang-ve-47-5-ty-usd-cho-chung-khoan-viet-nam-5154591.html",
+   "publishedAt": "2026-12-10T08:01:41.000Z"
+  },
+  {
+   "id": "r33",
+   "category": "kinh-te",
+   "title": "Cổ đông Nhật nhận hơn 500 tỷ đồng cổ tức từ Nhựa Tiền Phong sau 9 năm",
+   "summary": "Sau khi trở thành cổ đông lớn năm 2017, Sekisui Chemical nhận tổng cộng 543 tỷ đồng cổ tức tiền mặt từ Nhựa Tiền Phong, tính cả đợt sắp tới.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/co-dong-nhat-nhan-hon-500-ty-dong-co-tuc-tu-nhua-tien-phong-sau-9-nam-5154507.html",
+   "publishedAt": "2026-12-10T04:17:13.000Z"
+  },
+  {
+   "id": "r61",
+   "category": "the-gioi",
+   "title": "Chó robot Trung Quốc có thể xả 'mưa đạn' chống drone",
+   "summary": "Trung Quốc giới thiệu chó robot có biệt danh \"kẻ hủy diệt drone\" với tốc độ khai hỏa khoảng 150 viên đạn ghém mỗi phút.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/cho-robot-trung-quoc-co-the-xa-mua-dan-chong-drone-5154694.html",
+   "publishedAt": "2026-12-10T09:24:16.000Z"
+  },
+  {
+   "id": "r86",
+   "category": "bat-dong-san",
+   "title": "Chung cư Sông Cà Ty Phan Thiết có giá bán cao nhất gần 29 triệu đồng một m2",
+   "summary": "Tỉnh Lâm Đồng phê duyệt giá bán căn hộ tái định cư tại chung cư Sông Cà Ty Phan Thiết, cao nhất gần 28,85 triệu đồng mỗi m2; còn giá thuê từ 42.344 đồng.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/chung-cu-song-ca-ty-phan-thiet-co-gia-ban-cao-nhat-gan-29-trieu-dong-mot-m2-5154801.html",
+   "publishedAt": "2026-12-10T19:30:27.000Z"
+  },
+  {
+   "id": "r96",
+   "category": "cong-nghe",
+   "title": "Diễn giả quốc tế sẽ chia sẻ kinh nghiệm tạo 'kỳ lân' tại Techfest 2026",
+   "summary": "Techfest 2026 dự kiến quy tụ các nhà sáng lập doanh nghiệp tỷ USD, lãnh đạo startup công nghệ và nhà khoa học có kinh nghiệm thương mại hóa nghiên cứu, cùng thảo luận về hệ sinh thái khởi nghiệp.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/dien-gia-quoc-te-se-chia-se-kinh-nghiem-tao-ky-lan-tai-techfest-2026-5154131.html",
+   "publishedAt": "2026-12-10T10:00:00.000Z"
+  },
+  {
+   "id": "r113",
+   "category": "thoi-su",
+   "title": "Phó Thủ tướng Phạm Gia Túc yêu cầu huy động tối đa nguồn lực, đẩy nhanh 3 dự án trọng điểm phục vụ APEC 2027",
+   "summary": "Phó Thủ tướng thường trực Chính phủ Phạm Gia Túc yêu cầu tập trung tháo gỡ vướng mắc, huy động tối đa nguồn lực để đẩy nhanh tiến độ sân bay Gia Bình, tuyến đường kết nối và vành đai 4, bảo đảm điều kiện khai thác phục v",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/pho-thu-tuong-pham-gia-tuc-yeu-cau-huy-dong-toi-da-nguon-luc-day-nhanh-3-du-an-trong-diem-phuc-vu-apec-2027-100261210190121262.htm",
+   "publishedAt": "2026-12-10T12:26:00.000Z"
+  },
+  {
+   "id": "r117",
+   "category": "thoi-su",
+   "title": "TP.HCM: Nhiều giải pháp ‘luồng xanh’ để đẩy nhanh di dời 40.700 nhà ven kênh rạch",
+   "summary": "Trong năm 2027, TP.HCM sẽ hoàn thành di dời hơn 12.500 nhà trong đề án di dời hơn 40.700 nhà trên, ven kênh rạch. Nhiều giải pháp “luồng xanh” được đưa ra để đẩy nhanh thủ tục pháp lý, giải phóng mặt bằng và tạo quỹ nhà ",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tphcm-nhieu-giai-phap-luong-xanh-de-day-nhanh-di-doi-40700-nha-ven-kenh-rach-100261210180748604.htm",
+   "publishedAt": "2026-12-10T11:31:00.000Z"
+  },
+  {
+   "id": "r124",
+   "category": "thoi-su",
+   "title": "Nghệ An có thêm điểm du lịch Khu lưu niệm Bác Hồ về thăm Vĩnh Thành",
+   "summary": "Kỷ niệm 65 năm ngày Chủ tịch Hồ Chí Minh về thăm Vĩnh Thành (10-12-1961 - 10-12-2026), xã Hợp Minh (Nghệ An) tổ chức lễ kỷ niệm và đón nhận quyết định công nhận Khu lưu niệm Bác Hồ về thăm Vĩnh Thành là điểm du lịch cấp ",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/nghe-an-co-them-diem-du-lich-khu-luu-niem-bac-ho-ve-tham-vinh-thanh-100261210144410475.htm",
+   "publishedAt": "2026-12-10T09:04:00.000Z"
+  },
+  {
+   "id": "r130",
+   "category": "thoi-su",
+   "title": "Vì sao nên lắp thiết bị cảnh báo rò rỉ khí gas?",
+   "summary": "Từ thực tế kiểm tra các cơ sở kinh doanh gas, lực lượng cảnh sát phòng cháy chữa cháy khuyến cáo người dân, doanh nghiệp chủ động lắp đặt thiết bị cảnh báo rò rỉ khí gas để phát hiện sớm nguy cơ, kịp thời xử lý, phòng ng",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/vi-sao-nen-lap-thiet-bi-canh-bao-ro-ri-khi-gas-100261210132213073.htm",
+   "publishedAt": "2026-12-10T08:13:00.000Z"
+  },
+  {
+   "id": "r138",
+   "category": "thoi-su",
+   "title": "Phường Đông Hòa khởi công 3 công trình giao thông hơn 373 tỉ đồng",
+   "summary": "Phường Đông Hòa (TP.HCM) khởi công 3 công trình giao thông với tổng mức đầu tư hơn 373 tỉ đồng, đồng thời khánh thành công viên, tiểu cảnh tạo thêm không gian vui chơi, rèn luyện sức khỏe cho người dân.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/phuong-dong-hoa-khoi-cong-3-cong-trinh-giao-thong-hon-373-ti-dong-100261210132220255.htm",
+   "publishedAt": "2026-12-10T06:57:00.000Z"
+  },
+  {
+   "id": "r142",
+   "category": "thoi-su",
+   "title": "Chủ tịch Quảng Ngãi: Chuyển cách làm khu tái định cư thành khu đô thị tái định cư",
+   "summary": "Chủ tịch UBND tỉnh Quảng Ngãi Nguyễn Đức Tâm yêu cầu năm 2027 phải tăng tốc ngay từ ngày 1-1, chấm dứt tình trạng né tránh, đùn đẩy, sợ sai. Người đứng đầu không hoàn thành nhiệm vụ phải kiểm điểm, giải trình, trường hợp",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/chu-tich-quang-ngai-chuyen-cach-lam-khu-tai-dinh-cu-thanh-khu-do-thi-tai-dinh-cu-100261210115933193.htm",
+   "publishedAt": "2026-12-10T06:18:00.000Z"
+  },
+  {
+   "id": "r164",
+   "category": "kinh-te",
+   "title": "Tân Sơn Nhất lắp thêm cổng tự động, hướng tới thu thập sinh trắc học khách nước ngoài",
+   "summary": "Các cổng autogate mới dự kiến vận hành từ quý 2-2027. Đến quý 4-2027, sân bay hướng tới thu thập trực tiếp dữ liệu sinh trắc học người nước ngoài xuất, nhập cảnh.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tan-son-nhat-lap-them-cong-tu-dong-huong-toi-thu-thap-sinh-trac-hoc-khach-nuoc-ngoai-100261210173418223.htm",
+   "publishedAt": "2026-12-10T11:00:00.000Z"
+  },
+  {
+   "id": "r170",
+   "category": "kinh-te",
+   "title": "Đà Nẵng tăng thêm 30.000 tỉ vốn đầu tư công, trong đó có làm cầu qua sông Hàn",
+   "summary": "HĐND TP Đà Nẵng thống nhất điều chỉnh tăng 30.000 tỉ đồng kế hoạch đầu tư công trung hạn từ nguồn ngân sách địa phương giai đoạn 2026 - 2030.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/da-nang-tang-them-30000-ti-von-dau-tu-cong-trong-do-co-lam-cau-qua-song-han-100261210164624178.htm",
+   "publishedAt": "2026-12-10T10:12:00.000Z"
+  },
+  {
+   "id": "r180",
+   "category": "kinh-te",
+   "title": "Khối tài sản một đại gia Việt tăng hơn 5.400 tỉ đồng sau 2 ngày",
+   "summary": "Nhờ cổ phiếu KSF tăng mạnh hai phiên liên tiếp, giá trị tài sản cổ phiếu của ông Đỗ Anh Tuấn - Chủ tịch Sunshine, tăng thêm hơn 5.400 tỉ đồng, đưa giá trị riêng lượng cổ phiếu KSF mà doanh nhân này nắm giữ lên khoảng 41.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/khoi-tai-san-mot-dai-gia-viet-tang-hon-5400-ti-dong-sau-2-ngay-1002612101429292.htm",
+   "publishedAt": "2026-12-10T07:44:00.000Z"
+  },
+  {
+   "id": "r46",
+   "category": "the-gioi",
+   "title": "'Giấc mơ Mỹ' dang dở của đầu bếp gốc Hoa bị nhóm thiếu niên đánh chết",
+   "summary": "Trước khi bị nhóm thiếu niên tấn công dẫn đến tử vong, Jie Cai Liang gây ấn tượng với bạn bè và đồng nghiệp vì luôn nỗ lực để mở nhà hàng ở Mỹ.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/giac-mo-my-dang-do-cua-dau-bep-goc-hoa-bi-nhom-thieu-nien-danh-chet-5154714.html",
+   "publishedAt": "2026-12-11T01:00:00.000Z"
+  },
+  {
+   "id": "r47",
+   "category": "the-gioi",
+   "title": "Ông Trump muốn thiếu niên 13 tuổi đánh chết đầu bếp gốc Hoa phải ngồi tù chung thân",
+   "summary": "Ông Trump kêu gọi cải cách tư pháp, cho rằng nghi phạm nhỏ tuổi nhất trong vụ đầu bếp gốc Hoa bị sát hại cần phải bị giam \"cho đến hết đời\".",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ong-trump-muon-thieu-nien-13-tuoi-danh-chet-dau-bep-goc-hoa-phai-ngoi-tu-chung-than-5154849.html",
+   "publishedAt": "2026-12-11T00:58:20.000Z"
+  },
+  {
+   "id": "r48",
+   "category": "the-gioi",
+   "title": "Ứng viên dẫn đầu cuộc đua tổng thống Pháp từ bỏ học tiếng Anh",
+   "summary": "Bà Le Pen, người dẫn đầu cuộc đua vào ghế tổng thống Pháp, nói đã từ bỏ nỗ lực học tiếng Anh, khiến chính trị gia này bị chỉ trích.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ung-vien-dan-dau-cuoc-dua-tong-thong-phap-tu-bo-hoc-tieng-anh-5154823.html",
+   "publishedAt": "2026-12-11T00:46:16.000Z"
+  },
+  {
+   "id": "r49",
+   "category": "the-gioi",
+   "title": "Nghị sĩ Mỹ chỉ trích 'thảm họa phản gián' sau phiên điều trần kín với Jensen Huang",
+   "summary": "Nhiều thành viên Ủy ban Tình báo Hạ viện bày tỏ thất vọng sau gần ba giờ chất vấn CEO Nvidia, cho rằng ông thiếu nhận thức về an ninh quốc gia.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nghi-si-my-chi-trich-tham-hoa-phan-gian-sau-phien-dieu-tran-kin-voi-jensen-huang-5154848.html",
+   "publishedAt": "2026-12-11T00:23:46.000Z"
+  },
+  {
+   "id": "r50",
+   "category": "the-gioi",
+   "title": "Đối thủ của ông Netanyahu trở thành tân Thủ tướng Israel",
+   "summary": "Ông Eisenkot trở thành Thủ tướng Israel mới thay ông Netanyahu, sau khi chính phủ của ông vượt qua cuộc bỏ phiếu tín nhiệm ở quốc hội.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/doi-thu-cua-ong-netanyahu-tro-thanh-tan-thu-tuong-israel-5154847.html",
+   "publishedAt": "2026-12-10T23:05:05.000Z"
+  },
+  {
+   "id": "r84",
+   "category": "bat-dong-san",
+   "title": "Nhà phố mặt tiền TP HCM bị 'ép giá' mạnh",
+   "summary": "Nhiều chủ nhà mặt tiền TP HCM chấp nhận giảm giá hàng tỷ đồng sau nhiều tháng rao bán, song người mua vẫn chưa vội xuống tiền, thậm chí tiếp tục ép giá sâu.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nha-pho-mat-tien-tp-hcm-bi-ep-gia-manh-5153306.html",
+   "publishedAt": "2026-12-11T00:41:27.000Z"
+  },
+  {
+   "id": "r85",
+   "category": "bat-dong-san",
+   "title": "Biệt thự thiết kế 'phân nhánh' theo địa hình vườn cây",
+   "summary": "Từ nơi nghỉ dưỡng cuối tuần, căn biệt thự được cải tạo thành không gian sống lâu dài với hệ mái vòm đa sắc, bể bơi và vườn cây ăn quả.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/biet-thu-thiet-ke-phan-nhanh-theo-dia-hinh-vuon-cay-5154579.html",
+   "publishedAt": "2026-12-10T19:46:35.000Z"
+  },
+  {
+   "id": "r87",
+   "category": "bat-dong-san",
+   "title": "Chuyển dịch dòng người tạo dư địa cho Meyhomes Capiatal Phú Quốc",
+   "summary": "Dòng chuyên gia, doanh nhân, người lao động dự báo đến Phú Quốc sinh sống, làm việc từ sức bật APEC mở ra nhu cầu nhà ở lâu dài, tạo dư địa cho Meyhomes Capital Phú Quốc.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/chuyen-dich-dong-nguoi-tao-du-dia-cho-meyhomes-capiatal-phu-quoc-5154784.html",
+   "publishedAt": "2026-12-11T01:00:00.000Z"
+  },
+  {
+   "id": "r88",
+   "category": "bat-dong-san",
+   "title": "Công ty con Evergrande bị đòi nợ 180 tỷ USD",
+   "summary": "Hengda Real Estate thuộc Evergrande đã nhận được các yêu cầu đòi nợ với tổng giá trị 179,8 tỷ USD, theo Reuters.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/cong-ty-con-evergrande-bi-doi-no-180-ty-usd-5154711.html",
+   "publishedAt": "2026-12-10T10:03:46.000Z"
+  },
+  {
+   "id": "r89",
+   "category": "bat-dong-san",
+   "title": "Người mua vẫn khó tiếp cận nhà giá phù hợp vì lãi vay 16-18%",
+   "summary": "Lãi suất vay mua nhà thả nổi có nơi lên gần 16-18% mỗi năm, khiến người thu nhập trung bình khó tiếp cận nhà ở dù là phân khúc vừa túi tiền.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nguoi-mua-van-kho-tiep-can-nha-gia-phu-hop-vi-lai-vay-16-18-5154348.html",
+   "publishedAt": "2026-12-10T04:47:12.000Z"
+  },
+  {
+   "id": "r92",
+   "category": "cong-nghe",
+   "title": "Bắt chước con người - hướng phát triển robot sai lầm?",
+   "summary": "Nhiều chuyên gia cho rằng thiết kế robot hai chân, hai tay với bàn tay 5 ngón có thể gây ra nhiều rắc rối thay vì giúp tăng hiệu quả.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/bat-chuoc-con-nguoi-huong-phat-trien-robot-sai-lam-5154350.html",
+   "publishedAt": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "id": "r93",
+   "category": "cong-nghe",
+   "title": "Startup từ chối mức định giá 10 tỷ USD để phát triển AI an toàn",
+   "summary": "Công ty Magic (Mỹ) sa thải 1/3 nhân viên và từ chối khoản đầu tư giúp đạt mức định giá 10 tỷ USD để chuyển hướng phát triển AI an toàn.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/startup-tu-choi-muc-dinh-gia-10-ty-usd-de-phat-trien-ai-an-toan-5154628.html",
+   "publishedAt": "2026-12-10T22:00:00.000Z"
+  },
+  {
+   "id": "r94",
+   "category": "cong-nghe",
+   "title": "Startup Mỹ muốn 'biến đêm thành ngày' nhận bão chỉ trích",
+   "summary": "Kế hoạch sử dụng gương không gian để chiếu sáng Trái Đất vào ban đêm của công ty Reflect Orbital hứng làn sóng phản đối mạnh mẽ từ giới chuyên gia.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/startup-my-muon-bien-dem-thanh-ngay-nhan-bao-chi-trich-5153866.html",
+   "publishedAt": "2026-12-10T17:00:00.000Z"
+  },
+  {
+   "id": "r95",
+   "category": "cong-nghe",
+   "title": "Điều kiện để khóa Bitcoin có thể bị bẻ trong 21 giây",
+   "summary": "Thông qua mô phỏng, các nhà nghiên cứu ước tính mạng lưới 13 máy tính lượng tử tương lai có thể bẻ khóa Bitcoin trong 21 giây.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/dieu-kien-de-khoa-bitcoin-co-the-bi-be-trong-21-giay-5154748.html",
+   "publishedAt": "2026-12-10T11:32:13.000Z"
+  },
+  {
+   "id": "r97",
+   "category": "cong-nghe",
+   "title": "Tàu vũ trụ bay lâu nhất quanh Sao Hỏa ngừng hoạt động",
+   "summary": "NASA thông báo tàu quỹ đạo Mars Odyssey đột ngột kết thúc nhiệm vụ khoa học sau 25 năm hoạt động do sự cố kỹ thuật nghiêm trọng.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tau-vu-tru-bay-lau-nhat-quanh-sao-hoa-ngung-hoat-dong-5154697.html",
+   "publishedAt": "2026-12-10T09:39:36.000Z"
+  }
+ ],
+ "stats": {
+  "rawCollected": 394,
+  "afterDedupe": 326,
+  "legalDeepAnalyzed": 0,
+  "durationSec": 23
+ }
+}
