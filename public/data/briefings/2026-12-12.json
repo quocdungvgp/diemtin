@@ -1,0 +1,401 @@
+{
+ "date": "2026-12-12",
+ "generatedAt": "2026-12-12T01:32:24.683Z",
+ "publishAt": "2026-12-12T02:00:00.000Z",
+ "aiProvider": "none",
+ "kpis": {
+  "totalNewDocs": 1,
+  "xpxdHoanCong": 0,
+  "gcn": 0,
+  "tieuChuan": 1,
+  "gpmb": 0,
+  "nhaO": 0,
+  "totalNews": 30
+ },
+ "legalDocuments": [
+  {
+   "id": "doc-1",
+   "docNumber": "Luật Nhà ở mới thay đổi quy định về quyền sở hữu chỗ để ô tô",
+   "title": "Luật Nhà ở mới thay đổi quy định về quyền sở hữu chỗ để ô tô tại chung cư",
+   "docType": "Luật",
+   "issuer": "—",
+   "issueDate": "2026-12-11",
+   "effectiveDate": null,
+   "status": "moi-ban-hanh",
+   "isHot": false,
+   "pillars": [
+    "tieu-chuan"
+   ],
+   "summary": "Luật Nhà ở năm 2026 quy định chỗ để xe ô tô theo quy chuẩn kỹ thuật quốc gia thuộc quyền sở hữu chung của các chủ sở hữu nhà chung cư.",
+   "impactBullets": [
+    "Luật Nhà ở năm 2026 quy định chỗ để xe ô tô theo quy chuẩn kỹ thuật quốc gia thuộc quyền sở hữu chung của các chủ sở hữu nhà chung cư."
+   ],
+   "relatedDocs": [],
+   "affectedSubjects": [],
+   "comparisons": [],
+   "actionItems": [],
+   "keyQuotes": [],
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/luat-nha-o-moi-thay-doi-quy-dinh-ve-quyen-so-huu-cho-de-o-to-tai-chung-cu-188261211135206246.chn",
+   "enriched": false
+  }
+ ],
+ "analyses": [
+  {
+   "id": "an-1",
+   "kind": "phan-tich",
+   "pillars": [
+    "gpmb"
+   ],
+   "title": "Bị bắt vì phát tán video nhạy cảm của vợ cũ",
+   "summary": "Sau ly hôn, Y Qua Hlong, đăng ảnh nhạy cảm của vợ cũ lên mạng vì không được đáp ứng yêu cầu xin lỗi và bồi thường 200 triệu đồng theo phong tục.",
+   "keyPoints": [],
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/bi-bat-vi-phat-tan-video-nhay-cam-cua-vo-cu-5155032.html",
+   "publishedAt": "2026-12-11T06:37:08.000Z"
+  },
+  {
+   "id": "an-2",
+   "kind": "chi-dao",
+   "pillars": [
+    "nha-o"
+   ],
+   "title": "Chủ tịch UBND TP.HCM Lê Quốc Phong: Phường làm được, thành phố sẽ giao quyền tương xứng",
+   "summary": "Ủy viên Trung ương Đảng, Phó Bí thư Thành ủy, Chủ tịch UBND TP.HCM Lê Quốc Phong cho biết thành phố sẽ tiếp tục rà soát, giao thêm thẩm quyền cho phường, xã.",
+   "keyPoints": [],
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/chu-tich-ubnd-tphcm-le-quoc-phong-phuong-lam-duoc-thanh-pho-se-giao-quyen-tuong-xung-100261211132947112.htm",
+   "publishedAt": "2026-12-11T08:22:00.000Z"
+  },
+  {
+   "id": "an-3",
+   "kind": "phan-tich",
+   "pillars": [
+    "gcn"
+   ],
+   "title": "Văn bản hợp nhất 23/2026/VBHN-TT-BYT do Bộ Y tế ban hành hợp nhất Thông tư quy định cấp giấy chứng nhận lương y, giấy chứng nhận người có bài thuốc gia truyền, giấy chứng nhận người có phương pháp chữa bệnh gia truyền và kết hợp y học cổ truyền với y học hiện đại tại cơ sở khám bệnh, chữa bệnh",
+   "summary": "Văn bản hợp nhất 23/2026/VBHN-TT-BYT do Bộ Y tế ban hành hợp nhất Thông tư quy định cấp giấy chứng nhận lương y, giấy chứng nhận người có bài thuốc gia truyền, giấy chứng nhận người có phương pháp chữa bệnh gia truyền và kết hợp y học cổ truyền với y học hiện đại tại cơ sở khám bệnh, chữa bệnh Tổng quan Nội dung VB được hợp nhất Lược đồ Tải về",
+   "keyPoints": [],
+   "sourceName": "LuatVietnam — Văn bản mới",
+   "sourceUrl": "https://luatvietnam.vn/y-te/van-ban-hop-nhat-23-2026-vbhn-tt-byt-2026-cap-giay-chung-nhan-luong-y-va-bai-thuoc-gia-truyen-460195-d5.html",
+   "publishedAt": null
+  },
+  {
+   "id": "an-4",
+   "kind": "phan-tich",
+   "pillars": [
+    "tieu-chuan"
+   ],
+   "title": "Văn bản hợp nhất 124/2026/VBHN-TT-BNNMT do Bộ Nông nghiệp và Môi trường ban hành hợp nhất Thông tư ban hành Quy chuẩn kỹ thuật Quốc gia về Kiểm dịch và Bảo vệ thực vật",
+   "summary": "Văn bản hợp nhất 124/2026/VBHN-TT-BNNMT do Bộ Nông nghiệp và Môi trường ban hành hợp nhất Thông tư ban hành Quy chuẩn kỹ thuật Quốc gia về Kiểm dịch và Bảo vệ thực vật Tổng quan Nội dung VB được hợp nhất Lược đồ Tải về",
+   "keyPoints": [],
+   "sourceName": "LuatVietnam — Văn bản mới",
+   "sourceUrl": "https://luatvietnam.vn/nong-nghiep/van-ban-hop-nhat-124-2026-vbhn-tt-bnnmt-2026-ve-quy-chuan-ky-thuat-quoc-gia-kiem-dich-bao-ve-thuc-vat-460076-d5.html",
+   "publishedAt": null
+  },
+  {
+   "id": "an-5",
+   "kind": "phan-tich",
+   "pillars": [
+    "gpmb"
+   ],
+   "title": "Doanh nghiệp phải bồi thường nếu chậm nộp hồ sơ BHXH gây thiệt hại",
+   "summary": "Doanh nghiệp phải bồi thường nếu chậm nộp hồ sơ BHXH gây thiệt hại",
+   "keyPoints": [],
+   "sourceName": "LuatVietnam — Văn bản mới",
+   "sourceUrl": "https://luatvietnam.vn/tin-van-ban-moi/doanh-nghiep-phai-boi-thuong-neu-cham-nop-ho-so-bhxh-gay-thiet-hai-186-117107-article.html",
+   "publishedAt": null
+  },
+  {
+   "id": "an-6",
+   "kind": "phan-tich",
+   "pillars": [
+    "gcn"
+   ],
+   "title": "Quy định cấp giấy chứng nhận lương y, giấy chứng nhận người có bài thuốc gia truyền, giấy chứng nhận người có phương pháp chữa bệnh gia truyền và kết hợp y học cổ truyền với y học hiện đại tại cơ sở khám bệnh, chữa bệnh",
+   "summary": "23/2026/VBHN-TT-BYT 11/12/2026 11/12/2026 Quy định cấp giấy chứng nhận lương y, giấy chứng nhận người có bài thuốc gia truyền, giấy chứng nhận người có phương pháp chữa bệnh gia truyền và kết hợp y học cổ truyền với y học hiện đại tại cơ sở khám bệnh, chữa bệnh 11/12/2026 Tài liệu đính kèm",
+   "keyPoints": [],
+   "sourceName": "Cổng TTĐT Chính phủ — Văn bản",
+   "sourceUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220578",
+   "publishedAt": "2026-12-10T17:00:00.000Z"
+  }
+ ],
+ "news": [
+  {
+   "id": "r114",
+   "category": "kinh-te",
+   "title": "Bánh Giáng sinh Panettone giá tiền triệu có gì đặc biệt?",
+   "summary": "Panettone mang đến cho người tiêu dùng Việt thêm trải nghiệm thưởng thức ẩm thực truyền thống của Ý trong mùa Giáng sinh.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/banh-giang-sinh-panettone-gia-tien-trieu-co-gi-dac-biet-100261211183846664.htm",
+   "publishedAt": "2026-12-11T14:47:00.000Z"
+  },
+  {
+   "id": "r337",
+   "category": "bat-dong-san",
+   "title": "Luật Đất đai năm 2026: Tháo gỡ điểm nghẽn, nâng cao hiệu quả quản lý đất đai",
+   "summary": "Luật Đất đai số 47/2026/QH16 tập trung hoàn thiện thể chế, tháo gỡ những vướng mắc từ thực tiễn, đẩy mạnh phân cấp, phân quyền và cải cách thủ tục hành chính trong quản lý, sử dụng đất đai.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/luat-dat-dai-nam-2026-thao-go-diem-nghen-nang-cao-hieu-qua-quan-ly-dat-dai-18826121115204053.chn",
+   "publishedAt": "2026-12-11T12:51:00.000Z"
+  },
+  {
+   "id": "r339",
+   "category": "bat-dong-san",
+   "title": "Điểm mới Luật Nhà ở 2026: Bỏ quyền sở hữu nhà riêng lẻ của người nước ngoài, chỉ cấp sổ hồng chung cư",
+   "summary": "Theo công bố mới nhất từ Văn phòng Chủ tịch nước, Luật Nhà ở năm 2026 quy định tổ chức, cá nhân nước ngoài chỉ được sở hữu căn hộ chung cư không gắn quyền sử dụng đất, chính thức bãi bỏ quy định cho phép sở hữu nhà ở riê",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/diem-moi-luat-nha-o-2026-bo-quyen-so-huu-nha-rieng-le-cua-nguoi-nuoc-ngoai-chi-cap-so-hong-chung-cu-188261211164152436.chn",
+   "publishedAt": "2026-12-11T10:36:00.000Z"
+  },
+  {
+   "id": "r363",
+   "category": "bat-dong-san",
+   "title": "Kiều Phú cưỡng chế thu hồi đất, giải phóng mặt bằng khu đấu giá",
+   "summary": "Ngày 10-12, UBND xã Kiều Phú tổ chức cưỡng chế thu hồi đất nông nghiệp đối với các hộ gia đình, cá nhân chưa chấp hành quyết định thu hồi đất để thực hiện dự án Xây dựng hạ tầng kỹ thuật khu đất đấu giá quyền sử dụng đất",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/kieu-phu-cuong-che-thu-hoi-dat-giai-phong-mat-bang-khu-dau-gia-188261211103138313.chn",
+   "publishedAt": "2026-12-11T04:23:00.000Z"
+  },
+  {
+   "id": "r364",
+   "category": "bat-dong-san",
+   "title": "Luật Nhà ở năm 2026: Đột phá chính sách, gia tăng cơ hội an cư",
+   "summary": "Với nhiều quy định mới đột phá, Luật Nhà ở năm 2026 hướng tới hoàn thiện thể chế, tháo gỡ khó khăn, vướng mắc trong phát triển nhà ở, đồng thời bổ sung các chính sách phù hợp với yêu cầu thực tiễn, bảo đảm quyền có chỗ ở",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/luat-nha-o-nam-2026-dot-pha-chinh-sach-gia-tang-co-hoi-an-cu-188261211111452856.chn",
+   "publishedAt": "2026-12-11T04:14:00.000Z"
+  },
+  {
+   "id": "r14",
+   "category": "kinh-te",
+   "title": "Giá đầu vào giảm, nhiều hàng quán vẫn tăng giá",
+   "summary": "Rau củ, thịt, cà phê và xăng dầu đồng loạt hạ nhiệt từ tháng 11, nhưng nhiều hàng quán tại TP HCM vẫn tăng giá bán, có nơi thêm 5.000-10.000 đồng mỗi phần ăn.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/gia-dau-vao-giam-nhieu-hang-quan-van-tang-gia-5154181.html",
+   "publishedAt": "2026-12-11T22:00:00.000Z"
+  },
+  {
+   "id": "r17",
+   "category": "kinh-te",
+   "title": "Những CEO lương 1 USD như Jensen Huang",
+   "summary": "Câu lạc bộ CEO lương 1 USD vừa có thêm ông Jensen Huang bên cạnh các tên tuổi kỳ cựu như Mark Zuckerberg, Brian Chesky hay Toby Rice.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nhung-ceo-luong-1-usd-nhu-jensen-huang-5155117.html",
+   "publishedAt": "2026-12-11T17:15:00.000Z"
+  },
+  {
+   "id": "r42",
+   "category": "bat-dong-san",
+   "title": "Gần 3.800 căn hộ ở Thủ Thiêm được đấu giá thành công hơn 18.300 tỷ đồng",
+   "summary": "Sau nhiều năm bỏ trống và 4 lần đấu giá bất thành, sáng nay, 3.790 căn hộ tái định cư cũ tại Thủ Thiêm được bán với giá hơn 18.300 tỷ đồng khi chuyển đổi công năng sang nhà ở thương mại.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/gan-3-800-can-ho-o-thu-thiem-duoc-dau-gia-thanh-cong-hon-18-300-ty-dong-5155009.html",
+   "publishedAt": "2026-12-11T05:24:22.000Z"
+  },
+  {
+   "id": "r46",
+   "category": "bat-dong-san",
+   "title": "OCB tài trợ vốn ba dự án nhà ở xã hội Kim Oanh Group",
+   "summary": "Kim Oanh Group và OCB ký thỏa thuận tài trợ vốn cho ba dự án nhà ở xã hội K-Home, tổng quy mô dự kiến khoảng hơn 3.000 căn, góp phần thêm nguồn cung tại Đồng Nai.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ocb-tai-tro-von-ba-du-an-nha-o-xa-hoi-kim-oanh-group-5155138.html",
+   "publishedAt": "2026-12-11T10:00:00.000Z"
+  },
+  {
+   "id": "r87",
+   "category": "the-gioi",
+   "title": "Thêm vụ nhóm thiếu niên tấn công người ở ga tàu điện ngầm New York",
+   "summary": "Một hành khách bị nhóm ba thiếu niên tấn công trên sân ga tàu điện ngầm ở New York, gây liên tưởng đến vụ hành hung đầu bếp gốc Hoa Jacky Liang.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/them-vu-nhom-thieu-nien-tan-cong-nguoi-o-ga-tau-dien-ngam-new-york-5155163.html",
+   "publishedAt": "2026-12-11T15:43:11.000Z"
+  },
+  {
+   "id": "r93",
+   "category": "the-gioi",
+   "title": "Cải tiến giúp tiêm kích Mỹ có thể chặn hơn 70 UAV trong một lần xuất kích",
+   "summary": "Mỹ khoe bộ chuyển đổi để gắn bệ rocket lên giá phóng tên lửa của tiêm kích F-15, giúp phi cơ mang thêm hàng chục rocket chống UAV.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/cai-tien-giup-tiem-kich-my-co-the-chan-hon-70-uav-trong-mot-lan-xuat-kich-5155001.html",
+   "publishedAt": "2026-12-11T09:13:30.000Z"
+  },
+  {
+   "id": "r112",
+   "category": "kinh-te",
+   "title": "Giá USD ngân hàng tăng trở lại sau khi Fed nâng lãi suất",
+   "summary": "Giá USD ngân hàng hôm nay, 11-12, đã tăng trở lại sau khi Cục Dự trữ Liên bang Mỹ (Fed) nâng lãi suất thêm 0,25%, đồng thời phát tín hiệu về khả năng tiếp tục thắt chặt chính sách tiền tệ trong năm tới.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/gia-usd-ngan-hang-tang-tro-lai-sau-khi-fed-nang-lai-suat-100261211214805519.htm",
+   "publishedAt": "2026-12-11T15:11:00.000Z"
+  },
+  {
+   "id": "r121",
+   "category": "kinh-te",
+   "title": "Làng hoa Sa Đéc vào vụ hoa Tết",
+   "summary": "Những ngày này, các nhà vườn ở làng hoa Sa Đéc, Đồng Tháp đang bận rộn ngày đêm cho vụ hoa Tết sắp đến. Nhiều nhà vườn phải thuê thêm nhân công cho kịp thời vụ.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/lang-hoa-sa-dec-vao-vu-hoa-tet-100261211161752992.htm",
+   "publishedAt": "2026-12-11T11:43:00.000Z"
+  },
+  {
+   "id": "r134",
+   "category": "kinh-te",
+   "title": "Quy định mới nhất về khu vực để xe điện ở chung cư, siết điều kiện bán lại nhà ở xã hội",
+   "summary": "Về quản lý, sử dụng nhà chung cư, Luật Nhà ở mới yêu cầu bố trí khu vực để xe điện, khu vực sạc điện, khu vực đổi pin của nhà chung cư bảo đảm an toàn theo quy chuẩn kỹ thuật quốc gia.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/quy-dinh-moi-nhat-ve-khu-vuc-de-xe-dien-o-chung-cu-siet-dieu-kien-ban-lai-nha-o-xa-hoi-10026121113342876.htm",
+   "publishedAt": "2026-12-11T07:36:00.000Z"
+  },
+  {
+   "id": "r152",
+   "category": "thoi-su",
+   "title": "Phát hiện thêm hố chôn tập thể nghi có 10-12 liệt sĩ trong rẫy keo tại Đà Nẵng",
+   "summary": "Trong quá trình đào tìm tại một rẫy keo ở xã Tây Hồ (Đà Nẵng), lực lượng chức năng phát hiện nhiều mẩu xương cùng các di vật.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/phat-hien-them-ho-chon-tap-the-nghi-co-10-12-liet-si-trong-ray-keo-tai-da-nang-100261211205557438.htm",
+   "publishedAt": "2026-12-11T14:34:00.000Z"
+  },
+  {
+   "id": "r164",
+   "category": "thoi-su",
+   "title": "Tủ cứu sinh bên dòng sông Ba thêm cơ hội sống cho người gặp nạn",
+   "summary": "Tủ cứu sinh với áo phao, phao tròn, dây cứu hộ, đèn pin và các dụng cụ cần thiết được đặt ngay bên cầu Dinh Ông, đoạn qua xã Tây Hòa, tỉnh Đắk Lắk (trước là Phú Yên), giúp người dân có dụng cụ ứng cứu kịp thời khi xảy ra",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tu-cuu-sinh-ben-dong-song-ba-them-co-hoi-song-cho-nguoi-gap-nan-100261211154647621.htm",
+   "publishedAt": "2026-12-11T09:26:00.000Z"
+  },
+  {
+   "id": "r165",
+   "category": "thoi-su",
+   "title": "Đoàn đại biểu Quốc hội Quảng Ngãi lần đầu đến TP.HCM lắng nghe cử tri xa quê",
+   "summary": "Cuộc gặp mở thêm kênh để người xa quê gửi gắm tâm tư, nguyện vọng đến đại biểu tỉnh nhà.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/doan-dai-bieu-quoc-hoi-quang-ngai-lan-dau-den-tphcm-lang-nghe-cu-tri-xa-que-100261211155528838.htm",
+   "publishedAt": "2026-12-11T09:21:00.000Z"
+  },
+  {
+   "id": "r166",
+   "category": "thoi-su",
+   "title": "Bổ sung 3 trường hợp Nhà nước thu hồi đất, quy định mới về cấp sổ đỏ với đất vi phạm",
+   "summary": "Ông Lê Trọng Yên cho biết Luật Đất đai mới đã bổ sung 1 trường hợp thu hồi đất vì mục đích quốc phòng, an ninh và 2 trường hợp thu hồi đất để phát triển kinh tế - xã hội vì lợi ích quốc gia, công cộng.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/bo-sung-3-truong-hop-nha-nuoc-thu-hoi-dat-quy-dinh-moi-ve-cap-so-do-voi-dat-vi-pham-100261211153947315.htm",
+   "publishedAt": "2026-12-11T09:03:00.000Z"
+  },
+  {
+   "id": "r184",
+   "category": "thoi-su",
+   "title": "Yêu cầu vợ cũ xin lỗi, bồi thường 200 triệu sau ly hôn, không được chấp nhận nên phát tán video nhạy cảm trả thù",
+   "summary": "Sau khi ly hôn, người đàn ông yêu cầu vợ cũ phải xin lỗi, bồi thường 200 triệu đồng nhưng không được chấp nhận nên phát tán video nhạy cảm để trả thù.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/yeu-cau-vo-cu-xin-loi-boi-thuong-200-trieu-sau-ly-hon-khong-duoc-chap-nhan-nen-phat-tan-video-nhay-cam-tra-thu-100261211132249626.htm",
+   "publishedAt": "2026-12-11T06:41:00.000Z"
+  },
+  {
+   "id": "r185",
+   "category": "thoi-su",
+   "title": "Phó Bí thư Thành ủy Đặng Minh Thông biểu dương các địa phương sáng tạo trong vận động người dân hiến đất, mở đường",
+   "summary": "Phó Bí thư Thành ủy TP.HCM Đặng Minh Thông đánh giá cao phường Cầu Kiệu, Tân Hưng, An Phú Đông... có cách vận động sáng tạo, tạo được sự đồng thuận lớn để người dân hiến đất mở mới, nâng cấp đường, hẻm.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/pho-bi-thu-thanh-uy-dang-minh-thong-bieu-duong-cac-dia-phuong-sang-tao-trong-van-dong-nguoi-dan-hien-dat-mo-duong-100261211121601249.htm",
+   "publishedAt": "2026-12-11T06:36:00.000Z"
+  },
+  {
+   "id": "r205",
+   "category": "the-gioi",
+   "title": "Iran lại cho cả nước nghỉ một ngày vì thiếu khí đốt",
+   "summary": "Sau ngày nghỉ 9-12, Iran quyết định cho cả nước nghỉ thêm ngày 12-12 để tiết kiệm nhiên liệu và hạn chế dịch cúm lây lan.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/iran-lai-cho-ca-nuoc-nghi-mot-ngay-vi-thieu-khi-dot-100261211190807477.htm",
+   "publishedAt": "2026-12-11T12:33:00.000Z"
+  },
+  {
+   "id": "r48",
+   "category": "cong-nghe",
+   "title": "CEO Anthropic: 'Huang, Zuckerberg không hiểu bản chất AI'",
+   "summary": "CEO Anthropic Dario Amodei bày tỏ lo ngại rằng nhiều lãnh đạo trong lĩnh vực công nghệ truyền thống không hiểu bản chất AI, vốn phức tạp và khó lường.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ceo-anthropic-huang-zuckerberg-khong-hieu-ban-chat-ai-5155136.html",
+   "publishedAt": "2026-12-12T00:00:00.000Z"
+  },
+  {
+   "id": "r49",
+   "category": "cong-nghe",
+   "title": "7 dấu mốc đưa điện toán lượng tử tiến gần thực tế năm 2026",
+   "summary": "Sau nhiều năm đối mặt với những rào cản, điện toán lượng tử ghi nhận loạt đột phá trong năm 2026, mở ra triển vọng ứng dụng thực tế.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/7-dau-moc-dua-dien-toan-luong-tu-tien-gan-thuc-te-nam-2026-5153853.html",
+   "publishedAt": "2026-12-11T22:00:00.000Z"
+  },
+  {
+   "id": "r50",
+   "category": "cong-nghe",
+   "title": "Các game cài sẵn trên máy tính Windows có tác dụng gì?",
+   "summary": "Cựu lập trình viên Microsoft tiết lộ, các game như Solitaire hay Minesweeper không đơn thuần mang tính giải trí hay chỉ lấp chỗ trống.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/cac-game-cai-san-tren-may-tinh-windows-co-tac-dung-gi-5154767.html",
+   "publishedAt": "2026-12-11T17:00:00.000Z"
+  },
+  {
+   "id": "r51",
+   "category": "cong-nghe",
+   "title": "Kỹ sư Google từ chức do lo ngại về an toàn AI",
+   "summary": "Jeff Klingner, kỹ sư lâu năm tại Google, thông báo rời đi sau khi không thể thay đổi việc công ty phát triển AI thiếu thận trọng.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ky-su-google-tu-chuc-do-lo-ngai-ve-an-toan-ai-5155023.html",
+   "publishedAt": "2026-12-11T07:19:27.000Z"
+  },
+  {
+   "id": "r52",
+   "category": "cong-nghe",
+   "title": "Việt Nam muốn có dự án lượng tử chung với Nga trong năm 2027",
+   "summary": "Thứ trưởng Lê Xuân Định cho biết lượng tử là một trong những lĩnh vực công nghệ Việt Nam ưu tiên, mong muốn có dự án bắt đầu trong năm 2027 với đối tác Nga.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/viet-nam-muon-co-du-an-luong-tu-chung-voi-nga-trong-nam-2027-5155201.html",
+   "publishedAt": "2026-12-11T14:43:30.000Z"
+  },
+  {
+   "id": "r53",
+   "category": "cong-nghe",
+   "title": "Vinh danh năm địa phương dẫn đầu cả nước về khởi nghiệp sáng tạo",
+   "summary": "Bộ Khoa học và Công nghệ vinh danh năm địa phương có hoạt động nổi bật trong phát triển hệ sinh thái khởi nghiệp sáng tạo.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/vinh-danh-nam-dia-phuong-dan-dau-ca-nuoc-ve-khoi-nghiep-sang-tao-5155171.html",
+   "publishedAt": "2026-12-11T13:33:21.000Z"
+  },
+  {
+   "id": "r79",
+   "category": "the-gioi",
+   "title": "'Hỏa thần' HIMARS lần đầu xuất hiện tại Việt Nam",
+   "summary": "Mỹ lần đầu trưng bày tổ hợp pháo phản lực M142 HIMARS, loại vũ khí được mệnh danh \"Hỏa thần\", tại Triển lãm Quốc phòng Quốc tế Việt Nam 2026.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/hoa-than-himars-lan-dau-xuat-hien-tai-viet-nam-5154375.html",
+   "publishedAt": "2026-12-12T01:00:00.000Z"
+  },
+  {
+   "id": "r80",
+   "category": "the-gioi",
+   "title": "Thẩm phán Mỹ hứng chỉ trích khi nói nghi phạm 13 tuổi là 'cư dân gương mẫu'",
+   "summary": "Nữ thẩm phán bác bỏ yêu cầu chuyển nghi phạm 13 tuổi tới nơi giam giữ nghiêm ngặt hơn với lý do bị cáo thể hiện là \"cư dân gương mẫu\" tại cơ sở hiện tại.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tham-phan-my-hung-chi-trich-khi-noi-nghi-pham-13-tuoi-la-cu-dan-guong-mau-5155107.html",
+   "publishedAt": "2026-12-12T00:35:00.000Z"
+  },
+  {
+   "id": "r81",
+   "category": "the-gioi",
+   "title": "Ông Netanyahu tự nhận 'là thủ tướng tiếp theo của Israel'",
+   "summary": "Ông Netanyahu sửa phần mô tả bản thân trên mạng xã hội thành \"thủ tướng Israel tiếp theo\", không lâu sau khi bị đối thủ Eisenkot lật đổ.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ong-netanyahu-tu-nhan-la-thu-tuong-tiep-theo-cua-israel-5155253.html",
+   "publishedAt": "2026-12-12T00:25:39.000Z"
+  }
+ ],
+ "stats": {
+  "rawCollected": 554,
+  "afterDedupe": 484,
+  "legalDeepAnalyzed": 0,
+  "durationSec": 8
+ }
+}
