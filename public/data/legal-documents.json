@@ -27,33 +27,6 @@
   "firstSeenDate": "2026-12-12"
  },
  {
-  "id": "doc-2",
-  "docNumber": "Luật Nhà ở sửa đổi mở rộng dư địa khai thác căn hộ: Thêm giá",
-  "title": "Luật Nhà ở sửa đổi mở rộng dư địa khai thác căn hộ: Thêm giá trị cho bất động sản đô thị",
-  "docType": "Luật",
-  "issuer": "—",
-  "issueDate": "2026-12-09",
-  "effectiveDate": null,
-  "status": "moi-ban-hanh",
-  "isHot": false,
-  "pillars": [
-   "nha-o"
-  ],
-  "summary": "VTV.vn - Luật Nhà ở sửa đổi mở rộng quyền cho thuê căn hộ chung cư để lưu trú, mở ra cơ hội khai thác tài sản tại các đô thị.",
-  "impactBullets": [
-   "VTV.vn - Luật Nhà ở sửa đổi mở rộng quyền cho thuê căn hộ chung cư để lưu trú, mở ra cơ hội khai thác tài sản tại các đô thị."
-  ],
-  "relatedDocs": [],
-  "affectedSubjects": [],
-  "comparisons": [],
-  "actionItems": [],
-  "keyQuotes": [],
-  "sourceName": "VTV",
-  "sourceUrl": "https://vtv.vn/luat-nha-o-sua-doi-mo-rong-du-dia-khai-thac-can-ho-them-gia-tri-cho-bat-dong-san-do-thi-100261208172017665.htm",
-  "enriched": false,
-  "firstSeenDate": "2026-12-10"
- },
- {
   "id": "doc-1",
   "docNumber": "Luật sư đề nghị trả hồ sơ để điều tra Shark Thủy 'đang để ng",
   "title": "Luật sư đề nghị trả hồ sơ để điều tra Shark Thủy 'đang để ngàn tỉ ở đâu'",
@@ -77,6 +50,33 @@
   "keyQuotes": [],
   "sourceName": "Thanh Niên",
   "sourceUrl": "https://thanhnien.vn/luat-su-de-nghi-tra-ho-so-de-dieu-tra-shark-thuy-dang-de-ngan-ti-o-dau-185261209142356657.htm",
+  "enriched": false,
+  "firstSeenDate": "2026-12-10"
+ },
+ {
+  "id": "doc-2",
+  "docNumber": "Luật Nhà ở sửa đổi mở rộng dư địa khai thác căn hộ: Thêm giá",
+  "title": "Luật Nhà ở sửa đổi mở rộng dư địa khai thác căn hộ: Thêm giá trị cho bất động sản đô thị",
+  "docType": "Luật",
+  "issuer": "—",
+  "issueDate": "2026-12-09",
+  "effectiveDate": null,
+  "status": "moi-ban-hanh",
+  "isHot": false,
+  "pillars": [
+   "nha-o"
+  ],
+  "summary": "VTV.vn - Luật Nhà ở sửa đổi mở rộng quyền cho thuê căn hộ chung cư để lưu trú, mở ra cơ hội khai thác tài sản tại các đô thị.",
+  "impactBullets": [
+   "VTV.vn - Luật Nhà ở sửa đổi mở rộng quyền cho thuê căn hộ chung cư để lưu trú, mở ra cơ hội khai thác tài sản tại các đô thị."
+  ],
+  "relatedDocs": [],
+  "affectedSubjects": [],
+  "comparisons": [],
+  "actionItems": [],
+  "keyQuotes": [],
+  "sourceName": "VTV",
+  "sourceUrl": "https://vtv.vn/luat-nha-o-sua-doi-mo-rong-du-dia-khai-thac-can-ho-them-gia-tri-cho-bat-dong-san-do-thi-100261208172017665.htm",
   "enriched": false,
   "firstSeenDate": "2026-12-10"
  },
@@ -192,30 +192,72 @@
   "firstSeenDate": "2026-12-08"
  },
  {
-  "id": "doc-1",
-  "docNumber": "Luật Đất đai 2026: Bảng giá đất được quyết định 3 năm một lầ",
-  "title": "Luật Đất đai 2026: Bảng giá đất được quyết định 3 năm một lần từ 2028",
+  "id": "doc-2",
+  "docNumber": "56/2026/QH16",
+  "title": "Luật Nhà ở năm 2026 (sửa đổi) — điểm mới về thời hạn sử dụng chung cư và khai thác căn hộ",
   "docType": "Luật",
-  "issuer": "—",
-  "issueDate": null,
-  "effectiveDate": null,
-  "status": "dang-hieu-luc",
+  "issuer": "Quốc hội khóa XVI",
+  "issueDate": "2026-11-21",
+  "effectiveDate": "2027-07-01",
+  "status": "sap-hieu-luc",
   "isHot": false,
   "pillars": [
-   "gpmb"
+   "nha-o"
   ],
-  "summary": "Luật Đất đai 2026: Bảng giá đất được quyết định 3 năm một lần từ 2028",
+  "summary": "Luật Nhà ở (sửa đổi) gồm 13 chương, 129 điều, được Quốc hội thông qua sáng 21/11/2026 (467/485 đại biểu tán thành), hiệu lực 01/7/2027. Theo báo chí, luật tách thời hạn sử dụng nhà chung cư (tuổi thọ công trình) khỏi quyền sở hữu căn hộ: hết thời hạn thiết kế thì kiểm định, còn an toàn được tiếp tục sử dụng, chỉ phá dỡ khi không thể gia cố, cải tạo. Luật cũng mở rộng quyền cho thuê căn hộ để lưu trú, giao UBND cấp tỉnh quyết định tỷ lệ đất ở dự án thương mại dành cho nhà ở cho thuê/NOXH, cho phép bán lại NOXH sau 5 năm cho đúng đối tượng mà không nộp tiền sử dụng đất. Phiếu ngày 06/12 đã giới thiệu luật; nội dung dưới đây bổ sung theo bài VTV 08/12 và báo chí, cần đối chiếu toàn văn.",
   "impactBullets": [
-   "Luật Đất đai 2026: Bảng giá đất được quyết định 3 năm một lần từ 2028"
+   "Chung cư hết niên hạn thiết kế: kiểm định, còn an toàn thì tiếp tục sử dụng",
+   "Cải tạo chung cư: nhà trước 1994 chọn bồi thường bằng nhà TĐC, NOXH, tiền hoặc đất",
+   "Hiệu lực 01/7/2027 — hồ sơ hiện hành vẫn theo Luật Nhà ở 2023"
   ],
-  "relatedDocs": [],
-  "affectedSubjects": [],
-  "comparisons": [],
-  "actionItems": [],
+  "relatedDocs": [
+   {
+    "docNumber": "27/2023/QH15",
+    "relation": "thay-the",
+    "note": "Luật Nhà ở 2023 — cần đối chiếu điều khoản thi hành"
+   }
+  ],
+  "affectedSubjects": [
+   "Chủ sở hữu căn hộ chung cư cũ tại TP.HCM",
+   "Chủ đầu tư dự án nhà ở thương mại, NOXH",
+   "Ban quản trị, đơn vị quản lý vận hành nhà chung cư",
+   "Người mua/bán lại nhà ở xã hội"
+  ],
+  "comparisons": [
+   {
+    "topic": "Thời hạn sử dụng nhà chung cư",
+    "oldRule": "Chưa xác định từ nội dung văn bản",
+    "newRule": "Xác định theo thời hạn sử dụng công trình; hết hạn thì kiểm định, còn an toàn được tiếp tục sử dụng, chỉ phá dỡ khi không thể gia cố, cải tạo (theo báo chí — cần đối chiếu điều khoản)",
+    "article": null
+   },
+   {
+    "topic": "Bán lại nhà ở xã hội",
+    "oldRule": "Chưa xác định từ nội dung văn bản",
+    "newRule": "Sau 5 năm được bán lại cho đúng đối tượng NOXH, giá do các bên thỏa thuận, không phải nộp tiền sử dụng đất",
+    "article": null
+   },
+   {
+    "topic": "Quỹ đất nhà ở cho thuê/NOXH trong dự án thương mại",
+    "oldRule": "Chưa xác định từ nội dung văn bản",
+    "newRule": "UBND cấp tỉnh quyết định việc chủ đầu tư phải dành một phần diện tích đất ở; Chính phủ quy định quy mô dự án và tỷ lệ",
+    "article": null
+   }
+  ],
+  "actionItems": [
+   {
+    "action": "Lấy toàn văn luật để đối chiếu điều khoản về chung cư hết niên hạn, cải tạo – xây dựng lại chung cư cũ",
+    "target": "Bộ phận pháp chế / tư vấn hồ sơ"
+   },
+   {
+    "action": "Theo dõi nghị định hướng dẫn và quyết định của UBND TP về tỷ lệ đất ở dành cho nhà ở cho thuê/NOXH",
+    "target": "Chủ đầu tư dự án nhà ở",
+    "deadline": "2027-07-01"
+   }
+  ],
   "keyQuotes": [],
-  "sourceName": "LuatVietnam — Văn bản mới",
-  "sourceUrl": "https://luatvietnam.vn/tin-van-ban-moi/luat-dat-dai-2026-bang-gia-dat-duoc-quyet-dinh-3-nam-mot-lan-tu-2028-186-116751-article.html",
-  "enriched": false,
+  "sourceName": "VTV; Báo Xây dựng; LuatVietnam",
+  "sourceUrl": "https://vtv.vn/luat-nha-o-sua-doi-mo-rong-du-dia-khai-thac-can-ho-them-gia-tri-cho-bat-dong-san-do-thi-100261208172017665.htm",
+  "enriched": true,
   "firstSeenDate": "2026-12-06"
  },
  {
@@ -310,72 +352,30 @@
   "firstSeenDate": "2026-12-06"
  },
  {
-  "id": "doc-2",
-  "docNumber": "56/2026/QH16",
-  "title": "Luật Nhà ở năm 2026 (sửa đổi) — điểm mới về thời hạn sử dụng chung cư và khai thác căn hộ",
+  "id": "doc-1",
+  "docNumber": "Luật Đất đai 2026: Bảng giá đất được quyết định 3 năm một lầ",
+  "title": "Luật Đất đai 2026: Bảng giá đất được quyết định 3 năm một lần từ 2028",
   "docType": "Luật",
-  "issuer": "Quốc hội khóa XVI",
-  "issueDate": "2026-11-21",
-  "effectiveDate": "2027-07-01",
-  "status": "sap-hieu-luc",
+  "issuer": "—",
+  "issueDate": null,
+  "effectiveDate": null,
+  "status": "dang-hieu-luc",
   "isHot": false,
   "pillars": [
-   "nha-o"
+   "gpmb"
   ],
-  "summary": "Luật Nhà ở (sửa đổi) gồm 13 chương, 129 điều, được Quốc hội thông qua sáng 21/11/2026 (467/485 đại biểu tán thành), hiệu lực 01/7/2027. Theo báo chí, luật tách thời hạn sử dụng nhà chung cư (tuổi thọ công trình) khỏi quyền sở hữu căn hộ: hết thời hạn thiết kế thì kiểm định, còn an toàn được tiếp tục sử dụng, chỉ phá dỡ khi không thể gia cố, cải tạo. Luật cũng mở rộng quyền cho thuê căn hộ để lưu trú, giao UBND cấp tỉnh quyết định tỷ lệ đất ở dự án thương mại dành cho nhà ở cho thuê/NOXH, cho phép bán lại NOXH sau 5 năm cho đúng đối tượng mà không nộp tiền sử dụng đất. Phiếu ngày 06/12 đã giới thiệu luật; nội dung dưới đây bổ sung theo bài VTV 08/12 và báo chí, cần đối chiếu toàn văn.",
+  "summary": "Luật Đất đai 2026: Bảng giá đất được quyết định 3 năm một lần từ 2028",
   "impactBullets": [
-   "Chung cư hết niên hạn thiết kế: kiểm định, còn an toàn thì tiếp tục sử dụng",
-   "Cải tạo chung cư: nhà trước 1994 chọn bồi thường bằng nhà TĐC, NOXH, tiền hoặc đất",
-   "Hiệu lực 01/7/2027 — hồ sơ hiện hành vẫn theo Luật Nhà ở 2023"
+   "Luật Đất đai 2026: Bảng giá đất được quyết định 3 năm một lần từ 2028"
   ],
-  "relatedDocs": [
-   {
-    "docNumber": "27/2023/QH15",
-    "relation": "thay-the",
-    "note": "Luật Nhà ở 2023 — cần đối chiếu điều khoản thi hành"
-   }
-  ],
-  "affectedSubjects": [
-   "Chủ sở hữu căn hộ chung cư cũ tại TP.HCM",
-   "Chủ đầu tư dự án nhà ở thương mại, NOXH",
-   "Ban quản trị, đơn vị quản lý vận hành nhà chung cư",
-   "Người mua/bán lại nhà ở xã hội"
-  ],
-  "comparisons": [
-   {
-    "topic": "Thời hạn sử dụng nhà chung cư",
-    "oldRule": "Chưa xác định từ nội dung văn bản",
-    "newRule": "Xác định theo thời hạn sử dụng công trình; hết hạn thì kiểm định, còn an toàn được tiếp tục sử dụng, chỉ phá dỡ khi không thể gia cố, cải tạo (theo báo chí — cần đối chiếu điều khoản)",
-    "article": null
-   },
-   {
-    "topic": "Bán lại nhà ở xã hội",
-    "oldRule": "Chưa xác định từ nội dung văn bản",
-    "newRule": "Sau 5 năm được bán lại cho đúng đối tượng NOXH, giá do các bên thỏa thuận, không phải nộp tiền sử dụng đất",
-    "article": null
-   },
-   {
-    "topic": "Quỹ đất nhà ở cho thuê/NOXH trong dự án thương mại",
-    "oldRule": "Chưa xác định từ nội dung văn bản",
-    "newRule": "UBND cấp tỉnh quyết định việc chủ đầu tư phải dành một phần diện tích đất ở; Chính phủ quy định quy mô dự án và tỷ lệ",
-    "article": null
-   }
-  ],
-  "actionItems": [
-   {
-    "action": "Lấy toàn văn luật để đối chiếu điều khoản về chung cư hết niên hạn, cải tạo – xây dựng lại chung cư cũ",
-    "target": "Bộ phận pháp chế / tư vấn hồ sơ"
-   },
-   {
-    "action": "Theo dõi nghị định hướng dẫn và quyết định của UBND TP về tỷ lệ đất ở dành cho nhà ở cho thuê/NOXH",
-    "target": "Chủ đầu tư dự án nhà ở",
-    "deadline": "2027-07-01"
-   }
-  ],
+  "relatedDocs": [],
+  "affectedSubjects": [],
+  "comparisons": [],
+  "actionItems": [],
   "keyQuotes": [],
-  "sourceName": "VTV; Báo Xây dựng; LuatVietnam",
-  "sourceUrl": "https://vtv.vn/luat-nha-o-sua-doi-mo-rong-du-dia-khai-thac-can-ho-them-gia-tri-cho-bat-dong-san-do-thi-100261208172017665.htm",
-  "enriched": true,
+  "sourceName": "LuatVietnam — Văn bản mới",
+  "sourceUrl": "https://luatvietnam.vn/tin-van-ban-moi/luat-dat-dai-2026-bang-gia-dat-duoc-quyet-dinh-3-nam-mot-lan-tu-2028-186-116751-article.html",
+  "enriched": false,
   "firstSeenDate": "2026-12-06"
  },
  {
@@ -612,82 +612,70 @@
   "firstSeenDate": "2026-11-29"
  },
  {
-  "id": "doc-1",
-  "docNumber": "Luật Đất đai (sửa đổi) — chưa công bố số hiệu",
-  "title": "Luật Đất đai (sửa đổi)",
+  "id": "doc-3",
+  "docNumber": "Luật sửa đổi Luật Quản lý vũ khí… và Luật PCCC & CNCH — chưa công bố số hiệu",
+  "title": "Luật sửa đổi, bổ sung một số điều của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ, Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ",
   "docType": "Luật",
   "issuer": "Quốc hội khóa XVI",
-  "issueDate": "2026-11-21",
-  "effectiveDate": "2027-07-01",
+  "issueDate": "2026-11-20",
+  "effectiveDate": "2027-03-01",
   "status": "sap-hieu-luc",
-  "isHot": true,
+  "isHot": false,
   "pillars": [
-   "gcn",
-   "gpmb",
-   "nha-o"
+   "hoan-cong",
+   "tieu-chuan"
   ],
-  "summary": "Quốc hội thông qua sáng 21/11/2026 (466/479 đại biểu tán thành), gồm 13 chương, 112 điều, hiệu lực từ 01/7/2027 (trừ khoản 4, 5 Điều 109). Điểm đáng chú ý theo báo chí: đất chưa có GCN nhưng đủ điều kiện cấp vẫn được tách, hợp thửa; mở rộng diện xem xét cấp GCN cho người nhận chuyển nhượng trước 01/8/2024 chưa làm thủ tục; bảng giá đất theo luật mới áp dụng từ 01/01/2028, đến hết 31/12/2027 vẫn theo Luật Đất đai 2024 và Nghị quyết 254. Chưa có toàn văn chính thức — điều khoản cần đối chiếu khi Công báo đăng.",
+  "summary": "Quốc hội thông qua chiều 20/11/2026, hiệu lực từ 01/3/2027. Luật hóa việc bãi bỏ thủ tục kiểm tra công tác nghiệm thu PCCC (sửa Điều 18 Luật PCCC và CNCH 2024): chủ đầu tư tự tổ chức thi công, nghiệm thu theo thiết kế PCCC đã thẩm định và chịu trách nhiệm, công an chuyển sang hậu kiểm theo rủi ro. Bỏ thủ tục phục hồi hoạt động sau tạm đình chỉ và cấp phép trước lưu thông với phương tiện PCCC. Thẩm định thiết kế PCCC vẫn giữ. Chưa có toàn văn chính thức — điều khoản cần đối chiếu khi Công báo đăng.",
   "impactBullets": [
-   "Từ 1/7/2027: đủ điều kiện cấp GCN là được tách/hợp thửa, không cần có sổ trước",
-   "Nhận chuyển nhượng trước 1/8/2024 chưa sang tên: được mở rộng diện xét cấp GCN",
-   "Bảng giá đất mới từ 1/1/2028; dự toán bồi thường 2027 vẫn theo luật 2024"
+   "Từ 1/3/2027 bỏ hẳn thủ tục công an kiểm tra nghiệm thu PCCC",
+   "Chủ đầu tư tự nghiệm thu PCCC theo thiết kế đã thẩm định, chịu trách nhiệm",
+   "Hồ sơ hoàn công cần lưu đủ biên bản nghiệm thu PCCC từng phần cho hậu kiểm"
   ],
   "relatedDocs": [
    {
-    "docNumber": "Luật Đất đai 2024 (số 31/2024/QH15)",
+    "docNumber": "Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ 2024",
     "relation": "sua-doi",
-    "note": "Quan hệ thay thế/sửa đổi chính xác cần đối chiếu toàn văn"
+    "note": "Sửa Điều 18 về nghiệm thu, kiểm tra công tác nghiệm thu PCCC"
    },
    {
-    "docNumber": "Nghị quyết số 254 (về giá đất, chuyển tiếp)",
+    "docNumber": "Nghị quyết của Chính phủ áp dụng từ 01/7/2026 (Báo Chính phủ ghi số 66.18/2026/NQ-CP)",
     "relation": "dan-chieu",
-    "note": "Tiếp tục áp dụng đến hết 31/12/2027 — số hiệu đầy đủ cần đối chiếu"
+    "note": "Số hiệu chưa kiểm chứng — cần đối chiếu"
    }
   ],
   "affectedSubjects": [
-   "Hộ gia đình, cá nhân có đất chưa được cấp GCN muốn tách/hợp thửa tại TP.HCM",
-   "Người mua đất giấy tay/nhận chuyển nhượng trước 01/8/2024 chưa sang tên",
-   "Văn phòng đăng ký đất đai, UBND phường/xã (thẩm tra tách thửa, cấp GCN lần đầu)",
-   "Ban QLDA, tổ chức làm nhiệm vụ bồi thường (áp giá đất giai đoạn chuyển tiếp)"
+   "Chủ đầu tư công trình thuộc diện thẩm định thiết kế PCCC tại TP.HCM",
+   "Nhà thầu thi công, tư vấn giám sát hệ thống PCCC",
+   "Cảnh sát PCCC & CNCH TP.HCM (chuyển sang hậu kiểm)"
   ],
   "comparisons": [
    {
-    "topic": "Điều kiện tách, hợp thửa",
-    "oldRule": "Phải có Giấy chứng nhận (theo VnExpress)",
-    "newRule": "Có GCN hoặc đủ điều kiện được cấp GCN; còn thời hạn sử dụng, không tranh chấp, không bị kê biên, bảo đảm lối đi; tách thửa phải đạt diện tích tối thiểu theo quy định UBND cấp tỉnh",
-    "article": "Chưa xác định — cần đối chiếu"
+    "topic": "Kiểm tra công tác nghiệm thu PCCC",
+    "oldRule": "Cơ quan công an kiểm tra kết quả nghiệm thu và ra văn bản chấp thuận (đã tạm dừng từ 01/7/2026 theo nghị quyết của Chính phủ)",
+    "newRule": "Bãi bỏ thủ tục; chủ đầu tư tự nghiệm thu theo từng phần, giai đoạn, hạng mục; bộ phận che khuất nghiệm thu trước bước thi công tiếp theo",
+    "article": "Điều 18 Luật PCCC và CNCH 2024 (sửa đổi)"
    },
    {
-    "topic": "Hợp thửa trong khu dân cư",
-    "oldRule": "Chưa xác định từ nội dung văn bản",
-    "newRule": "Không bắt buộc cùng loại đất, hình thức giao/cho thuê và thời hạn sử dụng đất",
-    "article": "Chưa xác định — cần đối chiếu"
-   },
-   {
-    "topic": "Bảng giá đất",
-    "oldRule": "Luật Đất đai 2024 và Nghị quyết 254",
-    "newRule": "Bảng giá đất, hệ số điều chỉnh theo luật mới áp dụng từ 01/01/2028; đến hết 31/12/2027 tiếp tục áp dụng quy định cũ cho trường hợp chuyển tiếp",
+    "topic": "Phục hồi hoạt động sau tạm đình chỉ",
+    "oldRule": "Phải chờ cơ quan có thẩm quyền cho phép",
+    "newRule": "Bỏ thủ tục phục hồi hoạt động với các trường hợp đình chỉ sau khi luật có hiệu lực",
     "article": "Chưa xác định — cần đối chiếu"
    }
   ],
   "actionItems": [
    {
-    "action": "Rà hồ sơ tách thửa đang vướng do chưa có GCN, chuẩn bị hồ sơ đủ điều kiện cấp GCN để nộp từ 01/7/2027",
-    "target": "Người sử dụng đất / đơn vị tư vấn hồ sơ",
-    "deadline": "2027-07-01"
+    "action": "Cập nhật quy trình hoàn công: thay văn bản chấp thuận nghiệm thu PCCC bằng bộ biên bản tự nghiệm thu PCCC của chủ đầu tư",
+    "target": "Chủ đầu tư, tư vấn giám sát",
+    "deadline": "2027-03-01"
    },
    {
-    "action": "Theo dõi quy định diện tích tối thiểu tách thửa mới của UBND TP.HCM ban hành theo luật sửa đổi",
-    "target": "VP đăng ký đất đai, UBND phường/xã"
-   },
-   {
-    "action": "Phương án bồi thường lập trong năm 2027 tiếp tục áp bảng giá theo Luật 2024 + NQ 254; dự trù thay đổi từ 01/01/2028",
-    "target": "Ban QLDA, tổ bồi thường"
+    "action": "Chuẩn bị khai báo dữ liệu cơ sở và hồ sơ phục vụ kiểm tra định kỳ/đột xuất",
+    "target": "Chủ đầu tư, chủ cơ sở"
    }
   ],
   "keyQuotes": [],
-  "sourceName": "LuatVietnam; VnExpress",
-  "sourceUrl": "https://luatvietnam.vn/tin-van-ban-moi/quoc-hoi-thong-qua-luat-dat-dai-sua-doi-hieu-luc-tu-01-7-2027-186-116025-article.html",
+  "sourceName": "Báo Chính phủ; Tuổi Trẻ; LuatVietnam",
+  "sourceUrl": "https://baochinhphu.vn/chuyen-tu-tien-kiem-sang-hau-kiem-ve-phong-chay-chua-chay-doanh-nghiep-duoc-gi-can-lam-gi-102261128101126268.htm",
   "enriched": true,
   "firstSeenDate": "2026-11-28"
  },
@@ -766,108 +754,84 @@
   "firstSeenDate": "2026-11-28"
  },
  {
-  "id": "doc-3",
-  "docNumber": "Luật sửa đổi Luật Quản lý vũ khí… và Luật PCCC & CNCH — chưa công bố số hiệu",
-  "title": "Luật sửa đổi, bổ sung một số điều của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ, Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ",
+  "id": "doc-1",
+  "docNumber": "Luật Đất đai (sửa đổi) — chưa công bố số hiệu",
+  "title": "Luật Đất đai (sửa đổi)",
   "docType": "Luật",
   "issuer": "Quốc hội khóa XVI",
-  "issueDate": "2026-11-20",
-  "effectiveDate": "2027-03-01",
+  "issueDate": "2026-11-21",
+  "effectiveDate": "2027-07-01",
   "status": "sap-hieu-luc",
-  "isHot": false,
+  "isHot": true,
   "pillars": [
-   "hoan-cong",
-   "tieu-chuan"
+   "gcn",
+   "gpmb",
+   "nha-o"
   ],
-  "summary": "Quốc hội thông qua chiều 20/11/2026, hiệu lực từ 01/3/2027. Luật hóa việc bãi bỏ thủ tục kiểm tra công tác nghiệm thu PCCC (sửa Điều 18 Luật PCCC và CNCH 2024): chủ đầu tư tự tổ chức thi công, nghiệm thu theo thiết kế PCCC đã thẩm định và chịu trách nhiệm, công an chuyển sang hậu kiểm theo rủi ro. Bỏ thủ tục phục hồi hoạt động sau tạm đình chỉ và cấp phép trước lưu thông với phương tiện PCCC. Thẩm định thiết kế PCCC vẫn giữ. Chưa có toàn văn chính thức — điều khoản cần đối chiếu khi Công báo đăng.",
+  "summary": "Quốc hội thông qua sáng 21/11/2026 (466/479 đại biểu tán thành), gồm 13 chương, 112 điều, hiệu lực từ 01/7/2027 (trừ khoản 4, 5 Điều 109). Điểm đáng chú ý theo báo chí: đất chưa có GCN nhưng đủ điều kiện cấp vẫn được tách, hợp thửa; mở rộng diện xem xét cấp GCN cho người nhận chuyển nhượng trước 01/8/2024 chưa làm thủ tục; bảng giá đất theo luật mới áp dụng từ 01/01/2028, đến hết 31/12/2027 vẫn theo Luật Đất đai 2024 và Nghị quyết 254. Chưa có toàn văn chính thức — điều khoản cần đối chiếu khi Công báo đăng.",
   "impactBullets": [
-   "Từ 1/3/2027 bỏ hẳn thủ tục công an kiểm tra nghiệm thu PCCC",
-   "Chủ đầu tư tự nghiệm thu PCCC theo thiết kế đã thẩm định, chịu trách nhiệm",
-   "Hồ sơ hoàn công cần lưu đủ biên bản nghiệm thu PCCC từng phần cho hậu kiểm"
+   "Từ 1/7/2027: đủ điều kiện cấp GCN là được tách/hợp thửa, không cần có sổ trước",
+   "Nhận chuyển nhượng trước 1/8/2024 chưa sang tên: được mở rộng diện xét cấp GCN",
+   "Bảng giá đất mới từ 1/1/2028; dự toán bồi thường 2027 vẫn theo luật 2024"
   ],
   "relatedDocs": [
    {
-    "docNumber": "Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ 2024",
+    "docNumber": "Luật Đất đai 2024 (số 31/2024/QH15)",
     "relation": "sua-doi",
-    "note": "Sửa Điều 18 về nghiệm thu, kiểm tra công tác nghiệm thu PCCC"
+    "note": "Quan hệ thay thế/sửa đổi chính xác cần đối chiếu toàn văn"
    },
    {
-    "docNumber": "Nghị quyết của Chính phủ áp dụng từ 01/7/2026 (Báo Chính phủ ghi số 66.18/2026/NQ-CP)",
+    "docNumber": "Nghị quyết số 254 (về giá đất, chuyển tiếp)",
     "relation": "dan-chieu",
-    "note": "Số hiệu chưa kiểm chứng — cần đối chiếu"
+    "note": "Tiếp tục áp dụng đến hết 31/12/2027 — số hiệu đầy đủ cần đối chiếu"
    }
   ],
   "affectedSubjects": [
-   "Chủ đầu tư công trình thuộc diện thẩm định thiết kế PCCC tại TP.HCM",
-   "Nhà thầu thi công, tư vấn giám sát hệ thống PCCC",
-   "Cảnh sát PCCC & CNCH TP.HCM (chuyển sang hậu kiểm)"
+   "Hộ gia đình, cá nhân có đất chưa được cấp GCN muốn tách/hợp thửa tại TP.HCM",
+   "Người mua đất giấy tay/nhận chuyển nhượng trước 01/8/2024 chưa sang tên",
+   "Văn phòng đăng ký đất đai, UBND phường/xã (thẩm tra tách thửa, cấp GCN lần đầu)",
+   "Ban QLDA, tổ chức làm nhiệm vụ bồi thường (áp giá đất giai đoạn chuyển tiếp)"
   ],
   "comparisons": [
    {
-    "topic": "Kiểm tra công tác nghiệm thu PCCC",
-    "oldRule": "Cơ quan công an kiểm tra kết quả nghiệm thu và ra văn bản chấp thuận (đã tạm dừng từ 01/7/2026 theo nghị quyết của Chính phủ)",
-    "newRule": "Bãi bỏ thủ tục; chủ đầu tư tự nghiệm thu theo từng phần, giai đoạn, hạng mục; bộ phận che khuất nghiệm thu trước bước thi công tiếp theo",
-    "article": "Điều 18 Luật PCCC và CNCH 2024 (sửa đổi)"
+    "topic": "Điều kiện tách, hợp thửa",
+    "oldRule": "Phải có Giấy chứng nhận (theo VnExpress)",
+    "newRule": "Có GCN hoặc đủ điều kiện được cấp GCN; còn thời hạn sử dụng, không tranh chấp, không bị kê biên, bảo đảm lối đi; tách thửa phải đạt diện tích tối thiểu theo quy định UBND cấp tỉnh",
+    "article": "Chưa xác định — cần đối chiếu"
    },
    {
-    "topic": "Phục hồi hoạt động sau tạm đình chỉ",
-    "oldRule": "Phải chờ cơ quan có thẩm quyền cho phép",
-    "newRule": "Bỏ thủ tục phục hồi hoạt động với các trường hợp đình chỉ sau khi luật có hiệu lực",
+    "topic": "Hợp thửa trong khu dân cư",
+    "oldRule": "Chưa xác định từ nội dung văn bản",
+    "newRule": "Không bắt buộc cùng loại đất, hình thức giao/cho thuê và thời hạn sử dụng đất",
+    "article": "Chưa xác định — cần đối chiếu"
+   },
+   {
+    "topic": "Bảng giá đất",
+    "oldRule": "Luật Đất đai 2024 và Nghị quyết 254",
+    "newRule": "Bảng giá đất, hệ số điều chỉnh theo luật mới áp dụng từ 01/01/2028; đến hết 31/12/2027 tiếp tục áp dụng quy định cũ cho trường hợp chuyển tiếp",
     "article": "Chưa xác định — cần đối chiếu"
    }
   ],
   "actionItems": [
    {
-    "action": "Cập nhật quy trình hoàn công: thay văn bản chấp thuận nghiệm thu PCCC bằng bộ biên bản tự nghiệm thu PCCC của chủ đầu tư",
-    "target": "Chủ đầu tư, tư vấn giám sát",
-    "deadline": "2027-03-01"
+    "action": "Rà hồ sơ tách thửa đang vướng do chưa có GCN, chuẩn bị hồ sơ đủ điều kiện cấp GCN để nộp từ 01/7/2027",
+    "target": "Người sử dụng đất / đơn vị tư vấn hồ sơ",
+    "deadline": "2027-07-01"
    },
    {
-    "action": "Chuẩn bị khai báo dữ liệu cơ sở và hồ sơ phục vụ kiểm tra định kỳ/đột xuất",
-    "target": "Chủ đầu tư, chủ cơ sở"
+    "action": "Theo dõi quy định diện tích tối thiểu tách thửa mới của UBND TP.HCM ban hành theo luật sửa đổi",
+    "target": "VP đăng ký đất đai, UBND phường/xã"
+   },
+   {
+    "action": "Phương án bồi thường lập trong năm 2027 tiếp tục áp bảng giá theo Luật 2024 + NQ 254; dự trù thay đổi từ 01/01/2028",
+    "target": "Ban QLDA, tổ bồi thường"
    }
   ],
   "keyQuotes": [],
-  "sourceName": "Báo Chính phủ; Tuổi Trẻ; LuatVietnam",
-  "sourceUrl": "https://baochinhphu.vn/chuyen-tu-tien-kiem-sang-hau-kiem-ve-phong-chay-chua-chay-doanh-nghiep-duoc-gi-can-lam-gi-102261128101126268.htm",
+  "sourceName": "LuatVietnam; VnExpress",
+  "sourceUrl": "https://luatvietnam.vn/tin-van-ban-moi/quoc-hoi-thong-qua-luat-dat-dai-sua-doi-hieu-luc-tu-01-7-2027-186-116025-article.html",
   "enriched": true,
   "firstSeenDate": "2026-11-28"
- },
- {
-  "id": "doc-2",
-  "docNumber": "664/KH-UBND",
-  "title": "Kế hoạch triển khai thực hiện công tác bồi thường, hỗ trợ, tái định cư Dự án xây dựng cải tạo, mở rộng đường Tôn Thất Thuyết và công viên cây xanh dọc bờ kênh Tẻ",
-  "docType": "Kế hoạch",
-  "issuer": "UBND TP.HCM",
-  "issueDate": "2026-11-25",
-  "effectiveDate": "2026-11-25",
-  "status": "moi-ban-hanh",
-  "isHot": false,
-  "pillars": [
-   "gpmb"
-  ],
-  "summary": "UBND TP.HCM ban hành kế hoạch triển khai bồi thường, hỗ trợ, tái định cư cho dự án cải tạo, mở rộng đường Tôn Thất Thuyết và công viên cây xanh dọc bờ kênh Tẻ. Toàn văn (tiến độ, phân công, phạm vi phường) chưa công khai trên các cổng đọc được — cần đối chiếu bản gốc.",
-  "impactBullets": [
-   "Khởi động GPMB dự án đường Tôn Thất Thuyết – công viên dọc kênh Tẻ",
-   "Tiến độ, phân công chi tiết: chờ toàn văn để đối chiếu"
-  ],
-  "relatedDocs": [],
-  "affectedSubjects": [
-   "Hộ dân, tổ chức có đất trong ranh dự án đường Tôn Thất Thuyết và bờ kênh Tẻ",
-   "Tổ chức làm nhiệm vụ bồi thường, GPMB và UBND phường có dự án"
-  ],
-  "comparisons": [],
-  "actionItems": [
-   {
-    "action": "Lấy toàn văn KH 664/KH-UBND để nắm mốc tiến độ, phân công và căn cứ áp dụng",
-    "target": "Tổ pháp chế / bồi thường"
-   }
-  ],
-  "keyQuotes": [],
-  "sourceName": "LuatVietnam",
-  "sourceUrl": "https://luatvietnam.vn/dau-tu/ke-hoach-664-kh-ubnd-tp-hcm-2026-boi-thuong-ho-tro-tai-dinh-cu-du-an-duong-ton-that-thuyet-457850-d2.html",
-  "enriched": true,
-  "firstSeenDate": "2026-11-27"
  },
  {
   "id": "doc-1",
@@ -950,6 +914,42 @@
   ],
   "sourceName": "LuatVietnam (tin văn bản mới)",
   "sourceUrl": "https://luatvietnam.vn/tin-van-ban-moi/tu-30-11-2026-tp-hcm-bo-sung-3-nhom-cong-trinh-duoc-mien-giay-phep-xay-dung-186-116235-article.html",
+  "enriched": true,
+  "firstSeenDate": "2026-11-27"
+ },
+ {
+  "id": "doc-2",
+  "docNumber": "664/KH-UBND",
+  "title": "Kế hoạch triển khai thực hiện công tác bồi thường, hỗ trợ, tái định cư Dự án xây dựng cải tạo, mở rộng đường Tôn Thất Thuyết và công viên cây xanh dọc bờ kênh Tẻ",
+  "docType": "Kế hoạch",
+  "issuer": "UBND TP.HCM",
+  "issueDate": "2026-11-25",
+  "effectiveDate": "2026-11-25",
+  "status": "moi-ban-hanh",
+  "isHot": false,
+  "pillars": [
+   "gpmb"
+  ],
+  "summary": "UBND TP.HCM ban hành kế hoạch triển khai bồi thường, hỗ trợ, tái định cư cho dự án cải tạo, mở rộng đường Tôn Thất Thuyết và công viên cây xanh dọc bờ kênh Tẻ. Toàn văn (tiến độ, phân công, phạm vi phường) chưa công khai trên các cổng đọc được — cần đối chiếu bản gốc.",
+  "impactBullets": [
+   "Khởi động GPMB dự án đường Tôn Thất Thuyết – công viên dọc kênh Tẻ",
+   "Tiến độ, phân công chi tiết: chờ toàn văn để đối chiếu"
+  ],
+  "relatedDocs": [],
+  "affectedSubjects": [
+   "Hộ dân, tổ chức có đất trong ranh dự án đường Tôn Thất Thuyết và bờ kênh Tẻ",
+   "Tổ chức làm nhiệm vụ bồi thường, GPMB và UBND phường có dự án"
+  ],
+  "comparisons": [],
+  "actionItems": [
+   {
+    "action": "Lấy toàn văn KH 664/KH-UBND để nắm mốc tiến độ, phân công và căn cứ áp dụng",
+    "target": "Tổ pháp chế / bồi thường"
+   }
+  ],
+  "keyQuotes": [],
+  "sourceName": "LuatVietnam",
+  "sourceUrl": "https://luatvietnam.vn/dau-tu/ke-hoach-664-kh-ubnd-tp-hcm-2026-boi-thuong-ho-tro-tai-dinh-cu-du-an-duong-ton-that-thuyet-457850-d2.html",
   "enriched": true,
   "firstSeenDate": "2026-11-27"
  }

@@ -2,122 +2,72 @@
  "date": "2026-12-12",
  "generatedAt": "2026-12-12T01:32:24.683Z",
  "publishAt": "2026-12-12T02:00:00.000Z",
- "aiProvider": "none",
+ "aiProvider": "claude-task",
  "kpis": {
-  "totalNewDocs": 1,
+  "totalNewDocs": 0,
   "xpxdHoanCong": 0,
   "gcn": 0,
-  "tieuChuan": 1,
+  "tieuChuan": 0,
   "gpmb": 0,
   "nhaO": 0,
   "totalNews": 30
  },
- "legalDocuments": [
-  {
-   "id": "doc-1",
-   "docNumber": "Luật Nhà ở mới thay đổi quy định về quyền sở hữu chỗ để ô tô",
-   "title": "Luật Nhà ở mới thay đổi quy định về quyền sở hữu chỗ để ô tô tại chung cư",
-   "docType": "Luật",
-   "issuer": "—",
-   "issueDate": "2026-12-11",
-   "effectiveDate": null,
-   "status": "moi-ban-hanh",
-   "isHot": false,
-   "pillars": [
-    "tieu-chuan"
-   ],
-   "summary": "Luật Nhà ở năm 2026 quy định chỗ để xe ô tô theo quy chuẩn kỹ thuật quốc gia thuộc quyền sở hữu chung của các chủ sở hữu nhà chung cư.",
-   "impactBullets": [
-    "Luật Nhà ở năm 2026 quy định chỗ để xe ô tô theo quy chuẩn kỹ thuật quốc gia thuộc quyền sở hữu chung của các chủ sở hữu nhà chung cư."
-   ],
-   "relatedDocs": [],
-   "affectedSubjects": [],
-   "comparisons": [],
-   "actionItems": [],
-   "keyQuotes": [],
-   "sourceName": "CafeF",
-   "sourceUrl": "https://cafef.vn/luat-nha-o-moi-thay-doi-quy-dinh-ve-quyen-so-huu-cho-de-o-to-tai-chung-cu-188261211135206246.chn",
-   "enriched": false
-  }
- ],
+ "legalDocuments": [],
  "analyses": [
   {
-   "id": "an-1",
-   "kind": "phan-tich",
+   "id": "an-7",
+   "kind": "tin-nong",
    "pillars": [
-    "gpmb"
+    "gpmb",
+    "gcn"
    ],
-   "title": "Bị bắt vì phát tán video nhạy cảm của vợ cũ",
-   "summary": "Sau ly hôn, Y Qua Hlong, đăng ảnh nhạy cảm của vợ cũ lên mạng vì không được đáp ứng yêu cầu xin lỗi và bồi thường 200 triệu đồng theo phong tục.",
-   "keyPoints": [],
-   "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/bi-bat-vi-phat-tan-video-nhay-cam-cua-vo-cu-5155032.html",
-   "publishedAt": "2026-12-11T06:37:08.000Z"
+   "title": "Bổ sung 3 trường hợp Nhà nước thu hồi đất, quy định mới về cấp sổ đỏ với đất vi phạm",
+   "summary": "Tại họp báo công bố luật ngày 11/12, Bộ NN&MT (ông Lê Trọng Yên) cho biết Luật Đất đai số 47/2026/QH16 bổ sung 1 trường hợp thu hồi đất vì quốc phòng, an ninh và 2 trường hợp thu hồi đất phát triển kinh tế – xã hội vì lợi ích quốc gia, công cộng; đồng thời có quy định mới về cấp GCN cho đất có vi phạm. Luật có hiệu lực từ 01/07/2027 (phiếu chi tiết đã đăng ngày 06/12). Nội dung cụ thể từng trường hợp cần đối chiếu toàn văn luật.",
+   "keyPoints": [
+    "Luật Đất đai 47/2026/QH16: thêm 3 trường hợp Nhà nước thu hồi đất",
+    "Có quy định mới về cấp GCN cho đất có vi phạm — cần đối chiếu điều khoản",
+    "Hiệu lực 01/07/2027; hồ sơ bồi thường hiện hành vẫn theo Luật 2024 và QĐ 11/2026/QĐ-UBND"
+   ],
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/bo-sung-3-truong-hop-nha-nuoc-thu-hoi-dat-quy-dinh-moi-ve-cap-so-do-voi-dat-vi-pham-100261211153947315.htm",
+   "publishedAt": "2026-12-11T09:03:00.000Z"
+  },
+  {
+   "id": "an-8",
+   "kind": "tin-nong",
+   "pillars": [
+    "nha-o",
+    "gcn"
+   ],
+   "title": "Điểm mới Luật Nhà ở 2026: Bỏ quyền sở hữu nhà riêng lẻ của người nước ngoài, chỉ cấp sổ hồng chung cư",
+   "summary": "Văn phòng Chủ tịch nước công bố Luật Nhà ở năm 2026 (56/2026/QH16): tổ chức, cá nhân nước ngoài chỉ được sở hữu căn hộ chung cư không gắn quyền sử dụng đất, bãi bỏ việc cho sở hữu nhà ở riêng lẻ. Luật cũng yêu cầu chung cư bố trí khu vực để xe điện, sạc, đổi pin theo QCVN và thay đổi quy định về sở hữu chỗ để ô tô. Phiếu chi tiết đã đăng ngày 06 và 10/12.",
+   "keyPoints": [
+    "Người nước ngoài không còn được sở hữu nhà ở riêng lẻ",
+    "Chung cư phải có khu để/sạc xe điện theo quy chuẩn",
+    "Thay đổi quy định sở hữu chỗ để ô tô trong chung cư",
+    "Hiệu lực 01/07/2027"
+   ],
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/diem-moi-luat-nha-o-2026-bo-quyen-so-huu-nha-rieng-le-cua-nguoi-nuoc-ngoai-chi-cap-so-hong-chung-cu-188261211164152436.chn",
+   "publishedAt": "2026-12-11T10:36:00.000Z"
   },
   {
    "id": "an-2",
    "kind": "chi-dao",
    "pillars": [
-    "nha-o"
+    "xpxd",
+    "gcn"
    ],
    "title": "Chủ tịch UBND TP.HCM Lê Quốc Phong: Phường làm được, thành phố sẽ giao quyền tương xứng",
-   "summary": "Ủy viên Trung ương Đảng, Phó Bí thư Thành ủy, Chủ tịch UBND TP.HCM Lê Quốc Phong cho biết thành phố sẽ tiếp tục rà soát, giao thêm thẩm quyền cho phường, xã.",
-   "keyPoints": [],
+   "summary": "Chủ tịch UBND TP.HCM Lê Quốc Phong cho biết thành phố sẽ tiếp tục rà soát để giao thêm thẩm quyền cho phường, xã theo nguyên tắc phường làm được thì giao quyền tương xứng. Bài báo chưa nêu cụ thể thủ tục nào sẽ được phân cấp tiếp. Với người làm hồ sơ, đây là tín hiệu các thủ tục đất đai – xây dựng có thể tiếp tục chuyển về UBND phường; cần theo dõi quyết định phân cấp chính thức.",
+   "keyPoints": [
+    "TP sẽ rà soát, giao thêm thẩm quyền cho phường, xã",
+    "Chưa có văn bản phân cấp cụ thể — cần đối chiếu khi ban hành",
+    "Theo dõi khả năng chuyển thêm TTHC XPXD, đất đai về phường"
+   ],
    "sourceName": "Tuổi Trẻ",
    "sourceUrl": "https://tuoitre.vn/chu-tich-ubnd-tphcm-le-quoc-phong-phuong-lam-duoc-thanh-pho-se-giao-quyen-tuong-xung-100261211132947112.htm",
    "publishedAt": "2026-12-11T08:22:00.000Z"
-  },
-  {
-   "id": "an-3",
-   "kind": "phan-tich",
-   "pillars": [
-    "gcn"
-   ],
-   "title": "Văn bản hợp nhất 23/2026/VBHN-TT-BYT do Bộ Y tế ban hành hợp nhất Thông tư quy định cấp giấy chứng nhận lương y, giấy chứng nhận người có bài thuốc gia truyền, giấy chứng nhận người có phương pháp chữa bệnh gia truyền và kết hợp y học cổ truyền với y học hiện đại tại cơ sở khám bệnh, chữa bệnh",
-   "summary": "Văn bản hợp nhất 23/2026/VBHN-TT-BYT do Bộ Y tế ban hành hợp nhất Thông tư quy định cấp giấy chứng nhận lương y, giấy chứng nhận người có bài thuốc gia truyền, giấy chứng nhận người có phương pháp chữa bệnh gia truyền và kết hợp y học cổ truyền với y học hiện đại tại cơ sở khám bệnh, chữa bệnh Tổng quan Nội dung VB được hợp nhất Lược đồ Tải về",
-   "keyPoints": [],
-   "sourceName": "LuatVietnam — Văn bản mới",
-   "sourceUrl": "https://luatvietnam.vn/y-te/van-ban-hop-nhat-23-2026-vbhn-tt-byt-2026-cap-giay-chung-nhan-luong-y-va-bai-thuoc-gia-truyen-460195-d5.html",
-   "publishedAt": null
-  },
-  {
-   "id": "an-4",
-   "kind": "phan-tich",
-   "pillars": [
-    "tieu-chuan"
-   ],
-   "title": "Văn bản hợp nhất 124/2026/VBHN-TT-BNNMT do Bộ Nông nghiệp và Môi trường ban hành hợp nhất Thông tư ban hành Quy chuẩn kỹ thuật Quốc gia về Kiểm dịch và Bảo vệ thực vật",
-   "summary": "Văn bản hợp nhất 124/2026/VBHN-TT-BNNMT do Bộ Nông nghiệp và Môi trường ban hành hợp nhất Thông tư ban hành Quy chuẩn kỹ thuật Quốc gia về Kiểm dịch và Bảo vệ thực vật Tổng quan Nội dung VB được hợp nhất Lược đồ Tải về",
-   "keyPoints": [],
-   "sourceName": "LuatVietnam — Văn bản mới",
-   "sourceUrl": "https://luatvietnam.vn/nong-nghiep/van-ban-hop-nhat-124-2026-vbhn-tt-bnnmt-2026-ve-quy-chuan-ky-thuat-quoc-gia-kiem-dich-bao-ve-thuc-vat-460076-d5.html",
-   "publishedAt": null
-  },
-  {
-   "id": "an-5",
-   "kind": "phan-tich",
-   "pillars": [
-    "gpmb"
-   ],
-   "title": "Doanh nghiệp phải bồi thường nếu chậm nộp hồ sơ BHXH gây thiệt hại",
-   "summary": "Doanh nghiệp phải bồi thường nếu chậm nộp hồ sơ BHXH gây thiệt hại",
-   "keyPoints": [],
-   "sourceName": "LuatVietnam — Văn bản mới",
-   "sourceUrl": "https://luatvietnam.vn/tin-van-ban-moi/doanh-nghiep-phai-boi-thuong-neu-cham-nop-ho-so-bhxh-gay-thiet-hai-186-117107-article.html",
-   "publishedAt": null
-  },
-  {
-   "id": "an-6",
-   "kind": "phan-tich",
-   "pillars": [
-    "gcn"
-   ],
-   "title": "Quy định cấp giấy chứng nhận lương y, giấy chứng nhận người có bài thuốc gia truyền, giấy chứng nhận người có phương pháp chữa bệnh gia truyền và kết hợp y học cổ truyền với y học hiện đại tại cơ sở khám bệnh, chữa bệnh",
-   "summary": "23/2026/VBHN-TT-BYT 11/12/2026 11/12/2026 Quy định cấp giấy chứng nhận lương y, giấy chứng nhận người có bài thuốc gia truyền, giấy chứng nhận người có phương pháp chữa bệnh gia truyền và kết hợp y học cổ truyền với y học hiện đại tại cơ sở khám bệnh, chữa bệnh 11/12/2026 Tài liệu đính kèm",
-   "keyPoints": [],
-   "sourceName": "Cổng TTĐT Chính phủ — Văn bản",
-   "sourceUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220578",
-   "publishedAt": "2026-12-10T17:00:00.000Z"
   }
  ],
  "news": [
@@ -397,5 +347,7 @@
   "afterDedupe": 484,
   "legalDeepAnalyzed": 0,
   "durationSec": 8
- }
+ },
+ "editorNote": "Tâm điểm hôm nay: chưa ghi nhận văn bản QPPL mới thuộc 6 trụ cột trong 48h qua; tin chính là họp báo công bố Luật Đất đai 47/2026/QH16 (thêm 3 trường hợp thu hồi đất, quy định mới cấp GCN cho đất vi phạm) và Luật Nhà ở 56/2026/QH16 — cả hai hiệu lực 01/07/2027. UBND TP.HCM tiếp tục hướng giao thêm thẩm quyền cho phường, cần theo dõi quyết định phân cấp cụ thể.",
+ "enrichedAt": "2026-12-12T01:43:53Z"
 }
