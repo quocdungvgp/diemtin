@@ -2,83 +2,55 @@
  "date": "2026-12-13",
  "generatedAt": "2026-12-13T01:32:18.215Z",
  "publishAt": "2026-12-13T02:00:00.000Z",
- "aiProvider": "none",
+ "aiProvider": "claude-task",
  "kpis": {
-  "totalNewDocs": 1,
+  "totalNewDocs": 0,
   "xpxdHoanCong": 0,
   "gcn": 0,
   "tieuChuan": 0,
-  "gpmb": 1,
+  "gpmb": 0,
   "nhaO": 0,
   "totalNews": 30
  },
- "legalDocuments": [
-  {
-   "id": "doc-1",
-   "docNumber": "12658/VPCP-CN",
-   "title": "12658/VPCP-CN 10/12/2026",
-   "docType": "Văn bản",
-   "issuer": "—",
-   "issueDate": "2026-12-10",
-   "effectiveDate": null,
-   "status": "moi-ban-hanh",
-   "isHot": false,
-   "pillars": [
-    "gpmb"
-   ],
-   "summary": "12658/VPCP-CN 10/12/2026 10/12/2026 V/v điều phối, hỗ trợ nguồn vật liệu xây dựng thông thường giữa các tỉnh, thành phố phục vụ các công trình, dự án trọng điểm, quan trọng quốc gia 10/12/2026 Tài liệu đính kèm",
-   "impactBullets": [
-    "12658/VPCP-CN 10/12/2026 10/12/2026 V/v điều phối, hỗ trợ nguồn vật liệu xây dựng thông thường giữa các tỉnh, thành phố phục vụ các công trì"
-   ],
-   "relatedDocs": [],
-   "affectedSubjects": [],
-   "comparisons": [],
-   "actionItems": [],
-   "keyQuotes": [],
-   "sourceName": "Cổng TTĐT Chính phủ — Văn bản",
-   "sourceUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220571",
-   "enriched": false
-  }
- ],
+ "legalDocuments": [],
  "analyses": [
   {
    "id": "an-1",
    "kind": "phan-tich",
    "pillars": [
-    "nha-o"
+    "gcn"
    ],
-   "title": "Chồng đòi chia tài sản nhiều hơn khi ly hôn vì vợ 'nướng' tiền cho kẻ lừa đảo",
-   "summary": "Người chồng muốn được chia thêm tài sản khi ly hôn, nghi vợ \"phải lòng\" kẻ lừa đảo khi chuyển cho hắn 1,438 triệu SGD (gần 29 tỷ đồng), gây tổn hại kinh tế gia đình.",
-   "keyPoints": [],
-   "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/chong-doi-chia-tai-san-nhieu-hon-khi-ly-hon-vi-vo-nuong-tien-cho-ke-lua-dao-5155221.html",
-   "publishedAt": "2026-12-12T02:45:04.000Z"
+   "title": "Luật Đất đai 47/2026/QH16: những trường hợp đất có vi phạm, đất không giấy tờ được cấp GCN từ 01/7/2027",
+   "summary": "Điều 66 Luật Đất đai 47/2026/QH16 (hiệu lực 01/7/2027) mở rộng diện cấp GCN cho đất lấn chiếm, sử dụng sai mục đích trước 01/7/2014 nếu phù hợp quy hoạch tại thời điểm cấp, và xem xét cả trường hợp sai mục đích từ 01/7/2014 đến trước ngày luật có hiệu lực. Đất nhận chuyển quyền trước 01/8/2024 chưa sang tên được cấp nếu đáp ứng điều kiện tương ứng. Điểm mới đáng chú ý cho hồ sơ bồi thường: quá 3 năm kể từ quyết định thu hồi mà chưa chi trả thì người dân được cấp GCN cho phần chưa chi trả. Các điều kiện chi tiết chờ nghị định hướng dẫn; điều khoản lấy theo bài báo, cần đối chiếu toàn văn luật.",
+   "keyPoints": [
+    "Đất lấn chiếm/sai mục đích trước 01/7/2014: cấp GCN nếu phù hợp quy hoạch tại thời điểm cấp (điểm b, c khoản 1 Điều 66 – theo báo Thanh tra)",
+    "Sai mục đích từ 01/7/2014 đến trước 01/7/2027: xem xét nếu sử dụng ổn định, phù hợp quy hoạch, không ảnh hưởng quốc phòng, an ninh, môi trường, an toàn công trình",
+    "Nhận chuyển quyền trước 01/8/2024 chưa sang tên: được cấp nếu đáp ứng điều kiện điểm a–đ (điểm e)",
+    "Thu hồi đất quá 3 năm chưa chi trả bồi thường: cấp GCN cho phần chưa chi trả (điểm c khoản 1 Điều 69)",
+    "Chỉ 4 trường hợp Nhà nước thu hồi GCN đã cấp; GCN điện tử có giá trị như bản giấy"
+   ],
+   "sourceName": "Báo Thanh tra",
+   "sourceUrl": "https://thanhtra.com.vn/an-sinh-AFA9C5670/nhieu-diem-moi-trong-cap-va-thu-hoi-so-do-theo-luat-dat-dai-sua-doi-tu-nam-2027-492b62f30.html",
+   "publishedAt": "2026-11-26T07:43:00.000Z"
   },
   {
    "id": "an-2",
    "kind": "phan-tich",
    "pillars": [
-    "hoan-cong"
+    "gpmb"
    ],
-   "title": "Chiếm 9.000 m2 đất công, người đàn ông bị bắt",
-   "summary": "Ông Mỹ, 53 tuổi, bị bắt sau khi chiếm dụng khoảng 9.000 m2 đất công để xây dựng trái phép, dù đã bị xử phạt và nhiều lần yêu cầu trả lại đất.",
-   "keyPoints": [],
-   "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/chiem-9-000-m2-dat-cong-nguoi-dan-ong-bi-bat-5155227.html",
-   "publishedAt": "2026-12-12T01:00:00.000Z"
-  },
-  {
-   "id": "an-3",
-   "kind": "phan-tich",
-   "pillars": [
-    "gcn"
+   "title": "Luật Đất đai 2026: phần diện tích còn lại sau thu hồi được chuyển nhượng, hợp thửa hoặc hoán đổi trong cùng xã",
+   "summary": "Theo Cục Quản lý đất đai, từ 01/7/2027 khi chỉ một phần thửa đất bị thu hồi, người dân có thể chuyển nhượng phần còn lại, nhận thêm đất để hợp thửa hoặc hoán đổi sang vị trí khác trong cùng đơn vị hành chính cấp xã; Nhà nước chỉ thu hồi phần còn lại khi người dân không còn nhu cầu. UBND cấp xã phải lập kế hoạch khôi phục sinh kế 3 năm cho người bị thu hồi đất và bố trí kinh phí. Bài báo chưa dẫn số điều khoản — cần đối chiếu toàn văn Luật 47/2026/QH16 và nghị định hướng dẫn.",
+   "keyPoints": [
+    "Phần thửa còn lại sau thu hồi: chuyển nhượng, nhận thêm để hợp thửa hoặc hoán đổi trong cùng xã/phường",
+    "Nhà nước chỉ thu hồi phần còn lại khi người dân đề nghị vì không còn nhu cầu sử dụng",
+    "Người có đất trong thông báo thu hồi vẫn giữ quyền chuyển nhượng; bên nhận được kế thừa quyền",
+    "UBND phường/xã lập kế hoạch khôi phục sinh kế 3 năm, có dự toán kinh phí",
+    "Ban QLDA tại TP.HCM nên rà các thửa còn lại nhỏ, méo trong phương án lập sau 01/7/2027"
    ],
-   "title": "Tra cứu diện tích tách thửa",
-   "summary": "Tra cứu diện tích tách thửa",
-   "keyPoints": [],
-   "sourceName": "LuatVietnam — Văn bản mới",
-   "sourceUrl": "https://luatvietnam.vn/tra-cuu-dien-tich-tach-thua.html",
-   "publishedAt": null
+   "sourceName": "CafeF (theo VTC News)",
+   "sourceUrl": "https://cafef.vn/dien-tich-dat-con-lai-sau-thu-hoi-qua-nho-se-xu-ly-the-nao-188261209070130896.chn",
+   "publishedAt": "2026-12-09T00:01:00.000Z"
   }
  ],
  "news": [
@@ -358,5 +330,7 @@
   "afterDedupe": 360,
   "legalDeepAnalyzed": 0,
   "durationSec": 11
- }
+ },
+ "editorNote": "Tâm điểm hôm nay: không có văn bản QPPL mới thuộc 6 trụ cột trong 48h qua (CV 12658/VPCP-CN chỉ về điều phối vật liệu xây dựng, đã loại). Người làm hồ sơ nên đọc trước 2 điểm của Luật Đất đai 47/2026/QH16 (hiệu lực 01/7/2027): mở rộng cấp GCN cho đất lấn chiếm, sai mục đích trước 01/7/2014; và cơ chế hợp thửa, hoán đổi phần đất còn lại sau thu hồi — ảnh hưởng trực tiếp đến phương án BT-HT-TĐC.",
+ "enrichedAt": "2026-12-13T01:45:15Z"
 }
