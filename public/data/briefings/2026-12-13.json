@@ -1,0 +1,362 @@
+{
+ "date": "2026-12-13",
+ "generatedAt": "2026-12-13T01:32:18.215Z",
+ "publishAt": "2026-12-13T02:00:00.000Z",
+ "aiProvider": "none",
+ "kpis": {
+  "totalNewDocs": 1,
+  "xpxdHoanCong": 0,
+  "gcn": 0,
+  "tieuChuan": 0,
+  "gpmb": 1,
+  "nhaO": 0,
+  "totalNews": 30
+ },
+ "legalDocuments": [
+  {
+   "id": "doc-1",
+   "docNumber": "12658/VPCP-CN",
+   "title": "12658/VPCP-CN 10/12/2026",
+   "docType": "Văn bản",
+   "issuer": "—",
+   "issueDate": "2026-12-10",
+   "effectiveDate": null,
+   "status": "moi-ban-hanh",
+   "isHot": false,
+   "pillars": [
+    "gpmb"
+   ],
+   "summary": "12658/VPCP-CN 10/12/2026 10/12/2026 V/v điều phối, hỗ trợ nguồn vật liệu xây dựng thông thường giữa các tỉnh, thành phố phục vụ các công trình, dự án trọng điểm, quan trọng quốc gia 10/12/2026 Tài liệu đính kèm",
+   "impactBullets": [
+    "12658/VPCP-CN 10/12/2026 10/12/2026 V/v điều phối, hỗ trợ nguồn vật liệu xây dựng thông thường giữa các tỉnh, thành phố phục vụ các công trì"
+   ],
+   "relatedDocs": [],
+   "affectedSubjects": [],
+   "comparisons": [],
+   "actionItems": [],
+   "keyQuotes": [],
+   "sourceName": "Cổng TTĐT Chính phủ — Văn bản",
+   "sourceUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220571",
+   "enriched": false
+  }
+ ],
+ "analyses": [
+  {
+   "id": "an-1",
+   "kind": "phan-tich",
+   "pillars": [
+    "nha-o"
+   ],
+   "title": "Chồng đòi chia tài sản nhiều hơn khi ly hôn vì vợ 'nướng' tiền cho kẻ lừa đảo",
+   "summary": "Người chồng muốn được chia thêm tài sản khi ly hôn, nghi vợ \"phải lòng\" kẻ lừa đảo khi chuyển cho hắn 1,438 triệu SGD (gần 29 tỷ đồng), gây tổn hại kinh tế gia đình.",
+   "keyPoints": [],
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/chong-doi-chia-tai-san-nhieu-hon-khi-ly-hon-vi-vo-nuong-tien-cho-ke-lua-dao-5155221.html",
+   "publishedAt": "2026-12-12T02:45:04.000Z"
+  },
+  {
+   "id": "an-2",
+   "kind": "phan-tich",
+   "pillars": [
+    "hoan-cong"
+   ],
+   "title": "Chiếm 9.000 m2 đất công, người đàn ông bị bắt",
+   "summary": "Ông Mỹ, 53 tuổi, bị bắt sau khi chiếm dụng khoảng 9.000 m2 đất công để xây dựng trái phép, dù đã bị xử phạt và nhiều lần yêu cầu trả lại đất.",
+   "keyPoints": [],
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/chiem-9-000-m2-dat-cong-nguoi-dan-ong-bi-bat-5155227.html",
+   "publishedAt": "2026-12-12T01:00:00.000Z"
+  },
+  {
+   "id": "an-3",
+   "kind": "phan-tich",
+   "pillars": [
+    "gcn"
+   ],
+   "title": "Tra cứu diện tích tách thửa",
+   "summary": "Tra cứu diện tích tách thửa",
+   "keyPoints": [],
+   "sourceName": "LuatVietnam — Văn bản mới",
+   "sourceUrl": "https://luatvietnam.vn/tra-cuu-dien-tich-tach-thua.html",
+   "publishedAt": null
+  }
+ ],
+ "news": [
+  {
+   "id": "r36",
+   "category": "the-gioi",
+   "title": "Luật sư gốc Á điều tra đế chế của Jensen Huang",
+   "summary": "Joon Kim, cựu công tố viên từng điều tra nhiều gương mặt \"cộm cán\", giờ đây đối mặt thử thách lớn khi được giao nhiệm vụ tìm hiểu điều gì đã xảy ra bên trong Nvidia.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/luat-su-goc-a-dieu-tra-de-che-cua-jensen-huang-5153857.html",
+   "publishedAt": "2026-12-12T17:00:00.000Z"
+  },
+  {
+   "id": "r202",
+   "category": "thoi-su",
+   "title": "Tìm thêm bị hại trong vụ lừa đảo làm sổ đỏ ở Hải Phòng",
+   "summary": "Bị can Đinh Quang Khải bị cáo buộc lừa đảo làm giấy chứng nhận quyền sử dụng đất (sổ đỏ) cho người dân ở Hải Phòng, sau đó chiếm đoạt tiền để trả nợ, tiêu xài cá nhân.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/tim-them-bi-hai-trong-vu-lua-dao-lam-so-do-o-hai-phong-185261212101600553.htm",
+   "publishedAt": "2026-12-12T03:34:00.000Z"
+  },
+  {
+   "id": "r271",
+   "category": "bat-dong-san",
+   "title": "Xây cơ sở du lịch sai phép tại công viên địa chất toàn cầu Đồng Văn",
+   "summary": "Mới đây, lực lượng chức năng của xã Du Già, tỉnh Tuyên Quang đã phát hiện, xử lý nhiều trường hợp tự ý đào, san gạt đất nông nghiệp, tạo mặt bằng để xây dựng công trình phục vụ hoạt động du lịch, lưu trú.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/xay-co-so-du-lich-sai-phep-tai-cong-vien-dia-chat-toan-cau-dong-van-188261213071108285.chn",
+   "publishedAt": "2026-12-13T00:10:00.000Z"
+  },
+  {
+   "id": "r272",
+   "category": "bat-dong-san",
+   "title": "Thêm cơ chế hoán đổi đất, xử lý diện tích còn lại sau thu hồi từ năm 2027",
+   "summary": "Không chỉ bổ sung các trường hợp thu hồi đất, Luật Đất đai sửa đổi có hiệu lực từ ngày 1/7/2027 còn có quy định mới nhằm bảo đảm quyền lợi của người dân khi một phần thửa đất bị thu hồi.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/them-co-che-hoan-doi-dat-xu-ly-dien-tich-con-lai-sau-thu-hoi-tu-nam-2027-188261212220329674.chn",
+   "publishedAt": "2026-12-12T23:37:00.000Z"
+  },
+  {
+   "id": "r8",
+   "category": "thoi-su",
+   "title": "Nhà thờ hồng Tân Định 'khoác áo mới' đón tuổi 150",
+   "summary": "Nhà thờ Tân Định xây thêm công trình kiến trúc, tất bật trang hoàng đón Giáng sinh và kỷ niệm 150 năm thành lập vào ngày 16/12.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nha-tho-hong-tan-dinh-khoac-ao-moi-don-tuoi-150-5155052.html",
+   "publishedAt": "2026-12-12T23:00:00.000Z"
+  },
+  {
+   "id": "r62",
+   "category": "thoi-su",
+   "title": "Bổ sung 11 tội danh mới, mở rộng trách nhiệm hình sự của pháp nhân thương mại thêm 27 tội",
+   "summary": "Bộ luật Hình sự 2026 có hiệu lực từ ngày 1-3-2027 đã bổ sung 11 tội danh mới và mở rộng phạm vi chịu trách nhiệm hình sự của pháp nhân thương mại thêm 27 tội danh.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/bo-sung-11-toi-danh-moi-mo-rong-trach-nhiem-hinh-su-cua-phap-nhan-thuong-mai-them-27-toi-100261212104915978.htm",
+   "publishedAt": "2026-12-12T23:52:00.000Z"
+  },
+  {
+   "id": "r78",
+   "category": "thoi-su",
+   "title": "Đầu tuần tới, miền Bắc đón thêm đợt rét, có nơi dưới 14 độ",
+   "summary": "Dự báo khoảng ngày 14-12, miền Bắc đón thêm một đợt không khí lạnh, trời trở rét với nhiệt độ thấp nhất phổ biến từ 16-19 độ C, vùng núi cao có nơi dưới 14 độ C.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/dau-tuan-toi-mien-bac-don-them-dot-ret-co-noi-duoi-14-do-100261212162014749.htm",
+   "publishedAt": "2026-12-12T09:53:00.000Z"
+  },
+  {
+   "id": "r97",
+   "category": "thoi-su",
+   "title": "Cảnh sát nhắc nhở ngư dân cảng cá Long Hải về gas, điện và hút thuốc trên tàu",
+   "summary": "Những ngày cuối năm 2026, lực lượng cảnh sát phòng cháy chữa cháy TP.HCM tăng cường kiểm tra, tuyên truyền tại các cảng cá, nhắc nhở ngư dân kiểm tra hệ thống gas, điện và thiết bị chữa cháy trên tàu nhằm phòng ngừa nguy",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/canh-sat-nhac-nho-ngu-dan-cang-ca-long-hai-ve-gas-dien-va-hut-thuoc-tren-tau-100261212084210962.htm",
+   "publishedAt": "2026-12-12T03:05:00.000Z"
+  },
+  {
+   "id": "r110",
+   "category": "the-gioi",
+   "title": "Tổng thống Trump ký sắc lệnh siết visa, thêm tiêu chí xét duyệt gây chú ý",
+   "summary": "Sắc lệnh mới của Tổng thống Trump yêu cầu viên chức lãnh sự xem xét kỹ hơn những người xin visa có hành vi cổ xúy bạo lực, buôn người, gian lận hoặc thể hiện thái độ thù địch với nước Mỹ.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tong-thong-trump-ky-sac-lenh-siet-visa-them-tieu-chi-xet-duyet-gay-chu-y-100261212193251009.htm",
+   "publishedAt": "2026-12-12T12:49:00.000Z"
+  },
+  {
+   "id": "r125",
+   "category": "kinh-te",
+   "title": "Gian hàng Cholimex Food tại Ngày của Phở 2026: Hút hơn 3.000 lượt khách nhờ món Phở Bò Kho",
+   "summary": "Góp mặt tại Lễ hội Ngày của Phở 2026 diễn ra ngày 12 và 13-12 tại Công viên Lê Văn Tám (TP.HCM), gian hàng của Công ty Cổ phần Thực phẩm Cholimex (Cholimex Food) thu hút trên 3.000 lượt khách tiếp cận và trao tặng hơn 1.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/gian-hang-cholimex-food-tai-ngay-cua-pho-2026-hut-hon-3000-luot-khach-nho-mon-pho-bo-kho-100261212211234048.htm",
+   "publishedAt": "2026-12-12T14:42:00.000Z"
+  },
+  {
+   "id": "r131",
+   "category": "kinh-te",
+   "title": "Cholimex Food góp thêm hương vị mới cho Ngày của Phở 2026",
+   "summary": "Trong sáng khai mạc Ngày của Phở 2026 (12-12) tại Công viên Lê Văn Tám (TP.HCM), gian hàng của Công ty Cổ phần Thực phẩm Cholimex (Cholimex Food) thu hút đông đảo khách tham quan và mua sắm.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/cholimex-food-gop-them-huong-vi-moi-cho-ngay-cua-pho-2026-10026121214121912.htm",
+   "publishedAt": "2026-12-12T10:07:00.000Z"
+  },
+  {
+   "id": "r134",
+   "category": "kinh-te",
+   "title": "Nông dân đất mỏ 'hái ra tiền' nhờ na trái vụ",
+   "summary": "Áp dụng kỹ thuật để na ra hoa, đậu quả trái vụ, nhiều hộ nông dân ở phường An Sinh, TP Quảng Ninh thu thêm hàng trăm triệu đồng nhờ giá bán cao hơn chính vụ.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/nong-dan-dat-mo-hai-ra-tien-nho-na-trai-vu-10026121214064807.htm",
+   "publishedAt": "2026-12-12T09:24:00.000Z"
+  },
+  {
+   "id": "r150",
+   "category": "kinh-te",
+   "title": "Khách Tây nằm giữa đàn vịt, cười nghiêng ngả với màn 'massage' độc lạ",
+   "summary": "Đến trang trại du lịch ở phường Hội An Đông, du khách có những trải nghiệm thú vị với dịch vụ 'massage vịt' độc đáo, mang lại những tràng cười sảng khoái.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/khach-tay-nam-giua-dan-vit-cuoi-nghieng-nga-voi-man-massage-doc-la-100261212060150481.htm",
+   "publishedAt": "2026-12-12T03:42:00.000Z"
+  },
+  {
+   "id": "r170",
+   "category": "thoi-su",
+   "title": "Chỉnh trang nhà ven kênh rạch TP.HCM: Sau an cư là lạc nghiệp",
+   "summary": "Bạn đọc tin tưởng chủ trương di dời nhà ven kênh rạch TP.HCM sẽ đạt hiệu quả cao khi đi đôi với kế hoạch bảo đảm sinh kế, chất lượng sống sau tái định cư.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/chinh-trang-nha-ven-kenh-rach-tphcm-sau-an-cu-la-lac-nghiep-185261212221737838.htm",
+   "publishedAt": "2026-12-13T00:01:00.000Z"
+  },
+  {
+   "id": "r214",
+   "category": "the-gioi",
+   "title": "Tín hiệu xung đột Ukraine hạ nhiệt trước lễ lớn",
+   "summary": "Diễn biến lạc quan về khả năng Nga - Ukraine đạt được thỏa thuận ngừng bắn dịp Giáng sinh và năm mới tạo thêm động lực cho tiến trình đàm phán chấm dứt xung đột.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/tin-hieu-xung-dot-ukraine-ha-nhiet-truoc-le-lon-185261212212441437.htm",
+   "publishedAt": "2026-12-12T21:42:00.000Z"
+  },
+  {
+   "id": "r225",
+   "category": "kinh-te",
+   "title": "Giá vàng hôm nay 13.12.2026: Đi xuống khiến người mua lỗ đến 7 triệu sau một tuần",
+   "summary": "Giá vàng trong nước ghi nhận một tuần sụt giảm và cộng thêm chênh lệch mua - bán khiến người mua lỗ nặng.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/gia-vang-hom-nay-13122026-di-xuong-khien-nguoi-mua-lo-den-7-trieu-sau-mot-tuan-185261213065354912.htm",
+   "publishedAt": "2026-12-13T00:39:00.000Z"
+  },
+  {
+   "id": "r232",
+   "category": "kinh-te",
+   "title": "Những trường hợp đất có vi phạm nào được cấp sổ hồng?",
+   "summary": "Văn phòng Chủ tịch nước vừa họp báo công bố lệnh của Chủ tịch nước công bố các luật được Quốc hội khóa XVI thông qua tại Kỳ họp thứ 2, trong đó có luật Đất đai năm 2026 có hiệu lực thi hành từ ngày 1.7.2027.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/nhung-truong-hop-dat-co-vi-pham-nao-duoc-cap-so-hong-185261212160801069.htm",
+   "publishedAt": "2026-12-12T09:49:00.000Z"
+  },
+  {
+   "id": "r273",
+   "category": "bat-dong-san",
+   "title": "Vĩnh Long kiến nghị Trung ương hỗ trợ làm đường ven biển và cao tốc CT.33",
+   "summary": "Làm việc với Phó Thủ tướng Hồ Quốc Dũng, lãnh đạo tỉnh Vĩnh Long kiến nghị Trung ương quan tâm hỗ trợ nguồn lực đầu tư tuyến đường bộ ven biển, cao tốc CT.33 và các dự án trọng điểm thích ứng biến đổi khí hậu.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/vinh-long-kien-nghi-trung-uong-ho-tro-lam-duong-ven-bien-va-cao-toc-ct33-188261212220246711.chn",
+   "publishedAt": "2026-12-12T23:00:00.000Z"
+  },
+  {
+   "id": "r278",
+   "category": "bat-dong-san",
+   "title": "Bí thư Hà Nội yêu cầu giải quyết dứt điểm trường hợp huyện cũ đã cấp sổ đỏ nhưng chưa trao cho dân",
+   "summary": "Ban Thường vụ Thành ủy Hà Nội yêu cầu tập trung rà soát, giải quyết dứt điểm đối với các trường hợp giấy chứng nhận quyền sử dụng đất đã được UBND cấp huyện trước đây cấp nhưng chưa trao cho người dân, hoàn thành trong q",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/bi-thu-ha-noi-yeu-cau-giai-quyet-dut-diem-truong-hop-huyen-cu-da-cap-so-do-nhung-chua-trao-cho-dan-188261212220004401.chn",
+   "publishedAt": "2026-12-12T14:59:00.000Z"
+  },
+  {
+   "id": "r287",
+   "category": "bat-dong-san",
+   "title": "Toàn cảnh 3.790 căn hộ tái định cư Thủ Thiêm vừa 'sang tay' chủ mới ở lần đấu giá thứ 5",
+   "summary": "TPO - 3.790 căn hộ thuộc Khu đô thị mới Thủ Thiêm đã được 'sang tay\" chủ mới ở lần đấu giá thứ 5. Chủ đầu tư mới cho biết sẽ phải sửa chữa, sơn mới, thay thế rất nhiều thiết bị, làm lại hệ thống đèn điện, cây xanh... mới",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/toan-canh-3790-can-ho-tai-dinh-cu-thu-thiem-vua-sang-tay-chu-moi-o-lan-dau-gia-thu-5-188261212142207818.chn",
+   "publishedAt": "2026-12-12T07:21:00.000Z"
+  },
+  {
+   "id": "r290",
+   "category": "bat-dong-san",
+   "title": "Lộ diện doanh nghiệp 1 tháng tuổi trúng đấu giá 3.790 căn tái định cư ở Thủ Thiêm với giá hơn 18.313 tỷ đồng",
+   "summary": "Công ty CP Đầu tư và Phát triển Bất động sản Solistia, doanh nghiệp mới thành lập hơn một tháng với vốn điều lệ đăng ký 8.600 tỷ đồng, là đơn vị trúng đấu giá 3.790 căn hộ tái định cư tại Thủ Thiêm (TP.HCM) với mức giá h",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/lo-dien-doanh-nghiep-1-thang-tuoi-trung-dau-gia-3790-can-tai-dinh-cu-o-thu-thiem-voi-gia-hon-18313-ty-dong-188261212085102806.chn",
+   "publishedAt": "2026-12-12T04:50:00.000Z"
+  },
+  {
+   "id": "r343",
+   "category": "the-gioi",
+   "title": "Thêm hàng trăm người bị thương trong vụ nổ nhà máy tại Serbia",
+   "summary": "VTV.vn - Số người bị thương trong vụ nổ nhà máy sản xuất vật liệu nổ ở ngoại ô thủ đô Belgrade của Serbia đã vượt 1.300 người, trong đó ít nhất 7 người thiệt mạng.",
+   "sourceName": "VTV",
+   "sourceUrl": "https://vtv.vn/them-hang-tram-nguoi-bi-thuong-trong-vu-no-nha-may-tai-serbia-100261212214622591.htm",
+   "publishedAt": "2026-12-12T23:00:00.000Z"
+  },
+  {
+   "id": "r34",
+   "category": "the-gioi",
+   "title": "Tổng Bí thư, Chủ tịch nước bắt đầu chuyến công tác ở Mỹ",
+   "summary": "Tổng Bí thư, Chủ tịch nước Tô Lâm đến Miami, bắt đầu chuyến tham dự Hội nghị Thượng đỉnh G20 và làm việc song phương tại Mỹ.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-bat-dau-chuyen-cong-tac-o-my-5155546.html",
+   "publishedAt": "2026-12-12T23:44:53.000Z"
+  },
+  {
+   "id": "r35",
+   "category": "the-gioi",
+   "title": "Người gốc Á đánh trả kẻ gây hấn tại ga tàu điện ngầm",
+   "summary": "Thượng sĩ Mỹ gốc Á phớt lờ lời lẽ khiêu khích của một người da đen ở ga tàu điện ngầm, nhưng phải ra tay khi người này đe dọa vị hôn thê của anh.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nguoi-goc-a-danh-tra-ke-gay-han-tai-ga-tau-dien-ngam-5155517.html",
+   "publishedAt": "2026-12-12T17:14:07.000Z"
+  },
+  {
+   "id": "r153",
+   "category": "cong-nghe",
+   "title": "Tiến sĩ Việt dùng bã trái cây tạo sữa chua 'synbiotic'",
+   "summary": "TS Nguyễn Thị Quỳnh Ngọc dùng enzyme xử lý chất xơ trong phụ phẩm trái cây, tạo loại bột giúp sữa chua ít tách nước và giữ được nhiều lợi khuẩn hơn sau bảo quản.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tien-si-viet-dung-ba-trai-cay-tao-sua-chua-synbiotic-5154344.html",
+   "publishedAt": "2026-12-12T23:00:00.000Z"
+  },
+  {
+   "id": "r154",
+   "category": "cong-nghe",
+   "title": "Năm 2027 có thể nóng nhất trong lịch sử",
+   "summary": "Các chuyên gia khí tượng dự đoán năm 2027 sẽ lập kỷ lục nhiệt độ mới dưới ảnh hưởng của biến đổi khí hậu do con người gây ra kết hợp với siêu El Nino.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nam-2027-co-the-nong-nhat-trong-lich-su-5155022.html",
+   "publishedAt": "2026-12-12T17:00:00.000Z"
+  },
+  {
+   "id": "r155",
+   "category": "cong-nghe",
+   "title": "'Startup giải quyết vấn đề cấp thiết sẽ tăng khả năng gọi vốn'",
+   "summary": "Các chuyên gia cho rằng trước khi vươn ra thế giới, startup có thể tìm cơ hội trong nước bằng cách giải các bài toán cấp thiết và đánh đúng nhu cầu của doanh nghiệp để tiếp cận vốn từ các quỹ đầu tư.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/startup-giai-quyet-van-de-cap-thiet-se-tang-kha-nang-goi-von-5155461.html",
+   "publishedAt": "2026-12-13T00:19:14.000Z"
+  },
+  {
+   "id": "r156",
+   "category": "cong-nghe",
+   "title": "Bộ trưởng khuyên sinh viên nuôi khát vọng lớn từ nghiên cứu khoa học",
+   "summary": "Từ trải nghiệm của người theo đuổi nghiên cứu khoa học và nhận giải thưởng Euréka cách đây 30 năm, Bộ trưởng Vũ Hải Quân khuyên sinh viên kiên trì trước thất bại và giữ vững liêm chính khoa học.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/bo-truong-khuyen-sinh-vien-nuoi-khat-vong-lon-tu-nghien-cuu-khoa-hoc-5155471.html",
+   "publishedAt": "2026-12-12T12:32:32.000Z"
+  },
+  {
+   "id": "r157",
+   "category": "cong-nghe",
+   "title": "Bill Gates cảnh báo kịch bản tồi tệ khi hacker tận dụng AI",
+   "summary": "Bill Gates cho rằng những vụ tấn công mạng có thể sẽ xảy ra hàng tuần, khi tin tặc tiếp cận những mô hình AI ngày càng tiên tiến.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/bill-gates-canh-bao-kich-ban-toi-te-khi-hacker-tan-dung-ai-5155306.html",
+   "publishedAt": "2026-12-12T11:00:00.000Z"
+  },
+  {
+   "id": "r158",
+   "category": "cong-nghe",
+   "title": "Tàu Voyager 1 nối lại liên lạc với Trái Đất sau 4 tuần im lặng",
+   "summary": "Voyager 1 bắt đầu chuyển dữ liệu về Trái Đất sau gần một tháng mất kết nối do sự cố bắt nguồn từ lỗi máy tính.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tau-voyager-1-noi-lai-lien-lac-voi-trai-dat-sau-4-tuan-im-lang-5155352.html",
+   "publishedAt": "2026-12-12T06:42:19.000Z"
+  }
+ ],
+ "stats": {
+  "rawCollected": 429,
+  "afterDedupe": 360,
+  "legalDeepAnalyzed": 0,
+  "durationSec": 11
+ }
+}
