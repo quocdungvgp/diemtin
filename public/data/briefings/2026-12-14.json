@@ -1,0 +1,332 @@
+{
+ "date": "2026-12-14",
+ "generatedAt": "2026-12-14T01:32:35.696Z",
+ "publishAt": "2026-12-14T02:00:00.000Z",
+ "aiProvider": "none",
+ "kpis": {
+  "totalNewDocs": 1,
+  "xpxdHoanCong": 0,
+  "gcn": 0,
+  "tieuChuan": 1,
+  "gpmb": 0,
+  "nhaO": 0,
+  "totalNews": 28
+ },
+ "legalDocuments": [
+  {
+   "id": "doc-1",
+   "docNumber": "3352/QĐ-BCT",
+   "title": "Quyết định 3352/QĐ-BCT của Bộ Công Thương đính chính Thông tư 36/2026/TT-BCT ngày 30/6/2026 của Bộ trưởng Bộ Công Thương ban hành “Sửa đổi 01:2026 QCVN 03:2012/BCT Quy chuẩn kỹ thuật quốc gia về Amôni nitrat dùng để sản xuất thuốc nổ ANFO”; “Sửa đổi 01:2026 QCVN 05:2015/BCT Quy chuẩn kỹ thuật quốc gia về Amôni nitrat dùng để sản xuất thuốc nổ nhũ tương” và “Sửa đổi 01:2026 QCVN 04A:2020/BCT Quy chuẩn kỹ thuật quốc gia về chất lượng tiền chất thuốc nổ sử dụng để sản xuất vật liệu nổ công nghiệp” và Thông tư 37/2026/TT-BCT ngày 30/6/2026 của Bộ trưởng Bộ Công Thương ban hành “Sửa đổi 01:2026 QCVN 01:2017/BCT Quy chuẩn kỹ thuật quốc gia về mức giới hạn hàm lượng Formaldehyt và các Amin thơm chuyển hóa từ thuốc nhuộm Azo trong sản phẩm dệt may”; “Sửa đổi 01:2026 QCVN 02A:2020/BCT Quy chuẩn kỹ thuật quốc gia về hàm lượng thủy ngân trong đèn huỳnh quang”; “Sửa đổi 01:2026 QCVN 08:2020/BCT Quy chuẩn kỹ thuật quốc gia về giới hạn hàm lượng chì trong sơn”",
+   "docType": "Quyết định",
+   "issuer": "—",
+   "issueDate": "2026-06-30",
+   "effectiveDate": null,
+   "status": "dang-hieu-luc",
+   "isHot": false,
+   "pillars": [
+    "tieu-chuan"
+   ],
+   "summary": "Quyết định 3352/QĐ-BCT của Bộ Công Thương đính chính Thông tư 36/2026/TT-BCT ngày 30/6/2026 của Bộ trưởng Bộ Công Thương ban hành “Sửa đổi 01:2026 QCVN 03:2012/BCT Quy chuẩn kỹ thuật quốc gia về Amôni nitrat dùng để sản xuất thuốc nổ ANFO”; “Sửa đổi 01:2026 QCVN 05:2015/BCT Quy chuẩn kỹ thuật quốc gia về Amôni nitrat dùng để sản xuất thuốc nổ nhũ tương” và “Sửa đổi 01:2026 QCVN 04A:2020/BCT Quy chuẩn kỹ thuật quốc gia về chất lượng tiền chất thuốc nổ sử dụng để sản xuất vật liệu nổ công nghiệp” và Thông tư 37/2026/TT-BCT ngày 30/6/2026 của Bộ trưởng Bộ Công Thương ban hành “Sửa đổi 01:2026 QCV",
+   "impactBullets": [
+    "Quyết định 3352/QĐ-BCT của Bộ Công Thương đính chính Thông tư 36/2026/TT-BCT ngày 30/6/2026 của Bộ trưởng Bộ Công Thương ban hành “Sửa đổi 0"
+   ],
+   "relatedDocs": [],
+   "affectedSubjects": [],
+   "comparisons": [],
+   "actionItems": [],
+   "keyQuotes": [],
+   "sourceName": "LuatVietnam — Văn bản mới",
+   "sourceUrl": "https://luatvietnam.vn/cong-nghiep/quyet-dinh-3352-qd-bct-2026-dinh-chinh-thong-tu-sua-doi-quy-chuan-ky-thuat-quoc-gia-ve-amoni-nitrat-va-formaldehyt-460349-d1.html",
+   "enriched": false
+  }
+ ],
+ "analyses": [
+  {
+   "id": "an-1",
+   "kind": "phan-tich",
+   "pillars": [
+    "gcn",
+    "gpmb"
+   ],
+   "title": "Ngã cửa sổ khi trốn chồng của nhân tình, người đàn ông kiện đòi bồi thường",
+   "summary": "Bị bắt quả tang ngoại tình, người đàn ông họ Lý khóa trái cửa phòng ngủ để trốn chồng của nhân tình, sau đó trèo cửa sổ hòng thoát thân nhưng không may ngã bị thương.",
+   "keyPoints": [],
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nga-cua-so-khi-tron-chong-cua-nhan-tinh-nguoi-dan-ong-kien-doi-boi-thuong-5155585.html",
+   "publishedAt": "2026-12-13T04:59:55.000Z"
+  },
+  {
+   "id": "an-2",
+   "kind": "phan-tich",
+   "pillars": [
+    "nha-o"
+   ],
+   "title": "Thêm 5 tội danh chỉ khởi tố theo yêu cầu của bị hại",
+   "summary": "Từ 1/3/2027, 5 tội danh ở nhóm xâm phạm sở hữu sẽ chỉ được khởi tố theo yêu cầu của bị hại, như lạm dụng tín nhiệm chiếm đoạt tài sản, sử dụng trái phép tài sản.",
+   "keyPoints": [],
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/them-5-toi-danh-chi-khoi-to-theo-yeu-cau-cua-bi-hai-5155688.html",
+   "publishedAt": "2026-12-13T15:52:20.000Z"
+  }
+ ],
+ "news": [
+  {
+   "id": "r199",
+   "category": "thoi-su",
+   "title": "Luật sư được mặc áo choàng đen, đeo nơ trắng khi tham gia phiên tòa từ 1.1.2027",
+   "summary": "Mẫu trang phục mới của luật sư được sử dụng song song với trang phục hiện hành trong năm 2027, trước khi áp dụng thống nhất trên toàn quốc từ ngày 1.1.2028.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/luat-su-duoc-mac-ao-choang-den-deo-no-trang-khi-tham-gia-phien-toa-tu-112027-185261212183318925.htm",
+   "publishedAt": "2026-12-13T02:00:00.000Z"
+  },
+  {
+   "id": "r219",
+   "category": "kinh-te",
+   "title": "Đã nộp đủ tiền sử dụng đất, có được đề nghị tính lại?",
+   "summary": "VTV.vn - Tháng 6/2026, bà Lâm Thị Hồng Nga (Đồng Nai) thực hiện thủ tục chuyển mục đích sử dụng đất từ đất nông nghiệp sang đất ở.",
+   "sourceName": "VTV",
+   "sourceUrl": "https://vtv.vn/da-nop-du-tien-su-dung-dat-co-duoc-de-nghi-tinh-lai-100261213111523614.htm",
+   "publishedAt": "2026-12-14T00:35:00.000Z"
+  },
+  {
+   "id": "r7",
+   "category": "kinh-te",
+   "title": "Các doanh nghiệp bất động sản đã vay thêm 4,3 tỷ USD năm nay",
+   "summary": "Tính đến ngày 30/9, dư nợ tăng thêm của các doanh nghiệp bất động sản nhà ở đạt 112.379 tỷ đồng, tương đương 4,3 tỷ USD, trong đó Vinhomes chiếm 84% mức tăng này.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/cac-doanh-nghiep-bat-dong-san-da-vay-them-4-3-ty-usd-nam-nay-5155464.html",
+   "publishedAt": "2026-12-13T04:30:06.000Z"
+  },
+  {
+   "id": "r9",
+   "category": "kinh-te",
+   "title": "Green SM ra mắt dịch vụ taxi thuần điện tại Thụy Điển",
+   "summary": "Với đội xe điện VinFast VF 6 và dịch vụ taxi Green SM hoạt động 24/7, người dân Thụy Điển cùng du khách có thêm lựa chọn di chuyển.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/green-sm-ra-mat-dich-vu-taxi-thuan-dien-tai-thuy-dien-5155597.html",
+   "publishedAt": "2026-12-13T04:30:00.000Z"
+  },
+  {
+   "id": "r13",
+   "category": "thoi-su",
+   "title": "Nhà tái định cư Trương Định dự kiến giá 37-39 triệu đồng/m2",
+   "summary": "Căn hộ tái định cư tại khu tập thể Trương Định dự kiến có giá 37-39 triệu đồng/m2, người dân được bồi thường diện tích gấp 1,5-2 lần căn hộ cũ.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nha-tai-dinh-cu-truong-dinh-du-kien-gia-37-39-trieu-dong-m2-5155640.html",
+   "publishedAt": "2026-12-13T11:20:54.000Z"
+  },
+  {
+   "id": "r39",
+   "category": "the-gioi",
+   "title": "Đảng Cộng hòa thắng thêm hai ghế Hạ viện, khép lại bầu cử giữa kỳ ở Mỹ",
+   "summary": "Ứng viên đảng Cộng hòa chiến thắng hai cuộc đua giành ghế đại diện bang Louisiana tại Hạ viện, kết thúc mùa bầu cử giữa kỳ Mỹ năm 2026.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/dang-cong-hoa-thang-them-hai-ghe-ha-vien-khep-lai-bau-cu-giua-ky-o-my-5155643.html",
+   "publishedAt": "2026-12-13T09:56:16.000Z"
+  },
+  {
+   "id": "r43",
+   "category": "the-gioi",
+   "title": "Chính phủ Bỉ sụp đổ sau thất bại đàm phán ngân sách",
+   "summary": "Thủ tướng Bỉ xin từ chức sau khi liên minh cầm quyền không thể đạt thỏa thuận ngân sách, khiến khủng hoảng tại nước này thêm trầm trọng.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/chinh-phu-bi-sup-do-sau-that-bai-dam-phan-ngan-sach-5155549.html",
+   "publishedAt": "2026-12-13T01:44:57.000Z"
+  },
+  {
+   "id": "r58",
+   "category": "thoi-su",
+   "title": "Khơi thông nguồn lực đất đai - Kỳ 2: Hà Nội xử lý 300 dự án chậm triển khai ra sao?",
+   "summary": "Từ những vướng mắc về quy hoạch, đất đai, giải phóng mặt bằng đến trách nhiệm của chủ đầu tư, Hà Nội đang rà soát, phân loại hàng trăm dự án chậm triển khai để xác định hướng xử lý cụ thể.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/khoi-thong-nguon-luc-dat-dai-ky-2-ha-noi-xu-ly-300-du-an-cham-trien-khai-ra-sao-100261201152858449.htm",
+   "publishedAt": "2026-12-13T22:40:00.000Z"
+  },
+  {
+   "id": "r59",
+   "category": "thoi-su",
+   "title": "Thời tiết hôm nay 14-12: Bắc Bộ thêm không khí lạnh, Nam Bộ vẫn nóng bức",
+   "summary": "Hôm nay 14-12, không khí lạnh tăng cường đã tràn về Bắc Bộ, nhiệt độ lại giảm. Nam Bộ vẫn oi nóng, thời tiết có nơi nắng nóng.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/thoi-tiet-hom-nay-14-12-bac-bo-them-khong-khi-lanh-nam-bo-van-nong-buc-100261213155258789.htm",
+   "publishedAt": "2026-12-13T22:07:00.000Z"
+  },
+  {
+   "id": "r77",
+   "category": "thoi-su",
+   "title": "Đà Nẵng phát hiện thêm vị trí nghi có hố chôn tập thể liệt sĩ trong cùng một xã",
+   "summary": "Từ thông tin do nhân chứng cung cấp, lực lượng chức năng TP Đà Nẵng đang xác minh vị trí nghi có hố chôn tập thể 9 liệt sĩ tại thôn Tân Phú, xã Tây Hồ. Đây là vị trí nghi có hố chôn tập thể thứ hai được khảo sát tại xã n",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/da-nang-phat-hien-them-vi-tri-nghi-co-ho-chon-tap-the-liet-si-trong-cung-mot-xa-100261213153522888.htm",
+   "publishedAt": "2026-12-13T09:01:00.000Z"
+  },
+  {
+   "id": "r115",
+   "category": "kinh-te",
+   "title": "Đồng giá 50.000 đồng/tô, khách chọn phở nào?",
+   "summary": "Khi các thương hiệu phở thuộc nhiều phân khúc cùng bán với giá 50.000 đồng/tô, người tiêu dùng có thêm lựa chọn trong cùng một ngân sách. Liệu mức đồng giá có làm thay đổi thói quen ăn uống và thúc đẩy khách hàng chi tiê",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/dong-gia-50000-dong-to-khach-chon-pho-nao-10026121314133206.htm",
+   "publishedAt": "2026-12-13T07:40:00.000Z"
+  },
+  {
+   "id": "r131",
+   "category": "the-gioi",
+   "title": "Giáo hoàng Leo XIV bổ nhiệm 7 hồng y, đưa số cử tri mật nghị vượt mức thông thường",
+   "summary": "Lần đầu tiên kể từ khi nhậm chức, Giáo hoàng Leo XIV bổ nhiệm 7 hồng y mới, đưa số hồng y có quyền bỏ phiếu bầu giáo hoàng lên 122 người, cao hơn mức thông thường.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/giao-hoang-leo-xiv-bo-nhiem-7-hong-y-dua-so-cu-tri-mat-nghi-vuot-muc-thong-thuong-100261213203502457.htm",
+   "publishedAt": "2026-12-13T14:01:00.000Z"
+  },
+  {
+   "id": "r135",
+   "category": "the-gioi",
+   "title": "Hội nghị G20: Tổng thống Trump nhắc lại Ukraine không phải thành viên, Tổng thống Zelensky thất vọng",
+   "summary": "Trước thềm hội nghị thượng đỉnh G20 tại Miami, Tổng thống Trump lưu ý rằng Nga là thành viên G20, trong khi Ukraine không phải thành viên nhóm này. Tổng thống Zelensky đã bày tỏ sự thất vọng.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/hoi-nghi-g20-tong-thong-trump-nhac-lai-ukraine-khong-phai-thanh-vien-tong-thong-zelensky-that-vong-100261213143038979.htm",
+   "publishedAt": "2026-12-13T08:40:00.000Z"
+  },
+  {
+   "id": "r139",
+   "category": "the-gioi",
+   "title": "Máy bay điện 19 chỗ Trung Quốc có thể mất thêm 10 năm nữa mới được chở khách",
+   "summary": "Dù đã hoàn thành chuyến bay có người lái đầu tiên, mẫu máy bay điện CE-25A với sức chứa 19 người của Trung Quốc có thể vẫn phải cần ít nhất 10 năm nữa để hoàn tất chứng nhận an toàn.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/may-bay-dien-19-cho-trung-quoc-co-the-mat-them-10-nam-nua-moi-duoc-cho-khach-100261213125641571.htm",
+   "publishedAt": "2026-12-13T06:20:00.000Z"
+  },
+  {
+   "id": "r155",
+   "category": "kinh-te",
+   "title": "Bộ Tài chính nói gì về đề xuất phát hành thêm vé số giá 50.000 đồng?",
+   "summary": "Một số địa phương đề xuất phát hành thêm vé số mệnh giá 20.000 đồng hay 50.000 đồng hoặc bổ sung thêm nhiều mệnh giá.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/bo-tai-chinh-noi-gi-ve-de-xuat-phat-hanh-them-ve-so-gia-50000-dong-185261213162227958.htm",
+   "publishedAt": "2026-12-13T09:31:00.000Z"
+  },
+  {
+   "id": "r161",
+   "category": "kinh-te",
+   "title": "Dự án đường sắt tốc độ cao bậc nhất Việt Nam, mặt bằng tại Hải Phòng, Quảng Ninh đã đến đâu?",
+   "summary": "Nhiều địa phương tại Hải Phòng đã hoàn thành giải phóng mặt bằng dự án đường sắt tốc độ cao Hà Nội - Quảng Ninh, trong khi những khu vực còn vướng mắc đang tăng tốc thu hồi đất.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/du-an-duong-sat-toc-do-cao-bac-nhat-viet-nam-mat-bang-tai-hai-phong-quang-ninh-da-den-dau-185261213070537637.htm",
+   "publishedAt": "2026-12-13T02:02:00.000Z"
+  },
+  {
+   "id": "r192",
+   "category": "thoi-su",
+   "title": "Sân bay Liên Khương tăng chuyến phục vụ Festival Hoa Đà Lạt 2026",
+   "summary": "Dự kiến trong tháng 12, sân bay Liên Khương khai thác thêm 72 lượt chuyến bay so với tháng trước, đáp ứng nhu cầu đi lại tăng cao của du khách trong dịp Festival Hoa Đà Lạt 2026 và mùa du lịch cuối năm.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/san-bay-lien-khuong-tang-chuyen-phuc-vu-festival-hoa-da-lat-2026-185261213121939987.htm",
+   "publishedAt": "2026-12-13T06:16:00.000Z"
+  },
+  {
+   "id": "r201",
+   "category": "cong-nghe",
+   "title": "Microsoft Solitaire bị chỉ trích vì thu phí nhưng vẫn xuất hiện quảng cáo",
+   "summary": "Microsoft đưa quảng cáo vào Solitaire và yêu cầu người dùng trả thêm tiền mỗi năm nếu muốn tận hưởng trải nghiệm chơi bài liền mạch.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/microsoft-solitaire-bi-chi-trich-vi-thu-phi-nhung-van-xuat-hien-quang-cao-185261214063747776.htm",
+   "publishedAt": "2026-12-14T00:14:00.000Z"
+  },
+  {
+   "id": "r271",
+   "category": "the-gioi",
+   "title": "EU nhất trí gói trừng phạt thứ 22 đối với Nga",
+   "summary": "VTV.vn - Các đại sứ Liên minh châu Âu (EU) đã nhất trí về gói trừng phạt thứ 22 nhằm vào Nga, đồng thời gia hạn các biện pháp trừng phạt kinh tế hiện hành thêm 36 tháng.",
+   "sourceName": "VTV",
+   "sourceUrl": "https://vtv.vn/eu-nhat-tri-goi-trung-phat-thu-22-doi-voi-nga-100261212214820014.htm",
+   "publishedAt": "2026-12-13T01:30:00.000Z"
+  },
+  {
+   "id": "r20",
+   "category": "bat-dong-san",
+   "title": "Làn sóng xây tháp trăm tầng có làm nóng bất động sản Hà Nội?",
+   "summary": "Làn sóng xây siêu tháp có thể tạo ra hiệu ứng tăng nhiệt cục bộ, nhưng không đồng nghĩa thị trường địa ốc Hà Nội bước vào một chu kỳ tăng giá mới, theo chuyên gia.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/lan-song-xay-thap-tram-tang-co-lam-nong-bat-dong-san-ha-noi-5155639.html",
+   "publishedAt": "2026-12-13T22:00:00.000Z"
+  },
+  {
+   "id": "r21",
+   "category": "bat-dong-san",
+   "title": "Căn penthouse dung hòa hai gu thẩm mỹ đối lập của vợ chồng",
+   "summary": "Chồng thích màu đen, vợ chuộng tông sáng, nhóm thiết kế sử dụng sắc gỗ ấm và ánh sáng gián tiếp để kết nối các mảng màu tương phản trong căn penthouse.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/can-penthouse-dung-hoa-hai-gu-tham-my-doi-lap-cua-vo-chong-5155672.html",
+   "publishedAt": "2026-12-13T19:50:42.000Z"
+  },
+  {
+   "id": "r22",
+   "category": "bat-dong-san",
+   "title": "Ngân hàng của bầu Hiển xây trụ sở trên đất vàng gần Hồ Gươm",
+   "summary": "Ngày 13/12, Ngân hàng SHB đã bắt đầu xây dựng trụ sở chính tại 31-33-35 Lý Thường Kiệt, cách Hồ Gươm chưa đến 500 m.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ngan-hang-cua-bau-hien-xay-tru-so-tren-dat-vang-gan-ho-guom-5155674.html",
+   "publishedAt": "2026-12-13T13:00:56.000Z"
+  },
+  {
+   "id": "r23",
+   "category": "bat-dong-san",
+   "title": "EcoLakes Mỹ Phước được vinh danh tại giải thưởng bất động sản châu Á",
+   "summary": "EcoLakes Mỹ Phước ghi dấu ấn tại PropertyGuru Asia Property Awards 2026 khi được vinh danh ở vị trí Finalist hạng mục \"Đại đô thị tốt nhất châu Á\".",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ecolakes-my-phuoc-duoc-vinh-danh-tai-giai-thuong-bat-dong-san-chau-a-5155614.html",
+   "publishedAt": "2026-12-13T06:30:00.000Z"
+  },
+  {
+   "id": "r24",
+   "category": "cong-nghe",
+   "title": "Tại sao AI tự cải tiến chính nó lại gây lo ngại?",
+   "summary": "Việc mô hình AI có thể tự cải tiến chính nó sau khi thực hiện các nhiệm vụ gây lo ngại con người sẽ mất quyền kiểm soát.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tai-sao-ai-tu-cai-tien-chinh-no-lai-gay-lo-ngai-5155120.html",
+   "publishedAt": "2026-12-14T00:00:00.000Z"
+  },
+  {
+   "id": "r25",
+   "category": "cong-nghe",
+   "title": "Những công đoạn Việt Nam có thể tham gia sản xuất UAV",
+   "summary": "Việt Nam có cơ hội tham gia nhiều công đoạn trong chuỗi sản xuất UAV, từ bộ điều khiển bay, động cơ đến phần mềm, dịch vụ, theo các chuyên gia.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nhung-cong-doan-viet-nam-co-the-tham-gia-san-xuat-uav-5155665.html",
+   "publishedAt": "2026-12-13T17:00:00.000Z"
+  },
+  {
+   "id": "r26",
+   "category": "cong-nghe",
+   "title": "Kỳ lân Việt hiến kế phát triển thế hệ startup kỳ lân mới",
+   "summary": "Nguyễn Thành Trung, CEO Sky Mavis, cho rằng Việt Nam còn khoảng 2-3 năm để tận dụng làn sóng AI, thu hút dòng vốn và nguồn lực quốc tế, tạo điều kiện cho startup phát triển thành doanh nghiệp tỷ USD.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ky-lan-viet-hien-ke-phat-trien-the-he-startup-ky-lan-moi-5155652.html",
+   "publishedAt": "2026-12-13T10:59:44.000Z"
+  },
+  {
+   "id": "r27",
+   "category": "cong-nghe",
+   "title": "Cuốn sách bí ẩn hơn 100 năm không thể giải mã",
+   "summary": "Nhiều chuyên gia hàng đầu thế giới tiến hành 25 phân tích khác nhau về nội dung bản thảo Voynich trong hơn 100 năm qua nhưng tất cả đều không thể giải mã thông điệp trong đó.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/cuon-sach-bi-an-hon-100-nam-khong-the-giai-ma-5155157.html",
+   "publishedAt": "2026-12-13T05:00:00.000Z"
+  },
+  {
+   "id": "r28",
+   "category": "cong-nghe",
+   "title": "Startup có thể kết nối với nhà đầu tư qua nền tảng dữ liệu chung",
+   "summary": "Nền tảng dữ liệu về hệ sinh thái khởi nghiệp sáng tạo giúp startup tiếp cận chính sách thuận lợi hơn, kết nối doanh nghiệp với nhà đầu tư, chuyên gia và cơ quan quản lý",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/startup-co-the-ket-noi-voi-nha-dau-tu-qua-nen-tang-du-lieu-chung-5155676.html",
+   "publishedAt": "2026-12-13T12:21:21.000Z"
+  }
+ ],
+ "stats": {
+  "rawCollected": 349,
+  "afterDedupe": 281,
+  "legalDeepAnalyzed": 0,
+  "durationSec": 24
+ }
+}
