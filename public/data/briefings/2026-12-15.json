@@ -1,0 +1,362 @@
+{
+ "date": "2026-12-15",
+ "generatedAt": "2026-12-15T01:32:02.670Z",
+ "publishAt": "2026-12-15T02:00:00.000Z",
+ "aiProvider": "none",
+ "kpis": {
+  "totalNewDocs": 2,
+  "xpxdHoanCong": 0,
+  "gcn": 0,
+  "tieuChuan": 1,
+  "gpmb": 1,
+  "nhaO": 0,
+  "totalNews": 30
+ },
+ "legalDocuments": [
+  {
+   "id": "doc-1",
+   "docNumber": "Luật Đất đai 2026: Gỡ điểm nghẽn ra sao cho thị trường bất đ",
+   "title": "Luật Đất đai 2026: Gỡ điểm nghẽn ra sao cho thị trường bất động sản?",
+   "docType": "Luật",
+   "issuer": "—",
+   "issueDate": "2026-12-14",
+   "effectiveDate": null,
+   "status": "moi-ban-hanh",
+   "isHot": false,
+   "pillars": [
+    "gpmb"
+   ],
+   "summary": "Luật Đất đai năm 2026 có nhiều thay đổi quan trọng về phân loại đất, quy hoạch, thu hồi đất, bồi thường và tài chính đất đai. Đáng chú ý, cơ chế định giá linh hoạt, minh bạch dữ liệu và bảo đảm sinh kế cho người dân được kỳ vọng tháo gỡ điểm nghẽn, giảm chi phí đầu vào và thúc đẩy thị trường bất động sản phát triển lành mạnh.",
+   "impactBullets": [
+    "Luật Đất đai năm 2026 có nhiều thay đổi quan trọng về phân loại đất, quy hoạch, thu hồi đất, bồi thường và tài chính đất đai. Đáng chú ý, cơ"
+   ],
+   "relatedDocs": [],
+   "affectedSubjects": [],
+   "comparisons": [],
+   "actionItems": [],
+   "keyQuotes": [],
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/luat-dat-dai-2026-go-diem-nghen-ra-sao-cho-thi-truong-bat-dong-san-18826121418491614.chn",
+   "enriched": false
+  },
+  {
+   "id": "doc-2",
+   "docNumber": "2131/QĐ-BXD",
+   "title": "Quyết định 2131/QĐ-BXD của Bộ Xây dựng phê duyệt điều chỉnh Quy hoạch chi tiết kết cấu hạ tầng hàng hải cảng biển Thanh Hóa thời kỳ 2021-2030, tầm nhìn đến năm 2050",
+   "docType": "Quyết định",
+   "issuer": "—",
+   "issueDate": null,
+   "effectiveDate": null,
+   "status": "dang-hieu-luc",
+   "isHot": false,
+   "pillars": [
+    "tieu-chuan"
+   ],
+   "summary": "Quyết định 2131/QĐ-BXD của Bộ Xây dựng phê duyệt điều chỉnh Quy hoạch chi tiết kết cấu hạ tầng hàng hải cảng biển Thanh Hóa thời kỳ 2021-2030, tầm nhìn đến năm 2050 Tổng quan VB liên quan Hiệu lực Lược đồ Tiếng Anh Tải về",
+   "impactBullets": [
+    "Quyết định 2131/QĐ-BXD của Bộ Xây dựng phê duyệt điều chỉnh Quy hoạch chi tiết kết cấu hạ tầng hàng hải cảng biển Thanh Hóa thời kỳ 2021-203"
+   ],
+   "relatedDocs": [],
+   "affectedSubjects": [],
+   "comparisons": [],
+   "actionItems": [],
+   "keyQuotes": [],
+   "sourceName": "LuatVietnam — Văn bản mới",
+   "sourceUrl": "https://luatvietnam.vn/xay-dung/quyet-dinh-2131-qd-bxd-2026-phe-duyet-dieu-chinh-quy-hoach-ha-tang-hang-hai-cang-bien-thanh-hoa-460398-d1.html",
+   "enriched": false
+  }
+ ],
+ "analyses": [
+  {
+   "id": "an-1",
+   "kind": "phan-tich",
+   "pillars": [
+    "nha-o"
+   ],
+   "title": "Thêm 9 hành vi chuẩn bị phạm tội cũng có thể lĩnh án tù",
+   "summary": "Từ 2027, nhà chức trách mở rộng phạm vi truy cứu trách nhiệm hình sự với hành vi chuẩn bị phạm tội từ 25 lên 34 tội danh, trong đó chủ yếu ở lĩnh vực kinh tế, sản xuất hàng giả, vũ khí.",
+   "keyPoints": [],
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/them-9-hanh-vi-chuan-bi-pham-toi-cung-co-the-linh-an-tu-5155817.html",
+   "publishedAt": "2026-12-14T08:21:14.000Z"
+  }
+ ],
+ "news": [
+  {
+   "id": "r9",
+   "category": "kinh-te",
+   "title": "EVN đàm phán nhập thêm 3.600 MW điện từ Trung Quốc",
+   "summary": "EVN đàm phán nhập thêm 3.600 MW điện từ Trung Quốc trong 4 năm tới, nhưng hơn 83% công suất có thể phải lùi tới sau năm 2030 do vướng mắc về đầu tư.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/evn-dam-phan-nhap-them-3-600-mw-dien-tu-trung-quoc-5155968.html",
+   "publishedAt": "2026-12-14T09:25:07.000Z"
+  },
+  {
+   "id": "r10",
+   "category": "kinh-te",
+   "title": "Aeon dự kiến rót thêm 2 tỷ USD vào Việt Nam",
+   "summary": "Sau khi đầu tư lũy kế khoảng 2 tỷ USD, Aeon dự kiến rót thêm số vốn tương đương vào Việt Nam đến năm 2030, mở rộng hệ thống bán lẻ và chuỗi cung ứng.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/aeon-du-kien-rot-them-2-ty-usd-vao-viet-nam-5156015.html",
+   "publishedAt": "2026-12-14T08:31:19.000Z"
+  },
+  {
+   "id": "r56",
+   "category": "bat-dong-san",
+   "title": "Địa ốc Vạn Xuân được chuyển hơn 8.100 m2 đất nông nghiệp làm chung cư 25 tầng",
+   "summary": "Tập đoàn Địa ốc Vạn Xuân vừa được thành phố cho phép chuyển mục đích sử dụng hơn 8.100 m2 đất nông nghiệp để triển khai dự án chung cư cao tầng tại phường Tam Bình.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/dia-oc-van-xuan-duoc-chuyen-hon-8-100-m2-dat-nong-nghiep-lam-chung-cu-25-tang-5155856.html",
+   "publishedAt": "2026-12-14T05:05:27.000Z"
+  },
+  {
+   "id": "r58",
+   "category": "bat-dong-san",
+   "title": "SetiaBecamex trao sổ hồng dự án Valley of Dreams và EcoHome 2",
+   "summary": "SetiaBecamex trao chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất cho khách hàng tại Valley of Dreams và EcoHome 2 thuộc đô thị EcoLakes Mỹ Phước, ngày 13/12.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/setiabecamex-trao-so-hong-du-an-valley-of-dreams-va-ecohome-2-5154656.html",
+   "publishedAt": "2026-12-14T09:00:00.000Z"
+  },
+  {
+   "id": "r101",
+   "category": "kinh-te",
+   "title": "Cà Mau sẽ có thêm 2 dự án điện gió hơn 6.640 tỉ đồng",
+   "summary": "Tỉnh Cà Mau sẽ đầu tư thêm 2 dự án điện gió với tổng mức dầu tư hơn 6.640 tỉ đồng.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/ca-mau-se-co-them-2-du-an-dien-gio-hon-6640-ti-dong-100261214194933991.htm",
+   "publishedAt": "2026-12-14T13:41:00.000Z"
+  },
+  {
+   "id": "r103",
+   "category": "kinh-te",
+   "title": "Làm sao để đánh thuế đất bỏ hoang trúng đối tượng?",
+   "summary": "Từ ngày 1-7-2027, chính sách thuế đối với đất bỏ hoang và cơ chế tăng nghĩa vụ tài chính đối với các dự án chậm triển khai sẽ tạo thêm sức ép lên người nắm giữ đất nhưng không đưa vào khai thác sử dụng.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/lam-sao-de-danh-thue-dat-bo-hoang-trung-doi-tuong-100261214200704811.htm",
+   "publishedAt": "2026-12-14T13:36:00.000Z"
+  },
+  {
+   "id": "r109",
+   "category": "kinh-te",
+   "title": "Dòng vốn tiếp tục đổ vào xe điện, VinFast có thêm đại lý gần 5 triệu USD ở phía bắc TP.HCM",
+   "summary": "Giữa lúc thị trường ô tô cạnh tranh gay gắt, dòng vốn hàng trăm tỉ đồng vẫn tiếp tục đổ vào hệ thống phân phối xe điện.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/dong-von-tiep-tuc-do-vao-xe-dien-vinfast-co-them-dai-ly-gan-5-trieu-usd-o-phia-bac-tphcm-100261214144109358.htm",
+   "publishedAt": "2026-12-14T10:15:00.000Z"
+  },
+  {
+   "id": "r119",
+   "category": "kinh-te",
+   "title": "Kho bạc Nhà nước gửi hơn 650.000 tỉ đồng tại ngân hàng: Làm sao tối ưu nguồn thu?",
+   "summary": "Hoạt động quản lý ngân quỹ mang về gần 21.000 tỉ đồng trong 9 tháng đầu năm 2026. Mở rộng cạnh tranh lãi suất tiền gửi có thể tạo thêm dư địa tăng thu ngân sách.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/kho-bac-nha-nuoc-gui-hon-650000-ti-dong-tai-ngan-hang-lam-sao-toi-uu-nguon-thu-100261214115950999.htm",
+   "publishedAt": "2026-12-14T08:10:00.000Z"
+  },
+  {
+   "id": "r142",
+   "category": "thoi-su",
+   "title": "Bí thư Hà Nội yêu cầu đẩy nhanh tiến độ cầu Tứ Liên, rà soát sự cần thiết xây hầm chui qua vành đai 3",
+   "summary": "Kiểm tra loạt dự án trọng điểm phía Bắc và Tây Bắc thủ đô, Bí thư Thành ủy Hà Nội Trần Đức Thắng yêu cầu đẩy nhanh tiến độ thi công cầu Tứ Liên, sớm thi công trở lại đoạn đường trục Tây Thăng Long đang dang dở.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/bi-thu-ha-noi-yeu-cau-day-nhanh-tien-do-cau-tu-lien-ra-soat-su-can-thiet-xay-ham-chui-qua-vanh-dai-3-100261214184403192.htm",
+   "publishedAt": "2026-12-14T12:20:00.000Z"
+  },
+  {
+   "id": "r147",
+   "category": "thoi-su",
+   "title": "Tối nay 14-12, những tuyến hẻm, đường nào tại TP.HCM sẽ cúp nước?",
+   "summary": "Theo thông tin từ các đơn vị cấp nước tại TP.HCM, để thực hiện công tác bảo dưỡng, bảo trì hệ thống đường ống nước sạch, nhiều tuyến hẻm, đường tại TP.HCM sẽ cúp nước theo lịch, bắt đầu từ tối nay 14-12.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/toi-nay-14-12-nhung-tuyen-hem-duong-nao-tai-tphcm-se-cup-nuoc-100261214171305609.htm",
+   "publishedAt": "2026-12-14T10:23:00.000Z"
+  },
+  {
+   "id": "r148",
+   "category": "thoi-su",
+   "title": "Chốt ngày cưỡng chế 6 hộ dân rời chung cư gần 50 năm tuổi ở Nghệ An",
+   "summary": "Sau nhiều lần đối thoại chưa tìm được tiếng nói chung về diện tích căn hộ tái định cư, chính quyền phường Thành Vinh dự kiến cưỡng chế 6 hộ dân còn lại tại chung cư Quang Trung vào sáng 16-12.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/chot-ngay-cuong-che-6-ho-dan-roi-chung-cu-gan-50-nam-tuoi-o-nghe-an-100261214154852037.htm",
+   "publishedAt": "2026-12-14T10:22:00.000Z"
+  },
+  {
+   "id": "r151",
+   "category": "thoi-su",
+   "title": "Thêm 7 hài cốt liệt sĩ được tìm thấy ở Vĩnh Hải, tổ chức an táng trang trọng",
+   "summary": "Từ thông tin người dân cung cấp, lực lượng chức năng tỉnh Khánh Hòa tìm kiếm, xác định vị trí, tọa độ và đã cất bốc được 7 hài cốt liệt sĩ, trong đó có 1 liệt sĩ chưa xác định được danh tính.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/them-7-hai-cot-liet-si-duoc-tim-thay-o-vinh-hai-to-chuc-an-tang-trang-trong-100261214163020653.htm",
+   "publishedAt": "2026-12-14T10:08:00.000Z"
+  },
+  {
+   "id": "r160",
+   "category": "thoi-su",
+   "title": "Kỳ tích xây cầu Sài Gòn 2 cứu nguy cầu cũ quá tải",
+   "summary": "Khi đất nước phát triển, cầu đường bộ duy nhất qua sông Sài Gòn của TP.HCM gặp nguy hiểm vì quá tải. Hành trình cứu nguy cầu cũ, xây cầu Sài Gòn 2 và thêm cầu metro là nỗ lực lớn lao của TP.HCM bước vào giai đoạn phát tr",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/ky-tich-xay-cau-sai-gon-2-cuu-nguy-cau-cu-qua-tai-100261214145819267.htm",
+   "publishedAt": "2026-12-14T08:30:00.000Z"
+  },
+  {
+   "id": "r182",
+   "category": "the-gioi",
+   "title": "Nga công bố thêm đợt ngừng bắn dịp Giáng sinh với Ukraine",
+   "summary": "Tổng cộng sẽ có 3 đợt ngừng bắn giữa Nga và Ukraine cho đến đầu năm 2027.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/nga-cong-bo-them-dot-ngung-ban-dip-giang-sinh-voi-ukraine-100261214205952651.htm",
+   "publishedAt": "2026-12-14T14:30:00.000Z"
+  },
+  {
+   "id": "r205",
+   "category": "thoi-su",
+   "title": "Công an phong tỏa hẻm 578 Lê Trọng Tấn điều tra vụ người phụ nữ tử vong",
+   "summary": "Tối 14.12, Công an TP.HCM phối hợp Công an phường Tây Thạnh phong tỏa hiện trường tại hẻm 578 Lê Trọng Tấn để điều tra vụ người phụ nữ tử vong.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/cong-an-phong-toa-hem-578-le-trong-tan-dieu-tra-vu-nguoi-phu-nu-tu-vong-1852612142303015.htm",
+   "publishedAt": "2026-12-14T16:11:00.000Z"
+  },
+  {
+   "id": "r257",
+   "category": "cong-nghe",
+   "title": "Cách giúp tiết kiệm dữ liệu di động khi xem YouTube",
+   "summary": "Thử nghiệm thực tế cho thấy chế độ tiết kiệm dữ liệu của YouTube hoạt động thiếu ổn định, trong khi chọn đúng độ phân giải mới giúp kéo dài gói cước di động.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/cach-giup-tiet-kiem-du-lieu-di-dong-khi-xem-youtube-185261213182654664.htm",
+   "publishedAt": "2026-12-14T02:17:00.000Z"
+  },
+  {
+   "id": "r270",
+   "category": "the-gioi",
+   "title": "Thêm một quốc gia ban bố tình trạng khẩn cấp 90 ngày vì El Nino",
+   "summary": "Hiện tượng El Nino năm nay hoạt động mạnh nhất kể từ khi số liệu bắt đầu được ghi nhận trong thời hiện đại vào năm 1950, theo Tổ chức Khí tượng thế giới thuộc Liên Hiệp Quốc.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/them-mot-quoc-gia-ban-bo-tinh-trang-khan-cap-90-ngay-vi-el-nino-185261214145533647.htm",
+   "publishedAt": "2026-12-14T09:00:00.000Z"
+  },
+  {
+   "id": "r313",
+   "category": "bat-dong-san",
+   "title": "Siêu sân vận động đầu tiên sở hữu mái che tự động nặng 11.000 tấn, tích hợp công nghệ đóng mở trong 25 phút, sức chứa vượt sân Mỹ Đình",
+   "summary": "Với mái che nặng 11.000 tấn, rộng hơn 31.500 m2 cùng cơ chế trượt và xoay tự động, Rogers Centre là một trong những công trình thể thao có kết cấu mái ấn tượng trên thế giới.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/sieu-san-van-dong-dau-tien-so-huu-mai-che-tu-dong-nang-11000-tan-tich-hop-cong-nghe-dong-mo-trong-25-phut-suc-chua-vuot-san-my-dinh-188261215000309315.chn",
+   "publishedAt": "2026-12-14T18:13:00.000Z"
+  },
+  {
+   "id": "r324",
+   "category": "bat-dong-san",
+   "title": "Hàng nghìn dự án được tháo gỡ, bất động sản TP.HCM khởi sắc",
+   "summary": "TP.HCM đã tháo gỡ vướng mắc cho 965/1.338 dự án tồn đọng, cấp giấy chứng nhận cho hơn 65.000 căn nhà và đấu giá thành công hàng loạt tài sản công.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/hang-nghin-du-an-duoc-thao-go-bat-dong-san-tphcm-khoi-sac-188261214185403503.chn",
+   "publishedAt": "2026-12-14T12:20:00.000Z"
+  },
+  {
+   "id": "r331",
+   "category": "bat-dong-san",
+   "title": "“Thủ phủ resort” của TP.HCM có thêm nguồn cung mới với 575 căn hộ, suite và biệt thự: Nằm trong quần thể nghỉ dưỡng hơn 4,2 tỷ USD liên tiếp được vinh danh, bên trong có casino",
+   "summary": "Hồ Tràm vừa đón thêm một khu nghỉ dưỡng quy mô 575 phòng, căn hộ và biệt thự. Công trình thuộc quần thể The Grand Ho Tram, dự án du lịch nghỉ dưỡng có tổng vốn đầu tư được công bố là 4,23 tỷ USD.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/thu-phu-resort-cua-tphcm-co-them-nguon-cung-moi-voi-575-can-ho-suite-va-biet-thu-nam-trong-quan-the-nghi-duong-hon-42-ty-usd-lien-tiep-duoc-vinh-danh-ben-trong-co-casino-188261214152835589.chn",
+   "publishedAt": "2026-12-14T08:28:00.000Z"
+  },
+  {
+   "id": "r347",
+   "category": "bat-dong-san",
+   "title": "Khối mái thép nặng 10.300 tấn được các kỹ sư Nhật Bản nâng lên độ cao gần 25m: Công trình tại sân vận động 65.300 tỷ đồng, lớn gấp 1,2 lần Mỹ Đình lập kỷ lục lớn nhất thế giới ngay khi hoàn thành",
+   "summary": "Để đưa khối kết cấu thép nặng 10.300 tấn lên vị trí thiết kế, các kỹ sư Nhật Bản đã sử dụng hệ thống 72 kích thủy lực, kiểm soát độ chênh cao giữa các điểm nâng chỉ trong vài cm.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/khoi-mai-thep-nang-10300-tan-duoc-cac-ky-su-nhat-ban-nang-len-do-cao-gan-25m-cong-trinh-tai-san-van-dong-65300-ty-dong-lon-gap-12-lan-my-dinh-lap-ky-luc-lon-nhat-the-gioi-ngay-khi-hoan-thanh-188261214105214062.chn",
+   "publishedAt": "2026-12-14T03:56:00.000Z"
+  },
+  {
+   "id": "r383",
+   "category": "the-gioi",
+   "title": "Trung Quốc xây dựng tiêu chuẩn quốc gia về định danh người kỹ thuật số",
+   "summary": "VTV.vn - Sự phát triển nhanh chóng của AI và công nghệ mô phỏng đang thúc đẩy việc ứng dụng con người kỹ thuật số.",
+   "sourceName": "VTV",
+   "sourceUrl": "https://vtv.vn/trung-quoc-xay-dung-tieu-chuan-quoc-gia-ve-dinh-danh-nguoi-ky-thuat-so-100261212202847413.htm",
+   "publishedAt": "2026-12-14T13:28:00.000Z"
+  },
+  {
+   "id": "r36",
+   "category": "the-gioi",
+   "title": "Kaliningrad - vùng lãnh thổ Nga lọt thỏm giữa NATO",
+   "summary": "Kaliningrad, lãnh thổ hải ngoại có ý nghĩa chiến lược với Nga, nằm giữa loạt nước NATO và là tâm điểm trong căng thẳng gần đây với châu Âu.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/kaliningrad-vung-lanh-tho-nga-lot-thom-giua-nato-5156002.html",
+   "publishedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+   "id": "r37",
+   "category": "the-gioi",
+   "title": "Tổng thống Trump: Thỏa thuận thương mại với Việt Nam đạt 'tiêu chuẩn vàng'",
+   "summary": "Tổng thống Mỹ Trump đánh giá thỏa thuận thương mại với Việt Nam đạt \"tiêu chuẩn vàng\", đánh dấu chương mới trong quan hệ hai nước.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tong-thong-trump-thoa-thuan-thuong-mai-voi-viet-nam-dat-tieu-chuan-vang-5156163.html",
+   "publishedAt": "2026-12-14T23:18:53.000Z"
+  },
+  {
+   "id": "r38",
+   "category": "the-gioi",
+   "title": "Tổng Bí thư, Chủ tịch nước đề xuất ba định hướng chiến lược với G20 và các đối tác",
+   "summary": "Tổng Bí thư, Chủ tịch nước Tô Lâm đề xuất G20 và các đối tác hành động chiến lược về đổi mới mô hình phát triển gắn với nâng cao năng suất, khoa học, công nghệ và đổi mới sáng tạo.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-de-xuat-ba-dinh-huong-chien-luoc-voi-g20-va-cac-doi-tac-5156160.html",
+   "publishedAt": "2026-12-14T22:18:59.000Z"
+  },
+  {
+   "id": "r84",
+   "category": "cong-nghe",
+   "title": "Neuralese và nỗi lo khi AI 'nói chuyện' bằng ngôn ngữ riêng",
+   "summary": "Sự phát triển của AI tự chủ thúc đẩy hình thành ngôn ngữ thần kinh (Neuralese), có thể tạo thách thức giám sát và kiểm soát trong tương lai.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/neuralese-va-noi-lo-khi-ai-noi-chuyen-bang-ngon-ngu-rieng-5155759.html",
+   "publishedAt": "2026-12-14T22:00:00.000Z"
+  },
+  {
+   "id": "r85",
+   "category": "cong-nghe",
+   "title": "iOS 27.3 bổ sung Siri AI tiếng Việt, ứng dụng Sức khỏe mới",
+   "summary": "Apple phát hành bản iOS 27.3 bản chính thức, bổ sung tiếng Việt cho Siri AI và làm mới hoàn toàn ứng dụng Sức khỏe sử dụng Apple Intelligence.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ios-27-3-bo-sung-siri-ai-tieng-viet-ung-dung-suc-khoe-moi-5156154.html",
+   "publishedAt": "2026-12-14T18:20:46.000Z"
+  },
+  {
+   "id": "r86",
+   "category": "cong-nghe",
+   "title": "Ba bài toán kinh điển thách thức AI",
+   "summary": "Dù đã phá giải hàng loạt vấn đề toán học thuộc hàng khó nhất, AI vẫn chưa thể chinh phục một số bài toán mở về đa thức, số nguyên tố sinh đôi và hình học đại số.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ba-bai-toan-kinh-dien-thach-thuc-ai-5156088.html",
+   "publishedAt": "2026-12-14T17:00:00.000Z"
+  },
+  {
+   "id": "r87",
+   "category": "cong-nghe",
+   "title": "Huawei tham vọng xuất xưởng chip AI tăng gấp 10 lần",
+   "summary": "Huawei dự kiến trong 5 năm tới sẽ xuất xưởng ​chip Ascend tăng gấp 10 lần, nhấn mạnh nỗ lực tự chủ công nghệ của Trung Quốc.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/huawei-tham-vong-xuat-xuong-chip-ai-tang-gap-10-lan-5156016.html",
+   "publishedAt": "2026-12-14T12:00:00.000Z"
+  },
+  {
+   "id": "r88",
+   "category": "cong-nghe",
+   "title": "Trung Quốc hạ thủy tàu thu hồi tên lửa tự hành 25.900 tấn",
+   "summary": "Tàu Thiên Cử có thể vận hành từ xa mà không cần thủy thủ đoàn, hỗ trợ thu hồi tên lửa tái sử dụng giúp các công ty Trung Quốc cạnh tranh với SpaceX.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/trung-quoc-ha-thuy-tau-thu-hoi-ten-lua-tu-hanh-25-900-tan-5155924.html",
+   "publishedAt": "2026-12-14T07:11:18.000Z"
+  }
+ ],
+ "stats": {
+  "rawCollected": 526,
+  "afterDedupe": 452,
+  "legalDeepAnalyzed": 0,
+  "durationSec": 10
+ }
+}
