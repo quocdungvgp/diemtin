@@ -2,12 +2,12 @@
  "date": "2026-12-15",
  "generatedAt": "2026-12-15T01:32:02.670Z",
  "publishAt": "2026-12-15T02:00:00.000Z",
- "aiProvider": "none",
+ "aiProvider": "claude-task",
  "kpis": {
-  "totalNewDocs": 2,
+  "totalNewDocs": 1,
   "xpxdHoanCong": 0,
-  "gcn": 0,
-  "tieuChuan": 1,
+  "gcn": 1,
+  "tieuChuan": 0,
   "gpmb": 1,
   "nhaO": 0,
   "totalNews": 30
@@ -15,55 +15,79 @@
  "legalDocuments": [
   {
    "id": "doc-1",
-   "docNumber": "Luật Đất đai 2026: Gỡ điểm nghẽn ra sao cho thị trường bất đ",
-   "title": "Luật Đất đai 2026: Gỡ điểm nghẽn ra sao cho thị trường bất động sản?",
+   "docNumber": "47/2026/QH16",
+   "title": "Luật Đất đai số 47/2026/QH16",
    "docType": "Luật",
-   "issuer": "—",
-   "issueDate": "2026-12-14",
-   "effectiveDate": null,
-   "status": "moi-ban-hanh",
-   "isHot": false,
+   "issuer": "Quốc hội khóa XVI",
+   "issueDate": "2026-11-21",
+   "effectiveDate": "2027-07-01",
+   "status": "sap-hieu-luc",
+   "isHot": true,
    "pillars": [
+    "gcn",
     "gpmb"
    ],
-   "summary": "Luật Đất đai năm 2026 có nhiều thay đổi quan trọng về phân loại đất, quy hoạch, thu hồi đất, bồi thường và tài chính đất đai. Đáng chú ý, cơ chế định giá linh hoạt, minh bạch dữ liệu và bảo đảm sinh kế cho người dân được kỳ vọng tháo gỡ điểm nghẽn, giảm chi phí đầu vào và thúc đẩy thị trường bất động sản phát triển lành mạnh.",
+   "summary": "Luật Đất đai mới (13 chương, 112 điều) được Quốc hội thông qua ngày 21/11/2026, thay thế Luật Đất đai 2024, hiệu lực từ 01/7/2027; riêng quy định về bảng giá đất và hệ số điều chỉnh áp dụng từ 01/01/2028. Luật đi theo hướng luật khung: nêu nguyên tắc, giao Chính phủ và địa phương hướng dẫn trình tự, thủ tục. Điểm chạm trực tiếp nghề hồ sơ: cấp GCN cho trường hợp nhận chuyển quyền nhưng chưa làm xong thủ tục, bồi thường chuyển từ 'bồi thường tài sản' sang 'tái tạo sinh kế', và định giá bằng bảng giá + hệ số K thay cho giá đất cụ thể từng trường hợp. Ngày 14/12 tại TP.HCM, Cục Quản lý đất đai đã tổ chức hội thảo giới thiệu luật. (Ngày 21/11/2026 là ngày thông qua; ngày công bố/ký lệnh cần đối chiếu.)",
    "impactBullets": [
-    "Luật Đất đai năm 2026 có nhiều thay đổi quan trọng về phân loại đất, quy hoạch, thu hồi đất, bồi thường và tài chính đất đai. Đáng chú ý, cơ"
+    "Hồ sơ nhận chuyển nhượng giấy tay, chưa làm thủ tục sẽ có đường cấp GCN — chờ nghị định hướng dẫn.",
+    "Phương án BT-HT-TĐC từ 01/7/2027 phải gắn nhà ở, việc làm, thu nhập, không chỉ đơn giá tài sản.",
+    "Từ 01/01/2028 đơn giá bồi thường tính theo bảng giá đất × hệ số K, bỏ định giá cụ thể từng dự án."
    ],
-   "relatedDocs": [],
-   "affectedSubjects": [],
-   "comparisons": [],
-   "actionItems": [],
+   "relatedDocs": [
+    {
+     "docNumber": "31/2024/QH15",
+     "relation": "thay-the",
+     "note": "Luật Đất đai 2024 — điều khoản chuyển tiếp cần đối chiếu văn bản gốc"
+    }
+   ],
+   "affectedSubjects": [
+    "Hộ gia đình, cá nhân đang làm hồ sơ cấp GCN lần đầu tại TP.HCM",
+    "Người nhận chuyển nhượng chưa hoàn tất thủ tục",
+    "Ban QLDA, Ban Bồi thường lập phương án BT-HT-TĐC",
+    "Chi nhánh VPĐK đất đai khu vực, UBND xã/phường",
+    "Chủ đầu tư dự án chậm đưa đất vào sử dụng"
+   ],
+   "comparisons": [
+    {
+     "topic": "Định giá đất tính bồi thường",
+     "oldRule": "Luật Đất đai 2024: bảng giá đất kết hợp giá đất cụ thể do UBND cấp tỉnh quyết định cho từng trường hợp",
+     "newRule": "Dùng bảng giá đất và hệ số điều chỉnh giá đất (K), xây dựng định kỳ 3 năm; áp dụng từ 01/01/2028",
+     "article": null
+    },
+    {
+     "topic": "Cấp GCN khi nhận chuyển quyền chưa xong thủ tục",
+     "oldRule": "Chưa xác định từ nội dung văn bản",
+     "newRule": "Được xem xét cấp GCN cho đất nhận chuyển quyền mà chưa hoàn tất thủ tục chuyển quyền (theo thông tin báo chí; chờ điều khoản cụ thể)",
+     "article": null
+    },
+    {
+     "topic": "Quan điểm bồi thường, hỗ trợ, tái định cư",
+     "oldRule": "Chưa xác định từ nội dung văn bản",
+     "newRule": "Chuyển từ bồi thường tài sản sang tái tạo sinh kế, gắn bồi thường với nhà ở, việc làm, thu nhập",
+     "article": null
+    }
+   ],
+   "actionItems": [
+    {
+     "action": "Lập danh sách hồ sơ chuyển nhượng giấy tay đang tồn để rà lại khi có nghị định hướng dẫn cấp GCN",
+     "target": "Đơn vị dịch vụ hồ sơ / UBND phường",
+     "deadline": "2027-07-01"
+    },
+    {
+     "action": "Rà các phương án BT-HT-TĐC dự kiến phê duyệt sau 01/7/2027 để bổ sung nội dung hỗ trợ sinh kế, việc làm",
+     "target": "Ban QLDA / Ban Bồi thường",
+     "deadline": "2027-07-01"
+    },
+    {
+     "action": "Theo dõi dự thảo nghị định hướng dẫn giá đất, hệ số K của TP.HCM để cập nhật dự toán bồi thường",
+     "target": "Tổ thẩm định giá / Ban QLDA",
+     "deadline": "2028-01-01"
+    }
+   ],
    "keyQuotes": [],
-   "sourceName": "CafeF",
-   "sourceUrl": "https://cafef.vn/luat-dat-dai-2026-go-diem-nghen-ra-sao-cho-thi-truong-bat-dong-san-18826121418491614.chn",
-   "enriched": false
-  },
-  {
-   "id": "doc-2",
-   "docNumber": "2131/QĐ-BXD",
-   "title": "Quyết định 2131/QĐ-BXD của Bộ Xây dựng phê duyệt điều chỉnh Quy hoạch chi tiết kết cấu hạ tầng hàng hải cảng biển Thanh Hóa thời kỳ 2021-2030, tầm nhìn đến năm 2050",
-   "docType": "Quyết định",
-   "issuer": "—",
-   "issueDate": null,
-   "effectiveDate": null,
-   "status": "dang-hieu-luc",
-   "isHot": false,
-   "pillars": [
-    "tieu-chuan"
-   ],
-   "summary": "Quyết định 2131/QĐ-BXD của Bộ Xây dựng phê duyệt điều chỉnh Quy hoạch chi tiết kết cấu hạ tầng hàng hải cảng biển Thanh Hóa thời kỳ 2021-2030, tầm nhìn đến năm 2050 Tổng quan VB liên quan Hiệu lực Lược đồ Tiếng Anh Tải về",
-   "impactBullets": [
-    "Quyết định 2131/QĐ-BXD của Bộ Xây dựng phê duyệt điều chỉnh Quy hoạch chi tiết kết cấu hạ tầng hàng hải cảng biển Thanh Hóa thời kỳ 2021-203"
-   ],
-   "relatedDocs": [],
-   "affectedSubjects": [],
-   "comparisons": [],
-   "actionItems": [],
-   "keyQuotes": [],
-   "sourceName": "LuatVietnam — Văn bản mới",
-   "sourceUrl": "https://luatvietnam.vn/xay-dung/quyet-dinh-2131-qd-bxd-2026-phe-duyet-dieu-chinh-quy-hoach-ha-tang-hang-hai-cang-bien-thanh-hoa-460398-d1.html",
-   "enriched": false
+   "sourceName": "VietnamPlus",
+   "sourceUrl": "https://vietnamplus.vn/tam-diem-moi-dang-chu-y-cua-luat-dat-dai-nam-2026-post1150448.vnp",
+   "enriched": true
   }
  ],
  "analyses": [
@@ -71,14 +95,40 @@
    "id": "an-1",
    "kind": "phan-tich",
    "pillars": [
-    "nha-o"
+    "gpmb",
+    "gcn"
    ],
-   "title": "Thêm 9 hành vi chuẩn bị phạm tội cũng có thể lĩnh án tù",
-   "summary": "Từ 2027, nhà chức trách mở rộng phạm vi truy cứu trách nhiệm hình sự với hành vi chuẩn bị phạm tội từ 25 lên 34 tội danh, trong đó chủ yếu ở lĩnh vực kinh tế, sản xuất hàng giả, vũ khí.",
-   "keyPoints": [],
-   "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/them-9-hanh-vi-chuan-bi-pham-toi-cung-co-the-linh-an-tu-5155817.html",
-   "publishedAt": "2026-12-14T08:21:14.000Z"
+   "title": "Hội thảo Luật Đất đai 2026 tại TP.HCM: khơi thông nguồn lực, tháo gỡ dự án tồn đọng",
+   "summary": "Ngày 14/12 tại TP.HCM, Cục Quản lý đất đai và Báo Nông nghiệp và Môi trường tổ chức hội thảo giới thiệu Luật Đất đai 47/2026/QH16. Luật gộp đất thành 3 nhóm (nông nghiệp, phi nông nghiệp, dự trữ phát triển), hiệu lực 01/7/2027, phần giá đất từ 01/01/2028. HoREA kiến nghị hệ số điều chỉnh bảng giá đất sát thực tế và tính đến hộ nhiều thế hệ trên một thửa khi tính nghĩa vụ tài chính chuyển sang đất ở. Đề xuất thuế đất bỏ hoang 0,2% cần tiêu chí rõ.",
+   "keyPoints": [
+    "Phân loại đất còn 3 nhóm lớn",
+    "Luật khung: thủ tục giao Chính phủ, địa phương hướng dẫn",
+    "4.963 dự án tồn đọng (~225.641 ha) tính đến 30/10/2026",
+    "HoREA: tính hộ nhiều thế hệ khi chuyển mục đích sang đất ở",
+    "Đề xuất thuế đất bỏ hoang 0,2%"
+   ],
+   "sourceName": "VOH",
+   "sourceUrl": "https://voh.com.vn/doi-song/khoi-thong-nguon-luc-dat-dai-thao-go-diem-nghen-dau-tu-686358.html",
+   "publishedAt": "2026-12-15T01:13:00.000Z"
+  },
+  {
+   "id": "an-2",
+   "kind": "chi-dao",
+   "pillars": [
+    "xpxd",
+    "hoan-cong"
+   ],
+   "title": "Miễn GPXD theo QĐ 102/2026 tại TP.HCM: người dân vẫn lo thủ tục hoàn công",
+   "summary": "QĐ 102/2026/QĐ-UBND (hiệu lực 30/11) mở rộng miễn GPXD cho nhà ở riêng lẻ dưới 7 tầng, tổng sàn dưới 500 m² trong khu vực đã có quy chế quản lý kiến trúc, quy hoạch 1/500 hoặc thiết kế đô thị riêng. Trước khởi công phải gửi thông báo khởi công kèm bản vẽ cho UBND xã/phường; trong thi công kiểm tra theo mốc móng, chiều cao tầng, khoảng lùi. Sở Xây dựng nhấn mạnh miễn phép không đồng nghĩa miễn các thủ tục pháp lý khác. Việc cập nhật tài sản vào GCN sau khi xây vẫn qua Chi nhánh VPĐK đất đai, chưa có hướng dẫn hoàn công riêng.",
+   "keyPoints": [
+    "Miễn GPXD: nhà < 7 tầng, tổng sàn < 500 m², khu đã có QCKT/QH 1/500/TKĐT",
+    "Bắt buộc thông báo khởi công + bản vẽ gửi UBND xã/phường",
+    "Hậu kiểm theo mốc móng, chiều cao tầng, khoảng lùi; sai quy hoạch có thể buộc tháo dỡ",
+    "Chưa có hướng dẫn hoàn công riêng cho nhà miễn phép"
+   ],
+   "sourceName": "SGGP",
+   "sourceUrl": "https://www.sggp.org.vn/don-gian-hoa-thu-tuc-xay-dung-nhung-van-ban-khoan-lo-hoan-cong-post886381.html",
+   "publishedAt": "2026-12-12T00:06:00.000Z"
   }
  ],
  "news": [
@@ -358,5 +408,7 @@
   "afterDedupe": 452,
   "legalDeepAnalyzed": 0,
   "durationSec": 10
- }
+ },
+ "editorNote": "Tâm điểm hôm nay: không có văn bản QPPL mới thuộc 6 trụ cột trong 48h qua (QĐ 2131/QĐ-BXD về cảng biển Thanh Hóa đã loại). Hội thảo Luật Đất đai 47/2026/QH16 tại TP.HCM ngày 14/12 xác nhận: hiệu lực 01/7/2027, giá đất theo bảng giá × hệ số K từ 01/01/2028 — người làm BT-HT-TĐC nên chuẩn bị đơn giá chuyển tiếp; nhà miễn GPXD theo QĐ 102/2026 vẫn chưa có hướng dẫn hoàn công riêng.",
+ "enrichedAt": "2026-12-15T01:39:55Z"
 }
