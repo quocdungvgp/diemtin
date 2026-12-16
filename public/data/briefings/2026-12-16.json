@@ -2,84 +2,105 @@
  "date": "2026-12-16",
  "generatedAt": "2026-12-16T01:32:14.821Z",
  "publishAt": "2026-12-16T02:00:00.000Z",
- "aiProvider": "none",
+ "aiProvider": "claude-task",
  "kpis": {
-  "totalNewDocs": 0,
+  "totalNewDocs": 1,
   "xpxdHoanCong": 0,
   "gcn": 0,
-  "tieuChuan": 0,
+  "tieuChuan": 1,
   "gpmb": 0,
   "nhaO": 0,
   "totalNews": 30
  },
- "legalDocuments": [],
- "analyses": [
+ "legalDocuments": [
   {
-   "id": "an-1",
-   "kind": "phan-tich",
-   "pillars": [
-    "nha-o"
-   ],
-   "title": "Thêm 5 trường hợp được miễn trách nhiệm hình sự theo luật mới",
-   "summary": "Bộ luật Hình sự 2026 nâng số căn cứ bắt buộc miễn trách nhiệm hình sự từ 2 lên 7, đáng chú ý là cơ chế \"bảo vệ người đổi mới sáng tạo vì lợi ích chung\".",
-   "keyPoints": [],
-   "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/them-5-truong-hop-duoc-mien-trach-nhiem-hinh-su-theo-luat-moi-5155920.html",
-   "publishedAt": "2026-12-15T02:00:00.000Z"
-  },
-  {
-   "id": "an-2",
-   "kind": "chi-dao",
-   "pillars": [
-    "nha-o"
-   ],
-   "title": "Chủ tịch UBND TPHCM Lê Quốc Phong nhận thêm nhiệm vụ",
-   "summary": "Ông Lê Quốc Phong - Chủ tịch UBND TPHCM làm Trưởng Ban Chỉ đạo phát triển nhà ở xã hội - nhà ở cho thuê TPHCM, ông Hoàng Nguyên Dinh - Phó Chủ tịch UBND TPHCM làm Phó Trưởng ban Thường trực.",
-   "keyPoints": [],
-   "sourceName": "CafeF",
-   "sourceUrl": "https://cafef.vn/chu-tich-ubnd-tphcm-le-quoc-phong-nhan-them-nhiem-vu-188261215132023769.chn",
-   "publishedAt": "2026-12-15T06:20:00.000Z"
-  },
-  {
-   "id": "an-3",
-   "kind": "phan-tich",
+   "id": "doc-1",
+   "docNumber": "31/2026/TT-BXD",
+   "title": "Thông tư ban hành Sửa đổi 01:2026 QCVN 04:2021/BXD Quy chuẩn kỹ thuật quốc gia về Nhà chung cư",
+   "docType": "Thông tư",
+   "issuer": "Bộ Xây dựng",
+   "issueDate": "2026-06-15",
+   "effectiveDate": "2026-12-15",
+   "status": "moi-ban-hanh",
+   "isHot": true,
    "pillars": [
     "tieu-chuan"
    ],
-   "title": "Văn bản hợp nhất 145/2026/VBHN-TT-BCT do Bộ Công Thương ban hành hợp nhất Thông tư ban hành Quy chuẩn kỹ thuật quốc gia về giới hạn hàm lượng chì trong sơn",
-   "summary": "Văn bản hợp nhất 145/2026/VBHN-TT-BCT do Bộ Công Thương ban hành hợp nhất Thông tư ban hành Quy chuẩn kỹ thuật quốc gia về giới hạn hàm lượng chì trong sơn Tổng quan Nội dung VB được hợp nhất Lược đồ Tải về",
-   "keyPoints": [],
-   "sourceName": "LuatVietnam — Văn bản mới",
-   "sourceUrl": "https://luatvietnam.vn/cong-nghiep/van-ban-hop-nhat-145-2026-vbhn-tt-bct-2026-ve-gioi-han-ham-luong-chi-trong-son-460690-d5.html",
-   "publishedAt": null
-  },
-  {
-   "id": "an-4",
-   "kind": "phan-tich",
-   "pillars": [
-    "tieu-chuan"
+   "summary": "Sửa đổi 01:2026 bổ sung vào QCVN 04:2021/BXD các yêu cầu về chỗ để xe điện, khu vực sạc xe điện và khu vực đổi pin trong nhà chung cư xây mới lẫn hiện hữu; có hiệu lực từ 15/12/2026. Chủ sở hữu/người được giao quản lý nhà chung cư hiện hữu phải rà soát trong 6 tháng (đến khoảng 15/6/2027), không đạt thì sửa chữa, cải tạo. Lưu ý: chưa tìm được bản công báo chính thức, các thông số dưới đây lấy từ trang thứ cấp — cần đối chiếu.",
+   "impactBullets": [
+    "Hồ sơ thiết kế chung cư nộp từ 15/12/2026 phải đáp ứng mục 2.10, 2.11 về sạc, đổi pin xe điện",
+    "Chung cư hiện hữu phải rà soát khu vực sạc/đổi pin trong 6 tháng, không đạt phải cải tạo",
+    "Sạc dưới tầng hầm giới hạn số chỗ mỗi khoang và công suất ≤22 kW (cần đối chiếu bản gốc)"
    ],
-   "title": "Văn bản hợp nhất 144/2026/VBHN-TT-BCT do Bộ Công Thương ban hành hợp nhất Thông tư ban hành Quy chuẩn kỹ thuật quốc gia về chất lượng tiền chất thuốc nổ sử dụng để sản xuất vật liệu nổ công nghiệp",
-   "summary": "Văn bản hợp nhất 144/2026/VBHN-TT-BCT do Bộ Công Thương ban hành hợp nhất Thông tư ban hành Quy chuẩn kỹ thuật quốc gia về chất lượng tiền chất thuốc nổ sử dụng để sản xuất vật liệu nổ công nghiệp Tổng quan Nội dung VB được hợp nhất Lược đồ Tải về",
-   "keyPoints": [],
-   "sourceName": "LuatVietnam — Văn bản mới",
-   "sourceUrl": "https://luatvietnam.vn/cong-nghiep/van-ban-hop-nhat-144-2026-vbhn-tt-bct-2026-ve-quy-chuan-ky-thuat-tien-chat-thuoc-no-460691-d5.html",
-   "publishedAt": null
-  },
-  {
-   "id": "an-5",
-   "kind": "phan-tich",
-   "pillars": [
-    "tieu-chuan"
+   "relatedDocs": [
+    {
+     "docNumber": "03/2021/TT-BXD",
+     "relation": "sua-doi",
+     "note": "Ban hành QCVN 04:2021/BXD; nội dung không sửa đổi vẫn áp dụng theo Thông tư này"
+    },
+    {
+     "docNumber": "QCVN 10:2025/BCA",
+     "relation": "dan-chieu",
+     "note": "Quy chuẩn về phương tiện PCCC cho công trình, được bổ sung vào mục 1.3"
+    }
    ],
-   "title": "Văn bản hợp nhất 143/VBHN-TT-BCT năm 2026 do Bộ Công Thương ban hành hợp nhất Thông tư ban hành Quy chuẩn kỹ thuật quốc gia về mức rủi ro chấp nhận được trong đánh giá định lượng rủi ro cho các hoạt động dầu khí, xăng dầu, hóa chất và nhiệt điện",
-   "summary": "Văn bản hợp nhất 143/VBHN-TT-BCT năm 2026 do Bộ Công Thương ban hành hợp nhất Thông tư ban hành Quy chuẩn kỹ thuật quốc gia về mức rủi ro chấp nhận được trong đánh giá định lượng rủi ro cho các hoạt động dầu khí, xăng dầu, hóa chất và nhiệt điện Tổng quan Nội dung VB được hợp nhất Lược đồ Tải về",
-   "keyPoints": [],
-   "sourceName": "LuatVietnam — Văn bản mới",
-   "sourceUrl": "https://luatvietnam.vn/cong-nghiep/van-ban-hop-nhat-143-vbhn-tt-bct-2026-ve-quy-chuan-ky-thuat-quoc-gia-muc-rui-ro-dau-khi-460689-d5.html",
-   "publishedAt": null
+   "affectedSubjects": [
+    "Chủ đầu tư, đơn vị tư vấn thiết kế nhà chung cư tại TP.HCM",
+    "Ban quản trị, đơn vị quản lý vận hành nhà chung cư hiện hữu",
+    "Cơ quan thẩm định thiết kế, thẩm duyệt PCCC"
+   ],
+   "comparisons": [
+    {
+     "topic": "Phạm vi điều chỉnh về xe điện",
+     "oldRule": "Chưa xác định từ nội dung văn bản (QCVN 04:2021 chưa có mục riêng về sạc/đổi pin xe điện)",
+     "newRule": "Bổ sung điểm 1.1.3: áp dụng cho chỗ để xe, chỗ để xe điện, khu vực đổi pin trong nhà chung cư xây mới và hiện hữu",
+     "article": "Điểm 1.1.3"
+    },
+    {
+     "topic": "Khu vực sạc xe điện",
+     "oldRule": "Chưa xác định từ nội dung văn bản",
+     "newRule": "Mục 2.10 mới: khoang sạc dưới hầm tối đa 25 chỗ sạc ô tô hoặc 50 chỗ sạc xe hai bánh; trên mặt đất tối đa 30 ô tô hoặc 80 xe hai bánh (theo trang thứ cấp, cần đối chiếu)",
+     "article": "Mục 2.10"
+    },
+    {
+     "topic": "Nhà chung cư hiện hữu",
+     "oldRule": "Chưa xác định từ nội dung văn bản",
+     "newRule": "Phải hoàn thành rà soát theo điểm 3.3 trong 6 tháng kể từ ngày hiệu lực; không đáp ứng thì sửa chữa, cải tạo theo pháp luật xây dựng",
+     "article": "Khoản 2 Điều 2"
+    }
+   ],
+   "actionItems": [
+    {
+     "action": "Cập nhật checklist thẩm tra thiết kế chung cư: bổ sung bố trí khoang sạc, đổi pin xe điện theo mục 2.10, 2.11",
+     "target": "Đơn vị tư vấn thiết kế / thẩm tra",
+     "deadline": "2026-12-15"
+    },
+    {
+     "action": "Rà soát khu vực để xe, sạc xe điện của nhà chung cư đang quản lý, lập phương án cải tạo nếu không đạt",
+     "target": "Chủ sở hữu / Ban quản trị nhà chung cư",
+     "deadline": "2027-06-15"
+    },
+    {
+     "action": "Tải bản gốc Thông tư 31/2026/TT-BXD trên Cổng TTĐT Bộ Xây dựng để đối chiếu thông số kỹ thuật",
+     "target": "Bộ phận pháp chế / kỹ thuật"
+    }
+   ],
+   "keyQuotes": [
+    {
+     "article": "Khoản 1 Điều 2",
+     "text": "Thông tư này có hiệu lực kể từ ngày 15 tháng 12 năm 2026."
+    },
+    {
+     "article": "Khoản 2 Điều 2",
+     "text": "trong thời hạn 6 tháng kể từ ngày Thông tư này có hiệu lực thi hành"
+    }
+   ],
+   "sourceName": "Luật Nguyễn (bản trích thứ cấp)",
+   "sourceUrl": "https://luatnguyen.vn/van-ban-phap-luat/thong-tu-so-31-2026-tt-bxd-cua-bo-xay-dung-ban-hanh-sua-doi-01-2026-qcvn-04-2021-bxd-quy-chuan-ky-thuat-quoc-gia-ve-nha-chung-cu-5148.html",
+   "enriched": true
   }
  ],
+ "analyses": [],
  "news": [
   {
    "id": "r3",
@@ -357,5 +378,7 @@
   "afterDedupe": 479,
   "legalDeepAnalyzed": 0,
   "durationSec": 11
- }
+ },
+ "editorNote": "Tâm điểm hôm nay: không có văn bản QPPL mới thuộc 6 trụ cột ban hành trong 48h qua (5 tin VBHN Bộ Công Thương, luật hình sự, nhân sự đã loại). Đáng chú ý: Sửa đổi 01:2026 QCVN 04:2021/BXD (TT 31/2026/TT-BXD) về sạc, đổi pin xe điện trong nhà chung cư đã có hiệu lực từ 15/12/2026 — hồ sơ thiết kế chung cư mới phải áp dụng, chung cư hiện hữu có 6 tháng rà soát.",
+ "enrichedAt": "2026-12-16T01:40:39Z"
 }
