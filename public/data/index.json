@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T01:32:14.821Z",
+  "enriched": false,
+  "kpis": {
+   "totalNewDocs": 0,
+   "xpxdHoanCong": 0,
+   "gcn": 0,
+   "tieuChuan": 0,
+   "gpmb": 0,
+   "nhaO": 0,
+   "totalNews": 30
+  }
+ },
+ {
   "date": "2026-12-15",
   "generatedAt": "2026-12-15T01:32:02.670Z",
   "enriched": true,
