@@ -2,7 +2,7 @@
  "date": "2026-12-17",
  "generatedAt": "2026-12-17T01:32:34.913Z",
  "publishAt": "2026-12-17T02:00:00.000Z",
- "aiProvider": "none",
+ "aiProvider": "claude-task",
  "kpis": {
   "totalNewDocs": 0,
   "xpxdHoanCong": 0,
@@ -15,30 +15,71 @@
  "legalDocuments": [],
  "analyses": [
   {
-   "id": "an-1",
-   "kind": "phan-tich",
-   "pillars": [
-    "nha-o"
-   ],
-   "title": "Cách BĐS Nhật Nam chia thưởng để 'thúc' nhân viên huy động hàng nghìn tỷ đồng",
-   "summary": "Để khuyến khích nhân viên tìm nhà đầu tư mới, Nhật Nam trích 14-27% giá trị mỗi hợp đồng trả hoa hồng, thưởng thêm nếu đạt chỉ tiêu doanh số tháng, theo cáo trạng.",
-   "keyPoints": [],
-   "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/cach-bds-nhat-nam-chia-thuong-de-thuc-nhan-vien-huy-dong-hang-nghin-ty-dong-5156957.html",
-   "publishedAt": "2026-12-16T23:00:00.000Z"
-  },
-  {
    "id": "an-2",
    "kind": "chi-dao",
    "pillars": [
     "gpmb"
    ],
    "title": "Phó Chủ tịch UBND TP.HCM Hoàng Nguyên Dinh: Giữ nguyên khu tái định cư 17,3ha khi quy hoạch TOD ga Thủ Thiêm",
-   "summary": "Phó Chủ tịch UBND TP.HCM Hoàng Nguyên Dinh khẳng định xem xét để quy hoạch TOD ga Thủ Thiêm không ảnh hưởng khu tái định cư 17,3ha thuộc 2 phường An Khánh và Bình Trưng.",
-   "keyPoints": [],
+   "summary": "Phó Chủ tịch UBND TP.HCM Hoàng Nguyên Dinh cho biết TP xem xét để quy hoạch TOD khu vực ga Thủ Thiêm không ảnh hưởng khu tái định cư 17,3ha thuộc hai phường An Khánh và Bình Trưng. Đây là tín hiệu giữ ổn định quỹ đất tái định cư khi triển khai quy hoạch TOD. Người làm hồ sơ bồi thường tại khu vực nên theo dõi đồ án TOD chính thức để đối chiếu ranh giới (chưa đọc được toàn văn bài, cần đối chiếu).",
+   "keyPoints": [
+    "Định hướng giữ nguyên khu tái định cư 17,3ha (phường An Khánh, Bình Trưng) khi quy hoạch TOD ga Thủ Thiêm",
+    "Ranh giới, chỉ tiêu đồ án TOD chưa công bố — cần đối chiếu khi có quyết định phê duyệt"
+   ],
    "sourceName": "Tuổi Trẻ",
    "sourceUrl": "https://tuoitre.vn/pho-chu-tich-ubnd-tphcm-hoang-nguyen-dinh-giu-nguyen-khu-tai-dinh-cu-173ha-khi-quy-hoach-tod-ga-thu-thiem-100261216130846724.htm",
    "publishedAt": "2026-12-16T06:49:00.000Z"
+  },
+  {
+   "id": "an-3",
+   "kind": "tin-nong",
+   "pillars": [
+    "gpmb",
+    "nha-o"
+   ],
+   "title": "TP HCM đề xuất hệ số bồi thường căn hộ Ngô Gia Tự tối đa 2 lần",
+   "summary": "TP.HCM có phương án cải tạo chung cư Ngô Gia Tự với đề xuất hệ số bồi thường căn hộ bằng 1–2 lần diện tích cũ và xây mới các tòa cao tối đa 35 tầng để tái định cư tại chỗ. Đây mới là đề xuất, chưa phải văn bản ban hành. Hệ số cụ thể theo tầng/vị trí chưa xác định từ nguồn tin — cần đối chiếu phương án chính thức.",
+   "keyPoints": [
+    "Hệ số bồi thường căn hộ đề xuất 1–2 lần diện tích cũ",
+    "Tái định cư tại chỗ, tòa mới cao tối đa 35 tầng",
+    "Mới ở mức đề xuất — chưa có quyết định phê duyệt"
+   ],
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tp-hcm-de-xuat-he-so-boi-thuong-can-ho-ngo-gia-tu-toi-da-2-lan-5156593.html",
+   "publishedAt": "2026-12-16T02:19:36.000Z"
+  },
+  {
+   "id": "an-4",
+   "kind": "tin-nong",
+   "pillars": [
+    "gpmb"
+   ],
+   "title": "Dĩ An dự kiến bồi thường đất làm metro cao nhất hơn 67 triệu đồng mỗi m2",
+   "summary": "Phường Dĩ An (TP.HCM) dự kiến áp dụng mức bồi thường đất ở cao nhất hơn 67 triệu đồng/m² để triển khai tuyến metro Thành phố mới Bình Dương – Suối Tiên. Mức giá chi tiết theo vị trí và căn cứ (bảng giá/hệ số) chưa xác định từ nguồn tin — cần đối chiếu phương án niêm yết.",
+   "keyPoints": [
+    "Đất ở cao nhất hơn 67 triệu đồng/m² (dự kiến)",
+    "Phục vụ GPMB tuyến metro TP mới Bình Dương – Suối Tiên",
+    "Theo dõi phương án bồi thường niêm yết tại phường để đối chiếu"
+   ],
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/di-an-du-kien-boi-thuong-dat-lam-metro-cao-nhat-hon-67-trieu-dong-moi-m2-5156608.html",
+   "publishedAt": "2026-12-16T05:05:55.000Z"
+  },
+  {
+   "id": "an-5",
+   "kind": "tin-nong",
+   "pillars": [
+    "gpmb"
+   ],
+   "title": "20 hộ thuộc dự án nâng cấp đường Lương Định Của bốc thăm chọn nền tái định cư",
+   "summary": "25 lô nền tái định cư có diện tích từ 80 - 200m² thuộc khu tái định cư Nam Rạch Chiếc, khu nhà ở Bình Trưng... hạ tầng đầy đủ đã được 20 hộ dân dự án nâng cấp đường Lương Định Của đoạn ra nút giao An Phú bốc thăm sáng 16 (theo Tuổi Trẻ). Đây là bước bố trí tái định cư bằng nền đất cho hộ bị thu hồi thuộc dự án nâng cấp đường Lương Định Của đoạn ra nút giao An Phú.",
+   "keyPoints": [
+    "25 lô nền tái định cư 80–200m² (Nam Rạch Chiếc, khu nhà ở Bình Trưng…)",
+    "20 hộ bốc thăm chọn nền sáng 16/12"
+   ],
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/20-ho-thuoc-du-an-nang-cap-duong-luong-dinh-cua-boc-tham-chon-nen-tai-dinh-cu-100261216142908721.htm",
+   "publishedAt": "2026-12-16T07:51:00.000Z"
   }
  ],
  "news": [
@@ -318,5 +359,7 @@
   "afterDedupe": 460,
   "legalDeepAnalyzed": 0,
   "durationSec": 6
- }
+ },
+ "editorNote": "Tâm điểm hôm nay: không có văn bản QPPL mới thuộc 6 trụ cột trong 48h qua (đã rà; TT 85/2026/TT-BXD về định mức và Luật Đất đai 47/2026/QH16 đã đưa tin các số trước). Nóng nhất là mảng bồi thường – tái định cư: TP.HCM đề xuất hệ số bồi thường căn hộ chung cư Ngô Gia Tự 1–2 lần, Dĩ An dự kiến bồi thường đất ở metro hơn 67 triệu đồng/m² — đều mới là đề xuất, chưa có quyết định.",
+ "enrichedAt": "2026-12-17T01:45:40Z"
 }
