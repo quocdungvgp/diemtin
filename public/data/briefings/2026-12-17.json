@@ -1,0 +1,322 @@
+{
+ "date": "2026-12-17",
+ "generatedAt": "2026-12-17T01:32:34.913Z",
+ "publishAt": "2026-12-17T02:00:00.000Z",
+ "aiProvider": "none",
+ "kpis": {
+  "totalNewDocs": 0,
+  "xpxdHoanCong": 0,
+  "gcn": 0,
+  "tieuChuan": 0,
+  "gpmb": 0,
+  "nhaO": 0,
+  "totalNews": 30
+ },
+ "legalDocuments": [],
+ "analyses": [
+  {
+   "id": "an-1",
+   "kind": "phan-tich",
+   "pillars": [
+    "nha-o"
+   ],
+   "title": "Cách BĐS Nhật Nam chia thưởng để 'thúc' nhân viên huy động hàng nghìn tỷ đồng",
+   "summary": "Để khuyến khích nhân viên tìm nhà đầu tư mới, Nhật Nam trích 14-27% giá trị mỗi hợp đồng trả hoa hồng, thưởng thêm nếu đạt chỉ tiêu doanh số tháng, theo cáo trạng.",
+   "keyPoints": [],
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/cach-bds-nhat-nam-chia-thuong-de-thuc-nhan-vien-huy-dong-hang-nghin-ty-dong-5156957.html",
+   "publishedAt": "2026-12-16T23:00:00.000Z"
+  },
+  {
+   "id": "an-2",
+   "kind": "chi-dao",
+   "pillars": [
+    "gpmb"
+   ],
+   "title": "Phó Chủ tịch UBND TP.HCM Hoàng Nguyên Dinh: Giữ nguyên khu tái định cư 17,3ha khi quy hoạch TOD ga Thủ Thiêm",
+   "summary": "Phó Chủ tịch UBND TP.HCM Hoàng Nguyên Dinh khẳng định xem xét để quy hoạch TOD ga Thủ Thiêm không ảnh hưởng khu tái định cư 17,3ha thuộc 2 phường An Khánh và Bình Trưng.",
+   "keyPoints": [],
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/pho-chu-tich-ubnd-tphcm-hoang-nguyen-dinh-giu-nguyen-khu-tai-dinh-cu-173ha-khi-quy-hoach-tod-ga-thu-thiem-100261216130846724.htm",
+   "publishedAt": "2026-12-16T06:49:00.000Z"
+  }
+ ],
+ "news": [
+  {
+   "id": "r24",
+   "category": "thoi-su",
+   "title": "Miền Bắc đón thêm không khí lạnh, có nơi dưới 11 độ C",
+   "summary": "Không khí lạnh tăng cường khiến miền Bắc có mưa, trời rét, vùng núi có nơi rét đậm, rét hại; nhiệt độ thấp nhất ở đồng bằng phổ biến 14-17 độ C.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/mien-bac-don-them-khong-khi-lanh-co-noi-duoi-11-do-c-5156694.html",
+   "publishedAt": "2026-12-16T03:28:29.000Z"
+  },
+  {
+   "id": "r26",
+   "category": "thoi-su",
+   "title": "Đường trên cao đầu tiên ở TP HCM trước ngày thông xe",
+   "summary": "Đoạn đường Vành đai 3 TP HCM dài 17 km qua khu vực Thủ Đức cơ bản hoàn thành, sẽ thông xe trong tháng 12 giúp mở thêm hướng đến sân bay Long Thành.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/duong-tren-cao-dau-tien-o-tp-hcm-truoc-ngay-thong-xe-5156549.html",
+   "publishedAt": "2026-12-16T02:10:48.000Z"
+  },
+  {
+   "id": "r34",
+   "category": "the-gioi",
+   "title": "UAV Geran 'chuyên phá cầu' thử nghiệm thực chiến ở Ukraine",
+   "summary": "Nga dường như đang thử nghiệm phiên bản Geran-5K mang đầu đạn 200 kg, chuẩn bị cho đòn tập kích những cây cầu kiên cố.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/uav-geran-chuyen-pha-cau-thu-nghiem-thuc-chien-o-ukraine-5156754.html",
+   "publishedAt": "2026-12-16T09:41:51.000Z"
+  },
+  {
+   "id": "r70",
+   "category": "bat-dong-san",
+   "title": "Dĩ An dự kiến bồi thường đất làm metro cao nhất hơn 67 triệu đồng mỗi m2",
+   "summary": "Phường Dĩ An dự kiến áp dụng mức bồi thường đất ở cao nhất hơn 67 triệu đồng mỗi m2 để triển khai tuyến metro Thành phố mới Bình Dương - Suối Tiên.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/di-an-du-kien-boi-thuong-dat-lam-metro-cao-nhat-hon-67-trieu-dong-moi-m2-5156608.html",
+   "publishedAt": "2026-12-16T05:05:55.000Z"
+  },
+  {
+   "id": "r71",
+   "category": "bat-dong-san",
+   "title": "TP HCM đề xuất hệ số bồi thường căn hộ Ngô Gia Tự tối đa 2 lần",
+   "summary": "Phương án cải tạo chung cư Ngô Gia Tự đề xuất hệ số bồi thường căn hộ bằng 1-2 lần diện tích cũ, xây mới các tòa cao tối đa 35 tầng để tái định cư tại chỗ cho cư dân.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tp-hcm-de-xuat-he-so-boi-thuong-can-ho-ngo-gia-tu-toi-da-2-lan-5156593.html",
+   "publishedAt": "2026-12-16T02:19:36.000Z"
+  },
+  {
+   "id": "r74",
+   "category": "bat-dong-san",
+   "title": "Bất động sản nghỉ dưỡng tìm động lực tăng trưởng từ du lịch",
+   "summary": "Mục tiêu đón 45-50 triệu lượt khách quốc tế vào năm 2030 cùng định hướng phát triển du lịch theo chiều sâu và những điều chỉnh về tín dụng mở thêm dư địa cho bất động sản nghỉ dưỡng.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/bat-dong-san-nghi-duong-tim-dong-luc-tang-truong-tu-du-lich-5156488.html",
+   "publishedAt": "2026-12-16T02:00:00.000Z"
+  },
+  {
+   "id": "r124",
+   "category": "kinh-te",
+   "title": "Tin tức sáng 17-12: Giá nhiều phân khúc bất động sản giảm 5-20%; Sốt xuất huyết ở phía Nam chưa hạ nhiệt",
+   "summary": "Tin tức đáng chú ý: TP.HCM có hơn 12.000 vị trí hẻm sâu, chữa cháy khó tiếp cận; Bộ Xây dựng: Giá nhiều phân khúc bất động sản giảm 5-20%; Hơn 24.460 người bệnh tham gia chương trình hỗ trợ thuốc...",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tin-tuc-sang-17-12-gia-nhieu-phan-khuc-bat-dong-san-giam-5-20-sot-xuat-huyet-o-phia-nam-chua-ha-nhiet-100261216223958199.htm",
+   "publishedAt": "2026-12-16T21:00:00.000Z"
+  },
+  {
+   "id": "r144",
+   "category": "kinh-te",
+   "title": "Rót thêm 2 tỉ USD vào Việt Nam, nhà bán lẻ Nhật muốn nâng cấp chuỗi cung ứng",
+   "summary": "Sau khi đầu tư lũy kế khoảng 2 tỉ USD, Tập đoàn AEON (Nhật Bản) dự kiến rót thêm khoảng 2 tỉ USD vào Việt Nam đến năm 2030, tập trung mở rộng hệ thống bán lẻ, phát triển chuỗi cung ứng và chuyển đổi số.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/rot-them-2-ti-usd-vao-viet-nam-nha-ban-le-nhat-muon-nang-cap-chuoi-cung-ung-100261216154854912.htm",
+   "publishedAt": "2026-12-16T08:55:00.000Z"
+  },
+  {
+   "id": "r145",
+   "category": "kinh-te",
+   "title": "Bảo hiểm bắt buộc với xe máy: Cần công khai số tiền thu phí và bồi thường",
+   "summary": "Thủ tục bồi thường đối với bảo hiểm bắt buộc với xe máy phức tạp, mất nhiều thời gian. Trước những bất cập này, phản hồi với Tuổi Trẻ, nhiều bạn đọc đề nghị Bộ Tài chính công khai số tiền thu phí và bồi thường.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/bao-hiem-bat-buoc-voi-xe-may-can-cong-khai-so-tien-thu-phi-va-boi-thuong-100261216144803561.htm",
+   "publishedAt": "2026-12-16T08:30:00.000Z"
+  },
+  {
+   "id": "r152",
+   "category": "kinh-te",
+   "title": "Lùi thời gian tăng phí loạt tuyến cao tốc: Quyết định kịp thời, hợp lòng dân",
+   "summary": "Việc lùi thời điểm tăng phí ở 3 tuyến cao tốc nhận được sự đồng tình từ người dân, hiệp hội vận tải và các nhà xe, tạo thêm dư địa ổn định giá vé và nhịp đi lại cuối năm.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/lui-thoi-gian-tang-phi-loat-tuyen-cao-toc-quyet-dinh-kip-thoi-hop-long-dan-100261216115043677.htm",
+   "publishedAt": "2026-12-16T05:50:00.000Z"
+  },
+  {
+   "id": "r157",
+   "category": "kinh-te",
+   "title": "Vĩnh Long chứng nhận 70 sản phẩm công nghiệp nông thôn tiêu biểu",
+   "summary": "Việc Vĩnh Long cấp giấy chứng nhận sản phẩm công nghiệp nông thôn tiêu biểu cho 70 sản phẩm/bộ sản phẩm, góp phần tạo động lực để cơ sở sản xuất tiếp tục nâng cao chất lượng, xây dựng thương hiệu và mở rộng thị trường.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/vinh-long-chung-nhan-70-san-pham-cong-nghiep-nong-thon-tieu-bieu-100261216101318875.htm",
+   "publishedAt": "2026-12-16T03:31:00.000Z"
+  },
+  {
+   "id": "r184",
+   "category": "thoi-su",
+   "title": "20 hộ thuộc dự án nâng cấp đường Lương Định Của bốc thăm chọn nền tái định cư",
+   "summary": "25 lô nền tái định cư có diện tích từ 80 - 200m² thuộc khu tái định cư Nam Rạch Chiếc, khu nhà ở Bình Trưng... hạ tầng đầy đủ đã được 20 hộ dân dự án nâng cấp đường Lương Định Của đoạn ra nút giao An Phú bốc thăm sáng 16",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/20-ho-thuoc-du-an-nang-cap-duong-luong-dinh-cua-boc-tham-chon-nen-tai-dinh-cu-100261216142908721.htm",
+   "publishedAt": "2026-12-16T07:51:00.000Z"
+  },
+  {
+   "id": "r198",
+   "category": "thoi-su",
+   "title": "Cưỡng chế 3 hộ dân ở chung cư 50 năm, kiến nghị tỉnh chưa giao đất cho chủ đầu tư",
+   "summary": "Sáng 16-12, UBND phường Thành Vinh, Nghệ An tổ chức cưỡng chế di dời đối với 3 hộ dân còn lại tại khu C chung cư Quang Trung để đảm bảo an toàn và tiến độ giải phóng mặt bằng theo yêu cầu của UBND tỉnh Nghệ An.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/cuong-che-3-ho-dan-o-chung-cu-50-nam-kien-nghi-tinh-chua-giao-dat-cho-chu-dau-tu-100261216102722586.htm",
+   "publishedAt": "2026-12-16T04:39:00.000Z"
+  },
+  {
+   "id": "r202",
+   "category": "thoi-su",
+   "title": "Đề xuất không xây thêm công trình trong phạm vi 16m từ mép hồ Tây, nhà ven hồ cao tối đa 3 tầng",
+   "summary": "Đồ án quy hoạch phân khu đô thị hồ Tây và phụ cận đề xuất không xây thêm công trình trong phạm vi 16m tính từ mép hồ để tạo lối đi công cộng, trồng cây xanh, đồng thời kiểm soát chặt chiều cao các công trình ven hồ.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/de-xuat-khong-xay-them-cong-trinh-trong-pham-vi-16m-tu-mep-ho-tay-nha-ven-ho-cao-toi-da-3-tang-100261216101201813.htm",
+   "publishedAt": "2026-12-16T03:46:00.000Z"
+  },
+  {
+   "id": "r207",
+   "category": "thoi-su",
+   "title": "Phường Tân Hưng, TP.HCM kết nối doanh nghiệp, mở rộng đầu ra cho hàng tết 2027",
+   "summary": "Trước thềm Tết Nguyên đán Đinh Mùi 2027, phường Tân Hưng (TP.HCM) đẩy mạnh kết nối giao thương, tạo cơ hội cho doanh nghiệp tìm kiếm đối tác, mở rộng đầu ra cho sản phẩm, dịch vụ.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/phuong-tan-hung-tphcm-ket-noi-doanh-nghiep-mo-rong-dau-ra-cho-hang-tet-2027-18526121620053184.htm",
+   "publishedAt": "2026-12-16T23:39:00.000Z"
+  },
+  {
+   "id": "r255",
+   "category": "kinh-te",
+   "title": "Cần tạm ngưng áp dụng hoãn xuất cảnh với kiều bào",
+   "summary": "Từ nay đến cao điểm Tết Nguyên đán 2027, Bộ Tài chính và ngành thuế sẽ tăng cường cảnh báo sớm, kích hoạt cơ chế xử lý khẩn liên quan đến tình trạng tạm hoãn xuất cảnh liên quan về thuế. Tuy nhiên, các chuyên gia vẫn cho",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/can-tam-ngung-ap-dung-hoan-xuat-canh-voi-kieu-bao-185261216191538124.htm",
+   "publishedAt": "2026-12-16T23:00:00.000Z"
+  },
+  {
+   "id": "r295",
+   "category": "the-gioi",
+   "title": "Vụ nổ mỏ than Ấn Độ: số người chết tăng, hy vọng cứu người mất tích mong manh",
+   "summary": "Lực lượng cứu hộ Ấn Độ ngày 16.12 phát hiện thêm 10 thi thể trong vụ nổ mỏ than ở bang Tây Bengal, nâng tổng số người thiệt mạng lên 18.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/vu-no-mo-than-an-do-so-nguoi-chet-tang-hy-vong-cuu-nguoi-mat-tich-mong-manh-185261216143946929.htm",
+   "publishedAt": "2026-12-16T07:45:00.000Z"
+  },
+  {
+   "id": "r330",
+   "category": "bat-dong-san",
+   "title": "Hà Nội: Đề xuất khống chế chiều cao, mật độ xây dựng trong phân khu đô thị Hồ Tây",
+   "summary": "Ngày 16/12, UBND phường Tây Hồ (Hà Nội) tổ chức lấy ý kiến người dân đối với đồ án Quy hoạch phân khu đô thị Hồ Tây và phụ cận (A6), tỷ lệ 1/2.000. Theo dự thảo, khu vực Hồ Tây được chia thành 3 vùng kiểm soát chiều cao,",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/ha-noi-de-xuat-khong-che-chieu-cao-mat-do-xay-dung-trong-phan-khu-do-thi-ho-tay-188261217082710639.chn",
+   "publishedAt": "2026-12-17T01:26:00.000Z"
+  },
+  {
+   "id": "r339",
+   "category": "bat-dong-san",
+   "title": "Bắt người đàn ông dùng 'sổ đỏ' hết hiệu lực lừa 870 triệu đồng ở Đắk Lắk",
+   "summary": "Người đàn ông ở Đắk Lắk bị bắt tạm giam sau khi dùng giấy chứng nhận quyền sử dụng đất không còn giá trị pháp lý để lừa vợ chồng người mua đất giao 870 triệu đồng.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/bat-nguoi-dan-ong-dung-so-do-het-hieu-luc-lua-870-trieu-dong-o-dak-lak-188261217070028501.chn",
+   "publishedAt": "2026-12-17T00:22:00.000Z"
+  },
+  {
+   "id": "r340",
+   "category": "bat-dong-san",
+   "title": "Phạt người đàn ông tự ý xây 3 công trình, lát đường trên 480m² đất nông nghiệp",
+   "summary": "Tự ý chuyển 480m² đất trồng cây lâu năm sang đất phi nông nghiệp để dựng 3 công trình và lát đường giao thông, một người đàn ông ở Đắk Lắk bị xử phạt 4 triệu đồng, buộc khôi phục hiện trạng ban đầu của đất.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/phat-nguoi-dan-ong-tu-y-xay-3-cong-trinh-lat-duong-tren-480m-dat-nong-nghiep-188261217070931176.chn",
+   "publishedAt": "2026-12-17T00:15:00.000Z"
+  },
+  {
+   "id": "r452",
+   "category": "the-gioi",
+   "title": "EU siết trách nhiệm ngân hàng trước nạn lừa đảo chuyển tiền",
+   "summary": "VTV.vn - Theo quy định mới của EU, ngân hàng và các tổ chức cung cấp dịch vụ thanh toán phải bồi thường thiệt hại nếu không thực hiện đầy đủ biện pháp phòng chống lừa đảo.",
+   "sourceName": "VTV",
+   "sourceUrl": "https://vtv.vn/eu-siet-trach-nhiem-ngan-hang-truoc-nan-lua-dao-chuyen-tien-100261216202123426.htm",
+   "publishedAt": "2026-12-16T23:00:00.000Z"
+  },
+  {
+   "id": "r28",
+   "category": "the-gioi",
+   "title": "Hé lộ diễn biến trước vụ máy bay 'rơi như tên lửa' ở Mỹ",
+   "summary": "Chiếc Learjet 60 đã đổi hướng để tránh vùng thời tiết xấu nhưng phi công phớt lờ các cảnh báo tiếp theo trước khi rơi tại Florida.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/he-lo-dien-bien-truoc-vu-may-bay-roi-nhu-ten-lua-o-my-5156990.html",
+   "publishedAt": "2026-12-16T23:56:47.000Z"
+  },
+  {
+   "id": "r29",
+   "category": "the-gioi",
+   "title": "Lý do Brazil không tán thành tuyên bố G20",
+   "summary": "Bất đồng về mục tiêu khí hậu và việc đại diện Nam Phi vắng mặt ở hội nghị khiến Brazil không ủng hộ tuyên bố G20 do Mỹ công bố.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ly-do-brazil-khong-tan-thanh-tuyen-bo-g20-5156814.html",
+   "publishedAt": "2026-12-16T22:00:00.000Z"
+  },
+  {
+   "id": "r30",
+   "category": "the-gioi",
+   "title": "Mối bất hòa cản trở dự luật quốc phòng nghìn tỷ đô của Mỹ",
+   "summary": "4 nghị sĩ Cộng hòa chọn đứng về phía đảng Dân chủ, khiến Hạ viện Mỹ lần thứ hai thất bại trong nỗ lực thúc đẩy dự luật quốc phòng 1.150 tỷ USD.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/moi-bat-hoa-can-tro-du-luat-quoc-phong-nghin-ty-do-cua-my-5156632.html",
+   "publishedAt": "2026-12-16T17:00:00.000Z"
+  },
+  {
+   "id": "r75",
+   "category": "cong-nghe",
+   "title": "SpaceX sẽ thử lại việc thu hồi cả hai tầng tên lửa Starship",
+   "summary": "SpaceX dự kiến thu hồi cả hai bộ phận tên lửa, gồm tầng đẩy Super Heavy và tàu vũ trụ, trong cùng một chuyến bay.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/spacex-se-thu-lai-viec-thu-hoi-ca-hai-tang-ten-lua-starship-5156671.html",
+   "publishedAt": "2026-12-16T17:00:00.000Z"
+  },
+  {
+   "id": "r76",
+   "category": "cong-nghe",
+   "title": "Cơ chế 'cải lão hoàn đồng' của sứa bất tử",
+   "summary": "Các nhà nghiên cứu phát hiện quá trình biến đổi trong hệ gene và tế bào giúp sứa bất tử quay ngược thời gian về phiên bản trẻ hơn của chính nó.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/co-che-cai-lao-hoan-dong-cua-sua-bat-tu-5156511.html",
+   "publishedAt": "2026-12-16T12:00:00.000Z"
+  },
+  {
+   "id": "r77",
+   "category": "cong-nghe",
+   "title": "Viettel làm mô hình AI hiểu sâu tiếng Việt",
+   "summary": "Viettel phát triển mô hình ngôn ngữ lớn VAI-1.3, được huấn luyện với hơn 80 tỷ token tiếng Việt và có một số điểm làm tốt hơn DeepSeek.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/viettel-lam-mo-hinh-ai-hieu-sau-tieng-viet-5156715.html",
+   "publishedAt": "2026-12-16T07:09:30.000Z"
+  },
+  {
+   "id": "r78",
+   "category": "cong-nghe",
+   "title": "Mã hóa đầu cuối tin nhắn quan trọng thế nào",
+   "summary": "Các ứng dụng nhắn tin phổ biến như Viber, iMessages, Whatsapp, Signal hay Tammi của Viettel bật mặc định mã hóa đầu cuối E2EE trong khi Tiktok, Instagram không hỗ trợ.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ma-hoa-dau-cuoi-tin-nhan-quan-trong-the-nao-5156078.html",
+   "publishedAt": "2026-12-16T03:00:00.000Z"
+  },
+  {
+   "id": "r79",
+   "category": "cong-nghe",
+   "title": "'Cần Thơ nên đặt hàng trường đại học giải bài toán địa phương bằng công nghệ'",
+   "summary": "Thứ trưởng Trần Trung Tính cho rằng Cần Thơ có thể đặt hàng các trường đại học nghiên cứu giải những bài toán cụ thể của địa phương bằng công nghệ.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/can-tho-nen-dat-hang-truong-dai-hoc-giai-bai-toan-dia-phuong-bang-cong-nghe-5156934.html",
+   "publishedAt": "2026-12-16T13:30:38.000Z"
+  },
+  {
+   "id": "r80",
+   "category": "cong-nghe",
+   "title": "Phát hiện rùa đầu to non cực kỳ quý hiếm ở Vườn quốc gia Bạch Mã",
+   "summary": "Một cá thể rùa đầu to non, loài bò sát được xếp hạng Cực kỳ nguy cấp trong Danh lục Đỏ IUCN, vừa được phát hiện trong môi trường tự nhiên tại Vườn quốc gia Bạch Mã.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/phat-hien-rua-dau-to-non-cuc-ky-quy-hiem-o-vuon-quoc-gia-bach-ma-5156787.html",
+   "publishedAt": "2026-12-16T07:34:32.000Z"
+  }
+ ],
+ "stats": {
+  "rawCollected": 532,
+  "afterDedupe": 460,
+  "legalDeepAnalyzed": 0,
+  "durationSec": 6
+ }
+}
