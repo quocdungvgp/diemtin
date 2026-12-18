@@ -1,0 +1,335 @@
+{
+ "date": "2026-12-18",
+ "generatedAt": "2026-12-18T01:32:35.708Z",
+ "publishAt": "2026-12-18T02:00:00.000Z",
+ "aiProvider": "none",
+ "kpis": {
+  "totalNewDocs": 0,
+  "xpxdHoanCong": 0,
+  "gcn": 0,
+  "tieuChuan": 0,
+  "gpmb": 0,
+  "nhaO": 0,
+  "totalNews": 30
+ },
+ "legalDocuments": [],
+ "analyses": [
+  {
+   "id": "an-1",
+   "kind": "phan-tich",
+   "pillars": [
+    "nha-o"
+   ],
+   "title": "'Trùm bất động sản' ở TP HCM lĩnh án chung thân trong vụ thứ 6",
+   "summary": "Đang thụ án chung thân, Dương Thanh Cường lĩnh thêm bản án tù không thời hạn trong vụ thứ 6 do chiếm đoạt gần 72 tỷ đồng của ngân hàng.",
+   "keyPoints": [],
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/trum-bat-dong-san-o-tp-hcm-linh-an-chung-than-trong-vu-thu-6-5157221.html",
+   "publishedAt": "2026-12-17T08:44:32.000Z"
+  },
+  {
+   "id": "an-2",
+   "kind": "phan-tich",
+   "pillars": [
+    "tieu-chuan"
+   ],
+   "title": "Văn bản hợp nhất 125/2026/VBHN-TT-BNNMT do Bộ Nông nghiệp và Môi trường ban hành hợp nhất ban hành Quy chuẩn kỹ thuật quốc gia về keo dán gỗ",
+   "summary": "Văn bản hợp nhất 125/2026/VBHN-TT-BNNMT do Bộ Nông nghiệp và Môi trường ban hành hợp nhất ban hành Quy chuẩn kỹ thuật quốc gia về keo dán gỗ Tổng quan Nội dung VB được hợp nhất Lược đồ Tải về",
+   "keyPoints": [],
+   "sourceName": "LuatVietnam — Văn bản mới",
+   "sourceUrl": "https://luatvietnam.vn/khoa-hoc/van-ban-hop-nhat-125-2026-vbhn-tt-bnnmt-2026-ve-quy-chuan-ky-thuat-quoc-gia-keo-dan-go-461138-d5.html",
+   "publishedAt": null
+  },
+  {
+   "id": "an-3",
+   "kind": "phan-tich",
+   "pillars": [
+    "tieu-chuan"
+   ],
+   "title": "Ban hành Quy chuẩn kỹ thuật quốc gia về keo dán gỗ",
+   "summary": "125/2026/VBHN-TT-BNNMT 17/12/2026 17/12/2026 Ban hành Quy chuẩn kỹ thuật quốc gia về keo dán gỗ 17/12/2026 Tài liệu đính kèm",
+   "keyPoints": [],
+   "sourceName": "Cổng TTĐT Chính phủ — Văn bản",
+   "sourceUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220713",
+   "publishedAt": "2026-12-16T17:00:00.000Z"
+  }
+ ],
+ "news": [
+  {
+   "id": "r6",
+   "category": "bat-dong-san",
+   "title": "Đồng Nai thêm 14.780 căn nhà xã hội cho người thu nhập thấp",
+   "summary": "Với 6 dự án triển khai năm nay, Đồng Nai có thêm 14.780 căn nhà xã hội cho người thu nhập thấp trong bối cảnh địa phương tăng tốc phát triển.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/dong-nai-them-14-780-can-nha-xa-hoi-cho-nguoi-thu-nhap-thap-5157169.html",
+   "publishedAt": "2026-12-17T07:31:41.000Z"
+  },
+  {
+   "id": "r14",
+   "category": "the-gioi",
+   "title": "Quốc hội Mỹ bác quyết định phủ quyết của ông Trump về hồ sơ Epstein",
+   "summary": "Các nghị sĩ Mỹ đảo ngược quyết định phủ quyết của Tổng thống Trump về dự luật buộc Bộ Tư pháp công bố thêm hồ sơ về tỷ phú Epstein.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/quoc-hoi-my-bac-quyet-dinh-phu-quyet-cua-ong-trump-ve-ho-so-epstein-5157407.html",
+   "publishedAt": "2026-12-17T23:43:02.000Z"
+  },
+  {
+   "id": "r23",
+   "category": "the-gioi",
+   "title": "Tài phiệt Nga đối mặt vụ kiện ly hôn đắt giá nhất ở Anh",
+   "summary": "Sau 12 năm ly hôn, vợ cũ tỷ phú Nga Vladimir Potanin đòi bồi thường 2,9 tỷ USD, trong vụ tranh chấp ly hôn được mô tả tốn kém nhất lịch sử Anh.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tai-phiet-nga-doi-mat-vu-kien-ly-hon-dat-gia-nhat-o-anh-5157103.html",
+   "publishedAt": "2026-12-17T12:00:00.000Z"
+  },
+  {
+   "id": "r28",
+   "category": "the-gioi",
+   "title": "Ông Trump phủ quyết dự luật công bố thêm hồ sơ Epstein",
+   "summary": "Tổng thống Trump phủ quyết dự luật buộc Bộ Tư pháp công bố thêm hồ sơ liên quan tỷ phú ấu dâm Epstein, động thái bị các nghị sĩ phản đối gay gắt.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ong-trump-phu-quyet-du-luat-cong-bo-them-ho-so-epstein-5157204.html",
+   "publishedAt": "2026-12-17T07:31:33.000Z"
+  },
+  {
+   "id": "r40",
+   "category": "kinh-te",
+   "title": "Mắc kẹt vì trung bình giá cổ phiếu",
+   "summary": "Cổ phiếu càng giảm, nhiều nhà đầu tư càng muốn mua thêm để sớm \"về bờ\", nhưng kết quả thực tế không phải lúc nào cũng như dự tính.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/mac-ket-vi-trung-binh-gia-co-phieu-5157395.html",
+   "publishedAt": "2026-12-17T23:00:00.000Z"
+  },
+  {
+   "id": "r43",
+   "category": "kinh-te",
+   "title": "Tỷ giá trung tâm lên cao kỷ lục",
+   "summary": "Ngân hàng Nhà nước sáng nay nâng tỷ giá trung tâm thêm 10 đồng, lên 25.717 đồng, mức cao nhất từ trước tới nay, kéo theo giá USD ngân hàng và \"chợ đen\" tăng mạnh.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ty-gia-trung-tam-len-cao-ky-luc-5157157.html",
+   "publishedAt": "2026-12-17T05:17:43.000Z"
+  },
+  {
+   "id": "r46",
+   "category": "kinh-te",
+   "title": "EU muốn tận dụng rác tái chế từ 700 triệu điện thoại để giảm phụ thuộc Trung Quốc",
+   "summary": "Ủy ban châu Âu đề xuất thống nhất quy định tái chế rác điện tử, nhằm thu hồi đất hiếm từ 700 triệu điện thoại cũ để giảm phụ thuộc Trung Quốc.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/eu-muon-tan-dung-rac-tai-che-tu-700-trieu-dien-thoai-de-giam-phu-thuoc-trung-quoc-5157018.html",
+   "publishedAt": "2026-12-17T02:26:17.000Z"
+  },
+  {
+   "id": "r106",
+   "category": "kinh-te",
+   "title": "Vì sao hãng tăng chuyến nhưng vé máy bay Tết tuyến Thanh Hóa, Vinh vẫn cạn sớm?",
+   "summary": "Các hãng bay tăng thêm khoảng 1,5 triệu ghế so với Tết năm ngoái, giá vé rẻ nhất trục TP.HCM - Hà Nội gần như đi ngang nhưng vé phổ thông về Thanh Hóa, Vinh ngày 25 đến 28 tháng Chạp vẫn cạn sớm như mùa trước.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/vi-sao-hang-tang-chuyen-nhung-ve-may-bay-tet-tuyen-thanh-hoa-vinh-van-can-som-100261217204100563.htm",
+   "publishedAt": "2026-12-17T14:38:00.000Z"
+  },
+  {
+   "id": "r108",
+   "category": "kinh-te",
+   "title": "Phó Thủ tướng Hồ Quốc Dũng: Hạn chế thu hồi đất của VRG để giao cho các dự án tư nhân",
+   "summary": "Phó Thủ tướng Chính phủ Hồ Quốc Dũng đề nghị giải quyết vướng mắc về đất đai, hạn chế thu hồi đất của Tập đoàn Công nghiệp Cao su Việt Nam (VRG) để giao cho các dự án tư nhân. Đất của Nhà nước chỉ được đền bù khoảng 80 t",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/pho-thu-tuong-ho-quoc-dung-han-che-thu-hoi-dat-cua-vrg-de-giao-cho-cac-du-an-tu-nhan-100261217135420472.htm",
+   "publishedAt": "2026-12-17T13:00:00.000Z"
+  },
+  {
+   "id": "r141",
+   "category": "kinh-te",
+   "title": "Vé số Xuân Đinh Mùi: Mỗi công ty phát hành 9 triệu vé/kỳ, mệnh giá 20.000 đồng",
+   "summary": "Doanh số phát hành vé số Xuân Đinh Mùi tăng thêm 20 tỉ đồng lên 180 tỉ đồng/công ty/kỳ xổ. Mỗi công ty xổ số phát hành 9 triệu vé/kỳ mở thưởng.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/ve-so-xuan-dinh-mui-moi-cong-ty-phat-hanh-9-trieu-ve-ky-menh-gia-20000-dong-100261217110928626.htm",
+   "publishedAt": "2026-12-17T05:34:00.000Z"
+  },
+  {
+   "id": "r162",
+   "category": "thoi-su",
+   "title": "Cấp ủy sâu sát, đảng viên gương mẫu, chính quyền lắng nghe thì dân tin giao mặt bằng",
+   "summary": "Đây là một trong những bài học kinh nghiệm được rút ra từ thực tiễn công tác giải phóng mặt bằng các công trình trọng điểm trên địa bàn phường Chánh Hưng, TP.HCM.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/cap-uy-sau-sat-dang-vien-guong-mau-chinh-quyen-lang-nghe-thi-dan-tin-giao-mat-bang-100261217150707416.htm",
+   "publishedAt": "2026-12-17T10:36:00.000Z"
+  },
+  {
+   "id": "r170",
+   "category": "thoi-su",
+   "title": "Bình Chánh chi trả hơn 3.892 tỉ đồng bồi thường, giải phóng mặt bằng dự án mở rộng quốc lộ 1",
+   "summary": "Xã Bình Chánh (TP.HCM) đã giải chi hơn 4.247 tỉ đồng cho 828/828 trường hợp bị ảnh hưởng bởi dự án nâng cấp, mở rộng quốc lộ 1 (nay là đường Lê Khả Phiêu). Trong đó, chi trả cho 761 trường hợp với số tiền hơn 3.892 tỉ đồ",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/binh-chanh-chi-tra-hon-3892-ti-dong-boi-thuong-giai-phong-mat-bang-du-an-mo-rong-quoc-lo-1-100261217145901394.htm",
+   "publishedAt": "2026-12-17T08:49:00.000Z"
+  },
+  {
+   "id": "r172",
+   "category": "thoi-su",
+   "title": "Tòa bất ngờ quay lại xét hỏi Shark Thủy, truy dòng tiền 15.000 tỉ và nhà đất thế chấp 'lấy gì trả bị hại?'",
+   "summary": "Thay vì tuyên án sau một tuần nghị án, chiều 17-12, hội đồng xét xử quyết định quay lại xét hỏi Shark Thủy, làm rõ dòng tiền hàng nghìn tỉ đồng, bản chất việc nhận nhà đất của bị hại và khả năng thực hiện cam kết bồi thư",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/toa-bat-ngo-quay-lai-xet-hoi-shark-thuy-truy-dong-tien-15000-ti-va-nha-dat-the-chap-lay-gi-tra-bi-hai-100261217152424069.htm",
+   "publishedAt": "2026-12-17T08:39:00.000Z"
+  },
+  {
+   "id": "r175",
+   "category": "thoi-su",
+   "title": "Bí thư khu phố kể chuyện đảng viên tiên phong di dời nhà trên kênh rạch tại TP.HCM",
+   "summary": "Tính tiên phong, gương mẫu của đảng viên trong công tác giải phóng mặt bằng được phát huy hiệu quả khi thực hiện các công trình di dời nhà trên và ven kênh rạch tại phường Chánh Hưng, TP.HCM.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/bi-thu-khu-pho-ke-chuyen-dang-vien-tien-phong-di-doi-nha-tren-kenh-rach-tai-tphcm-100261217133423487.htm",
+   "publishedAt": "2026-12-17T07:40:00.000Z"
+  },
+  {
+   "id": "r180",
+   "category": "thoi-su",
+   "title": "TP.HCM dự kiến khởi công thêm 100.000 căn nhà ở xã hội năm 2027",
+   "summary": "Nhiều cử tri nêu ý kiến về các nội dung nhà ở xã hội, tăng trưởng kinh tế năm 2027 và một số vấn đề dân sinh tại hội nghị tiếp xúc cử tri phường Bình Tiên của tổ đại biểu HĐND số 17 sáng 17-12.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tphcm-du-kien-khoi-cong-them-100000-can-nha-o-xa-hoi-nam-2027-100261217113300313.htm",
+   "publishedAt": "2026-12-17T06:13:00.000Z"
+  },
+  {
+   "id": "r192",
+   "category": "the-gioi",
+   "title": "Quốc hội Mỹ định vượt quyền phủ quyết dự luật Epstein, Tổng thống Trump cảnh báo",
+   "summary": "Ngày 17-12, Tổng thống Donald Trump cảnh báo ông sẽ phủ quyết dự luật buộc công bố thêm hồ sơ Epstein 'hết lần này đến lần khác' nếu Quốc hội Mỹ bác bỏ quyền phủ quyết của ông.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/quoc-hoi-my-dinh-vuot-quyen-phu-quyet-du-luat-epstein-tong-thong-trump-canh-bao-100261217215316287.htm",
+   "publishedAt": "2026-12-17T15:25:00.000Z"
+  },
+  {
+   "id": "r207",
+   "category": "the-gioi",
+   "title": "Tổng thống Trump phủ quyết dự luật Epstein, giải thích lý do giữa đêm",
+   "summary": "Ngày 16-12, Tổng thống Trump đã phủ quyết dự luật có nội dung yêu cầu Bộ Tư pháp Mỹ công bố thêm hồ sơ liên quan đến 'tỉ phú ấu dâm' Jeffrey Epstein, vài phút trước thời hạn nửa đêm.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tong-thong-trump-phu-quyet-du-luat-epstein-giai-thich-ly-do-giua-dem-100261217134802262.htm",
+   "publishedAt": "2026-12-17T07:28:00.000Z"
+  },
+  {
+   "id": "r235",
+   "category": "thoi-su",
+   "title": "Dùng dao chém nữ sinh vì biết sắp lấy chồng",
+   "summary": "Tòa án nhân dân khu vực 4 (thành phố Huế) tuyên phạt bị cáo Nguyễn Văn Nghĩa (33 tuổi) 1 năm 3 tháng tù. Trước đó, Nghĩa dùng dao rượt chém nữ sinh vì chuyện đăng bài sắp lấy chồng.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/dung-dao-chem-nu-sinh-vi-biet-sap-lay-chong-185261217190119591.htm",
+   "publishedAt": "2026-12-17T12:50:00.000Z"
+  },
+  {
+   "id": "r298",
+   "category": "cong-nghe",
+   "title": "Google bắt đầu yêu cầu đăng nhập để xem thêm kết quả tìm kiếm",
+   "summary": "Người dùng chưa đăng nhập Google hiện có thể chỉ xem 30 kết quả đầu tiên trước khi gặp yêu cầu xác minh danh tính.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/google-bat-dau-yeu-cau-dang-nhap-de-xem-them-ket-qua-tim-kiem-18526121723174462.htm",
+   "publishedAt": "2026-12-18T00:44:00.000Z"
+  },
+  {
+   "id": "r319",
+   "category": "the-gioi",
+   "title": "Loài 'giun dương vật' 500 triệu năm tuổi hé lộ bí mật tiến hóa",
+   "summary": "Nghiên cứu trên tạp chí Nature cho thấy 2 loài giun biển sống dưới bùn giữ nguyên nền tảng di truyền suốt 500 triệu năm, giúp giới khoa học hiểu thêm về lịch sử tiến hóa động vật.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/loai-giun-duong-vat-500-trieu-nam-tuoi-he-lo-bi-mat-tien-hoa-185261217101612876.htm",
+   "publishedAt": "2026-12-17T03:37:00.000Z"
+  },
+  {
+   "id": "r357",
+   "category": "bat-dong-san",
+   "title": "Thêm dự án nhà ở xã hội hơn 3.700 tỷ đồng được khởi công tại Đồng Nai",
+   "summary": "Dự án nhà ở xã hội phường Long Bình có tổng vốn đầu tư sơ bộ khoảng 3.715 tỷ đồng, dự kiến cung cấp hơn 1,3 ngàn căn hộ nhà ở xã hội.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/them-du-an-nha-o-xa-hoi-hon-3700-ty-dong-duoc-khoi-cong-tai-dong-nai-188261217155104334.chn",
+   "publishedAt": "2026-12-17T09:50:00.000Z"
+  },
+  {
+   "id": "r372",
+   "category": "bat-dong-san",
+   "title": "Bộ trưởng Trần Hồng Minh kiểm tra tiến độ 3 dự án trọng điểm tại miền Trung - Tây Nguyên do Đèo Cả thi công",
+   "summary": "Tiếp tục chuyến công tác tại các tỉnh miền Trung - Tây Nguyên, ngày 16/12/2026, Bộ trưởng Bộ Xây dựng Trần Hồng Minh cùng đoàn công tác đã kiểm tra tình hình thi công các dự án hoàn thiện hầm Cù Mông, hầm Tuy An và cao t",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/bo-truong-tran-hong-minh-kiem-tra-tien-do-3-du-an-trong-diem-tai-mien-trung-tay-nguyen-do-deo-ca-thi-cong-18826121712054809.chn",
+   "publishedAt": "2026-12-17T05:52:00.000Z"
+  },
+  {
+   "id": "r381",
+   "category": "bat-dong-san",
+   "title": "Môi giới bất động sản xoay xở, chuyển sang bán đất nghĩa trang, lịch Tết",
+   "summary": "Để có thêm thu nhập dịp cuối năm, một số môi giới bất động sản tìm kiếm nguồn hàng ngoài phân khúc nhà ở, trong đó có đất nghĩa trang. Có sàn giao dịch còn giao chỉ tiêu bán lịch Tết cho nhân viên, tận dụng kỹ năng và mạ",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/moi-gioi-bat-dong-san-xoay-xo-chuyen-sang-ban-dat-nghia-trang-lich-tet-188261217102828862.chn",
+   "publishedAt": "2026-12-17T04:28:00.000Z"
+  },
+  {
+   "id": "r382",
+   "category": "bat-dong-san",
+   "title": "Thu hồi đất ruộng, trường hợp nào được hỗ trợ chuyển đổi nghề?",
+   "summary": "Sau khi kết hôn, vợ của ông Lê Văn Lịch (Hà Nội) mua một thửa ruộng và đứng tên thửa ruộng. Vợ ông đang làm việc tại công ty, có đóng BHXH, còn ông làm nông nghiệp trên thửa ruộng đó.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/thu-hoi-dat-ruong-truong-hop-nao-duoc-ho-tro-chuyen-doi-nghe-188261217101031268.chn",
+   "publishedAt": "2026-12-17T04:14:00.000Z"
+  },
+  {
+   "id": "r384",
+   "category": "bat-dong-san",
+   "title": "Việt Nam sắp có thêm khu đô thị gần 2.250ha, dự kiến có tháp điểm nhấn cao 102 tầng, quy mô dân số 280.000 người tại thành phố \"sát vách\" TP.HCM",
+   "summary": "Khu đô thị hỗn hợp Long Thành có diện tích nghiên cứu gần 2.250ha, nằm tại xã An Phước và phường Tam Phước, thành phố Đồng Nai.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/viet-nam-sap-co-them-khu-do-thi-gan-2250ha-du-kien-co-thap-diem-nhan-cao-102-tang-quy-mo-dan-so-280000-nguoi-tai-thanh-pho-sat-vach-tphcm-188261217110027217.chn",
+   "publishedAt": "2026-12-17T04:00:00.000Z"
+  },
+  {
+   "id": "r86",
+   "category": "cong-nghe",
+   "title": "Tác nhân AI đông gấp 8 lần nhân viên tại Anthropic",
+   "summary": "Nền tảng nội bộ được sử dụng nhiều nhất của Anthropic có khoảng 43.000 tác nhân chạy cùng lúc, trong khi công ty có 5.300 nhân viên.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tac-nhan-ai-dong-gap-8-lan-nhan-vien-tai-anthropic-5157326.html",
+   "publishedAt": "2026-12-17T23:39:41.000Z"
+  },
+  {
+   "id": "r87",
+   "category": "cong-nghe",
+   "title": "50 triệu điện thoại năm 2027 có thể dùng RAM tái chế",
+   "summary": "Trước khủng hoảng giá linh kiện bộ nhớ, nhiều nhà sản xuất phải lấy RAM từ thiết bị cũ để lắp vào điện thoại mới, khiến người tiêu dùng đối mặt rủi ro về chất lượng.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/50-trieu-dien-thoai-nam-2027-co-the-dung-ram-tai-che-5156968.html",
+   "publishedAt": "2026-12-17T22:00:00.000Z"
+  },
+  {
+   "id": "r88",
+   "category": "cong-nghe",
+   "title": "TikTok bị phạt hơn 2 tỷ USD vì 'thiết kế gây nghiện'",
+   "summary": "Cơ quan hành pháp của EU công bố án phạt 1,91 tỷ euro (2,04 tỷ USD) đối với TikTok, cho rằng nền tảng thiết kế gây nghiện, có hại cho người dùng.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tiktok-bi-phat-hon-2-ty-usd-vi-thiet-ke-gay-nghien-5157360.html",
+   "publishedAt": "2026-12-17T12:35:30.000Z"
+  },
+  {
+   "id": "r89",
+   "category": "cong-nghe",
+   "title": "Cuộc đua chinh phục Mặt Trăng trong năm 2026",
+   "summary": "Năm nay, Mặt Trăng trở thành tâm điểm chú ý khi Mỹ triển khai nhiệm vụ Artemis II, Trung Quốc đạt bước tiến trong thử nghiệm phương tiện vũ trụ.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/cuoc-dua-chinh-phuc-mat-trang-trong-nam-2026-5156567.html",
+   "publishedAt": "2026-12-17T05:21:31.000Z"
+  },
+  {
+   "id": "r90",
+   "category": "cong-nghe",
+   "title": "Apple chi 8,5 tỷ USD mua chip nhớ sản xuất tại Mỹ",
+   "summary": "Apple ký thỏa thuận trị giá 8,5 tỷ USD với Micron nhằm đảm bảo nguồn cung chip sản xuất tại Mỹ giữa cơn khát bộ nhớ toàn cầu.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/apple-chi-8-5-ty-usd-mua-chip-nho-san-xuat-tai-my-5157015.html",
+   "publishedAt": "2026-12-17T01:58:32.000Z"
+  }
+ ],
+ "stats": {
+  "rawCollected": 533,
+  "afterDedupe": 458,
+  "legalDeepAnalyzed": 0,
+  "durationSec": 6
+ }
+}
