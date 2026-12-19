@@ -1,0 +1,309 @@
+{
+ "date": "2026-12-19",
+ "generatedAt": "2026-12-19T01:32:55.224Z",
+ "publishAt": "2026-12-19T02:00:00.000Z",
+ "aiProvider": "none",
+ "kpis": {
+  "totalNewDocs": 0,
+  "xpxdHoanCong": 0,
+  "gcn": 0,
+  "tieuChuan": 0,
+  "gpmb": 0,
+  "nhaO": 0,
+  "totalNews": 30
+ },
+ "legalDocuments": [],
+ "analyses": [
+  {
+   "id": "an-1",
+   "kind": "chi-dao",
+   "pillars": [
+    "gpmb"
+   ],
+   "title": "Chỉ đạo mới nhất về “siêu dự án” nhà máy điện gần 2,2 tỷ USD, quy mô lớn bậc nhất Bắc Trung Bộ do liên danh PV Power, NASU và đại gia Hàn Quốc đầu tư",
+   "summary": "Dự án Nhà máy nhiệt điện LNG Quỳnh Lập đang được đẩy nhanh các thủ tục quy hoạch, môi trường và giải phóng mặt bằng. UBND tỉnh yêu cầu hoàn thiện hồ sơ, trình thẩm định ngay trong tháng 12/2026.",
+   "keyPoints": [],
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/chi-dao-moi-nhat-ve-sieu-du-an-nha-may-dien-gan-22-ty-usd-quy-mo-lon-bac-nhat-bac-trung-bo-do-lien-danh-pv-power-nasu-va-dai-gia-han-quoc-dau-tu-188261218234428488.chn",
+   "publishedAt": "2026-12-18T17:03:00.000Z"
+  }
+ ],
+ "news": [
+  {
+   "id": "r187",
+   "category": "thoi-su",
+   "title": "Luật sư Nguyễn Hữu Thọ - Trọng tâm làm luật cho tốt, giám sát cho thực chất",
+   "summary": "Sáu năm trên cương vị Chủ tịch Quốc hội khóa VII (1981 - 1987), luật sư Nguyễn Hữu Thọ đặt trọng tâm vào 2 việc: làm luật cho tốt và giám sát cho thực chất.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/luat-su-nguyen-huu-tho-trong-tam-lam-luat-cho-tot-giam-sat-cho-thuc-chat-185260926110519596.htm",
+   "publishedAt": "2026-12-18T23:09:00.000Z"
+  },
+  {
+   "id": "r212",
+   "category": "thoi-su",
+   "title": "Luật sư Nguyễn Hữu Thọ - Những ngày thống nhất nhà nước bằng lá phiếu",
+   "summary": "Luật sư Nguyễn Hữu Thọ, người con của quê hương Long An (nay là Tây Ninh), từng là Chủ tịch Ủy ban Trung ương Mặt trận Dân tộc giải phóng miền Nam Việt Nam.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/luat-su-nguyen-huu-tho-nhung-ngay-thong-nhat-nha-nuoc-bang-la-phieu-185260926091338756.htm",
+   "publishedAt": "2026-12-18T05:36:00.000Z"
+  },
+  {
+   "id": "r275",
+   "category": "the-gioi",
+   "title": "Luật chơi mới của toàn cầu hóa",
+   "summary": "Năm 2026 chứng kiến nhiều biến chuyển sâu sắc trong trật tự kinh tế, thương mại thế giới và trong toàn cầu hóa.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/luat-choi-moi-cua-toan-cau-hoa-185261217210104175.htm",
+   "publishedAt": "2026-12-18T02:44:00.000Z"
+  },
+  {
+   "id": "r21",
+   "category": "bat-dong-san",
+   "title": "TP HCM công nhận doanh nghiệp trúng đấu giá 3.790 căn hộ Thủ Thiêm",
+   "summary": "Công ty Solistia trúng đấu giá 3.790 căn hộ tái định cư tại Thủ Thiêm cùng 5 lô đất, với giá hơn 18.313 tỷ đồng.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tp-hcm-cong-nhan-doanh-nghiep-trung-dau-gia-3-790-can-ho-thu-thiem-5157685.html",
+   "publishedAt": "2026-12-18T09:47:35.000Z"
+  },
+  {
+   "id": "r23",
+   "category": "bat-dong-san",
+   "title": "Văn Phú đề xuất tái định cư tại chỗ khu tập thể Trương Định",
+   "summary": "Văn Phú đề xuất thay 10 tòa nhà cũ tại khu tập thể Trương Định bằng hai chung cư cao tối đa 30 tầng, với hệ số bồi thường diện tích 1,5-2 lần.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/van-phu-de-xuat-tai-dinh-cu-tai-cho-khu-tap-the-truong-dinh-5157561.html",
+   "publishedAt": "2026-12-18T07:00:00.000Z"
+  },
+  {
+   "id": "r37",
+   "category": "the-gioi",
+   "title": "Cuộc đấu giữa ông Trump và quốc hội Mỹ về đạo luật Epstein",
+   "summary": "Ông Trump bất ngờ phủ quyết đạo luật công bố thêm hồ sơ Epstein vào phút chót, nhưng vấp phải sự phản kháng hiếm thấy từ lưỡng viện Mỹ.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/cuoc-dau-giua-ong-trump-va-quoc-hoi-my-ve-dao-luat-epstein-5157423.html",
+   "publishedAt": "2026-12-18T22:00:00.000Z"
+  },
+  {
+   "id": "r64",
+   "category": "kinh-te",
+   "title": "Country Market chính thức mở cửa, thêm địa chỉ ăn uống, vui chơi dịp lễ",
+   "summary": "Tổ hợp ăn uống, mua sắm Country Market vừa gia nhập thị trường TP.HCM tại trung tâm phường An Khánh, quy tụ 35 thương hiệu ẩm thực nổi tiếng trong và ngoài nước.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/country-market-chinh-thuc-mo-cua-them-dia-chi-an-uong-vui-choi-dip-le-100261218204121742.htm",
+   "publishedAt": "2026-12-18T15:20:00.000Z"
+  },
+  {
+   "id": "r72",
+   "category": "kinh-te",
+   "title": "Khách check-in sớm, rời đi trễ bị đòi phí, khách sạn giao phòng muộn thì mời ly nước?",
+   "summary": "Đoàn khách hàng trăm người phải trả thêm phí nếu muốn nhận phòng sớm hay trả phòng trễ. Nhưng khi khách sạn bàn giao phòng chậm, khách chỉ được mời vào lounge uống một ly nước. Cách ứng xử này có bảo đảm sự công bằng tro",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/khach-check-in-som-roi-di-tre-bi-doi-phi-khach-san-giao-phong-muon-thi-moi-ly-nuoc-100261218164515244.htm",
+   "publishedAt": "2026-12-18T12:49:00.000Z"
+  },
+  {
+   "id": "r78",
+   "category": "kinh-te",
+   "title": "Vietnam Airlines thêm 90.000 ghế, vé Tết vẫn đắt ở khung giờ đẹp",
+   "summary": "Vietnam Airlines thuê ướt thêm hai tàu bay, chủ yếu để san sẻ tải cao điểm. Giá vé dịp Tết vẫn phụ thuộc mạnh vào khung giờ, chiều bay và thời điểm đặt chỗ.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/vietnam-airlines-them-90000-ghe-ve-tet-van-dat-o-khung-gio-dep-100261218154718237.htm",
+   "publishedAt": "2026-12-18T09:21:00.000Z"
+  },
+  {
+   "id": "r82",
+   "category": "kinh-te",
+   "title": "Cước tàu đi châu Âu tăng thêm gần 1.000 USD, doanh nghiệp lại lên ruột",
+   "summary": "Chỉ trong hai tuần, cước tàu từ TP.HCM đi Bắc Âu tăng 909 USD/container trong bối cảnh hãng tàu dồn dập áp phụ phí mùa cao điểm sang năm 2027.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/cuoc-tau-di-chau-au-tang-them-gan-1000-usd-doanh-nghiep-lai-len-ruot-100261218141447597.htm",
+   "publishedAt": "2026-12-18T07:53:00.000Z"
+  },
+  {
+   "id": "r92",
+   "category": "kinh-te",
+   "title": "Khách MICE đến Vũng Tàu cần được kết nối thêm tour, khám phá ẩm thực",
+   "summary": "Thay vì để hành trình chỉ xoay quanh phòng họp và khách sạn, các cơ sở lưu trú đang chủ động kết nối tour tham quan, trải nghiệm văn hóa, ẩm thực và hoạt động giải trí, nhằm kéo dài thời gian ở lại và mở rộng mức chi tiê",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/khach-mice-den-vung-tau-can-duoc-ket-noi-them-tour-kham-pha-am-thuc-100261217235446729.htm",
+   "publishedAt": "2026-12-18T04:16:00.000Z"
+  },
+  {
+   "id": "r93",
+   "category": "kinh-te",
+   "title": "Chuyển đổi xe điện cần có hạ tầng sạc đồng bộ",
+   "summary": "Đứng trước cam kết giảm phát thải ròng và sức ép chuyển đổi xanh tại đô thị lớn, thị trường xe điện ở TP.HCM đang bước vào giai đoạn bản lề khi tăng trưởng nhanh nhưng hạ tầng sạc, quy chuẩn kỹ thuật và chuỗi cung ứng nộ",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/chuyen-doi-xe-dien-can-co-ha-tang-sac-dong-bo-100261218104154851.htm",
+   "publishedAt": "2026-12-18T04:14:00.000Z"
+  },
+  {
+   "id": "r116",
+   "category": "thoi-su",
+   "title": "Tháo dỡ loạt công trình sai quy hoạch ở công viên trung tâm đô thị Vinh",
+   "summary": "Ngày 18-12, chính quyền hai phường Thành Vinh và Trường Vinh (Nghệ An) triển khai xử lý, tháo dỡ các công trình xây dựng không phép, sai phép, không phù hợp quy hoạch tại công viên Trung tâm TP Vinh (cũ).",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/thao-do-loat-cong-trinh-sai-quy-hoach-o-cong-vien-trung-tam-do-thi-vinh-100261218155821979.htm",
+   "publishedAt": "2026-12-18T11:02:00.000Z"
+  },
+  {
+   "id": "r125",
+   "category": "thoi-su",
+   "title": "AI không thể thay thế bản lĩnh, xúc cảm, trải nghiệm và trách nhiệm của phóng viên",
+   "summary": "Chủ tịch Hội Nhà báo Việt Nam Lê Quốc Minh cho rằng AI có thể tạo ra những hình ảnh giống thật nhưng không thể thay thế, mô phỏng sự hiện diện, trải nghiệm thực tế, xúc cảm, bản lĩnh và trách nhiệm của người phóng viên t",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/ai-khong-the-thay-the-ban-linh-xuc-cam-trai-nghiem-va-trach-nhiem-cua-phong-vien-100261218141641389.htm",
+   "publishedAt": "2026-12-18T08:13:00.000Z"
+  },
+  {
+   "id": "r130",
+   "category": "thoi-su",
+   "title": "TP.HCM duyệt kết quả trúng đấu giá 3.790 căn hộ tái định cư ở Thủ Thiêm",
+   "summary": "UBND TP.HCM vừa phê duyệt kết quả trúng đấu giá 3.790 căn hộ tái định cư ở Thủ Thiêm đối với Công ty cổ phần Đầu tư và Phát triển bất động sản SOLISTIA.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tphcm-duyet-ket-qua-trung-dau-gia-3790-can-ho-tai-dinh-cu-o-thu-thiem-100261218114824506.htm",
+   "publishedAt": "2026-12-18T07:01:00.000Z"
+  },
+  {
+   "id": "r183",
+   "category": "thoi-su",
+   "title": "TP.HCM duyệt dự án bồi thường kênh Hàng Bàng hơn 3.600 tỉ đồng",
+   "summary": "Dự án cải tạo kênh Hàng Bàng giai đoạn 3 ảnh hưởng 391 trường hợp tại phường Bình Tây và Bình Tiên, tổng vốn bồi thường hơn 3.600 tỉ đồng.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/tphcm-duyet-du-an-boi-thuong-kenh-hang-bang-hon-3600-ti-dong-185261218204223374.htm",
+   "publishedAt": "2026-12-19T00:04:00.000Z"
+  },
+  {
+   "id": "r278",
+   "category": "the-gioi",
+   "title": "Quốc hội Mỹ bác quyết định phủ quyết của Tổng thống Trump liên quan hồ sơ Epstein",
+   "summary": "Hạ viện và Thượng viện Mỹ bỏ phiếu bác bỏ quyết định phủ quyết của Tổng thống Donald Trump đối với dự luật yêu cầu công bố thêm hồ sơ liên quan tội phạm Jeffrey Epstein.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/quoc-hoi-my-bac-quyet-dinh-phu-quyet-cua-tong-thong-trump-lien-quan-ho-so-epstein-185261218072919356.htm",
+   "publishedAt": "2026-12-18T02:06:00.000Z"
+  },
+  {
+   "id": "r286",
+   "category": "bat-dong-san",
+   "title": "Tổ hợp căn hộ biển cao cấp Hacom Tower chính thức cất nóc",
+   "summary": "Chính thức cất nóc tòa Sky Tower vào ngày 17/12/2026, Hacom Tower ghi dấu bước tiến quan trọng trên hành trình kiến tạo tổ hợp căn hộ cao cấp tại trung tâm Phan Rang. Diện mạo công trình ngày càng rõ nét, củng cố niềm ti",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/to-hop-can-ho-bien-cao-cap-hacom-tower-chinh-thuc-cat-noc-188261218192221505.chn",
+   "publishedAt": "2026-12-19T01:00:00.000Z"
+  },
+  {
+   "id": "r299",
+   "category": "bat-dong-san",
+   "title": "CEO Bất động sản Nhật Nam Vũ Thị Thúy bị đề nghị tuyên án tù chung thân",
+   "summary": "Ngoài việc đề nghị HĐXX tuyên phạt CEO Bất động sản Nhật Nam phải chịu án tù chung thân, đại diện VKS còn đề nghị buộc bị cáo Vũ Thị Thúy phải bồi thường hơn 3.100 tỷ đồng.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/ceo-bat-dong-san-nhat-nam-vu-thi-thuy-bi-de-nghi-tuyen-an-tu-chung-than-188261218175138574.chn",
+   "publishedAt": "2026-12-18T10:51:00.000Z"
+  },
+  {
+   "id": "r309",
+   "category": "bat-dong-san",
+   "title": "TPHCM dự kiến dành hơn 3.800 tỷ đồng hỗ trợ người thuê nhà và chủ trọ",
+   "summary": "TPHCM dự kiến dành hơn 3.810 tỷ đồng thực hiện chính sách hỗ trợ nhà ở riêng lẻ cho thuê trong giai đoạn 2027-2031. Trong đó, khoảng 934 tỷ đồng dành cho hỗ trợ tiền thuê nhà và hơn 2.876 tỷ đồng dành cho hỗ trợ chủ sở h",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/tphcm-du-kien-danh-hon-3800-ty-dong-ho-tro-nguoi-thue-nha-va-chu-tro-188261218134129266.chn",
+   "publishedAt": "2026-12-18T07:41:00.000Z"
+  },
+  {
+   "id": "r320",
+   "category": "bat-dong-san",
+   "title": "Diện tích tối thiểu cấp sổ đỏ và tách thửa từ 2027, người dân cần biết",
+   "summary": "Theo Luật Đất đai (sửa đổi) có hiệu lực từ 1/7/2027, pháp luật không quy định diện tích tối thiểu chung cho cấp giấy chứng nhận (sổ đỏ) lần đầu, còn diện tích tối thiểu khi tách thửa do UBND cấp tỉnh quy định.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/dien-tich-toi-thieu-cap-so-do-va-tach-thua-tu-2027-nguoi-dan-can-biet-188261218103315753.chn",
+   "publishedAt": "2026-12-18T04:28:00.000Z"
+  },
+  {
+   "id": "r36",
+   "category": "the-gioi",
+   "title": "Ông Trump dự kiến gặp lãnh đạo Triều Tiên vào năm tới",
+   "summary": "Tổng thống Trump cho biết ông dự kiến gặp ông Kim vào năm tới, trong khi đe dọa giảm quân số Mỹ đồn trú tại Hàn Quốc.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ong-trump-du-kien-gap-lanh-dao-trieu-tien-vao-nam-toi-5157794.html",
+   "publishedAt": "2026-12-18T23:50:07.000Z"
+  },
+  {
+   "id": "r38",
+   "category": "the-gioi",
+   "title": "ICE 'thưởng Giáng sinh' cho người nhập cư tự rời khỏi Mỹ",
+   "summary": "ICE tuyên bố trao khoản \"thưởng Giáng sinh\" 3.000 USD nhằm khuyến khích người nhập cư bất hợp pháp tự nguyện rời đi.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ice-thuong-giang-sinh-cho-nguoi-nhap-cu-tu-roi-khoi-my-5157621.html",
+   "publishedAt": "2026-12-18T18:00:00.000Z"
+  },
+  {
+   "id": "r39",
+   "category": "the-gioi",
+   "title": "Tổn thất nặng nề buộc Mỹ hồi sinh dây chuyền UAV 'Thần chết'",
+   "summary": "Doanh nghiệp quốc phòng Mỹ mở lại dây chuyền chế tạo UAV MQ-9 Reaper, được cho là nhằm bù đắp thiệt hại nặng trong xung đột Trung Đông.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ton-that-nang-ne-buoc-my-hoi-sinh-day-chuyen-uav-than-chet-5156872.html",
+   "publishedAt": "2026-12-18T18:00:00.000Z"
+  },
+  {
+   "id": "r148",
+   "category": "cong-nghe",
+   "title": "AI giải những bài toán hóc búa nhất được vinh danh là 'đột phá khoa học năm 2026'",
+   "summary": "Tạp chí Science chọn tác động của trí tuệ nhân tạo (AI) đối với toán học là Phát hiện đột phá của năm 2026, giữa làn sóng những lời giải do AI tạo ra cho các bài toán hóc búa.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/ai-giai-nhung-bai-toan-hoc-bua-nhat-duoc-vinh-danh-la-dot-pha-khoa-hoc-nam-2026-100261218142526042.htm",
+   "publishedAt": "2026-12-18T07:30:00.000Z"
+  },
+  {
+   "id": "r248",
+   "category": "cong-nghe",
+   "title": "Dòng Galaxy S27 đối mặt nguy cơ thua kém đối thủ",
+   "summary": "Dòng Galaxy S27 sắp ra mắt của Samsung có thể sẽ không được trang bị những nâng cấp bộ nhớ và lưu trữ mới nhất.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/dong-galaxy-s27-doi-mat-nguy-co-thua-kem-doi-thu-185261219044301987.htm",
+   "publishedAt": "2026-12-19T00:00:00.000Z"
+  },
+  {
+   "id": "r249",
+   "category": "cong-nghe",
+   "title": "Những thiết bị Samsung 'độc lạ' từng xuất hiện rồi biến mất",
+   "summary": "Trước khi tập trung vào Galaxy, Samsung từng phát triển nhiều thiết bị độc đáo nhưng không phải ý tưởng nào cũng thành công.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/nhung-thiet-bi-samsung-doc-la-tung-xuat-hien-roi-bien-mat-18526121615442009.htm",
+   "publishedAt": "2026-12-18T11:09:00.000Z"
+  },
+  {
+   "id": "r250",
+   "category": "cong-nghe",
+   "title": "Google rút quyết định khai tử tính năng gửi thư quan trọng trên Gmail",
+   "summary": "Google đã quyết định giữ lại tính năng gửi thư bằng địa chỉ ngoài trên Gmail sau khi bị người dùng phản đối.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/google-rut-quyet-dinh-khai-tu-tinh-nang-gui-thu-quan-trong-tren-gmail-185261218134610273.htm",
+   "publishedAt": "2026-12-18T09:25:00.000Z"
+  },
+  {
+   "id": "r251",
+   "category": "cong-nghe",
+   "title": "Số phận kính Apple Vision Pro ra sao sau 3 năm ra mắt?",
+   "summary": "Sau gần 3 năm ra mắt, kính Apple Vision Pro dần bị rút khỏi các cửa hàng do doanh số không đạt kỳ vọng.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/so-phan-kinh-apple-vision-pro-ra-sao-sau-3-nam-ra-mat-185261218095257936.htm",
+   "publishedAt": "2026-12-18T08:23:00.000Z"
+  },
+  {
+   "id": "r252",
+   "category": "cong-nghe",
+   "title": "USB-CM của quân đội Mỹ có gì đặc biệt so với USB-C tiêu chuẩn?",
+   "summary": "Quân đội Mỹ đang phát triển USB-CM, phiên bản gia cố đặc biệt của USB-C nhằm giúp chuẩn kết nối phổ biến hoạt động trong môi trường khắc nghiệt.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/usb-cm-cua-quan-doi-my-co-gi-dac-biet-so-voi-usb-c-tieu-chuan-185261218144707067.htm",
+   "publishedAt": "2026-12-18T08:18:00.000Z"
+  }
+ ],
+ "stats": {
+  "rawCollected": 498,
+  "afterDedupe": 436,
+  "legalDeepAnalyzed": 0,
+  "durationSec": 20
+ }
+}
