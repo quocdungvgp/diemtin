@@ -2,7 +2,7 @@
  "date": "2026-12-19",
  "generatedAt": "2026-12-19T01:32:55.224Z",
  "publishAt": "2026-12-19T02:00:00.000Z",
- "aiProvider": "none",
+ "aiProvider": "claude-task",
  "kpis": {
   "totalNewDocs": 0,
   "xpxdHoanCong": 0,
@@ -15,17 +15,61 @@
  "legalDocuments": [],
  "analyses": [
   {
-   "id": "an-1",
+   "id": "an-2",
    "kind": "chi-dao",
    "pillars": [
     "gpmb"
    ],
-   "title": "Chỉ đạo mới nhất về “siêu dự án” nhà máy điện gần 2,2 tỷ USD, quy mô lớn bậc nhất Bắc Trung Bộ do liên danh PV Power, NASU và đại gia Hàn Quốc đầu tư",
-   "summary": "Dự án Nhà máy nhiệt điện LNG Quỳnh Lập đang được đẩy nhanh các thủ tục quy hoạch, môi trường và giải phóng mặt bằng. UBND tỉnh yêu cầu hoàn thiện hồ sơ, trình thẩm định ngay trong tháng 12/2026.",
-   "keyPoints": [],
-   "sourceName": "CafeF",
-   "sourceUrl": "https://cafef.vn/chi-dao-moi-nhat-ve-sieu-du-an-nha-may-dien-gan-22-ty-usd-quy-mo-lon-bac-nhat-bac-trung-bo-do-lien-danh-pv-power-nasu-va-dai-gia-han-quoc-dau-tu-188261218234428488.chn",
-   "publishedAt": "2026-12-18T17:03:00.000Z"
+   "title": "QĐ 8471/QĐ-UBND: TP.HCM duyệt dự án thành phần BT-HT-TĐC kênh Hàng Bàng giai đoạn 3 (≈3.652 tỉ đồng, 391 trường hợp)",
+   "summary": "UBND TP.HCM phê duyệt Dự án thành phần 1 (bồi thường, hỗ trợ, tái định cư, GPMB) thuộc dự án xây dựng đoạn kênh Hàng Bàng – giai đoạn 3, chủ đầu tư là Ban QLDA đầu tư xây dựng các công trình giao thông. Tổng mức khoảng 3.652 tỉ đồng, trong đó bồi thường đất và vật kiến trúc hơn 3.239 tỉ đồng; thu hồi 16.534 m² tại phường Bình Tây và Bình Tiên. Dự kiến bố trí tái định cư 294 trường hợp (100 nền đất, 194 căn hộ), mục tiêu bàn giao mặt bằng trước 30/4/2027. Báo chí chưa nêu ngày ký QĐ — cần đối chiếu văn bản gốc.",
+   "keyPoints": [
+    "391 trường hợp ảnh hưởng: 189 ở phường Bình Tây, 202 ở phường Bình Tiên",
+    "Thu hồi 16.534 m² trên tổng phạm vi 24.171,1 m²; dự án nhóm A, vốn ngân sách TP, thực hiện 2026–2027",
+    "Tái định cư dự kiến 294 trường hợp: 100 nền đất + 194 căn hộ",
+    "Mốc bàn giao mặt bằng trước 30/4/2027 (một phát biểu trong bài ghi 30/4/2026 — chưa nhất quán, cần đối chiếu)",
+    "Người lập phương án bồi thường tại 2 phường nên chuẩn bị hồ sơ nguồn gốc đất, kiểm đếm vật kiến trúc ngay"
+   ],
+   "sourceName": "Thanh Niên / Dân Việt",
+   "sourceUrl": "https://thanhnien.vn/tphcm-duyet-du-an-boi-thuong-kenh-hang-bang-hon-3600-ti-dong-185261218204223374.htm",
+   "publishedAt": "2026-12-18T13:42:00.000Z"
+  },
+  {
+   "id": "an-3",
+   "kind": "tin-nong",
+   "pillars": [
+    "nha-o",
+    "xpxd"
+   ],
+   "title": "Dự thảo Nghị quyết HĐND TP.HCM: chi hơn 3.810 tỉ đồng hỗ trợ người thuê nhà và chủ nhà trọ nâng cấp 'Nhà trọ an toàn' (2027–2031)",
+   "summary": "UBND TP.HCM trình dự thảo Nghị quyết HĐND về chính sách hỗ trợ người thuê nhà và chủ nhà trọ, Sở Xây dựng lập báo cáo đánh giá và phụ lục kinh phí; dự thảo đang lấy ý kiến, chưa được thông qua. Chủ nhà trọ nâng cấp phòng đạt tiêu chí 'Nhà trọ an toàn' được hỗ trợ tối đa 20 triệu đồng/phòng, trần 100 triệu đồng/chủ, chi một lần sau khi phòng được thuê đủ 3 tháng. Điều kiện gồm giấy tờ pháp lý, có GPXD nếu thuộc diện phải cấp phép, hoàn thành nghĩa vụ thuế và cam kết duy trì chuẩn 2 năm. Người thuê thuộc 4 nhóm chính sách được hỗ trợ 1–2 triệu đồng/tháng trong 12 tháng (có thể gia hạn thêm 12 tháng).",
+   "keyPoints": [
+    "Mới là dự thảo Nghị quyết HĐND — chưa có số hiệu, chưa có hiệu lực",
+    "Chủ nhà trọ: tối đa 20 triệu/phòng, tối đa 100 triệu/chủ, ~143.812 phòng ước tính (~2.876 tỉ đồng)",
+    "Điều kiện có GPXD (nếu thuộc diện phải cấp phép) → nhà trọ xây không phép/sai phép sẽ cần hợp thức trước khi xin hỗ trợ",
+    "UBND phường/xã xác nhận đủ điều kiện, chi trả, kiểm tra và thu hồi nếu vi phạm",
+    "Người thuê: người có công, hộ nghèo (đến 2 triệu/tháng), người khuyết tật, sinh viên (đến 1 triệu/tháng)"
+   ],
+   "sourceName": "CafeF / Dân Việt",
+   "sourceUrl": "https://cafef.vn/tphcm-du-kien-danh-hon-3800-ty-dong-ho-tro-nguoi-thue-nha-va-chu-tro-188261218134129266.chn",
+   "publishedAt": "2026-12-18T05:58:00.000Z"
+  },
+  {
+   "id": "an-4",
+   "kind": "chi-dao",
+   "pillars": [
+    "nha-o"
+   ],
+   "title": "Bộ Xây dựng yêu cầu hoàn thiện Nghị định, Thông tư hướng dẫn Luật Kiến trúc (sửa đổi) trong năm 2026",
+   "summary": "Tại hội nghị tổng kết năm 2026 của Vụ Quy hoạch – Kiến trúc, Thứ trưởng Nguyễn Tường Văn yêu cầu khẩn trương hoàn thiện Nghị định và Thông tư quy định chi tiết Luật sửa đổi, bổ sung một số điều của Luật Kiến trúc (Quốc hội thông qua ngày 24/8/2026). Vụ được giao hướng dẫn địa phương lập, điều chỉnh quy chế quản lý kiến trúc và thi tuyển phương án kiến trúc; năm 2027 hướng dẫn áp dụng QCVN 01:2026/BXD. Bài chưa nêu số hiệu luật, ngày hiệu lực hay nội dung cụ thể cho nhà ở riêng lẻ.",
+   "keyPoints": [
+    "Văn bản hướng dẫn Luật Kiến trúc (sửa đổi) dự kiến hoàn thiện trong năm 2026 — chưa ban hành",
+    "Quy chế quản lý kiến trúc TP.HCM có thể phải rà soát, điều chỉnh theo hướng dẫn mới",
+    "Năm 2027 Bộ hướng dẫn áp dụng QCVN 01:2026/BXD về quy hoạch",
+    "Số hiệu và ngày hiệu lực của Luật Kiến trúc sửa đổi: cần đối chiếu"
+   ],
+   "sourceName": "Báo Xây dựng",
+   "sourceUrl": "https://baoxaydung.vn/thu-truong-nguyen-tuong-van-khan-truong-hoan-thien-van-ban-huong-dan-luat-kien-truc-192261218222052294.htm",
+   "publishedAt": "2026-12-18T15:55:00.000Z"
   }
  ],
  "news": [
@@ -305,5 +349,7 @@
   "afterDedupe": 436,
   "legalDeepAnalyzed": 0,
   "durationSec": 20
- }
+ },
+ "editorNote": "Tâm điểm hôm nay: không có văn bản QPPL mới thuộc 6 trụ cột trong 48h qua (đã rà Bộ Xây dựng, Chính phủ, TP.HCM; tin dự án điện LNG Nghệ An đã loại). Nóng nhất mảng bồi thường: QĐ 8471/QĐ-UBND duyệt BT-HT-TĐC kênh Hàng Bàng giai đoạn 3 (391 trường hợp ở Bình Tây, Bình Tiên; bàn giao mặt bằng trước 30/4/2027); cùng dự thảo NQ hỗ trợ nhà trọ 3.810 tỉ, đòi GPXD nếu thuộc diện cấp phép.",
+ "enrichedAt": "2026-12-19T01:35:25.419913Z"
 }
