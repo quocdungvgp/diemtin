@@ -1,0 +1,309 @@
+{
+ "date": "2026-12-20",
+ "generatedAt": "2026-12-20T01:32:40.497Z",
+ "publishAt": "2026-12-20T02:00:00.000Z",
+ "aiProvider": "none",
+ "kpis": {
+  "totalNewDocs": 0,
+  "xpxdHoanCong": 0,
+  "gcn": 0,
+  "tieuChuan": 0,
+  "gpmb": 0,
+  "nhaO": 0,
+  "totalNews": 30
+ },
+ "legalDocuments": [],
+ "analyses": [
+  {
+   "id": "an-1",
+   "kind": "phan-tich",
+   "pillars": [
+    "nha-o"
+   ],
+   "title": "Bảy lính cứu hỏa Chile cố tình gây cháy rừng khiến 138 người chết",
+   "summary": "Bảy lính cứu hỏa bị kết án tù vì \"muốn có thêm việc làm, muốn làm người hùng\" đã cố ý gây ra 4 vụ hỏa hoạn cùng lúc, khiến 138 người tử vong vào tháng 2/2024.",
+   "keyPoints": [],
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/bay-linh-cuu-hoa-chile-co-tinh-gay-chay-rung-khien-138-nguoi-chet-5158045.html",
+   "publishedAt": "2026-12-19T17:30:50.000Z"
+  }
+ ],
+ "news": [
+  {
+   "id": "r137",
+   "category": "thoi-su",
+   "title": "Luật sư Nguyễn Hữu Thọ và quan điểm 'quan hệ bằng cơ chế, không bằng hảo tâm'",
+   "summary": "Trên cương vị Chủ tịch Quốc hội, luật sư Nguyễn Hữu Thọ không chỉ quan tâm đến Quốc hội mà còn đặc biệt chú ý đến Hội đồng nhân dân các cấp.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/luat-su-nguyen-huu-tho-va-quan-diem-quan-he-bang-co-che-khong-bang-hao-tam-185260926112211482.htm",
+   "publishedAt": "2026-12-19T23:06:00.000Z"
+  },
+  {
+   "id": "r170",
+   "category": "thoi-su",
+   "title": "Luật mới: Đánh bạc 20 triệu, nhận hối lộ 5 triệu sẽ bị xử lý hình sự",
+   "summary": "Bộ luật Hình sự mới nâng ngưỡng tiền bị xử lý hình sự với nhiều tội danh, chẳng hạn đánh bạc tăng từ 5 lên 20 triệu đồng, nhận hối lộ tăng từ 2 lên 5 triệu đồng.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/luat-moi-danh-bac-20-trieu-nhan-hoi-lo-5-trieu-se-bi-xu-ly-hinh-su-185261219095949294.htm",
+   "publishedAt": "2026-12-19T03:56:00.000Z"
+  },
+  {
+   "id": "r33",
+   "category": "the-gioi",
+   "title": "Ảnh vệ tinh cầu Crimea sau khi bị Ukraine tập kích",
+   "summary": "Ảnh vệ tinh cho thấy mái vòm trên phần đường sắt của cầu Crimea đã bị hư hại thêm sau đòn tập kích mới bằng UAV từ Ukraine.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/anh-ve-tinh-cau-crimea-sau-khi-bi-ukraine-tap-kich-5157819.html",
+   "publishedAt": "2026-12-19T02:54:39.000Z"
+  },
+  {
+   "id": "r59",
+   "category": "thoi-su",
+   "title": "Lời đồng vọng tình người trên đỉnh núi tai mèo",
+   "summary": "Tôi có duyên với cao nguyên đá Đồng Văn, Mèo Vạc. Vẻ đẹp tôi thấy, không chỉ có Mã Pí Lèng với hẻm núi đá vôi sừng sững, dòng Nho Quế nên thơ hay đồng hoa tam giác mạch ...",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/loi-dong-vong-tinh-nguoi-tren-dinh-nui-tai-meo-100261219095449294.htm",
+   "publishedAt": "2026-12-19T08:06:00.000Z"
+  },
+  {
+   "id": "r72",
+   "category": "thoi-su",
+   "title": "Người bệnh ung thư máu có thể sống hàng thập kỷ nhờ những phương pháp nào?",
+   "summary": "Các phương pháp điều trị nhắm trúng đích, liệu pháp miễn dịch và ghép tế bào gốc đang mở thêm cơ hội lui bệnh, kéo dài thời gian sống cho người mắc ung thư máu.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/nguoi-benh-ung-thu-mau-co-the-song-hang-thap-ky-nho-nhung-phuong-phap-nao-100261219091958771.htm",
+   "publishedAt": "2026-12-19T03:50:00.000Z"
+  },
+  {
+   "id": "r97",
+   "category": "the-gioi",
+   "title": "Chính quyền Tổng thống Trump chuẩn bị cho cuộc chiến pháp lý về hồ sơ Epstein",
+   "summary": "Chính quyền Tổng thống Donald Trump cho rằng đạo luật buộc công bố thêm hồ sơ Epstein vi hiến.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/chinh-quyen-tong-thong-trump-chuan-bi-cho-cuoc-chien-phap-ly-ve-ho-so-epstein-100261219132438235.htm",
+   "publishedAt": "2026-12-19T11:17:00.000Z"
+  },
+  {
+   "id": "r105",
+   "category": "the-gioi",
+   "title": "Hàng loạt doanh nghiệp Trung Quốc ăn nên làm ra nhờ APEC Thâm Quyến",
+   "summary": "Một tháng sau APEC Thâm Quyến, nhiều doanh nghiệp ở Trung Quốc vẫn tất bật giao hàng, phát triển thêm mẫu mã và tìm kiếm thị trường mới.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/hang-loat-doanh-nghiep-trung-quoc-an-nen-lam-ra-nho-apec-tham-quyen-100261219094432257.htm",
+   "publishedAt": "2026-12-19T05:15:00.000Z"
+  },
+  {
+   "id": "r128",
+   "category": "kinh-te",
+   "title": "'Hô biến' vỏ hàu bỏ đi thành giá thể, nông dân Cà Mau tăng thu nhập",
+   "summary": "Nhiều người dân ở Cà Mau đã tận dụng phế phẩm từ vỏ hàu để làm giá thể, với cách này vừa bảo vệ môi trường vừa có thêm thu nhập.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/ho-bien-vo-hau-bo-di-thanh-gia-the-nong-dan-ca-mau-tang-thu-nhap-100261219101310757.htm",
+   "publishedAt": "2026-12-19T04:50:00.000Z"
+  },
+  {
+   "id": "r161",
+   "category": "thoi-su",
+   "title": "Công an TP.HCM kiểm tra an toàn gas tận bếp nhà dân",
+   "summary": "Ngay sau phần lễ và tập huấn kỹ năng thoát nạn, tổ công tác gồm lực lượng PCCC (Công an TP.HCM), đoàn viên thanh niên 3 phường và nhân viên kỹ thuật đã xuống các tuyến hẻm trên địa bàn kiểm tra thực tế an toàn gas tận bế",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/cong-an-tphcm-kiem-tra-an-toan-gas-tan-bep-nha-dan-185261219113040785.htm",
+   "publishedAt": "2026-12-19T05:32:00.000Z"
+  },
+  {
+   "id": "r166",
+   "category": "thoi-su",
+   "title": "Khởi tố hàng loạt lãnh đạo doanh nghiệp xây dựng ở Sơn La",
+   "summary": "Hàng loạt lãnh đạo doanh nghiệp xây dựng ở Sơn La vừa bị khởi tố với cáo buộc dùng phiếu kết quả thí nghiệm vật liệu xây dựng khống đưa vào hồ sơ để nghiệm thu, thanh toán tiền với chủ đầu tư.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/khoi-to-hang-loat-lanh-dao-doanh-nghiep-xay-dung-o-son-la-185261219105230003.htm",
+   "publishedAt": "2026-12-19T04:41:00.000Z"
+  },
+  {
+   "id": "r178",
+   "category": "kinh-te",
+   "title": "Siết mua bán lòng vòng xăng dầu",
+   "summary": "Yêu cầu của Phó thủ tướng thường trực Chính phủ Phạm Gia Túc cắt giảm trung gian trong hệ thống cung ứng xăng dầu, hướng đến loại bỏ những giao dịch mua đi bán lại không tạo thêm nguồn cung, không làm tăng giá trị hàng h",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/siet-mua-ban-long-vong-xang-dau-18526121921473091.htm",
+   "publishedAt": "2026-12-19T23:18:00.000Z"
+  },
+  {
+   "id": "r189",
+   "category": "kinh-te",
+   "title": "Đồng Tháp làm đường Mỹ Tho - Gò Công, người dân hưởng lợi thế nào?",
+   "summary": "Tuyến đường Mỹ Tho - Gò Công dài 42,5 km, quy mô 6 làn xe, kết nối Mỹ Tho với vùng ven biển Gò Công (tỉnh Đồng Tháp) được kỳ vọng mở thêm hướng vận chuyển hàng hóa, giảm áp lực cho quốc lộ 50 và tạo động lực phát triển k",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/dong-thap-lam-duong-my-tho-go-cong-nguoi-dan-huong-loi-the-nao-185261219125540282.htm",
+   "publishedAt": "2026-12-19T06:56:00.000Z"
+  },
+  {
+   "id": "r192",
+   "category": "kinh-te",
+   "title": "Dat Bike nâng cao trải nghiệm hậu mãi, thêm lựa chọn lên đời cho người dùng Weaver",
+   "summary": "Trước sự hưởng ứng tích cực từ cộng đồng người dùng Weaver, Dat Bike tiếp tục mở rộng phạm vi áp dụng và thời gian đăng ký chương trình thu cũ đổi mới với ngân sách 300 tỉ đồng, giữ nguyên mức hỗ trợ lên đến 20 triệu đồn",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/dat-bike-nang-cao-trai-nghiem-hau-mai-them-lua-chon-len-doi-cho-nguoi-dung-weaver-185261219074258594.htm",
+   "publishedAt": "2026-12-19T03:00:00.000Z"
+  },
+  {
+   "id": "r199",
+   "category": "the-gioi",
+   "title": "Bão lớn đe dọa việc đi lại tại Mỹ trước thềm Giáng sinh",
+   "summary": "Tuyết rơi, gió mạnh và giông bão nghiêm trọng có thể gây khó khăn cho hoạt động đi lại tại Mỹ sau khi một hệ thống bão lớn được dự báo sắp đổ bộ miền trung và miền đông nước Mỹ trước thềm Giáng sinh.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/bao-lon-de-doa-viec-di-lai-tai-my-truoc-them-giang-sinh-185261220073521514.htm",
+   "publishedAt": "2026-12-20T00:43:00.000Z"
+  },
+  {
+   "id": "r208",
+   "category": "the-gioi",
+   "title": "Lần đầu phát hiện yếu tố liên quan sự sống trên mặt trăng sao Thổ",
+   "summary": "Các nhà khoa học lần đầu phát hiện phân tử tiền sinh học methanimine trong khí quyển Titan, mặt trăng lớn nhất của sao Thổ, mở ra thêm manh mối về khả năng hình thành các thành phần thiết yếu cho sự sống tại đây.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/lan-dau-phat-hien-yeu-to-lien-quan-su-song-tren-mat-trang-sao-tho-185261219081348041.htm",
+   "publishedAt": "2026-12-19T09:06:00.000Z"
+  },
+  {
+   "id": "r220",
+   "category": "cong-nghe",
+   "title": "Người dùng Claude sắp có thêm nhiều cách làm việc với AI",
+   "summary": "Anthropic vừa bổ sung loạt tính năng giúp người dùng Claude có thể soạn thảo văn bản, phiên dịch và thực hiện nhiều công việc thông qua giọng nói.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/nguoi-dung-claude-sap-co-them-nhieu-cach-lam-viec-voi-ai-18526121911392984.htm",
+   "publishedAt": "2026-12-19T08:48:00.000Z"
+  },
+  {
+   "id": "r221",
+   "category": "cong-nghe",
+   "title": "Apple đưa thêm hai mẫu iPhone vào danh sách 'lỗi thời'",
+   "summary": "Apple vừa chuyển hai mẫu iPhone từ danh sách cổ điển sang lỗi thời, đồng nghĩa người dùng không còn được hỗ trợ sửa chữa phần cứng.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/apple-dua-them-hai-mau-iphone-vao-danh-sach-loi-thoi-185261219124801147.htm",
+   "publishedAt": "2026-12-19T07:31:00.000Z"
+  },
+  {
+   "id": "r243",
+   "category": "kinh-te",
+   "title": "Thu phí vào khu vực ùn tắc: Người dân cần một lựa chọn khác",
+   "summary": "Thêm một khoản phí có thể khiến người dân cân nhắc lại hành trình di chuyển. Nhưng với người phải vào trung tâm mỗi ngày để làm việc, đưa con đến trường hay mưu sinh, điều họ cần biết là không đi xe cá nhân thì đi bằng g",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/thu-phi-vao-khu-vuc-un-tac-nguoi-dan-can-mot-lua-chon-khac-18826121908380743.chn",
+   "publishedAt": "2026-12-19T02:11:00.000Z"
+  },
+  {
+   "id": "r245",
+   "category": "bat-dong-san",
+   "title": "Khu đô thị đa mục tiêu: Bảo đảm đồng bộ hạ tầng và quyền lợi người dân",
+   "summary": "Hà Nội đang đẩy mạnh phát triển các khu đô thị đa mục tiêu nhằm tạo lập quỹ nhà ở tái định cư, nhà ở xã hội, đồng thời khai thác hiệu quả nguồn lực đất đai. Với quy mô gần 600ha, tổng vốn đầu tư dự kiến hơn 111.000 tỷ đồ",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/khu-do-thi-da-muc-tieu-bao-dam-dong-bo-ha-tang-va-quyen-loi-nguoi-dan-188261220080730434.chn",
+   "publishedAt": "2026-12-20T01:07:00.000Z"
+  },
+  {
+   "id": "r247",
+   "category": "bat-dong-san",
+   "title": "Từ 2027, ai phải đăng ký biến động đất đai; diện tích được cấp sổ đỏ, tách thửa",
+   "summary": "Bất động sản tuần qua nổi bật với tin tức về dự báo 3 kịch bản thị trường bất động sản năm 2027; Những trường hợp phải đăng ký biến động đất đai, diện tích tối thiểu cấp sổ đỏ và tách thửa từ 2027.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/tu-2027-ai-phai-dang-ky-bien-dong-dat-dai-dien-tich-duoc-cap-so-do-tach-thua-188261220075322053.chn",
+   "publishedAt": "2026-12-20T00:39:00.000Z"
+  },
+  {
+   "id": "r248",
+   "category": "bat-dong-san",
+   "title": "Đất lấn hành lang quốc lộ vẫn đóng thuế: Khi thu hồi có được bồi thường?",
+   "summary": "Người dân cho biết, gia đình vẫn đóng thuế hàng năm đối với phần đất lấn chiếm. Tuy nhiên, khi Nhà nước thu hồi đất, gia đình không được bồi thường về đất và công trình trên đất với lý do vi phạm hành lang giao thông.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/dat-lan-hanh-lang-quoc-lo-van-dong-thue-khi-thu-hoi-co-duoc-boi-thuong-188261220071921824.chn",
+   "publishedAt": "2026-12-20T00:28:00.000Z"
+  },
+  {
+   "id": "r260",
+   "category": "bat-dong-san",
+   "title": "Việt Nam sắp \"hồi sinh\" một sân bay suốt 22 năm không có chuyến bay nào, cần 5.260 tỷ đồng đầu tư: Quy hoạch hơn 544ha, có thể khai thác máy bay Airbus A320, A321",
+   "summary": "Cảng hàng không Nà Sản (Sơn La) vừa tiến thêm một bước trong quá trình chuẩn bị đầu tư khi quy hoạch chi tiết thời kỳ 2021-2030, tầm nhìn đến năm 2050.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/viet-nam-sap-hoi-sinh-mot-san-bay-suot-22-nam-khong-co-chuyen-bay-nao-can-5260-ty-dong-dau-tu-quy-hoach-hon-544ha-co-the-khai-thac-may-bay-airbus-a320-a321-188261219154127722.chn",
+   "publishedAt": "2026-12-19T09:33:00.000Z"
+  },
+  {
+   "id": "r262",
+   "category": "bat-dong-san",
+   "title": "Vụ xây cả 'khu dân cư' trên đất rừng trồng: Cưỡng chế, buộc khôi phục hiện trạng",
+   "summary": "Các trường hợp xây dựng trái phép trên đất rừng trồng tại khu phố Phú Hòa (phường Hòa Hiệp, Đắk Lắk) đang được chính quyền triển khai các bước cưỡng chế, buộc khôi phục hiện trạng đất ban đầu.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/vu-xay-ca-khu-dan-cu-tren-dat-rung-trong-cuong-che-buoc-khoi-phuc-hien-trang-188261219143125584.chn",
+   "publishedAt": "2026-12-19T08:59:00.000Z"
+  },
+  {
+   "id": "r271",
+   "category": "bat-dong-san",
+   "title": "Làm sao nhà ở xã hội đến đúng người cần?",
+   "summary": "Nhà ở xã hội phải được bán đúng đối tượng, điều kiện và trình tự, không có chuyện phải mua suất, “chạy” suất hay trả thêm tiền cho bên trung gian để được ưu tiên mua, thuê.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/lam-sao-nha-o-xa-hoi-den-dung-nguoi-can-188261219094855185.chn",
+   "publishedAt": "2026-12-19T05:48:00.000Z"
+  },
+  {
+   "id": "r285",
+   "category": "kinh-te",
+   "title": "EU tăng 11,55% hạn ngạch riêng cho thép Việt Nam",
+   "summary": "VTV.vn - EU sẽ tăng 11,55% hạn ngạch nhập khẩu riêng đối với 6 nhóm sản phẩm thép Việt Nam từ đầu năm 2027, tạo thêm dư địa xuất khẩu vào thị trường này.",
+   "sourceName": "VTV",
+   "sourceUrl": "https://vtv.vn/eu-tang-1155-han-ngach-rieng-cho-thep-viet-nam-100261219072840103.htm",
+   "publishedAt": "2026-12-19T23:58:00.000Z"
+  },
+  {
+   "id": "r21",
+   "category": "the-gioi",
+   "title": "Bà Melania yêu cầu nghị sĩ Cộng hòa xin lỗi vì bình luận liên quan Epstein",
+   "summary": "Bà Melania yêu cầu một nghị sĩ Cộng hòa xin lỗi vì đã suy đoán ông Trump bác dự luật Epstein nhằm chặn thông tin có thể bất lợi cho bà.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ba-melania-yeu-cau-nghi-si-cong-hoa-xin-loi-vi-binh-luan-lien-quan-epstein-5158065.html",
+   "publishedAt": "2026-12-20T00:15:06.000Z"
+  },
+  {
+   "id": "r78",
+   "category": "cong-nghe",
+   "title": "Anthropic chi 100 triệu USD kiểm chứng giả thuyết sinh học từ AI",
+   "summary": "Anthropic dành 100 triệu USD tài trợ các nhà khoa học kiểm chứng hàng trăm giả thuyết sinh học do AI Claude đề xuất, hướng tới đẩy nhanh khám phá khoa học.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/anthropic-chi-100-trieu-usd-kiem-chung-gia-thuyet-sinh-hoc-tu-ai-5157933.html",
+   "publishedAt": "2026-12-19T22:00:00.000Z"
+  },
+  {
+   "id": "r79",
+   "category": "cong-nghe",
+   "title": "'Nút thắt cổ chai' khiến Mỹ thiếu tàu chở phi hành gia",
+   "summary": "Việc SpaceX ngừng sử dụng tàu Dragon để phát triển tên lửa Starship đang đẩy các công ty vận hành trạm vũ trụ tư nhân vào thế khó khi không có phương tiện chở người lên quỹ đạo.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nut-that-co-chai-khien-my-thieu-tau-cho-phi-hanh-gia-5157355.html",
+   "publishedAt": "2026-12-19T17:00:00.000Z"
+  },
+  {
+   "id": "r80",
+   "category": "cong-nghe",
+   "title": "Tài năng toán học của Anthropic xin lỗi vì 'hành vi bất thường'",
+   "summary": "Levent Alpöge, thành viên nhóm kỹ thuật tại Anthropic, xin lỗi vì những bài viết khó hiểu trên X và các bản chứng minh toán học lộn xộn.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tai-nang-toan-hoc-cua-anthropic-xin-loi-vi-hanh-vi-bat-thuong-5158013.html",
+   "publishedAt": "2026-12-19T13:28:59.000Z"
+  },
+  {
+   "id": "r81",
+   "category": "cong-nghe",
+   "title": "Cây thông Noel nhỏ nhất thế giới",
+   "summary": "Các nhà khoa học châu Âu tạo ra phân tử hình cây thông Noel cao 1,3 nanomet từ 56 nguyên tử, kích cỡ bằng 1/50.000 sợi tóc người.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/cay-thong-noel-nho-nhat-the-gioi-5157347.html",
+   "publishedAt": "2026-12-19T08:30:00.000Z"
+  }
+ ],
+ "stats": {
+  "rawCollected": 434,
+  "afterDedupe": 342,
+  "legalDeepAnalyzed": 0,
+  "durationSec": 20
+ }
+}
