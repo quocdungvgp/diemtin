@@ -1,0 +1,322 @@
+{
+ "date": "2026-12-21",
+ "generatedAt": "2026-12-21T01:32:38.578Z",
+ "publishAt": "2026-12-21T02:00:00.000Z",
+ "aiProvider": "none",
+ "kpis": {
+  "totalNewDocs": 1,
+  "xpxdHoanCong": 0,
+  "gcn": 0,
+  "tieuChuan": 0,
+  "gpmb": 1,
+  "nhaO": 0,
+  "totalNews": 30
+ },
+ "legalDocuments": [
+  {
+   "id": "doc-1",
+   "docNumber": "Thông báo thu hồi đất thực hiện dự án Khu số 2 phường Tân Ti",
+   "title": "Thông báo thu hồi đất thực hiện dự án Khu số 2 phường Tân Tiến, Bắc Ninh",
+   "docType": "Văn bản",
+   "issuer": "—",
+   "issueDate": "2026-12-20",
+   "effectiveDate": null,
+   "status": "moi-ban-hanh",
+   "isHot": false,
+   "pillars": [
+    "gpmb"
+   ],
+   "summary": "Thông báo về việc thu hồi đất thực hiện dự án Khu số 2 thuộc Khu đô thị số 11, 12 phân khu số 2 thành phố Bắc Giang (Địa bàn phường Tân Tiến, thành phố Bắc Ninh).",
+   "impactBullets": [
+    "Thông báo về việc thu hồi đất thực hiện dự án Khu số 2 thuộc Khu đô thị số 11, 12 phân khu số 2 thành phố Bắc Giang (Địa bàn phường Tân Tiến"
+   ],
+   "relatedDocs": [],
+   "affectedSubjects": [],
+   "comparisons": [],
+   "actionItems": [],
+   "keyQuotes": [],
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/thong-bao-thu-hoi-dat-thuc-hien-du-an-khu-so-2-phuong-tan-tien-bac-ninh-188261220080414818.chn",
+   "enriched": false
+  }
+ ],
+ "analyses": [],
+ "news": [
+  {
+   "id": "r118",
+   "category": "thoi-su",
+   "title": "Luật sư Nguyễn Hữu Thọ - Nhiều đề xuất đi trước thời gian",
+   "summary": "Nhiều đề xuất của luật sư Nguyễn Hữu Thọ đi trước thời gian, và phải đến các giai đoạn sau Đảng và Nhà nước ta mới có điều kiện thực hiện đầy đủ.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/luat-su-nguyen-huu-tho-nhieu-de-xuat-di-truoc-thoi-gian-185260926143432993.htm",
+   "publishedAt": "2026-12-20T23:06:00.000Z"
+  },
+  {
+   "id": "r184",
+   "category": "bat-dong-san",
+   "title": "Thêm lựa chọn an cư khi chỉnh trang đô thị",
+   "summary": "Kỳ họp thứ 8 HĐND TPHCM khóa XI thông qua chính sách, biện pháp, tiêu chí hỗ trợ người dân bị ảnh hưởng bởi các dự án cải tạo, chỉnh trang, tái thiết đô thị. Để chính sách đi vào thực tế, chính quyền cơ sở phải rà soát đ",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/them-lua-chon-an-cu-khi-chinh-trang-do-thi-188261221075210313.chn",
+   "publishedAt": "2026-12-21T01:16:00.000Z"
+  },
+  {
+   "id": "r33",
+   "category": "cong-nghe",
+   "title": "Việt Nam cần kỹ sư AI có thể làm chủ công nghệ lõi",
+   "summary": "Việt Nam có hàng chục nghìn nhà phát triển AI, nhưng vẫn cần thêm đội ngũ đủ năng lực huấn luyện mô hình ngôn ngữ lớn, theo các chuyên gia.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/viet-nam-can-ky-su-ai-co-the-lam-chu-cong-nghe-loi-5158020.html",
+   "publishedAt": "2026-12-20T02:00:00.000Z"
+  },
+  {
+   "id": "r71",
+   "category": "kinh-te",
+   "title": "Bà Đoàn Thị Đẹp chi gần trăm tỉ mua cổ phiếu Chứng khoán Bảo Minh",
+   "summary": "Sau khi mua thêm 9 triệu cổ phiếu BMS, bà Đoàn Thị Đẹp nâng tỉ lệ sở hữu tại Chứng khoán Bảo Minh lên 5,64%. Ước tính theo giá giao dịch thỏa thuận cùng ngày, số tiền bà Đẹp chi ra hơn 96 tỉ đồng.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/ba-doan-thi-dep-chi-gan-tram-ti-mua-co-phieu-chung-khoan-bao-minh-100261220171648587.htm",
+   "publishedAt": "2026-12-20T12:45:00.000Z"
+  },
+  {
+   "id": "r93",
+   "category": "the-gioi",
+   "title": "Mỹ tấn công tàu nghi vận chuyển ma túy từ Mỹ Latin, 3 người sống sót",
+   "summary": "Ngày 19-12, quân đội Mỹ cho biết đã phá hủy thêm một tàu mà nước này cho là vận chuyển ma túy từ khu vực Mỹ Latin.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/my-tan-cong-tau-nghi-van-chuyen-ma-tuy-tu-my-latin-3-nguoi-song-sot-100261220153757836.htm",
+   "publishedAt": "2026-12-20T08:51:00.000Z"
+  },
+  {
+   "id": "r114",
+   "category": "kinh-te",
+   "title": "Doanh nghiệp trả cổ tức cao ngất ngưởng trước thềm năm mới",
+   "summary": "Nhiều doanh nghiệp sẽ chia cổ tức cho nhà đầu tư ngay trước thềm năm mới với mức khá cao.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/doanh-nghiep-tra-co-tuc-cao-ngat-nguong-truoc-them-nam-moi-185261220073902538.htm",
+   "publishedAt": "2026-12-20T03:26:00.000Z"
+  },
+  {
+   "id": "r122",
+   "category": "thoi-su",
+   "title": "Chủ tịch Quốc hội đề nghị Lâm Đồng đẩy nhanh các dự án trọng điểm",
+   "summary": "Chủ tịch Quốc hội Trần Thanh Mẫn đề nghị Lâm Đồng khẩn trương tháo gỡ vướng mắc, khơi thông nguồn lực từ các dự án tồn đọng, đẩy nhanh tiến độ các công trình trọng điểm, đồng thời nhấn mạnh tuyệt đối không đánh đổi môi t",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/chu-tich-quoc-hoi-de-nghi-lam-dong-day-nhanh-cac-du-an-trong-diem-185261220184549658.htm",
+   "publishedAt": "2026-12-20T13:27:00.000Z"
+  },
+  {
+   "id": "r133",
+   "category": "thoi-su",
+   "title": "Tìm thấy hài cốt liệt sĩ có dây chuyền bạc hình trái tim tại Lào",
+   "summary": "Cán bộ, chiến sĩ Bộ Chỉ huy quân sự thành phố Huế vừa cất bốc thêm 1 hài cốt liệt sĩ cùng mặt dây chuyền bạc chạm chim, hoa giữa vườn nhà dân ở tỉnh Sê Kông (Lào).",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/tim-thay-hai-cot-liet-si-cung-soi-day-chuyen-bac-hinh-trai-tim-tai-lao-185261220123554235.htm",
+   "publishedAt": "2026-12-20T06:06:00.000Z"
+  },
+  {
+   "id": "r165",
+   "category": "kinh-te",
+   "title": "Tất cả người dân hát karaoke tại nhà chú ý quy định mới nhất được áp dụng từ 14/11",
+   "summary": "Cơ quan công an cảnh báo, hành vi mở nhạc công suất lớn không chỉ gây phiền toái mà còn có thể bị xử phạt vi phạm hành chính nếu vượt quy chuẩn kỹ thuật về tiếng ồn.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/tat-ca-nguoi-dan-hat-karaoke-tai-nha-chu-y-quy-dinh-moi-nhat-duoc-ap-dung-tu-14-11-188261220174808062.chn",
+   "publishedAt": "2026-12-20T15:43:00.000Z"
+  },
+  {
+   "id": "r170",
+   "category": "kinh-te",
+   "title": "Đà Nẵng tính chi gần 2.900 tỷ lên đời tuyến đường ven biển dài gần 30 km",
+   "summary": "Với tổng vốn đầu tư dự kiến gần 2.900 tỷ đồng, trục đường ven biển Hoàng Sa - Võ Nguyên Giáp - Trường Sa - Lạc Long Quân dài gần 30 km sẽ được mở rộng từ 4 lên 6 làn xe, đồng thời xây dựng thêm các hầm chui nhằm giảm ùn ",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/da-nang-tinh-chi-gan-2900-ty-len-doi-tuyen-duong-ven-bien-dai-gan-30-km-188261220131452046.chn",
+   "publishedAt": "2026-12-20T08:57:00.000Z"
+  },
+  {
+   "id": "r181",
+   "category": "kinh-te",
+   "title": "TP.HCM cấp tập quy hoạch TOD, người có nhà gần ga metro cần chú ý khoản phí này",
+   "summary": "TP.HCM sẽ thu thêm 1% giá trị chuyển nhượng bất động sản thuộc khu vực lõi TOD trong bán kính 300m quanh nhà ga; khu vực ngoài vùng lõi áp dụng mức thu 0,5%.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/tphcm-cap-tap-quy-hoach-tod-nguoi-co-nha-gan-ga-metro-can-chu-y-khoan-phi-nay-188261220075835982.chn",
+   "publishedAt": "2026-12-20T02:32:00.000Z"
+  },
+  {
+   "id": "r191",
+   "category": "bat-dong-san",
+   "title": "TPHCM đề xuất hỗ trợ tiền thuê trọ cho người khó khăn",
+   "summary": "UBND TPHCM đang tổ chức lấy ý kiến các tổ chức, cá nhân đối với dự thảo Nghị quyết quy định chính sách hỗ trợ nhà ở riêng lẻ cho thuê trên địa bàn thành phố. Thời gian lấy ý kiến kéo dài đến hết ngày 22/12/2026.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/tphcm-de-xuat-ho-tro-tien-thue-tro-cho-nguoi-kho-khan-188261221070421923.chn",
+   "publishedAt": "2026-12-21T00:36:00.000Z"
+  },
+  {
+   "id": "r192",
+   "category": "bat-dong-san",
+   "title": "Biệt thự ven sông theo phong cách tân cổ điển tối giản",
+   "summary": "Tọa lạc trên khu đất có diện tích 425m², ngôi biệt thự được thiết kế theo phong cách tân cổ điển tối giản, ưu tiên tính cởi mở của không gian, sự hiện diện của cây xanh và những trải nghiệm thư giãn trong đời sống thường",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/biet-thu-ven-song-theo-phong-cach-tan-co-dien-toi-gian-188261221070532947.chn",
+   "publishedAt": "2026-12-21T00:13:00.000Z"
+  },
+  {
+   "id": "r194",
+   "category": "bat-dong-san",
+   "title": "Mua chung cư cũ giá 3,8 tỷ, nhận nhà mới thấm cảnh tiền sửa đội gấp đôi",
+   "summary": "Chọn mua chung cư cũ để tiết kiệm chi phí, nhiều gia đình phải bỏ thêm hàng trăm triệu đồng sửa chữa, thay thế thiết bị. Có những hư hỏng chỉ được phát hiện sau khi tháo dỡ nội thất.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/mua-chung-cu-cu-gia-38-ty-nhan-nha-moi-tham-canh-tien-sua-doi-gap-doi-188261221065850545.chn",
+   "publishedAt": "2026-12-20T23:58:00.000Z"
+  },
+  {
+   "id": "r202",
+   "category": "bat-dong-san",
+   "title": "Việt Nam huy động hơn 520 người và hàng trăm máy móc đào hầm xuyên núi dài 500m đã đạt cột mốc quan trọng, quyết hoàn thành ngay đầu năm sau",
+   "summary": "Sáng 18/12/2026, liên danh nhà thầu do Tập đoàn Đèo Cả đứng đầu đã mở cửa trái phía Đông hầm Đại Huệ, thuộc gói thầu XL01 Dự án đường bộ cao tốc Vinh - Thanh Thủy. Việc mở thêm hướng thi công sau gần 3 tháng triển khai t",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/viet-nam-huy-dong-hon-520-nguoi-va-hang-tram-may-moc-dao-ham-xuyen-nui-dai-500m-da-dat-cot-moc-quan-trong-quyet-hoan-thanh-ngay-dau-nam-sau-188261220182443976.chn",
+   "publishedAt": "2026-12-20T12:24:00.000Z"
+  },
+  {
+   "id": "r219",
+   "category": "bat-dong-san",
+   "title": "Thái Nguyên nghiên cứu đầu tư tuyến cao tốc quy mô 4 làn xe",
+   "summary": "Tỉnh Thái Nguyên đang nghiên cứu đầu tư tuyến cao tốc Lạng Sơn - Thái Nguyên - Tuyên Quang với chiều dài khoảng 190km, quy mô 4 làn xe. Tuyến đường này sẽ kết nối 3 tuyến cao tốc và các cửa khẩu quốc tế khu vực biên giới",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/thai-nguyen-nghien-cuu-dau-tu-tuyen-cao-toc-quy-mo-4-lan-xe-188261220103130231.chn",
+   "publishedAt": "2026-12-20T04:16:00.000Z"
+  },
+  {
+   "id": "r0",
+   "category": "thoi-su",
+   "title": "Sầu riêng miền Tây và canh bạc tiền tỷ",
+   "summary": "Giá sầu riêng tăng cao khiến nhiều nông dân miền Tây chuyển đất lúa, cây ăn trái sang trồng loại cây này, song không ít người thua lỗ vì thiếu kỹ thuật và kinh nghiệm.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/sau-rieng-mien-tay-va-canh-bac-tien-ty-5156252.html",
+   "publishedAt": "2026-12-20T23:00:00.000Z"
+  },
+  {
+   "id": "r1",
+   "category": "thoi-su",
+   "title": "Đường ven biển phía bắc Quảng Trị sắp hoàn thành",
+   "summary": "Tuyến đường ven biển dài 80 km qua địa phận tỉnh Quảng Bình cũ, tổng vốn đầu tư 2.487 tỷ đồng, dự kiến thông xe kỹ thuật trước ngày 31/1/2027.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/duong-ven-bien-phia-bac-quang-tri-sap-hoan-thanh-5157976.html",
+   "publishedAt": "2026-12-20T18:00:00.000Z"
+  },
+  {
+   "id": "r2",
+   "category": "thoi-su",
+   "title": "Lập Quỹ nhà ở cho người chưa đủ tiền mua nhà",
+   "summary": "Từ ngày 1/7/2027, người dân chưa đủ khả năng mua nhà có thể thuê nhà dài hạn từ Quỹ nhà ở do địa phương thành lập, với giá thuê được xác định không vì mục tiêu lợi nhuận.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/lap-quy-nha-o-cho-nguoi-chua-du-tien-mua-nha-5157059.html",
+   "publishedAt": "2026-12-20T17:00:00.000Z"
+  },
+  {
+   "id": "r15",
+   "category": "the-gioi",
+   "title": "Thượng viện Mỹ duyệt hơn 100 ứng viên của ông Trump trước giờ 'đổi chủ'",
+   "summary": "Thượng viện Mỹ duyệt hơn 100 đề cử nhân sự từ ông Trump trong đêm, khi phe Cộng hòa chạy đua bỏ phiếu trước khi đảng Dân chủ nắm đa số.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/thuong-vien-my-duyet-hon-100-ung-vien-cua-ong-trump-truoc-gio-doi-chu-5158248.html",
+   "publishedAt": "2026-12-21T00:35:14.000Z"
+  },
+  {
+   "id": "r16",
+   "category": "the-gioi",
+   "title": "'Chuyên gia cấp cao' thiệt mạng trong vụ nổ xe gần thủ đô Iran",
+   "summary": "Hai người thiệt mạng, trong đó một nạn nhân được cho là chuyên gia cấp cao, sau vụ nổ ôtô ở thành phố Safadasht, gần thủ đô Tehran.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/chuyen-gia-cap-cao-thiet-mang-trong-vu-no-xe-gan-thu-do-iran-5158236.html",
+   "publishedAt": "2026-12-20T23:51:20.000Z"
+  },
+  {
+   "id": "r17",
+   "category": "the-gioi",
+   "title": "Ảnh hưởng của ông Trump với đảng Cộng hòa suy giảm",
+   "summary": "Các nghị sĩ Cộng hòa ngày 17/12 liên tiếp đi ngược mong muốn của Tổng thống Trump, cho thấy ông đang mất dần ảnh hưởng trong nội bộ đảng.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/anh-huong-cua-ong-trump-voi-dang-cong-hoa-suy-giam-5157694.html",
+   "publishedAt": "2026-12-20T22:00:00.000Z"
+  },
+  {
+   "id": "r18",
+   "category": "the-gioi",
+   "title": "Ukraine tuyên bố đánh trúng cầu Crimea hơn 20 lần",
+   "summary": "Giới chức Ukraine cho biết đã đánh trúng cầu Crimea hơn 20 lần, trong đó một trong những điểm yếu nhất của công trình hứng đòn của tên lửa Flamingo.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ukraine-tuyen-bo-danh-trung-cau-crimea-hon-20-lan-5158213.html",
+   "publishedAt": "2026-12-20T17:01:41.000Z"
+  },
+  {
+   "id": "r19",
+   "category": "the-gioi",
+   "title": "Ông già Noel lặn xuống bể cho cá mập ăn",
+   "summary": "Nhân viên thủy cung tại Brazil thực hiện truyền thống dịp Giáng sinh là mặc trang phục ông già Noel rồi lặn xuống bể cho động vật ăn.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ong-gia-noel-lan-xuong-be-cho-ca-map-an-5158204.html",
+   "publishedAt": "2026-12-20T15:00:08.000Z"
+  },
+  {
+   "id": "r27",
+   "category": "cong-nghe",
+   "title": "Những mẫu smartphone đắt nhất 2026",
+   "summary": "Do ảnh hưởng của khủng hoảng thiếu hụt chip nhớ, giá smartphone ra mắt năm nay tăng mạnh, cao nhất hơn 100 triệu đồng.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nhung-mau-smartphone-dat-nhat-2026-5158207.html",
+   "publishedAt": "2026-12-21T01:08:38.000Z"
+  },
+  {
+   "id": "r28",
+   "category": "cong-nghe",
+   "title": "Nỗi lo AI cướp việc của người trẻ dần thành hiện thực",
+   "summary": "Ngày càng có nhiều bằng chứng cho thấy AI đang thu hẹp cơ hội việc làm của người trẻ, khiến lo ngại về tương lai nghề nghiệp của họ trở nên có cơ sở, theo Reuters.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/noi-lo-ai-cuop-viec-cua-nguoi-tre-dan-thanh-hien-thuc-5158142.html",
+   "publishedAt": "2026-12-20T22:00:00.000Z"
+  },
+  {
+   "id": "r29",
+   "category": "cong-nghe",
+   "title": "Nhà nghiên cứu Google từ chức, cảnh báo 'thảm họa AI'",
+   "summary": "Neel Nanda, chuyên gia cấp cao tại Google, rời công ty và lên tiếng cảnh báo cuộc đua công nghệ quá nóng có thể dẫn đến sự cố nghiêm trọng như \"thảm họa Chernobyl của AI\".",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nha-nghien-cuu-google-tu-chuc-canh-bao-tham-hoa-ai-5158176.html",
+   "publishedAt": "2026-12-20T11:50:07.000Z"
+  },
+  {
+   "id": "r30",
+   "category": "cong-nghe",
+   "title": "Nhân sự công nghệ chật vật mưu sinh sau mất việc",
+   "summary": "Làn sóng sa thải buộc nhiều nhân viên công nghệ lựa chọn hướng đi khác, như mở startup hoặc theo đuổi đam mê riêng, nhưng con đường không dễ dàng.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nhan-su-cong-nghe-chat-vat-muu-sinh-sau-mat-viec-5157718.html",
+   "publishedAt": "2026-12-20T07:00:00.000Z"
+  },
+  {
+   "id": "r31",
+   "category": "cong-nghe",
+   "title": "AI tìm ra thuật toán có tiềm năng phá mã Bitcoin",
+   "summary": "Một nhà nghiên cứu Trung Quốc dùng mô hình GPT-6.3 Astra của OpenAI để tạo ra thuật toán có thể bẻ khóa mật mã bảo vệ nhiều hệ thống Intenet và Bitcoin mà không cần máy tính lượng tử.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ai-tim-ra-thuat-toan-co-tiem-nang-pha-ma-bitcoin-5158005.html",
+   "publishedAt": "2026-12-20T04:00:00.000Z"
+  },
+  {
+   "id": "r70",
+   "category": "kinh-te",
+   "title": "9 ngân hàng 'ôm' hơn 4,5 triệu tỉ đồng bất động sản thế chấp",
+   "summary": "Đến cuối tháng 9-2026, tổng giá trị tài sản bảo đảm được thuyết minh tại 9 ngân hàng lên tới gần 11 triệu tỉ đồng, trong đó bất động sản chiếm hơn 4,53 triệu tỉ đồng. Riêng tại Vietcombank, giá trị bất động sản thế chấp ",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/9-ngan-hang-om-hon-45-trieu-ti-dong-bat-dong-san-the-chap-100261220183733391.htm",
+   "publishedAt": "2026-12-20T14:01:00.000Z"
+  }
+ ],
+ "stats": {
+  "rawCollected": 338,
+  "afterDedupe": 270,
+  "legalDeepAnalyzed": 0,
+  "durationSec": 20
+ }
+}
