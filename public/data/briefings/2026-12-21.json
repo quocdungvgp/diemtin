@@ -2,45 +2,59 @@
  "date": "2026-12-21",
  "generatedAt": "2026-12-21T01:32:38.578Z",
  "publishAt": "2026-12-21T02:00:00.000Z",
- "aiProvider": "none",
+ "aiProvider": "claude-task",
  "kpis": {
-  "totalNewDocs": 1,
+  "totalNewDocs": 0,
   "xpxdHoanCong": 0,
   "gcn": 0,
   "tieuChuan": 0,
-  "gpmb": 1,
+  "gpmb": 0,
   "nhaO": 0,
   "totalNews": 30
  },
- "legalDocuments": [
+ "legalDocuments": [],
+ "analyses": [
   {
-   "id": "doc-1",
-   "docNumber": "Thông báo thu hồi đất thực hiện dự án Khu số 2 phường Tân Ti",
-   "title": "Thông báo thu hồi đất thực hiện dự án Khu số 2 phường Tân Tiến, Bắc Ninh",
-   "docType": "Văn bản",
-   "issuer": "—",
-   "issueDate": "2026-12-20",
-   "effectiveDate": null,
-   "status": "moi-ban-hanh",
-   "isHot": false,
+   "id": "an-1",
+   "kind": "chi-dao",
    "pillars": [
-    "gpmb"
+    "gpmb",
+    "nha-o"
    ],
-   "summary": "Thông báo về việc thu hồi đất thực hiện dự án Khu số 2 thuộc Khu đô thị số 11, 12 phân khu số 2 thành phố Bắc Giang (Địa bàn phường Tân Tiến, thành phố Bắc Ninh).",
-   "impactBullets": [
-    "Thông báo về việc thu hồi đất thực hiện dự án Khu số 2 thuộc Khu đô thị số 11, 12 phân khu số 2 thành phố Bắc Giang (Địa bàn phường Tân Tiến"
+   "title": "HĐND TP.HCM thông qua 4 chính sách hỗ trợ người dân bị ảnh hưởng bởi dự án cải tạo, chỉnh trang, tái thiết đô thị",
+   "summary": "Kỳ họp thứ 8 HĐND TP.HCM khóa XI đã thông qua chính sách, tiêu chí hỗ trợ hộ gia đình, cá nhân bị thu hồi đất, giải tỏa nhà trong các dự án cải tạo, chỉnh trang, tái thiết đô thị. Bốn nhóm hỗ trợ gồm ưu tiên tái định cư tại chỗ, bù phần thiếu so với suất tái định cư tối thiểu, ưu tiên mua/thuê mua nhà ở xã hội không bốc thăm và thưởng bàn giao mặt bằng sớm. Bài báo chưa nêu số hiệu, ngày hiệu lực của nghị quyết — cần đối chiếu Công báo TP.HCM trước khi áp dụng vào phương án bồi thường.",
+   "keyPoints": [
+    "Ưu tiên bố trí tái định cư tại chỗ trong phạm vi dự án.",
+    "Hỗ trợ phần kinh phí còn thiếu khi tổng bồi thường, hỗ trợ không đủ mua suất tái định cư tối thiểu.",
+    "Hộ không đủ điều kiện tái định cư được ưu tiên mua/thuê mua NOXH, không bốc thăm, không xét điều kiện nhà ở – thu nhập.",
+    "Thưởng bàn giao mặt bằng trước hạn, mức tối đa theo quy định bồi thường, hỗ trợ, tái định cư của TP.",
+    "UBND phường phải rà soát pháp lý, hoàn cảnh từng hộ, công khai trường hợp đủ điều kiện; số hiệu nghị quyết chưa xác định — cần đối chiếu."
    ],
-   "relatedDocs": [],
-   "affectedSubjects": [],
-   "comparisons": [],
-   "actionItems": [],
-   "keyQuotes": [],
-   "sourceName": "CafeF",
-   "sourceUrl": "https://cafef.vn/thong-bao-thu-hoi-dat-thuc-hien-du-an-khu-so-2-phuong-tan-tien-bac-ninh-188261220080414818.chn",
-   "enriched": false
+   "sourceName": "Báo Sài Gòn Giải Phóng",
+   "sourceUrl": "https://www.sggp.org.vn/them-lua-chon-an-cu-khi-chinh-trang-do-thi-post887780.html",
+   "publishedAt": "2026-12-20T21:55:00.000Z"
+  },
+  {
+   "id": "an-2",
+   "kind": "tin-nong",
+   "pillars": [
+    "gcn",
+    "nha-o"
+   ],
+   "title": "TP.HCM thu phí khai thác TOD: 1% giá trị chuyển nhượng lần đầu ở lớp lõi 300m quanh ga, 0,5% ở lớp ngoài",
+   "summary": "HĐND TP.HCM đã thông qua nghị quyết về khoản thu khai thác giá trị đất khu vực phát triển theo định hướng giao thông công cộng (TOD) dọc các tuyến đường sắt đô thị. Bất động sản thuộc lớp lõi (bán kính 300m tính từ tâm quy ước nhà ga) nộp 1% giá trị chuyển nhượng, lớp ngoài nộp 0,5%, thu một lần ở lần chuyển nhượng đầu tiên sau khi quy hoạch TOD được phê duyệt. Bài báo chưa nêu số hiệu, ngày hiệu lực và danh sách trường hợp miễn, giảm — cần đối chiếu văn bản gốc.",
+   "keyPoints": [
+    "Lớp lõi (≤300m từ tâm ga): 1% giá trị chuyển nhượng; lớp ngoài: 0,5%.",
+    "Thu một lần tại lần chuyển nhượng đầu tiên, chỉ áp dụng khi quy hoạch TOD đã được phê duyệt.",
+    "Đối tượng còn gồm chủ đầu tư dự án, công trình có diện tích sàn tăng thêm theo quy hoạch TOD.",
+    "Hồ sơ chuyển nhượng, đăng ký biến động nhà đất gần ga metro cần kiểm tra vị trí thuộc lớp lõi/lớp ngoài.",
+    "Trường hợp miễn, giảm và số hiệu nghị quyết chưa xác định — cần đối chiếu Công báo TP.HCM."
+   ],
+   "sourceName": "Báo Nhân Dân",
+   "sourceUrl": "https://nhandan.vn/thanh-pho-ho-chi-minh-thu-phi-khai-thac-tod-post1009133.html",
+   "publishedAt": "2026-12-10T11:22:00.000Z"
   }
  ],
- "analyses": [],
  "news": [
   {
    "id": "r118",
@@ -318,5 +332,7 @@
   "afterDedupe": 270,
   "legalDeepAnalyzed": 0,
   "durationSec": 20
- }
+ },
+ "editorNote": "Tâm điểm hôm nay: không có văn bản QPPL mới của TP.HCM/trung ương thuộc 6 trụ cột trong 48h qua (đã rà; tin thu hồi đất Bắc Ninh bị loại). Người làm hồ sơ bồi thường nên chú ý 4 chính sách hỗ trợ dân vùng chỉnh trang đô thị và phí khai thác TOD 1%/0,5% quanh ga metro vừa được HĐND thông qua — chờ số hiệu trên Công báo; hệ số K 2027 vẫn đang chờ UBND ban hành.",
+ "enrichedAt": "2026-12-21T01:44:52Z"
 }
