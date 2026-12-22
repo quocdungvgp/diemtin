@@ -2,45 +2,71 @@
  "date": "2026-12-22",
  "generatedAt": "2026-12-22T01:32:28.271Z",
  "publishAt": "2026-12-22T02:00:00.000Z",
- "aiProvider": "none",
+ "aiProvider": "claude-task",
  "kpis": {
-  "totalNewDocs": 1,
+  "totalNewDocs": 0,
   "xpxdHoanCong": 0,
-  "gcn": 1,
+  "gcn": 0,
   "tieuChuan": 0,
   "gpmb": 0,
   "nhaO": 0,
   "totalNews": 30
  },
- "legalDocuments": [
+ "legalDocuments": [],
+ "analyses": [
   {
-   "id": "doc-1",
-   "docNumber": "Luật Đất đai mới: Đơn giản, dễ thực hiện, bớt giấy tờ cho dâ",
-   "title": "Luật Đất đai mới: Đơn giản, dễ thực hiện, bớt giấy tờ cho dân",
-   "docType": "Luật",
-   "issuer": "—",
-   "issueDate": "2026-12-21",
-   "effectiveDate": null,
-   "status": "moi-ban-hanh",
-   "isHot": false,
+   "id": "a-1",
+   "kind": "phan-tich",
    "pillars": [
     "gcn"
    ],
-   "summary": "Đại diện Cục Quản lý đất đai (Bộ Nông nghiệp và Môi trường) phân tích, luật Đất đai năm 2026, có nhiều điểm mới như xác định tách thửa là quyền của người dân, bỏ việc nộp lại giấy tờ đã có dữ liệu...",
-   "impactBullets": [
-    "Đại diện Cục Quản lý đất đai (Bộ Nông nghiệp và Môi trường) phân tích, luật Đất đai năm 2026, có nhiều điểm mới như xác định tách thửa là qu"
+   "title": "Cục Quản lý đất đai: Luật Đất đai 2026 đơn giản, bớt giấy tờ cho dân",
+   "summary": "Đại diện Cục Quản lý đất đai (Bộ Nông nghiệp và Môi trường) phân tích các điểm mới của Luật Đất đai số 47/2026/QH16 (thông qua 21/11/2026, hiệu lực 01/7/2027): tách thửa được xác định là quyền của người sử dụng đất, bỏ yêu cầu nộp lại giấy tờ đã có trong cơ sở dữ liệu. Đây là bài giới thiệu luật, không phải văn bản mới; luật đã có phiếu phân tích trên các số trước. Chi tiết điều kiện tách thửa và thủ tục vẫn chờ nghị định hướng dẫn và quy định của UBND TP.HCM.",
+   "keyPoints": [
+    "Tách thửa được xác định là quyền của người sử dụng đất (theo phát biểu của Cục; điều khoản cụ thể cần đối chiếu toàn văn luật)",
+    "Giấy tờ đã có trong cơ sở dữ liệu đất đai thì không bắt nộp lại",
+    "Luật 47/2026/QH16 có hiệu lực 01/7/2027 — hồ sơ hiện nay vẫn làm theo Luật Đất đai 2024",
+    "Diện tích tối thiểu tách thửa tại TP.HCM vẫn chờ quy định mới của UBND TP"
    ],
-   "relatedDocs": [],
-   "affectedSubjects": [],
-   "comparisons": [],
-   "actionItems": [],
-   "keyQuotes": [],
    "sourceName": "Thanh Niên",
-   "sourceUrl": "https://thanhnien.vn/luat-dat-dai-moi-don-gian-de-thuc-hien-bot-giay-to-cho-dan-185261221155334535.htm",
-   "enriched": false
+   "sourceUrl": null,
+   "publishedAt": "2026-12-21T09:00:00.000Z"
+  },
+  {
+   "id": "a-2",
+   "kind": "phan-tich",
+   "pillars": [
+    "gpmb"
+   ],
+   "title": "Cục Quản lý đất đai: Ưu tiên tái định cư tại chỗ khi thu hồi đất làm khu đô thị",
+   "summary": "Theo Cục Quản lý đất đai, Luật Đất đai 2026 ưu tiên bố trí tái định cư tại chỗ khi Nhà nước thu hồi đất để làm dự án khu đô thị hoặc khu dân cư nông thôn. Hướng này khớp với việc luật chuyển trọng tâm bồi thường sang bảo đảm nơi ở và sinh kế. Áp dụng từ 01/7/2027; các phương án BT-HT-TĐC lập trước đó vẫn theo quy định hiện hành.",
+   "keyPoints": [
+    "Thu hồi đất làm khu đô thị, khu dân cư nông thôn: người dân được ưu tiên tái định cư tại chỗ",
+    "Phương án BT-HT-TĐC lập sau 01/7/2027 cần tính quỹ tái định cư trong chính dự án",
+    "Điều khoản cụ thể và tỷ lệ quỹ đất tái định cư cần đối chiếu toàn văn luật và nghị định hướng dẫn"
+   ],
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/cuc-quan-ly-dat-dai-uu-tien-tai-dinh-cu-tai-cho-khi-thu-hoi-dat-xay-khu-do-thi-188261221212401333.chn",
+   "publishedAt": "2026-12-21T14:23:00.000Z"
+  },
+  {
+   "id": "a-3",
+   "kind": "phan-tich",
+   "pillars": [
+    "gpmb"
+   ],
+   "title": "Đất bị thu hồi một phần, phần còn lại không có lối đi: có được thu hồi nốt?",
+   "summary": "Bài hỏi đáp về trường hợp Nhà nước thu hồi một phần thửa đất, phần còn lại vẫn đủ diện tích tách thửa nhưng không có lối đi ra đường công cộng. Đây là tình huống hay gặp khi lập phương án bồi thường dự án giao thông ở TP.HCM. Người làm hồ sơ nên ghi nhận ngay trong biên bản kiểm đếm tình trạng mất lối đi để làm căn cứ đề nghị thu hồi phần còn lại hoặc giải quyết lối đi.",
+   "keyPoints": [
+    "Phần đất còn lại đủ diện tích tách thửa nhưng mất lối đi là căn cứ để kiến nghị",
+    "Ghi nhận tình trạng lối đi trong biên bản điều tra, kiểm đếm",
+    "Căn cứ pháp lý cụ thể cần đối chiếu bài gốc và quy định thu hồi đất hiện hành"
+   ],
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/dat-bi-thu-hoi-mot-phan-phan-con-lai-khong-co-loi-di-co-duoc-thu-hoi-not-188261222070723428.chn",
+   "publishedAt": "2026-12-22T00:18:00.000Z"
   }
  ],
- "analyses": [],
  "news": [
   {
    "id": "r212",
@@ -318,5 +344,7 @@
   "afterDedupe": 426,
   "legalDeepAnalyzed": 0,
   "durationSec": 20
- }
+ },
+ "editorNote": "Tâm điểm hôm nay: không có văn bản QPPL mới của TP.HCM/trung ương thuộc 6 trụ cột trong 48h qua (đã rà; bài Luật Đất đai trên Thanh Niên chuyển sang mục phân tích vì luật 47/2026/QH16 đã có phiếu). Đáng đọc: Cục Quản lý đất đai khẳng định tách thửa là quyền của người dân và ưu tiên tái định cư tại chỗ khi thu hồi đất làm khu đô thị — áp dụng từ 01/7/2027; hệ số K 2027 của TP.HCM vẫn đang chờ ban hành.",
+ "enrichedAt": "2026-12-22T01:44:41.000Z"
 }
