@@ -1,0 +1,322 @@
+{
+ "date": "2026-12-22",
+ "generatedAt": "2026-12-22T01:32:28.271Z",
+ "publishAt": "2026-12-22T02:00:00.000Z",
+ "aiProvider": "none",
+ "kpis": {
+  "totalNewDocs": 1,
+  "xpxdHoanCong": 0,
+  "gcn": 1,
+  "tieuChuan": 0,
+  "gpmb": 0,
+  "nhaO": 0,
+  "totalNews": 30
+ },
+ "legalDocuments": [
+  {
+   "id": "doc-1",
+   "docNumber": "Luật Đất đai mới: Đơn giản, dễ thực hiện, bớt giấy tờ cho dâ",
+   "title": "Luật Đất đai mới: Đơn giản, dễ thực hiện, bớt giấy tờ cho dân",
+   "docType": "Luật",
+   "issuer": "—",
+   "issueDate": "2026-12-21",
+   "effectiveDate": null,
+   "status": "moi-ban-hanh",
+   "isHot": false,
+   "pillars": [
+    "gcn"
+   ],
+   "summary": "Đại diện Cục Quản lý đất đai (Bộ Nông nghiệp và Môi trường) phân tích, luật Đất đai năm 2026, có nhiều điểm mới như xác định tách thửa là quyền của người dân, bỏ việc nộp lại giấy tờ đã có dữ liệu...",
+   "impactBullets": [
+    "Đại diện Cục Quản lý đất đai (Bộ Nông nghiệp và Môi trường) phân tích, luật Đất đai năm 2026, có nhiều điểm mới như xác định tách thửa là qu"
+   ],
+   "relatedDocs": [],
+   "affectedSubjects": [],
+   "comparisons": [],
+   "actionItems": [],
+   "keyQuotes": [],
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/luat-dat-dai-moi-don-gian-de-thuc-hien-bot-giay-to-cho-dan-185261221155334535.htm",
+   "enriched": false
+  }
+ ],
+ "analyses": [],
+ "news": [
+  {
+   "id": "r212",
+   "category": "thoi-su",
+   "title": "Chủ xe Mercedes bị cào xước chỉ được bồi thường thêm 1,3 triệu đồng",
+   "summary": "Chủ xe Mercedes bị cào xước kháng cáo đề nghị được bồi thường hơn 460 triệu đồng nhưng tòa phúc thẩm chỉ chấp nhận mức 8,2 triệu đồng, tăng hơn 1,3 triệu đồng so với phiên sơ thẩm.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/chu-xe-mercedes-bi-cao-xuoc-chi-duoc-boi-thuong-them-13-trieu-dong-185261221111732831.htm",
+   "publishedAt": "2026-12-21T04:30:00.000Z"
+  },
+  {
+   "id": "r286",
+   "category": "kinh-te",
+   "title": "Thông báo mới từ cơ quan Thuế tới hàng triệu cá nhân, hộ kinh doanh ngừng hoạt động trước 23/10/2026",
+   "summary": "Mới đây, Cục Thuế vừa nâng cấp Website ngành Thuế lên phiên bản 2.0.8, bổ sung chức năng công khai thông tin xóa nợ cho người nộp thuế trạng thái 03, 06",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/thong-bao-moi-tu-co-quan-thue-toi-hang-trieu-ca-nhan-ho-kinh-doanh-ngung-hoat-dong-truoc-23-10-2026-188261221150748097.chn",
+   "publishedAt": "2026-12-21T08:07:00.000Z"
+  },
+  {
+   "id": "r2",
+   "category": "kinh-te",
+   "title": "Những tỷ phú kiếm nhiều tiền nhất thế giới năm 2026",
+   "summary": "Năm nay, 7 trong 10 người của danh sách đến từ Anthropic, và riêng số tiền Elon Musk có thêm đã bằng 3 tỷ phú xếp sau cộng lại.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nhung-ty-phu-kiem-nhieu-tien-nhat-the-gioi-nam-2026-5158540.html",
+   "publishedAt": "2026-12-21T17:05:00.000Z"
+  },
+  {
+   "id": "r10",
+   "category": "kinh-te",
+   "title": "Gộp cổ phiếu về HoSE có giúp VN-Index tăng điểm mạnh?",
+   "summary": "Việc chuyển cổ phiếu từ HNX sang HoSE không khiến VN-Index được cộng thêm điểm, do chỉ số sẽ điều chỉnh hệ số chia để bảo đảm tính liên tục.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/gop-co-phieu-ve-hose-co-giup-vn-index-tang-diem-manh-5158345.html",
+   "publishedAt": "2026-12-21T05:02:25.000Z"
+  },
+  {
+   "id": "r22",
+   "category": "thoi-su",
+   "title": "Xã ở Hà Nội giải tỏa 335 mộ giả",
+   "summary": "UBND xã Vật Lại tổ chức giải tỏa 335 ngôi mộ giả cùng tường bao xây dựng trái phép tại nghĩa trang thôn Phú Xuyên và thôn Phúc Xuyên.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/xa-o-ha-noi-giai-toa-335-mo-gia-5158601.html",
+   "publishedAt": "2026-12-21T11:52:42.000Z"
+  },
+  {
+   "id": "r28",
+   "category": "thoi-su",
+   "title": "Tuyển 40.000 người nghỉ 39.000, FDI Nhật muốn nới trần giờ làm thêm",
+   "summary": "Cạnh tranh nhân lực khiến doanh nghiệp Nhật Bản tuyển dụng cộng dồn 40.000 người trong năm nhưng số nghỉ tương đương nên kiến nghị xem lại giới hạn làm thêm giờ.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tuyen-40-000-nguoi-nghi-39-000-fdi-nhat-muon-noi-tran-gio-lam-them-5158408.html",
+   "publishedAt": "2026-12-21T05:01:39.000Z"
+  },
+  {
+   "id": "r34",
+   "category": "thoi-su",
+   "title": "Miền Bắc sẽ rét đậm dịp Giáng sinh",
+   "summary": "Sau hai ngày ấm lên, miền Bắc dự báo đón thêm đợt không khí lạnh gây rét đậm, rét hại trên diện rộng từ ngày 25 đến 28/12.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/mien-bac-se-ret-dam-dip-giang-sinh-5158289.html",
+   "publishedAt": "2026-12-21T02:16:24.000Z"
+  },
+  {
+   "id": "r39",
+   "category": "cong-nghe",
+   "title": "OpenAI tuyên bố giải thêm một bài toán triệu USD",
+   "summary": "OpenAI cho biết tác nhân của họ tiếp tục chinh phục giả thuyết Birch và Swinnerton-Dyer, bài toán chưa có lời giải suốt gần một thế kỷ qua.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/openai-tuyen-bo-giai-them-mot-bai-toan-trieu-usd-5158317.html",
+   "publishedAt": "2026-12-21T03:41:33.000Z"
+  },
+  {
+   "id": "r56",
+   "category": "the-gioi",
+   "title": "Giáo viên Trung Quốc gây phẫn nộ vì mắng học sinh lấy thêm cơm",
+   "summary": "3 giáo viên trung học ở miền trung Trung Quốc bị chuyển công tác sau khi mắng mỏ một học sinh vì lấy hai bát cơm, khiến em bật khóc.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/giao-vien-trung-quoc-gay-phan-no-vi-mang-hoc-sinh-lay-them-com-5158604.html",
+   "publishedAt": "2026-12-21T13:00:00.000Z"
+  },
+  {
+   "id": "r70",
+   "category": "thoi-su",
+   "title": "Tin tức sáng 22-12: Đề xuất giữ nguyên vị trí việc làm, hệ số lương của viên chức được tuyển trước 1-1-2027",
+   "summary": "Tin tức đáng chú ý: Đề xuất giữ nguyên vị trí việc làm, hệ số lương, phụ cấp của viên chức được tuyển dụng trước 1-1-2027; TP.HCM thành lập hội đồng thẩm định bảng giá đất và hệ số điều chỉnh giá đất...",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tin-tuc-sang-22-12-de-xuat-giu-nguyen-vi-tri-viec-lam-he-so-luong-cua-vien-chuc-duoc-tuyen-truoc-1-1-2027-100261221222124309.htm",
+   "publishedAt": "2026-12-21T23:03:00.000Z"
+  },
+  {
+   "id": "r85",
+   "category": "thoi-su",
+   "title": "Siêu dự án lấn biển Đa Phước sau khi được ‘cởi trói’ tăng thêm hơn 10ha",
+   "summary": "Dự án khu đô thị quốc tế Đa Phước (Đà Nẵng) được điều chỉnh, tăng diện tích hơn 10ha.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/sieu-du-an-lan-bien-da-phuoc-sau-khi-duoc-coi-troi-tang-them-hon-10ha-100261221174901667.htm",
+   "publishedAt": "2026-12-21T11:53:00.000Z"
+  },
+  {
+   "id": "r125",
+   "category": "kinh-te",
+   "title": "Du khách ngày càng thích đi những nơi ít người biết đến",
+   "summary": "Thay vì đổ dồn về những địa danh nổi tiếng, ngày càng nhiều du khách tìm đến các vùng đất ít người biết đến, đi du lịch trái mùa để tránh đông đúc, tiết kiệm chi phí và có thêm trải nghiệm mới.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/du-khach-ngay-cang-thich-di-nhung-noi-it-nguoi-biet-den-100261221154408837.htm",
+   "publishedAt": "2026-12-21T09:11:00.000Z"
+  },
+  {
+   "id": "r129",
+   "category": "kinh-te",
+   "title": "31-12: Hạn chót liên kết 10 nhóm tài khoản với VNeID, riêng ngân hàng thêm 6 tháng",
+   "summary": "Các tài khoản giao dịch điện tử thuộc nhiều lĩnh vực như mạng xã hội, khám chữa bệnh, chứng khoán, bán hàng online... phải liên kết, xác thực với tài khoản định danh điện tử (VNeID).",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/31-12-han-chot-lien-ket-10-nhom-tai-khoan-voi-vneid-rieng-ngan-hang-them-6-thang-100261221152822193.htm",
+   "publishedAt": "2026-12-21T08:36:00.000Z"
+  },
+  {
+   "id": "r130",
+   "category": "kinh-te",
+   "title": "Vietjet khai trương hai đường bay quốc tế từ Đà Nẵng đến Osaka và Jakarta",
+   "summary": "Vietjet khai trương hai đường bay quốc tế kết nối Đà Nẵng với Osaka (Nhật Bản) và Jakarta (Indonesia), mở rộng kết nối hàng không quốc tế từ miền Trung, thêm lựa chọn đi lại cho hành khách và thúc đẩy giao lưu du lịch, t",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/vietjet-khai-truong-hai-duong-bay-quoc-te-tu-da-nang-den-osaka-va-jakarta-100261221144743064.htm",
+   "publishedAt": "2026-12-21T08:00:00.000Z"
+  },
+  {
+   "id": "r147",
+   "category": "the-gioi",
+   "title": "Ukraine tuyên bố giành lại quyền kiểm soát thêm 100 km² ở Donetsk và Lugansk",
+   "summary": "Ukraine tuyên bố chiến dịch phản công Vivaldi đã giúp giành lại quyền kiểm soát tổng cộng khoảng 400 km² lãnh thổ, trong đó có 100 km2 tại 2 vùng Donetsk và Lugansk ở giai đoạn cuối của chiến dịch này.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/ukraine-tuyen-bo-gianh-lai-quyen-kiem-soat-them-100-km-o-donetsk-va-lugansk-100261221204909098.htm",
+   "publishedAt": "2026-12-21T14:57:00.000Z"
+  },
+  {
+   "id": "r151",
+   "category": "the-gioi",
+   "title": "Trước thềm Giáng sinh, NASA ‘bắt gặp’ tuần lộc, thiên thần tuyết và cây thông Noel ngoài vũ trụ",
+   "summary": "Những đám mây khí và bụi cách Trái Đất hàng nghìn năm ánh sáng hiện lên với hình dáng tựa như tuần lộc, cây thông Noel và thiên thần tuyết.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/truoc-them-giang-sinh-nasa-bat-gap-tuan-loc-thien-than-tuyet-va-cay-thong-noel-ngoai-vu-tru-10026122119120512.htm",
+   "publishedAt": "2026-12-21T12:20:00.000Z"
+  },
+  {
+   "id": "r156",
+   "category": "the-gioi",
+   "title": "Ukraine sắp nhận thêm 10,5 tỉ USD từ EU, đón hệ thống phòng không mới từ Đức",
+   "summary": "Ukraine liên tiếp nhận được những tín hiệu tích cực từ các đối tác châu Âu.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/ukraine-sap-nhan-them-105-ti-usd-tu-eu-don-he-thong-phong-khong-moi-tu-duc-100261221130319672.htm",
+   "publishedAt": "2026-12-21T10:29:00.000Z"
+  },
+  {
+   "id": "r300",
+   "category": "bat-dong-san",
+   "title": "Đất bị thu hồi một phần, phần còn lại không có lối đi: Có được thu hồi nốt?",
+   "summary": "Sau khi Nhà nước thu hồi một phần đất rừng sản xuất để thực hiện dự án, gia đình vẫn còn diện tích đất đủ lớn theo quy định tách thửa của địa phương nhưng lại không có lối đi kết nối với đường giao thông công cộng.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/dat-bi-thu-hoi-mot-phan-phan-con-lai-khong-co-loi-di-co-duoc-thu-hoi-not-188261222070723428.chn",
+   "publishedAt": "2026-12-22T00:18:00.000Z"
+  },
+  {
+   "id": "r306",
+   "category": "bat-dong-san",
+   "title": "Thành phố giàu nhất miền Bắc sắp có thêm khu đô thị gần 40ha do liên danh Flamingo làm chủ đầu tư, nằm sát đại dự án 4,2 tỷ USD của BRG và khu đô thị 385ha của tỷ phú Phạm Nhật Vượng",
+   "summary": "Một khu đô thị rộng 38,45ha tại Đông Anh (Hà Nội) có tổng vốn đầu tư hơn 5.300 tỷ đồng, với các căn biệt thự được thiết kế khu nuôi chim kết nối với phòng khách, vườn rau, bể bơi và khu onsen trên mái.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/thanh-pho-giau-nhat-mien-bac-sap-co-them-khu-do-thi-gan-40ha-do-lien-danh-flamingo-lam-chu-dau-tu-nam-sat-dai-du-an-42-ty-usd-cua-brg-va-khu-do-thi-385ha-cua-ty-phu-pham-nhat-vuong-188261221233104031.chn",
+   "publishedAt": "2026-12-21T17:02:00.000Z"
+  },
+  {
+   "id": "r307",
+   "category": "bat-dong-san",
+   "title": "Tỉnh vừa được Sun Group khởi công khu đô thị gần 6.700 tỷ đồng, sắp có thêm khu đô thị sinh thái, du lịch nghỉ dưỡng rộng hơn 1.700ha, quy mô dân số khoảng 20.000 người",
+   "summary": "Quảng Ngãi vừa công bố quy hoạch phân khu MB1 rộng hơn 1.700ha thuộc Khu du lịch Măng Đen, định hướng phát triển đô thị sinh thái, du lịch nghỉ dưỡng, chăm sóc sức khỏe và thể thao.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/tinh-vua-duoc-sun-group-khoi-cong-khu-do-thi-gan-6700-ty-dong-sap-co-them-khu-do-thi-sinh-thai-du-lich-nghi-duong-rong-hon-1700ha-quy-mo-dan-so-khoang-20000-nguoi-18826122123302146.chn",
+   "publishedAt": "2026-12-21T17:02:00.000Z"
+  },
+  {
+   "id": "r308",
+   "category": "bat-dong-san",
+   "title": "Cục Quản lý đất đai: Ưu tiên tái định cư tại chỗ khi thu hồi đất xây khu đô thị",
+   "summary": "Đại diện Cục Quản lý đất đai cho biết, theo Luật Đất đai 2026, khi thu hồi đất để làm dự án khu đô thị hoặc khu dân cư nông thôn, người dân được ưu tiên tái định cư tại chỗ.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/cuc-quan-ly-dat-dai-uu-tien-tai-dinh-cu-tai-cho-khi-thu-hoi-dat-xay-khu-do-thi-188261221212401333.chn",
+   "publishedAt": "2026-12-21T14:23:00.000Z"
+  },
+  {
+   "id": "r311",
+   "category": "bat-dong-san",
+   "title": "Bịa tin gần 5.000 nhân viên Vingroup nghỉ việc, Hiền Nguyễn thua kiện và phải bồi thường 10.000 USD",
+   "summary": "Tòa án bang California, hạt Los Angeles (Mỹ) vừa tuyên Vingroup và VinFast thắng tuyệt đối trong vụ kiện chủ tài khoản Facebook Hiền Nguyễn phỉ báng và cạnh tranh không lành mạnh.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/bia-tin-gan-5000-nhan-vien-vingroup-nghi-viec-hien-nguyen-thua-kien-va-phai-boi-thuong-10000-usd-188261221181258232.chn",
+   "publishedAt": "2026-12-21T13:53:00.000Z"
+  },
+  {
+   "id": "r313",
+   "category": "bat-dong-san",
+   "title": "Hà Nội định hướng mặt cắt các trục Phạm Hùng, Cầu Giấy, Nguyễn Trãi lên đến 68 m",
+   "summary": "Theo Thuyết minh tóm tắt Quy hoạch phân khu đô thị B2, tỷ lệ 1/2.000, Hà Nội định hướng tăng thêm 17,55 ha đất giao thông, đồng thời xác định mặt cắt cho nhiều trục đường quan trọng phía Tây thành phố. Trong đó, đường Ph",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/ha-noi-dinh-huong-mat-cat-cac-truc-pham-hung-cau-giay-nguyen-trai-len-den-68-m-188261221182004934.chn",
+   "publishedAt": "2026-12-21T12:19:00.000Z"
+  },
+  {
+   "id": "r35",
+   "category": "cong-nghe",
+   "title": "SpaceX thu hồi thành công tầng đẩy Starship, chờ cú bắt kép lịch sử",
+   "summary": "Lần đầu tiên sau gần hai năm, SpaceX thu hồi tầng đẩy của tên lửa Starship trong chuyến bay 16 cất cánh từ cơ sở Starbase, Texas rạng sáng nay theo giờ Hà Nội.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/spacex-thu-hoi-thanh-cong-tang-day-starship-cho-cu-bat-kep-lich-su-5158671.html",
+   "publishedAt": "2026-12-22T00:19:03.000Z"
+  },
+  {
+   "id": "r36",
+   "category": "cong-nghe",
+   "title": "Jensen Huang gửi nhân viên: 'Tôi đã khiến các bạn thất vọng'",
+   "summary": "Trong thư gửi nhân viên nhân dịp Giáng sinh, CEO Nvidia Jensen Huang bày tỏ sự hối tiếc về những gì đã xảy ra và nói sẽ nỗ lực không ngừng để lấy lại niềm tin.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/jensen-huang-gui-nhan-vien-toi-da-khien-cac-ban-that-vong-5158666.html",
+   "publishedAt": "2026-12-21T23:05:44.000Z"
+  },
+  {
+   "id": "r37",
+   "category": "cong-nghe",
+   "title": "Vì sao giấc mơ ôtô bay chưa thành hiện thực?",
+   "summary": "Dù công nghệ xe bay có nhiều bước tiến lớn, các nhà phát triển vẫn đang loay hoay giải quyết những nút thắt nan giải ngoài phạm vi kỹ thuật nhằm đưa phương tiện vào hoạt động thương mại.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/vi-sao-giac-mo-oto-bay-chua-thanh-hien-thuc-5158567.html",
+   "publishedAt": "2026-12-21T17:00:00.000Z"
+  },
+  {
+   "id": "r38",
+   "category": "cong-nghe",
+   "title": "Internet năm 2026 - 'vàng thau lẫn lộn'",
+   "summary": "Nội dung do AI tạo xuất hiện tràn lan trên Internet năm 2026, khiến con người ngày càng khó phân biệt thật giả và gặp khủng hoảng niềm tin.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/internet-nam-2026-vang-thau-lan-lon-5158253.html",
+   "publishedAt": "2026-12-21T17:00:00.000Z"
+  },
+  {
+   "id": "r40",
+   "category": "cong-nghe",
+   "title": "Các CEO công nghệ mặc gì mùa đông năm nay?",
+   "summary": "Tháng 12, các CEO công nghệ diện những món đồ thời trang ấm áp theo phong cách riêng, với mức giá từ vài trăm đến hàng nghìn USD.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/cac-ceo-cong-nghe-mac-gi-mua-dong-nam-nay-5158402.html",
+   "publishedAt": "2026-12-21T03:34:00.000Z"
+  },
+  {
+   "id": "r49",
+   "category": "the-gioi",
+   "title": "Nghị sĩ Cộng hòa từ chức sớm để 'đỡ tốn tiền thuế của dân'",
+   "summary": "Hạ nghị sĩ Lauren Boebert từ chức ngay trước thời điểm mãn nhiệm để chuyển sang lĩnh vực tư nhân vì \"muốn tiết kiệm tiền thuế của người dân\".",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nghi-si-cong-hoa-tu-chuc-som-de-do-ton-tien-thue-cua-dan-5158675.html",
+   "publishedAt": "2026-12-22T00:40:02.000Z"
+  },
+  {
+   "id": "r50",
+   "category": "the-gioi",
+   "title": "Ông Kim Jong-un tuyên bố tăng cường thế trận hạt nhân Triều Tiên",
+   "summary": "Lãnh đạo Triều Tiên Kim Jong-un cho biết nước này đã thông qua các biện pháp mới nhằm tăng cường thế trận hạt nhân và cam kết mở rộng lực lượng hạt nhân.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ong-kim-jong-un-tuyen-bo-tang-cuong-the-tran-hat-nhan-trieu-tien-5158669.html",
+   "publishedAt": "2026-12-22T00:05:42.000Z"
+  }
+ ],
+ "stats": {
+  "rawCollected": 505,
+  "afterDedupe": 426,
+  "legalDeepAnalyzed": 0,
+  "durationSec": 20
+ }
+}
