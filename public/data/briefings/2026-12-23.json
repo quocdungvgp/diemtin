@@ -2,7 +2,7 @@
  "date": "2026-12-23",
  "generatedAt": "2026-12-23T01:32:40.857Z",
  "publishAt": "2026-12-23T02:00:00.000Z",
- "aiProvider": "none",
+ "aiProvider": "claude-task",
  "kpis": {
   "totalNewDocs": 0,
   "xpxdHoanCong": 0,
@@ -16,16 +16,61 @@
  "analyses": [
   {
    "id": "an-1",
+   "kind": "tin-nong",
+   "pillars": [
+    "gpmb"
+   ],
+   "title": "Metro số 2: phường Thạnh Mỹ Tây công khai giá đất bồi thường dự kiến, cao nhất gần 281 triệu/m²",
+   "summary": "UBND phường Thạnh Mỹ Tây niêm yết (thông báo ngày 15/12, lấy ý kiến 10 ngày từ ngày ký) giá đất ở dự kiến tính bồi thường cho dự án đường sắt đô thị số 2 Thủ Dầu Một – TP.HCM, từ gần 16 triệu đến gần 281 triệu đồng/m² tùy tuyến, vị trí. Có 163 trường hợp bị ảnh hưởng, tổng diện tích thu hồi gần 6.300 m². Ngày 22/12 phường ra thông báo bổ sung đơn giá các vị trí khác và phân bổ quyền sử dụng đất theo tầng. Bài báo không nêu số hiệu văn bản – cần đối chiếu thông báo niêm yết tại phường.",
+   "keyPoints": [
+    "163 trường hợp: 41 giải tỏa toàn phần, 122 một phần (38 trường hợp còn lại dưới 36 m²)",
+    "Ba mức cao nhất đều trên Xô Viết Nghệ Tĩnh: gần 281, hơn 273 (đoạn cầu Thị Nghè – vòng xoay Hàng Xanh) và hơn 211 triệu/m² (Hàng Xanh – Đài Liệt sĩ)",
+    "Thông báo bổ sung 22/12: đơn giá vị trí khác và phân bổ quyền sử dụng đất theo tầng – cần cập nhật bảng tính bồi thường",
+    "Phường đề xuất (công văn 11/12) bố trí tái định cư tại nhà ở xã hội số 4 Phan Chu Trinh",
+    "Phần còn lại dưới 36 m²: rà điều kiện xây dựng/thu hồi phần còn lại khi lập phương án"
+   ],
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/phuong-thanh-my-tay-du-kien-boi-thuong-cao-nhat-gan-281-trieu-m-lam-metro-so-2-tphcm-185261223000821196.htm",
+   "publishedAt": "2026-12-23T01:10:00.000Z"
+  },
+  {
+   "id": "an-2",
    "kind": "chi-dao",
    "pillars": [
     "gpmb"
    ],
-   "title": "Dự án gần 24.000 tỷ đồng của tỷ phú Phạm Nhật Vượng tại tỉnh có điểm cực Tây của Tổ quốc nhận chỉ đạo",
-   "summary": "Lãnh đạo tỉnh Điện Biên yêu cầu các đơn vị chú trọng đẩy nhanh tiến độ hoàn thiện thủ tục đầu tư, bồi thường, giải phóng mặt bằng, bố trí tái định cư và tổ chức thi công.",
-   "keyPoints": [],
-   "sourceName": "CafeF",
-   "sourceUrl": "https://cafef.vn/du-an-gan-24000-ty-dong-cua-ty-phu-pham-nhat-vuong-tai-tinh-co-diem-cuc-tay-cua-to-quoc-nhan-chi-dao-188261222164852991.chn",
-   "publishedAt": "2026-12-22T09:50:00.000Z"
+   "title": "Phường Chánh Hưng chốt giá đất bồi thường dự án chỉnh trang rạch Ông Lớn: 81,7–177 triệu/m²",
+   "summary": "Chủ tịch UBND phường Chánh Hưng đã ký quyết định phê duyệt giá đất ở đô thị tính bồi thường dự án chỉnh trang rạch Ông Lớn, từ hơn 81,7 đến gần 177 triệu đồng/m² (bài báo không nêu số hiệu, ngày quyết định – cần đối chiếu). Dự án dài khoảng 1,3 km, thu hồi khoảng 4,5 ha, ảnh hưởng khoảng 613 trường hợp; tổng vốn hơn 4.300 tỉ đồng, trong đó bồi thường gần 3.900 tỉ. Thời hạn hoàn thành bồi thường dự kiến 12 tháng từ khi phương án được duyệt.",
+   "keyPoints": [
+    "Cao nhất gần 177 triệu/m²: vị trí 1 có thêm mặt hẻm, đường Tạ Quang Bửu (nay Dương Bá Trạc nhánh 1)",
+    "613 trường hợp: 541 giải tỏa toàn bộ, 72 giải tỏa một phần",
+    "Chủ đầu tư: Ban QLDA đầu tư xây dựng hạ tầng đô thị TP.HCM, giai đoạn 2026–2030",
+    "Tái định cư dự kiến tại chung cư 481 Bến Ba Đình và quỹ nhà khác do UBND TP phân bổ",
+    "Thẩm quyền phê duyệt giá đất cụ thể đã ở cấp phường – mẫu tham chiếu cho các dự án GPMB khác"
+   ],
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/tphcm-chot-gia-boi-thuong-rach-ong-lon-cao-nhat-gan-177-trieu-dong-m-185261222103840875.htm",
+   "publishedAt": "2026-12-22T03:38:00.000Z"
+  },
+  {
+   "id": "an-3",
+   "kind": "phan-tich",
+   "pillars": [
+    "tieu-chuan",
+    "hoan-cong"
+   ],
+   "title": "Hậu kiểm PCCC: vướng mục 3.5.10 QCVN 06:2022/BXD về vật liệu hoàn thiện",
+   "summary": "Tọa đàm do Báo Lao Động tổ chức ngày 22/12 tại TP.HCM nêu vướng mắc khi chủ đầu tư tự nghiệm thu PCCC (từ 01/7/2026) và cơ quan công an hậu kiểm: cách áp dụng mục 3.5.10 QCVN 06:2022/BXD về vật liệu hoàn thiện tường, trần, sàn chưa thống nhất. Vật liệu không đạt khi hậu kiểm có thể phải tháo dỡ, gây thiệt hại lớn và chậm đưa công trình vào sử dụng. PC07 Công an TP.HCM nhấn mạnh chủ đầu tư chịu trách nhiệm cao nhất. Chưa có văn bản hướng dẫn mới.",
+   "keyPoints": [
+    "Chưa rõ tỷ lệ 20% diện tích trần và tường được miễn/giảm tính chung hay riêng",
+    "Chưa rõ tiêu chí 'phân bố rời rạc' (khoảng cách, kích thước tối thiểu mảng vật liệu)",
+    "Cùng vật liệu nhưng yêu cầu khác nhau theo vị trí (hành lang thoát nạn, phòng, loại công trình)",
+    "SACA kiến nghị hướng dẫn thống nhất mục 3.5.10, danh mục vật liệu có đặc tính cháy xác định, công nhận kết quả thử nghiệm tương đương",
+    "Người làm hồ sơ hoàn công nên lưu đủ chứng nhận thử nghiệm cháy của vật liệu hoàn thiện"
+   ],
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/hau-kiem-phong-chay-chua-chay-doanh-nghiep-lo-mat-tien-ti-neu-chon-sai-vat-lieu-185261222175106834.htm",
+   "publishedAt": "2026-12-22T11:59:00.000Z"
   }
  ],
  "news": [
@@ -305,5 +350,7 @@
   "afterDedupe": 438,
   "legalDeepAnalyzed": 0,
   "durationSec": 16
- }
+ },
+ "editorNote": "Tâm điểm hôm nay: không có văn bản QPPL mới của TP.HCM/trung ương thuộc 6 trụ cột trong 48h qua (đã rà). Nóng nhất với người làm GPMB: phường Thạnh Mỹ Tây công khai giá đất bồi thường dự kiến metro số 2 (cao nhất gần 281 triệu/m², 163 trường hợp, có thông báo bổ sung 22/12 về phân bổ quyền sử dụng đất theo tầng) và phường Chánh Hưng chốt giá rạch Ông Lớn 81,7–177 triệu/m²; hệ số điều chỉnh giá đất 2027 vẫn chờ ban hành.",
+ "enrichedAt": "2026-12-23T01:45:42Z"
 }
