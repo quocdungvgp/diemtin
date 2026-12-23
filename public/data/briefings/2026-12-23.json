@@ -1,0 +1,309 @@
+{
+ "date": "2026-12-23",
+ "generatedAt": "2026-12-23T01:32:40.857Z",
+ "publishAt": "2026-12-23T02:00:00.000Z",
+ "aiProvider": "none",
+ "kpis": {
+  "totalNewDocs": 0,
+  "xpxdHoanCong": 0,
+  "gcn": 0,
+  "tieuChuan": 0,
+  "gpmb": 0,
+  "nhaO": 0,
+  "totalNews": 30
+ },
+ "legalDocuments": [],
+ "analyses": [
+  {
+   "id": "an-1",
+   "kind": "chi-dao",
+   "pillars": [
+    "gpmb"
+   ],
+   "title": "Dự án gần 24.000 tỷ đồng của tỷ phú Phạm Nhật Vượng tại tỉnh có điểm cực Tây của Tổ quốc nhận chỉ đạo",
+   "summary": "Lãnh đạo tỉnh Điện Biên yêu cầu các đơn vị chú trọng đẩy nhanh tiến độ hoàn thiện thủ tục đầu tư, bồi thường, giải phóng mặt bằng, bố trí tái định cư và tổ chức thi công.",
+   "keyPoints": [],
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/du-an-gan-24000-ty-dong-cua-ty-phu-pham-nhat-vuong-tai-tinh-co-diem-cuc-tay-cua-to-quoc-nhan-chi-dao-188261222164852991.chn",
+   "publishedAt": "2026-12-22T09:50:00.000Z"
+  }
+ ],
+ "news": [
+  {
+   "id": "r208",
+   "category": "thoi-su",
+   "title": "Thu hồi đất tại Khánh Hòa: Ai không đủ điều kiện bồi thường vẫn được hỗ trợ?",
+   "summary": "Quy định mới về thu hồi đất tại Khánh Hòa nêu rõ nhiều trường hợp không đủ điều kiện bồi thường vẫn được hỗ trợ, từ đất nông nghiệp, phi nông nghiệp đến cây trồng.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/thu-hoi-dat-tai-khanh-hoa-ai-khong-du-dieu-kien-boi-thuong-van-duoc-ho-tro-185261222152210516.htm",
+   "publishedAt": "2026-12-22T09:08:00.000Z"
+  },
+  {
+   "id": "r340",
+   "category": "bat-dong-san",
+   "title": "Chuyển đất nông nghiệp sang đất ở: Trường hợp nào được tính 30% chênh lệch tiền sử dụng đất?",
+   "summary": "Trường hợp đất đã tách thửa, được cấp Giấy chứng nhận quyền sử dụng đất riêng từ năm 2017, khi chuyển mục đích sử dụng đất nông nghiệp sang đất ở có được áp dụng mức thu 30% chênh lệch tiền sử dụng đất trong hạn mức? Bộ ",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/chuyen-dat-nong-nghiep-sang-dat-o-truong-hop-nao-duoc-tinh-30-chenh-lech-tien-su-dung-dat-188261217070318339.chn",
+   "publishedAt": "2026-12-22T04:07:00.000Z"
+  },
+  {
+   "id": "r348",
+   "category": "bat-dong-san",
+   "title": "Nhận đất ở thay tiền bồi thường đất nông nghiệp, có được hỗ trợ chuyển đổi nghề?",
+   "summary": "Gia đình ông Hoàng Văn Vỹ (Nghệ An) có 3 thửa đất nông nghiệp (LUC) với tổng diện tích thu hồi là 3.175,1 m2, tỷ lệ thu hồi là 85,5984%.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/nhan-dat-o-thay-tien-boi-thuong-dat-nong-nghiep-co-duoc-ho-tro-chuyen-doi-nghe-188261222083822749.chn",
+   "publishedAt": "2026-12-22T02:04:00.000Z"
+  },
+  {
+   "id": "r16",
+   "category": "thoi-su",
+   "title": "GS Nguyễn Đình Cử: Muốn tăng mức sinh cần giảm áp lực nuôi con",
+   "summary": "Theo nguyên Viện trưởng Viện Dân số và các vấn đề xã hội, chính sách khuyến sinh cần đủ mạnh, lâu dài, giúp người trẻ giảm gánh nặng tài chính và có thêm thời gian chăm sóc con.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/gs-nguyen-dinh-cu-muon-tang-muc-sinh-can-giam-ap-luc-nuoi-con-5158175.html",
+   "publishedAt": "2026-12-22T23:00:00.000Z"
+  },
+  {
+   "id": "r34",
+   "category": "bat-dong-san",
+   "title": "Giá bồi thường đất rạch Ông Lớn cao nhất gần 177 triệu đồng mỗi m2",
+   "summary": "Giá đất ở dùng để tính bồi thường dự án chỉnh trang rạch Ông Lớn dao động 81,7-177 triệu đồng mỗi m2, tùy tuyến đường và vị trí thửa đất.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/gia-boi-thuong-dat-rach-ong-lon-cao-nhat-gan-177-trieu-dong-moi-m2-5159019.html",
+   "publishedAt": "2026-12-22T10:34:34.000Z"
+  },
+  {
+   "id": "r97",
+   "category": "thoi-su",
+   "title": "Thứ trưởng Bộ Y tế Đào Xuân Cơ: Nâng chất lượng y tế cơ sở để giải quyết quá tải",
+   "summary": "Thứ trưởng Bộ Y tế Đào Xuân Cơ cho rằng dù tăng bao nhiêu giường bệnh, triển khai thêm bao nhiêu kỹ thuật, bệnh viện tuyến cuối cũng khó giải quyết tình trạng quá tải nếu năng lực chăm sóc, phát hiện sớm và điều trị tại ",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/thu-truong-bo-y-te-dao-xuan-co-nang-chat-luong-y-te-co-so-de-giai-quyet-qua-tai-100261222112330827.htm",
+   "publishedAt": "2026-12-22T06:00:00.000Z"
+  },
+  {
+   "id": "r99",
+   "category": "thoi-su",
+   "title": "Chủ động dừng đèn xanh trước vài giây khi giao lộ ùn tắc, có bị phạt?",
+   "summary": "Thấy phía trước giao lộ đang ùn ứ, dù đèn xanh còn vài giây, người lái xe có thể chủ động giảm tốc độ, dừng trước vạch chờ để tránh gây ùn tắc thêm. Cảnh sát giao thông khẳng định không xử phạt hành vi này nếu người dân ",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/chu-dong-dung-den-xanh-truoc-vai-giay-khi-giao-lo-un-tac-co-bi-phat-10026122211171951.htm",
+   "publishedAt": "2026-12-22T05:45:00.000Z"
+  },
+  {
+   "id": "r146",
+   "category": "kinh-te",
+   "title": "Ông già Noel tất bật 'chạy show' giao quà mùa Giáng sinh",
+   "summary": "Dịch vụ ông già Noel giao quà tận nhà bước vào mùa cao điểm, mở ra cơ hội kinh doanh và tạo thêm thu nhập cho lao động thời vụ dịp Giáng sinh.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/ong-gia-noel-tat-bat-chay-show-giao-qua-mua-giang-sinh-100261222103144607.htm",
+   "publishedAt": "2026-12-22T08:45:00.000Z"
+  },
+  {
+   "id": "r182",
+   "category": "thoi-su",
+   "title": "Phường Thạnh Mỹ Tây dự kiến bồi thường cao nhất gần 281 triệu/m² làm metro số 2 TP.HCM",
+   "summary": "Giá đất bồi thường làm metro số 2 (thành phố Thủ Dầu Một - TP.HCM) tại phường Thạnh Mỹ Tây, dự kiến cao nhất gần 281 triệu đồng/m². Có 163 trường hợp bị ảnh hưởng.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/phuong-thanh-my-tay-du-kien-boi-thuong-cao-nhat-gan-281-trieu-m-lam-metro-so-2-tphcm-185261223000821196.htm",
+   "publishedAt": "2026-12-23T01:10:00.000Z"
+  },
+  {
+   "id": "r196",
+   "category": "thoi-su",
+   "title": "Hậu kiểm phòng cháy chữa cháy: Doanh nghiệp lo mất tiền tỉ nếu chọn sai vật liệu",
+   "summary": "Doanh nghiệp lo phải tháo dỡ vật liệu hoàn thiện, thiệt hại tiền tỉ nếu không thống nhất cách áp dụng quy chuẩn an toàn khi hậu kiểm phòng cháy chữa cháy.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/hau-kiem-phong-chay-chua-chay-doanh-nghiep-lo-mat-tien-ti-neu-chon-sai-vat-lieu-185261222175106834.htm",
+   "publishedAt": "2026-12-22T11:59:00.000Z"
+  },
+  {
+   "id": "r241",
+   "category": "kinh-te",
+   "title": "Công nhân sân bay Phú Quốc nhận 'thưởng nóng' sau mỗi ca tối",
+   "summary": "Nhiều hạng mục bên trong nhà ga T2, Cảng hàng không quốc tế Phú Quốc sắp hoàn thiện. Hàng nghìn công nhân, kỹ sư được huy động tăng ca, nhận thêm khoản hỗ trợ 200.000 đồng bằng tiền mặt ngay sau mỗi ca tối.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/cong-nhan-san-bay-phu-quoc-nhan-thuong-nong-sau-moi-ca-toi-185261222131738149.htm",
+   "publishedAt": "2026-12-22T07:00:00.000Z"
+  },
+  {
+   "id": "r270",
+   "category": "kinh-te",
+   "title": "Lưu ý những chính sách thuế thay đổi từ năm 2027",
+   "summary": "Từ ngày 1/1/2027, nhiều chính sách thuế mới có hiệu lực, trong khi một số ưu đãi thuế kết thúc vào ngày 31/12/2026. Đáng chú ý, doanh nghiệp, hộ kinh doanh được hưởng thêm chính sách giảm thuế, thay đổi phương pháp tính ",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/luu-y-nhung-chinh-sach-thue-thay-doi-tu-nam-2027-188261223073054724.chn",
+   "publishedAt": "2026-12-23T00:51:00.000Z"
+  },
+  {
+   "id": "r271",
+   "category": "kinh-te",
+   "title": "Từ ngày 1/1/2027, miễn thuế 3 năm cho doanh nghiệp nhỏ và vừa: Điều kiện thế nào?",
+   "summary": "Từ ngày 1/1/2027, doanh nghiệp nhỏ và vừa được miễn thuế thu nhập doanh nghiệp (TNDN) trong 3 năm kể từ ngày được cấp Giấy chứng nhận đăng ký doanh nghiệp lần đầu theo quy định bổ sung tại Điều 4 Luật thuế TNDN sửa đổi.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/tu-ngay-1-1-2027-mien-thue-3-nam-cho-doanh-nghiep-nho-va-vua-dieu-kien-the-nao-1882612220731325.chn",
+   "publishedAt": "2026-12-23T00:31:00.000Z"
+  },
+  {
+   "id": "r282",
+   "category": "kinh-te",
+   "title": "Quy định về bảng giá đất, hệ số điều chỉnh giá đất",
+   "summary": "Quy định mới về Bảng giá đất, hệ số điều chỉnh giá đất tại Luật Đất đai số 47/2026/QH16.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/quy-dinh-ve-bang-gia-dat-he-so-dieu-chinh-gia-dat-18826122215231485.chn",
+   "publishedAt": "2026-12-22T09:22:00.000Z"
+  },
+  {
+   "id": "r286",
+   "category": "kinh-te",
+   "title": "Quy định mới về cấp sổ đỏ (Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất)",
+   "summary": "(Chinhphu.vn) - Quy định mới về cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất (cấp sổ đỏ) đối với hộ gia đình, cá nhân, cộng đồng dân cư, người gốc Việt Nam định cư ở nước ngoài, tổ chức...",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/quy-dinh-moi-ve-cap-so-do-giay-chung-nhan-quyen-su-dung-dat-quyen-so-huu-tai-san-gan-lien-voi-dat-188261222151913885.chn",
+   "publishedAt": "2026-12-22T08:18:00.000Z"
+  },
+  {
+   "id": "r308",
+   "category": "bat-dong-san",
+   "title": "Ít người biết cây cầu hơn 13.600 tỷ đồng tại Hà Nội được xây bằng công nghệ hiện đại: Hàng loạt cọc thép khổng lồ cắm sâu 38m dưới lòng sông, dựng 5 trụ tháp cao tương đương toà nhà 37 tầng",
+   "summary": "Được xây dựng bằng công nghệ vòng vây cọc ống thép lần đầu áp dụng tại Việt Nam, với những cọc thép đường kính 1,2m, dài khoảng 38m. Công trình còn có kết cấu cầu dây văng 5 nhịp, 5 trụ tháp hình chữ A cao 111m và hệ thố",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/it-nguoi-biet-cay-cau-hon-13600-ty-dong-tai-ha-noi-duoc-xay-bang-cong-nghe-hien-dai-hang-loat-coc-thep-khong-lo-cam-sau-38m-duoi-long-song-dung-5-tru-thap-cao-tuong-duong-toa-nha-37-tang-188261222223727222.chn",
+   "publishedAt": "2026-12-22T17:02:00.000Z"
+  },
+  {
+   "id": "r318",
+   "category": "bat-dong-san",
+   "title": "Đại đô thị hơn 9.100ha của tỷ phú Phạm Nhật Vượng, có sân vận động 135.000 chỗ ngồi lớn nhất hành tinh vừa đón bước tiến mới: Được giao thêm 2.856ha đất",
+   "summary": "UBND TP Hà Nội vừa quyết định giao và cho thuê tổng cộng hơn 2.856ha đất đợt 2 cho liên danh 4 doanh nghiệp thực hiện Khu đô thị Trung tâm thể thao Quốc tế - Vinhomes Global Centre.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/dai-do-thi-hon-9100ha-cua-ty-phu-pham-nhat-vuong-co-san-van-dong-135000-cho-ngoi-lon-nhat-hanh-tinh-vua-don-buoc-tien-moi-duoc-giao-them-2856ha-dat-188261222163718455.chn",
+   "publishedAt": "2026-12-22T09:37:00.000Z"
+  },
+  {
+   "id": "r324",
+   "category": "bat-dong-san",
+   "title": "Các trường hợp không được cấp Sổ đỏ; thu hồi, hủy Sổ đỏ đã cấp",
+   "summary": "Quy định về các trường hợp không được cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất (cấp sổ đỏ) tại Luật Đất đai số 47/2026/QH16.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/cac-truong-hop-khong-duoc-cap-so-do-thu-hoi-huy-so-do-da-cap-188261222145440403.chn",
+   "publishedAt": "2026-12-22T07:54:00.000Z"
+  },
+  {
+   "id": "r40",
+   "category": "the-gioi",
+   "title": "Nga tập kích Kiev bằng loạt tên lửa đạn đạo",
+   "summary": "Giới chức Ukraine cho biết Nga tập kích Kiev bằng tên lửa đạn đạo, khiến một người thiệt mạng, đánh trúng các cơ sở hạ tầng và nhà ở.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nga-tap-kich-kiev-bang-loat-ten-lua-dan-dao-5159092.html",
+   "publishedAt": "2026-12-23T00:46:08.000Z"
+  },
+  {
+   "id": "r41",
+   "category": "the-gioi",
+   "title": "Thành phố lớn thứ 7 Ukraine nguy cơ bị Nga cắt đôi",
+   "summary": "Thành phố Zaporizhzhia có thể phải hoạt động như hai khu vực riêng biệt, sau khi Nga tập kích loạt cầu nối hai bờ sông Dnieper, theo quan chức Ukraine.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/thanh-pho-lon-thu-7-ukraine-nguy-co-bi-nga-cat-doi-5158969.html",
+   "publishedAt": "2026-12-23T00:45:17.000Z"
+  },
+  {
+   "id": "r42",
+   "category": "the-gioi",
+   "title": "Triều Tiên cảnh báo đưa Nhật Bản vào tầm ngắm",
+   "summary": "Triều Tiên chỉ trích chiến lược an ninh mới của Nhật Bản, cảnh báo động thái tăng cường quân sự \"liều lĩnh\" này có thể khiến Tokyo thành mục tiêu bị tấn công.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/trieu-tien-canh-bao-dua-nhat-ban-vao-tam-ngam-5159088.html",
+   "publishedAt": "2026-12-23T00:36:12.000Z"
+  },
+  {
+   "id": "r43",
+   "category": "the-gioi",
+   "title": "Cục diện chiến sự Nga - Ukraine năm 2027",
+   "summary": "Sau 5 năm giao tranh, Nga - Ukraine vẫn giằng co trên chiến trường, trong khi ngoại giao bế tắc, khiến triển vọng hòa bình trong năm 2027 mờ mịt.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/cuc-dien-chien-su-nga-ukraine-nam-2027-5158680.html",
+   "publishedAt": "2026-12-22T22:00:00.000Z"
+  },
+  {
+   "id": "r44",
+   "category": "the-gioi",
+   "title": "Bà Ngô Phương Ly chiêm ngưỡng bộ sưu tập áo dài, dự lễ hội phở ở Thái Lan",
+   "summary": "Phu nhân Tổng Bí thư, Chủ tịch nước Tô Lâm và Phu nhân Thủ tướng Thái Lan Anutin Charnvirakul tham dự hai hoạt động ngoại giao văn hóa điểm nhấn.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ba-ngo-phuong-ly-chiem-nguong-bo-suu-tap-ao-dai-du-le-hoi-pho-o-thai-lan-5159071.html",
+   "publishedAt": "2026-12-22T16:03:39.000Z"
+  },
+  {
+   "id": "r45",
+   "category": "the-gioi",
+   "title": "Cuộc chiến thừa kế sau cái chết của tỷ phú tiền số 32 tuổi",
+   "summary": "Cái chết đột ngột của Nate Allman châm ngòi tranh chấp về quyền thừa kế và điều hành cơ nghiệp 1,1 tỷ USD.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/cuoc-chien-thua-ke-sau-cai-chet-cua-ty-phu-tien-so-32-tuoi-5159065.html",
+   "publishedAt": "2026-12-22T15:35:13.000Z"
+  },
+  {
+   "id": "r109",
+   "category": "cong-nghe",
+   "title": "Thiết bị 5G Việt Nam phủ 2.800 trạm, nhận đơn hàng từ Mỹ, Ấn Độ, UAE",
+   "summary": "Thiết bị mạng 5G do doanh nghiệp Việt Nam phát triển đã có đơn hàng từ Ấn Độ, Mỹ và UAE, trong khi mạng 5G trong nước phủ sóng 93,4% dân số.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/thiet-bi-5g-viet-nam-phu-2800-tram-nhan-don-hang-tu-my-an-do-uae-100261222095730421.htm",
+   "publishedAt": "2026-12-22T05:03:00.000Z"
+  },
+  {
+   "id": "r257",
+   "category": "cong-nghe",
+   "title": "Nvidia bị S&P hạ xếp hạng tín nhiệm do thất bại trong quản trị",
+   "summary": "Sau bê bối ngoại tình của CEO Jensen Huang và các vấn đề trong điều hành, công ty chip Nvidia vừa bị S&P Global Ratings hạ xếp hạng tín nhiệm đầu tư của Nvidia xuống 1 bậc.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/nvidia-bi-sp-ha-xep-hang-tin-nhiem-do-that-bai-trong-quan-tri-185261223043002075.htm",
+   "publishedAt": "2026-12-23T00:48:00.000Z"
+  },
+  {
+   "id": "r258",
+   "category": "cong-nghe",
+   "title": "Google ra mắt ứng dụng Antigravity trên Android và iPhone",
+   "summary": "Nối tiếp Googlebook trình làng hồi tháng 10, bản di động mới giúp người dùng rời khỏi bàn làm việc mà vẫn theo dõi và quản lý các tác nhân.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/google-ra-mat-ung-dung-antigravity-tren-android-va-iphone-185261222101410702.htm",
+   "publishedAt": "2026-12-22T14:12:00.000Z"
+  },
+  {
+   "id": "r259",
+   "category": "cong-nghe",
+   "title": "Gen.G và Virtus.pro thông báo chia tay toàn bộ đội hình PUBG: Battlegrounds",
+   "summary": "Hai tổ chức giàu thành tích bậc nhất PUBG Esports lần lượt thông báo dừng hoạt động và chia tay đội hình trong những ngày cuối năm 2026. Diễn biến này diễn ra giữa lúc bộ môn đang đối mặt với sự sụt giảm lượng người xem ",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/geng-va-virtuspro-thong-bao-chia-tay-toan-bo-doi-hinh-pubg-battlegrounds-185261222191327129.htm",
+   "publishedAt": "2026-12-22T12:30:00.000Z"
+  },
+  {
+   "id": "r260",
+   "category": "cong-nghe",
+   "title": "Vì sao Samsung và Apple bất ngờ giảm tham vọng với điện thoại gập?",
+   "summary": "Samsung và Apple được cho là giảm mục tiêu xuất xưởng điện thoại gập năm 2027 do chi phí bộ nhớ tăng và nhu cầu suy yếu.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/vi-sao-samsung-va-apple-bat-ngo-giam-tham-vong-voi-dien-thoai-gap-185261222161450067.htm",
+   "publishedAt": "2026-12-22T12:08:00.000Z"
+  },
+  {
+   "id": "r261",
+   "category": "cong-nghe",
+   "title": "Người dùng iPhone cần cập nhật ngay sau cảnh báo khẩn từ Apple",
+   "summary": "Apple phát hành bản cập nhật khẩn cấp cho iPhone và iPad sau khi phát hiện lỗ hổng có thể đã bị tin tặc khai thác.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/nguoi-dung-iphone-can-cap-nhat-ngay-sau-canh-bao-khan-tu-apple-185261222103610105.htm",
+   "publishedAt": "2026-12-22T08:35:00.000Z"
+  }
+ ],
+ "stats": {
+  "rawCollected": 530,
+  "afterDedupe": 438,
+  "legalDeepAnalyzed": 0,
+  "durationSec": 16
+ }
+}
