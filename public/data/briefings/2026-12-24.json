@@ -1,0 +1,309 @@
+{
+ "date": "2026-12-24",
+ "generatedAt": "2026-12-24T01:32:35.439Z",
+ "publishAt": "2026-12-24T02:00:00.000Z",
+ "aiProvider": "none",
+ "kpis": {
+  "totalNewDocs": 0,
+  "xpxdHoanCong": 0,
+  "gcn": 0,
+  "tieuChuan": 0,
+  "gpmb": 0,
+  "nhaO": 0,
+  "totalNews": 30
+ },
+ "legalDocuments": [],
+ "analyses": [
+  {
+   "id": "an-1",
+   "kind": "phan-tich",
+   "pillars": [
+    "nha-o"
+   ],
+   "title": "Tòa yêu cầu điều tra thêm hành vi của cựu Hoa hậu Quý bà Trương Thị Tuyết Nga",
+   "summary": "Xét xử vụ 5 người bị cáo buộc gây rối vì tranh chấp đất bệnh viện, tòa yêu cầu điều tra thêm vai trò của bà Trương Thị Tuyết Nga cùng nhiều chứng cứ chưa được làm rõ.",
+   "keyPoints": [],
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/toa-yeu-cau-dieu-tra-them-hanh-vi-cua-cuu-hoa-hau-quy-ba-truong-thi-tuyet-nga-5159465.html",
+   "publishedAt": "2026-12-23T13:13:31.000Z"
+  }
+ ],
+ "news": [
+  {
+   "id": "r54",
+   "category": "bat-dong-san",
+   "title": "Giá bồi thường đất làm metro đường Xô Viết Nghệ Tĩnh dự kiến cao nhất 281 triệu đồng một m2",
+   "summary": "Giá đất dự kiến bồi thường phục vụ tuyến Metro số 2, đoạn từ cầu Thị Nghè đến vòng xoay Hàng Xanh, đất ở đô thị vị trí 1 có một mặt tiền đường, một mặt hẻm được tính gần 281 triệu đồng mỗi m2.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/gia-boi-thuong-dat-lam-metro-duong-xo-viet-nghe-tinh-du-kien-cao-nhat-281-trieu-dong-mot-m2-5159207.html",
+   "publishedAt": "2026-12-23T04:39:50.000Z"
+  },
+  {
+   "id": "r379",
+   "category": "bat-dong-san",
+   "title": "Hà Nội lấy ý kiến dự án Safari Ba Vì 6.500 tỷ đồng: Bồi thường, thu hồi đất ra sao?",
+   "summary": "Dự án Công viên Safari Ba Vì vừa được đưa ra lấy ý kiến cộng đồng về quy hoạch chi tiết 1/500 với hơn 84% diện tích dành cho cây xanh và mặt nước. Phương án bồi thường cũng được công khai để người dân góp ý, trong đó đất",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/ha-noi-lay-y-kien-du-an-safari-ba-vi-6500-ty-dong-boi-thuong-thu-hoi-dat-ra-sao-188261223190910144.chn",
+   "publishedAt": "2026-12-23T12:30:00.000Z"
+  },
+  {
+   "id": "r401",
+   "category": "bat-dong-san",
+   "title": "Hôm nay, xã Ba Vì bắt đầu lấy ý kiến người dân về quy hoạch dự án Công viên Safari gần 300ha",
+   "summary": "Từ ngày 23/12, người dân xã Ba Vì (Hà Nội) bắt đầu tham gia góp ý quy hoạch chi tiết 1/500 dự án Công viên Safari Ba Vì, cùng các phương án sơ bộ về bồi thường, hỗ trợ và tái định cư phục vụ giải phóng mặt bằng.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/hom-nay-xa-ba-vi-bat-dau-lay-y-kien-nguoi-dan-ve-quy-hoach-du-an-cong-vien-safari-gan-300ha-188261223134755568.chn",
+   "publishedAt": "2026-12-23T06:47:00.000Z"
+  },
+  {
+   "id": "r428",
+   "category": "kinh-te",
+   "title": "TOÀN VĂN LUẬT ĐẤT ĐAI số 47/2026/QH16",
+   "summary": "Toàn văn Luật Đất đai số 47/2026/QH16 được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XVI, Kỳ họp thứ 2 thông qua ngày 21 tháng 11 năm 2026. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2027.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/toan-van-luat-dat-dai-so-47-2026-qh16-188261223110418852.chn",
+   "publishedAt": "2026-12-23T04:04:00.000Z"
+  },
+  {
+   "id": "r453",
+   "category": "kinh-te",
+   "title": "Nghị quyết 57 mở hướng phát triển mới cho nông nghiệp Quảng Ninh",
+   "summary": "VTV.vn - Thực hiện Nghị quyết 57, Quảng Ninh tập trung đổi mới phương thức sản xuất, ứng dụng công nghệ, phát triển nông nghiệp theo hướng hiện đại, sinh thái, bền vững.",
+   "sourceName": "VTV",
+   "sourceUrl": "https://vtv.vn/nghi-quyet-57-mo-huong-phat-trien-moi-cho-nong-nghiep-quang-ninh-100261221122856116.htm",
+   "publishedAt": "2026-12-23T07:26:00.000Z"
+  },
+  {
+   "id": "r4",
+   "category": "thoi-su",
+   "title": "Công bố phương án tái định cư dự án Safari Ba Vì",
+   "summary": "Người dân bị thu hồi đất ở để xây dựng Công viên Safari Ba Vì dự kiến được giao đất tái định cư từ 150 đến 300 m2, hỗ trợ tạm cư tối đa 15 triệu đồng mỗi tháng.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/cong-bo-phuong-an-tai-dinh-cu-du-an-safari-ba-vi-5159392.html",
+   "publishedAt": "2026-12-23T10:54:22.000Z"
+  },
+  {
+   "id": "r9",
+   "category": "thoi-su",
+   "title": "Đề nghị giảm tiếng còi ở các cống ngăn triều 10.000 tỷ đồng",
+   "summary": "Hội đồng kiểm tra nghiệm thu đề nghị nhà đầu tư nghiên cứu giảm tiếng còi cảnh báo hàng giờ khi đóng mở cống ngăn triều ở TP HCM, nhất là vào ban đêm.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/de-nghi-giam-tieng-coi-o-cac-cong-ngan-trieu-10-000-ty-dong-5159300.html",
+   "publishedAt": "2026-12-23T05:37:13.000Z"
+  },
+  {
+   "id": "r10",
+   "category": "thoi-su",
+   "title": "Tổng Bí thư, Chủ tịch nước: Đất nước cần hàng triệu người lao động biết khai thác công nghệ",
+   "summary": "Tổng Bí thư, Chủ tịch nước Tô Lâm yêu cầu phong trào Bình dân học vụ số giúp người dân làm chủ công nghệ, nâng cao năng suất lao động và có thêm cơ hội phát triển.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-dat-nuoc-can-hang-trieu-nguoi-lao-dong-biet-khai-thac-cong-nghe-5159171.html",
+   "publishedAt": "2026-12-23T04:31:25.000Z"
+  },
+  {
+   "id": "r88",
+   "category": "kinh-te",
+   "title": "176.000 tỷ đồng đã giải ngân cho 18 dự án lớn",
+   "summary": "Ngân hàng Nhà nước cho biết dư nợ tại 18 dự án trọng điểm đạt 176.000 tỷ đồng và có thể tăng nhanh theo tiến độ triển khai thời gian tới.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/176-000-ty-dong-da-giai-ngan-cho-18-du-an-lon-5159316.html",
+   "publishedAt": "2026-12-23T07:47:16.000Z"
+  },
+  {
+   "id": "r106",
+   "category": "cong-nghe",
+   "title": "8 dấu ấn khoa học công nghệ Việt Nam 2026",
+   "summary": "Việt Nam tiến thêm những bước mới trong làm chủ công nghệ chiến lược, nâng vị thế trên bản đồ đổi mới sáng tạo, đưa tốc độ Internet vào top 10 thế giới, đánh dấu một năm nhiều chuyển động về khoa học công nghệ.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/8-dau-an-khoa-hoc-cong-nghe-viet-nam-2026-5158208.html",
+   "publishedAt": "2026-12-23T02:00:00.000Z"
+  },
+  {
+   "id": "r107",
+   "category": "cong-nghe",
+   "title": "CEO Microsoft chỉ trích công ty AI kiếm lời từ an ninh mạng",
+   "summary": "Satya Nadella, CEO Microsoft, chỉ trích các công ty AI tạo mô hình làm gia tăng nguy cơ tấn công mạng, sau đó khiến doanh nghiệp phải chi thêm tiền để tự bảo vệ.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ceo-microsoft-chi-trich-cong-ty-ai-kiem-loi-tu-an-ninh-mang-5159051.html",
+   "publishedAt": "2026-12-23T01:12:48.000Z"
+  },
+  {
+   "id": "r158",
+   "category": "thoi-su",
+   "title": "Thanh tra: PVFCCo phải nộp thêm 101 tỉ tiền thuế do điều chỉnh tăng hơn 508 tỉ thu nhập chịu thuế",
+   "summary": "Từ khoản chiết khấu thương mại hơn 221 tỉ đồng chưa lập hóa đơn đến việc trích lập quỹ khoa học và công nghệ 130 tỉ đồng không đúng quy định, Thanh tra Chính phủ xác định thu nhập chịu thuế của doanh nghiệp sản xuất Đạm ",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/thanh-tra-pvfcco-phai-nop-them-101-ti-tien-thue-do-dieu-chinh-tang-hon-508-ti-thu-nhap-chiu-thue-10026122400442026.htm",
+   "publishedAt": "2026-12-23T22:49:00.000Z"
+  },
+  {
+   "id": "r176",
+   "category": "thoi-su",
+   "title": "Hà Nội lấy ý kiến quy hoạch chi tiết Công viên Safari Ba Vì, công bố phương án bồi thường, tái định cư",
+   "summary": "Hà Nội đang lấy ý kiến quy hoạch chi tiết Công viên Safari Ba Vì rộng gần 300ha. Theo phương án sơ bộ, các hộ đủ điều kiện dự kiến được giao đất tái định cư từ 150-300m², giá đất ở để tính bồi thường khoảng 3,86 triệu đồ",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/ha-noi-lay-y-kien-quy-hoach-chi-tiet-cong-vien-safari-ba-vi-cong-bo-phuong-an-boi-thuong-tai-dinh-cu-100261223154406172.htm",
+   "publishedAt": "2026-12-23T09:31:00.000Z"
+  },
+  {
+   "id": "r178",
+   "category": "thoi-su",
+   "title": "Thái Lan tặng Việt Nam 12 sếu đầu đỏ, thêm hy vọng hồi sinh đàn sếu ở Tràm Chim",
+   "summary": "12 sếu đầu đỏ được vận chuyển bằng máy bay từ Thái Lan đến TP.HCM, sau đó đưa về Vườn quốc gia Tràm Chim để chăm sóc, bảo tồn và nhân giống.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/thai-lan-tang-viet-nam-12-seu-dau-do-them-hy-vong-hoi-sinh-dan-seu-o-tram-chim-100261223150709125.htm",
+   "publishedAt": "2026-12-23T08:58:00.000Z"
+  },
+  {
+   "id": "r204",
+   "category": "the-gioi",
+   "title": "Tin tức thế giới 24-12: Mỹ, Trung giữ nguyên thuế quan thêm 6 tháng; Liên hợp quốc chọn lãnh đạo tạm quyền",
+   "summary": "Liên hợp quốc bổ nhiệm lãnh đạo tạm quyền thay ông Guterres từ đầu năm 2027; Nga - Ukraine bắt đầu ngừng bắn Giáng sinh.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tin-tuc-the-gioi-24-12-my-trung-giu-nguyen-thue-quan-them-6-thang-lien-hop-quoc-chon-lanh-dao-tam-quyen-100261224060355849.htm",
+   "publishedAt": "2026-12-23T23:17:00.000Z"
+  },
+  {
+   "id": "r306",
+   "category": "kinh-te",
+   "title": "Ngân hàng cho vay thêm 2,9 triệu tỉ đồng",
+   "summary": "Ông Phạm Thanh Hà - Phó thống đốc Ngân hàng Nhà nước (NHNN) cho biết, tăng trưởng tín dụng năm 2026 thêm 15,5%, lên 21,49 triệu tỉ đồng (tăng hơn 2,91 triệu tỉ đồng so với cuối năm 2025). NHNN sẽ giao chỉ tiêu tăng trưởn",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/ngan-hang-cho-vay-them-29-trieu-ti-dong-185261223113121559.htm",
+   "publishedAt": "2026-12-23T04:44:00.000Z"
+  },
+  {
+   "id": "r310",
+   "category": "kinh-te",
+   "title": "Hơn 200 nhà, đất công ở Hải Phòng chờ lên sàn đấu giá",
+   "summary": "Thị trường đấu giá đất Hải Phòng sắp đón thêm nguồn cung đáng kể khi thành phố lên phương án đấu giá 211 điểm nhà, đất công, trong đó có 172 điểm đất ở.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/hon-200-nha-dat-cong-o-hai-phong-cho-len-san-dau-gia-185261223073025935.htm",
+   "publishedAt": "2026-12-23T02:27:00.000Z"
+  },
+  {
+   "id": "r369",
+   "category": "bat-dong-san",
+   "title": "Thông tin mới nhất về siêu dự án hơn 9.100ha, sở hữu sân vận động 135.000 chỗ ngồi lớn nhất hành tinh do Vingroup của tỷ phú Phạm Nhật Vượng đầu tư",
+   "summary": "UBND xã Thượng Phúc tổ chức chi trả kinh phí bồi thường, hỗ trợ giải phóng mặt bằng tại dự án Khu đô thị Trung tâm thể thao Quốc tế - Vinhomes Global Centre.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/thong-tin-moi-nhat-ve-sieu-du-an-hon-9100ha-so-huu-san-van-dong-135000-cho-ngoi-lon-nhat-hanh-tinh-do-vingroup-cua-ty-phu-pham-nhat-vuong-dau-tu-188261223235823205.chn",
+   "publishedAt": "2026-12-23T17:02:00.000Z"
+  },
+  {
+   "id": "r384",
+   "category": "bat-dong-san",
+   "title": "Đô thị sinh thái 100ha LA Home được vinh danh “Dự án đáng sống 2026”",
+   "summary": "Trước thềm bàn giao nhà, khu đô thị sinh thái LA Home của Hướng Việt Properties tiếp tục ghi dấu ấn với danh hiệu \"Dự án đáng sống 2026\", cùng hạ tầng, tiện ích đã sẵn sàng và chứng nhận xanh quốc tế EDGE.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/do-thi-sinh-thai-100ha-la-home-duoc-vinh-danh-du-an-dang-song-2026-188261223161934554.chn",
+   "publishedAt": "2026-12-23T10:30:00.000Z"
+  },
+  {
+   "id": "r397",
+   "category": "bat-dong-san",
+   "title": "Siêu tổ hợp 109.000 tỷ đồng của đại gia Xuân thiện tại địa phương sắp lên thành phố trực thuộc Trung ương sắp đạt cột mốc quan trọng",
+   "summary": "Tỉnh Ninh Bình đặt mục tiêu trong quý I/2027 rà soát, xử lý vướng mắc về thủ tục đầu tư, đất đai và giải phóng mặt bằng cho các dự án công nghiệp thuộc Tổ hợp Xuân Thiện.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/sieu-to-hop-109000-ty-dong-cua-dai-gia-xuan-thien-tai-dia-phuong-sap-len-thanh-pho-truc-thuoc-trung-uong-sap-dat-cot-moc-quan-trong-188261223151649731.chn",
+   "publishedAt": "2026-12-23T08:21:00.000Z"
+  },
+  {
+   "id": "r415",
+   "category": "kinh-te",
+   "title": "Dự án đường Vành đai 2,5 qua Khương Đình: Vượt tiến độ nhiều mốc quan trọng",
+   "summary": "Trước những thông tin phản ánh về dự án đường Vành đai 2,5, đoạn Nguyễn Trãi - Đầm Hồng chậm tiến độ, lãnh đạo phường Khương Đình khẳng định, từ khi được giao làm chủ đầu tư, phường đã tập trung triển khai quyết liệt, ho",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/du-an-duong-vanh-dai-25-qua-khuong-dinh-vuot-tien-do-nhieu-moc-quan-trong-188261223163057535.chn",
+   "publishedAt": "2026-12-23T10:30:00.000Z"
+  },
+  {
+   "id": "r14",
+   "category": "the-gioi",
+   "title": "SpaceX thừa nhận áp hạn chế với Starlink ở Ukraine",
+   "summary": "Công ty SpaceX của Elon Musk thừa nhận đã hạn chế quyền truy cập của Ukraine vào mạng Internet vệ tinh Starlink hồi giữa tháng 10.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/spacex-thua-nhan-ap-han-che-voi-starlink-o-ukraine-5159521.html",
+   "publishedAt": "2026-12-24T00:12:09.000Z"
+  },
+  {
+   "id": "r15",
+   "category": "the-gioi",
+   "title": "Lệnh ngừng bắn Giáng sinh giữa Nga và Ukraine bắt đầu",
+   "summary": "Lệnh ngừng bắn kéo dài 48 giờ giữa Nga và Ukraine bắt đầu có hiệu lực, trong khi hai bên cảnh báo nhau về việc đáp trả nếu vi phạm.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/lenh-ngung-ban-giang-sinh-giua-nga-va-ukraine-bat-dau-5159515.html",
+   "publishedAt": "2026-12-23T23:51:36.000Z"
+  },
+  {
+   "id": "r16",
+   "category": "the-gioi",
+   "title": "Nhà máy phát nổ tạo cầu lửa trong đêm ở Trung Quốc",
+   "summary": "Một vụ nổ xảy ra tại nhà máy hóa chất ở miền bắc Trung Quốc khiến ít nhất hai người thiệt mạng và gây hỏa hoạn nghiêm trọng.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nha-may-phat-no-tao-cau-lua-trong-dem-o-trung-quoc-5159510.html",
+   "publishedAt": "2026-12-23T23:20:09.000Z"
+  },
+  {
+   "id": "r17",
+   "category": "the-gioi",
+   "title": "Cuộc đấu nội bộ khiến hai cơ quan an ninh Ukraine chĩa súng vào nhau",
+   "summary": "Chiến dịch truy quét tham nhũng đang đẩy các điều tra viên Ukraine vào thế đối đầu trực diện với Cơ quan An ninh, làm rạn nứt nội bộ Kiev.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/cuoc-dau-noi-bo-khien-hai-co-quan-an-ninh-ukraine-chia-sung-vao-nhau-5158466.html",
+   "publishedAt": "2026-12-23T23:00:00.000Z"
+  },
+  {
+   "id": "r18",
+   "category": "the-gioi",
+   "title": "Ngày đảng Cộng hòa mất 'thế chân vạc' ở Washington",
+   "summary": "Hạ viện Mỹ khóa 119 họp phiên cuối cùng, đánh dấu thời điểm đảng Cộng hòa kết thúc hai năm kiểm soát cả Nhà Trắng lẫn lưỡng viện quốc hội với nhiều tiếc nuối, bất đồng.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ngay-dang-cong-hoa-mat-the-chan-vac-o-washington-5159160.html",
+   "publishedAt": "2026-12-23T22:00:00.000Z"
+  },
+  {
+   "id": "r96",
+   "category": "cong-nghe",
+   "title": "Loạt smartphone độc đáo 2026",
+   "summary": "Thị trường điện thoại 2026 xuất hiện một số mẫu với thiết kế khác biệt, như gimbal cơ học gắn vào thân máy, màn hình phụ sau lưng.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/loat-smartphone-doc-dao-2026-5158633.html",
+   "publishedAt": "2026-12-23T22:00:00.000Z"
+  },
+  {
+   "id": "r97",
+   "category": "cong-nghe",
+   "title": "Bước tiến của tên lửa tái sử dụng trong năm 2026",
+   "summary": "Cuộc đua phát triển tên lửa tái sử dụng đang nóng lên với sự thống trị áp đảo của SpaceX về tên lửa tái sử dụng, màn bứt phá của Trung Quốc cùng hai phương thức thu hồi độc đáo cũng như bước tiến của Blue Origin và các đ",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/buoc-tien-cua-ten-lua-tai-su-dung-trong-nam-2026-5157751.html",
+   "publishedAt": "2026-12-23T17:00:00.000Z"
+  },
+  {
+   "id": "r98",
+   "category": "cong-nghe",
+   "title": "Tây Ninh xin lập khu thử nghiệm UAV quốc gia",
+   "summary": "Tây Ninh đề xuất Chính phủ chọn làm nơi lập khu thử nghiệm bay quốc gia về máy bay không người lái (UAV).",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tay-ninh-xin-lap-khu-thu-nghiem-uav-quoc-gia-5159324.html",
+   "publishedAt": "2026-12-24T00:00:00.000Z"
+  },
+  {
+   "id": "r99",
+   "category": "cong-nghe",
+   "title": "Jensen Huang lên kế hoạch cho trường hợp khẩn cấp",
+   "summary": "CEO Nvidia Jensen Huang cho biết, công ty lập kế hoạch kế nhiệm nhằm đề phòng trường hợp khẩn cấp, chẳng hạn ông bị xe buýt đâm.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/jensen-huang-len-ke-hoach-cho-truong-hop-khan-cap-5159459.html",
+   "publishedAt": "2026-12-23T12:00:00.000Z"
+  }
+ ],
+ "stats": {
+  "rawCollected": 561,
+  "afterDedupe": 478,
+  "legalDeepAnalyzed": 0,
+  "durationSec": 5
+ }
+}
