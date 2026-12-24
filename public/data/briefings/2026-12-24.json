@@ -2,7 +2,7 @@
  "date": "2026-12-24",
  "generatedAt": "2026-12-24T01:32:35.439Z",
  "publishAt": "2026-12-24T02:00:00.000Z",
- "aiProvider": "none",
+ "aiProvider": "claude-task",
  "kpis": {
   "totalNewDocs": 0,
   "xpxdHoanCong": 0,
@@ -13,21 +13,7 @@
   "totalNews": 30
  },
  "legalDocuments": [],
- "analyses": [
-  {
-   "id": "an-1",
-   "kind": "phan-tich",
-   "pillars": [
-    "nha-o"
-   ],
-   "title": "Tòa yêu cầu điều tra thêm hành vi của cựu Hoa hậu Quý bà Trương Thị Tuyết Nga",
-   "summary": "Xét xử vụ 5 người bị cáo buộc gây rối vì tranh chấp đất bệnh viện, tòa yêu cầu điều tra thêm vai trò của bà Trương Thị Tuyết Nga cùng nhiều chứng cứ chưa được làm rõ.",
-   "keyPoints": [],
-   "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/toa-yeu-cau-dieu-tra-them-hanh-vi-cua-cuu-hoa-hau-quy-ba-truong-thi-tuyet-nga-5159465.html",
-   "publishedAt": "2026-12-23T13:13:31.000Z"
-  }
- ],
+ "analyses": [],
  "news": [
   {
    "id": "r54",
@@ -305,5 +291,7 @@
   "afterDedupe": 478,
   "legalDeepAnalyzed": 0,
   "durationSec": 5
- }
+ },
+ "editorNote": "Tâm điểm hôm nay: không có văn bản QPPL mới của TP.HCM/trung ương thuộc 6 trụ cột trong 48h qua (đã rà). Người làm GPMB tiếp tục theo dõi giá đất bồi thường dự kiến metro số 2 đoạn Thị Nghè – Hàng Xanh (cao nhất gần 281 triệu/m²); hệ số điều chỉnh giá đất 2027 của TP.HCM vẫn chờ ban hành để áp dụng từ 01/01/2027 — cần đối chiếu khi có quyết định chính thức.",
+ "enrichedAt": "2026-12-24T01:37:47Z"
 }
