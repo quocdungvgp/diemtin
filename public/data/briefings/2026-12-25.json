@@ -2,7 +2,7 @@
  "date": "2026-12-25",
  "generatedAt": "2026-12-25T01:32:26.841Z",
  "publishAt": "2026-12-25T02:00:00.000Z",
- "aiProvider": "none",
+ "aiProvider": "claude-task",
  "kpis": {
   "totalNewDocs": 0,
   "xpxdHoanCong": 0,
@@ -15,42 +15,22 @@
  "legalDocuments": [],
  "analyses": [
   {
-   "id": "an-1",
-   "kind": "phan-tich",
-   "pillars": [
-    "gpmb"
-   ],
-   "title": "Shark Thủy bị tuyên án chung thân, bồi thường 5.870 tỷ đồng",
-   "summary": "Ông Thủy bị xác định chủ mưu vụ lừa đảo cực lớn với hơn 10.000 bị hại, chiếm đoạt 8.400 tỷ đồng nhưng khắc phục không đáng kể, nên cần xử nghiêm.",
-   "keyPoints": [],
-   "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/shark-thuy-bi-tuyen-an-chung-than-boi-thuong-5-870-ty-dong-5159381.html",
-   "publishedAt": "2026-12-24T05:06:41.000Z"
-  },
-  {
-   "id": "an-2",
-   "kind": "phan-tich",
-   "pillars": [
-    "nha-o"
-   ],
-   "title": "Đường dây dụ khách cắt tóc giá rẻ, ép vay tiền trả phí",
-   "summary": "Quảng cáo gói cắt tóc giá 58 nhân dân tệ, nhóm thợ tóc tự ý thêm dịch vụ, ép khách trả tiền gấp 16 lần, thậm chí buộc vay qua app để thanh toán.",
-   "keyPoints": [],
-   "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/duong-day-du-khach-cat-toc-gia-re-ep-vay-tien-tra-phi-5159221.html",
-   "publishedAt": "2026-12-24T02:45:30.000Z"
-  },
-  {
    "id": "an-3",
    "kind": "chi-dao",
    "pillars": [
     "gcn"
    ],
-   "title": "Chủ tịch UBND TP.HCM Lê Quốc Phong ghi nhận việc cấp giấy chứng nhận nhà đất có chuyển biến tích cực",
-   "summary": "Ủy viên Trung ương Đảng, Chủ tịch UBND TP.HCM Lê Quốc Phong ghi nhận nỗ lực tháo gỡ vướng mắc, cấp giấy chứng nhận nhà đất cho người dân của Sở Nông nghiệp và Môi trường, với những chuyển biến tích cực trong năm 2026.",
-   "keyPoints": [],
-   "sourceName": "Tuổi Trẻ",
-   "sourceUrl": "https://tuoitre.vn/chu-tich-ubnd-tphcm-le-quoc-phong-ghi-nhan-viec-cap-giay-chung-nhan-nha-dat-co-chuyen-bien-tich-cuc-100261224160959584.htm",
+   "title": "TP.HCM tổng kết năm 2026 ngành đất đai: 244.740 căn nhà dự án đã được cấp sổ hồng, còn 104 dự án vướng",
+   "summary": "Tại hội nghị tổng kết của Sở Nông nghiệp và Môi trường, Chủ tịch UBND TP.HCM Lê Quốc Phong ghi nhận chuyển biến trong cấp Giấy chứng nhận nhà đất năm 2026. Tính đến 23/12/2026, 244.740 căn nhà tại các dự án nhà ở thương mại đã được cấp sổ hồng; Tổ công tác 1645 gỡ vướng 389/422 dự án (92,2%). Còn 104 dự án chưa xong, trong đó 13 dự án liên quan mã tài sản/vụ án Vạn Thịnh Phát đã chuyển Thanh tra TP, 90 dự án chờ ý kiến cơ quan liên quan. Đây là tin chỉ đạo, không kèm văn bản QPPL mới.",
+   "keyPoints": [
+    "244.740 căn nhà dự án thương mại đã được cấp GCN (số liệu đến 23/12/2026).",
+    "Tổ công tác 1645 gỡ vướng 389/422 dự án; Sở NN-MT gỡ 410/514 công trình, dự án.",
+    "104 dự án còn vướng: 13 dự án liên quan Vạn Thịnh Phát chuyển Thanh tra TP, 90 dự án chờ ý kiến cơ quan liên quan.",
+    "Bồi thường 137 dự án đã giải ngân 72.579,54/72.840,53 tỉ đồng (99,64%).",
+    "CSDL đất đai: hơn 3,4 triệu thửa đạt nhóm 1, khoảng 92,78% số thửa đã có dữ liệu — thuận lợi tra cứu khi làm hồ sơ đăng ký biến động."
+   ],
+   "sourceName": "Báo Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/244740-can-nha-duoc-go-vuong-cap-so-hong-185261224163744093.htm",
    "publishedAt": "2026-12-24T12:37:00.000Z"
   }
  ],
@@ -331,5 +311,7 @@
   "afterDedupe": 489,
   "legalDeepAnalyzed": 0,
   "durationSec": 9
- }
+ },
+ "editorNote": "Tâm điểm hôm nay: không có văn bản QPPL mới của TP.HCM/trung ương thuộc 6 trụ cột trong 48h qua (đã rà). Người làm hồ sơ GCN lưu ý TP.HCM đã cấp sổ cho 244.740 căn nhà dự án, còn 104 dự án vướng; hệ số điều chỉnh giá đất (hệ số K) 2027 vẫn chưa ban hành dù dự kiến áp dụng từ 01/01/2027 — cần theo dõi sát tuần tới.",
+ "enrichedAt": "2026-12-25T01:39:18Z"
 }
