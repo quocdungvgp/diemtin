@@ -1,0 +1,335 @@
+{
+ "date": "2026-12-25",
+ "generatedAt": "2026-12-25T01:32:26.841Z",
+ "publishAt": "2026-12-25T02:00:00.000Z",
+ "aiProvider": "none",
+ "kpis": {
+  "totalNewDocs": 0,
+  "xpxdHoanCong": 0,
+  "gcn": 0,
+  "tieuChuan": 0,
+  "gpmb": 0,
+  "nhaO": 0,
+  "totalNews": 30
+ },
+ "legalDocuments": [],
+ "analyses": [
+  {
+   "id": "an-1",
+   "kind": "phan-tich",
+   "pillars": [
+    "gpmb"
+   ],
+   "title": "Shark Thủy bị tuyên án chung thân, bồi thường 5.870 tỷ đồng",
+   "summary": "Ông Thủy bị xác định chủ mưu vụ lừa đảo cực lớn với hơn 10.000 bị hại, chiếm đoạt 8.400 tỷ đồng nhưng khắc phục không đáng kể, nên cần xử nghiêm.",
+   "keyPoints": [],
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/shark-thuy-bi-tuyen-an-chung-than-boi-thuong-5-870-ty-dong-5159381.html",
+   "publishedAt": "2026-12-24T05:06:41.000Z"
+  },
+  {
+   "id": "an-2",
+   "kind": "phan-tich",
+   "pillars": [
+    "nha-o"
+   ],
+   "title": "Đường dây dụ khách cắt tóc giá rẻ, ép vay tiền trả phí",
+   "summary": "Quảng cáo gói cắt tóc giá 58 nhân dân tệ, nhóm thợ tóc tự ý thêm dịch vụ, ép khách trả tiền gấp 16 lần, thậm chí buộc vay qua app để thanh toán.",
+   "keyPoints": [],
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/duong-day-du-khach-cat-toc-gia-re-ep-vay-tien-tra-phi-5159221.html",
+   "publishedAt": "2026-12-24T02:45:30.000Z"
+  },
+  {
+   "id": "an-3",
+   "kind": "chi-dao",
+   "pillars": [
+    "gcn"
+   ],
+   "title": "Chủ tịch UBND TP.HCM Lê Quốc Phong ghi nhận việc cấp giấy chứng nhận nhà đất có chuyển biến tích cực",
+   "summary": "Ủy viên Trung ương Đảng, Chủ tịch UBND TP.HCM Lê Quốc Phong ghi nhận nỗ lực tháo gỡ vướng mắc, cấp giấy chứng nhận nhà đất cho người dân của Sở Nông nghiệp và Môi trường, với những chuyển biến tích cực trong năm 2026.",
+   "keyPoints": [],
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/chu-tich-ubnd-tphcm-le-quoc-phong-ghi-nhan-viec-cap-giay-chung-nhan-nha-dat-co-chuyen-bien-tich-cuc-100261224160959584.htm",
+   "publishedAt": "2026-12-24T12:37:00.000Z"
+  }
+ ],
+ "news": [
+  {
+   "id": "r184",
+   "category": "thoi-su",
+   "title": "Yêu cầu chủ đầu tư CT6 Kiến Hưng dự thảo phương án di dời 135 căn nhà, căn hộ trong 10 ngày",
+   "summary": "Chủ đầu tư dự án CT6 Kiến Hưng (Hà Nội) đề xuất dùng 38 căn hộ tại tòa CT6C để hoán đổi cho người dân thuộc diện di dời. Với những căn hộ tự ý làm thêm gác xép, chủ đầu tư cho biết sẽ không bồi thường phần diện tích phát",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/yeu-cau-chu-dau-tu-ct6-kien-hung-du-thao-phuong-an-di-doi-135-can-nha-can-ho-trong-10-ngay-100261224132733337.htm",
+   "publishedAt": "2026-12-24T07:22:00.000Z"
+  },
+  {
+   "id": "r13",
+   "category": "kinh-te",
+   "title": "Mỹ - Trung Quốc tiếp tục gia hạn thỏa thuận đình chiến thương mại",
+   "summary": "Quan chúc Mỹ thông báo nước này và Trung Quốc sẽ gia hạn thêm 6 tháng với thỏa thuận về đất hiếm, khoáng sản, giảm thuế nhập khẩu hai bên đạt được năm ngoái.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/my-trung-quoc-tiep-tuc-gia-han-thoa-thuan-dinh-chien-thuong-mai-5159640.html",
+   "publishedAt": "2026-12-24T05:53:51.000Z"
+  },
+  {
+   "id": "r15",
+   "category": "kinh-te",
+   "title": "VietPhoenixAir mở đường bay Hà Nội - Cà Mau, tiếp nhận thêm tàu bay",
+   "summary": "VietPhoenixAir khai trương đường bay thẳng Hà Nội - Cà Mau với tần suất 4 chuyến khứ hồi mỗi tuần, đồng thời bổ sung tàu bay Airbus A321.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/vietphoenixair-mo-duong-bay-ha-noi-ca-mau-tiep-nhan-them-tau-bay-5159820.html",
+   "publishedAt": "2026-12-24T13:00:00.000Z"
+  },
+  {
+   "id": "r28",
+   "category": "thoi-su",
+   "title": "Cháy nhà 4 tầng ở TP HCM, bốn người nhập viện",
+   "summary": "Lửa bùng lên tại tầng hai căn nhà trong hẻm đường Lý Thường Kiệt, nhiều người mắc kẹt trên sân thượng kêu cứu, tối 24/12.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/chay-nha-4-tang-o-tp-hcm-bon-nguoi-nhap-vien-5159909.html",
+   "publishedAt": "2026-12-24T13:51:53.000Z"
+  },
+  {
+   "id": "r49",
+   "category": "bat-dong-san",
+   "title": "Hà Tĩnh đưa dự án mỏ sắt Thạch Khê vào danh mục thu hồi đất",
+   "summary": "Hà Tĩnh đưa dự án khai thác và chế biến sâu quặng sắt Thạch Khê vào danh mục thu hồi đất năm 2027, với diện tích hơn 1.800 ha tại xã Thạch Khê.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ha-tinh-dua-du-an-mo-sat-thach-khe-vao-danh-muc-thu-hoi-dat-5159835.html",
+   "publishedAt": "2026-12-24T09:55:12.000Z"
+  },
+  {
+   "id": "r50",
+   "category": "bat-dong-san",
+   "title": "Giá nhà biến động thế nào khi thay đổi cơ chế định giá đất",
+   "summary": "Cơ chế tính tiền đất mới từ 2028 giúp doanh nghiệp giảm chi phí tài chính, nhưng giá nhà chỉ có dư địa giảm nếu hệ số K linh hoạt, theo chuyên gia.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/gia-nha-bien-dong-the-nao-khi-thay-doi-co-che-dinh-gia-dat-5157309.html",
+   "publishedAt": "2026-12-24T06:15:00.000Z"
+  },
+  {
+   "id": "r52",
+   "category": "bat-dong-san",
+   "title": "Dấu ấn phát triển căn hộ của Vạn Xuân Group tại TP HCM",
+   "summary": "Vạn Xuân Group đã ra mắt 24 dự án với hơn 10.000 sản phẩm, trong đó nhiều dự án đã trao sổ hồng như Happy One Phú Hòa, Happy One Premier và Happy One Central.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/dau-an-phat-trien-can-ho-cua-van-xuan-group-tai-tp-hcm-5159755.html",
+   "publishedAt": "2026-12-24T08:00:00.000Z"
+  },
+  {
+   "id": "r61",
+   "category": "cong-nghe",
+   "title": "VNPT có thêm mạng di động mới ngoài VinaPhone",
+   "summary": "VNPT công bố Dayup, thương hiệu di động thứ hai của tập đoàn sau VinaPhone, cho phép người dùng cộng dồn data chưa sử dụng.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/vnpt-co-them-mang-di-dong-moi-ngoai-vinaphone-5159780.html",
+   "publishedAt": "2026-12-24T08:56:06.000Z"
+  },
+  {
+   "id": "r84",
+   "category": "the-gioi",
+   "title": "Bỉ chuyển thêm 10 tiêm kích F-16 loại biên cho Ukraine",
+   "summary": "Bỉ thông báo đã chuyển giao 10 tiêm kích F-16 loại biên nhằm hỗ trợ năng lực phòng không của Ukraine, theo cam kết hồi năm 2024.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/bi-chuyen-them-10-tiem-kich-f-16-loai-bien-cho-ukraine-5159949.html",
+   "publishedAt": "2026-12-24T23:35:51.000Z"
+  },
+  {
+   "id": "r109",
+   "category": "kinh-te",
+   "title": "Nâng giá trị cà phê Việt bằng chính văn hóa cà phê",
+   "summary": "Việt Nam trồng nhiều cà phê ngon, lại có văn hóa cà phê độc đáo, hai thứ đi cùng nhau sẽ góp thêm giá trị cho cà phê thế giới.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/nang-gia-tri-ca-phe-viet-bang-chinh-van-hoa-ca-phe-10026122418050356.htm",
+   "publishedAt": "2026-12-24T14:42:00.000Z"
+  },
+  {
+   "id": "r115",
+   "category": "kinh-te",
+   "title": "VietPhoenixAir mở đường bay Hà Nội - Cà Mau, đón thêm Airbus A321",
+   "summary": "Ngay trong ngày đầu tiên sân bay Cà Mau hoạt động trở lại sau nâng cấp, VietPhoenixAir chính thức khai trương đường bay thẳng Hà Nội - Cà Mau. Cùng ngày, hãng đón thêm tàu bay Airbus A321, tăng năng lực khai thác dịp cao",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/vietphoenixair-mo-duong-bay-ha-noi-ca-mau-don-them-airbus-a321-100261224171138543.htm",
+   "publishedAt": "2026-12-24T12:34:00.000Z"
+  },
+  {
+   "id": "r150",
+   "category": "kinh-te",
+   "title": "Giá cả đầu ngày: City Sale giảm thêm 20% trong 5 giờ tại ga metro Bến Thành, đặc sản Tết tăng nguồn hàng",
+   "summary": "Thị trường những ngày cuối năm ghi nhận nhiều hoạt động mua sắm sôi động: hàng hiệu tại TP.HCM giảm giá đến 80%, các cơ sở nem Lai Vung tăng sản lượng gấp 2-3 lần chuẩn bị hàng Tết.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/gia-ca-dau-ngay-city-sale-giam-them-20-trong-5-gio-tai-ga-metro-ben-thanh-dac-san-tet-tang-nguon-hang-1002612240929455.htm",
+   "publishedAt": "2026-12-24T02:35:00.000Z"
+  },
+  {
+   "id": "r201",
+   "category": "the-gioi",
+   "title": "Hàng trăm ngôi nhà bị thiêu rụi trước thềm Giáng sinh tại Nam Phi",
+   "summary": "Hàng trăm ngôi nhà tại Cape Town bị thiêu rụi trong vụ hỏa hoạn lớn, nhiều gia đình mất nơi ở trước Giáng sinh.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/hang-tram-ngoi-nha-bi-thieu-rui-truoc-them-giang-sinh-tai-nam-phi-100261224174352323.htm",
+   "publishedAt": "2026-12-24T13:28:00.000Z"
+  },
+  {
+   "id": "r224",
+   "category": "thoi-su",
+   "title": "Cháy nhà 4 tầng ở TP.HCM, 2 người mắc kẹt trên sân thượng được giải cứu",
+   "summary": "Vụ cháy nhà trong hẻm đường Lý Thường Kiệt (phường Tân Hòa, TP.HCM) khiến nhiều người hoảng loạn tháo chạy, 2 người phải chạy lên sân thượng kêu cứu.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/chay-nha-4-tang-o-tphcm-2-nguoi-mac-ket-tren-san-thuong-duoc-giai-cuu-185261224214044223.htm",
+   "publishedAt": "2026-12-24T14:58:00.000Z"
+  },
+  {
+   "id": "r231",
+   "category": "thoi-su",
+   "title": "Hơn 5.000 hộ dân ở TP.HCM hiến 231.000 m² đất làm đường, mở hẻm",
+   "summary": "Hơn 5.000 hộ dân TP.HCM đồng ý hiến đất làm đường, mở rộng hẻm. Giá trị quyền sử dụng đất ước tính hơn 316 tỉ đồng.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/hon-5000-ho-dan-o-tphcm-hien-231000-m-dat-lam-duong-mo-hem-18526122416565413.htm",
+   "publishedAt": "2026-12-24T10:34:00.000Z"
+  },
+  {
+   "id": "r253",
+   "category": "thoi-su",
+   "title": "Shark Thủy bị tuyên án tù chung thân, bồi thường hơn 5.800 tỉ",
+   "summary": "Shark Thủy bị tuyên án tù chung thân, bồi thường hơn 5.800 tỉ đồng, nhưng đến nay mới khắc phục được 2 tỉ đồng.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/shark-thuy-bi-tuyen-an-tu-chung-than-boi-thuong-hon-5800-ti-185261217140940853.htm",
+   "publishedAt": "2026-12-24T05:16:00.000Z"
+  },
+  {
+   "id": "r258",
+   "category": "thoi-su",
+   "title": "Đường nối Lữ Gia - hồ Xuân Hương Đà Lạt thông tuyến trước Tết dương lịch 2027",
+   "summary": "Sau hơn 5 năm thi công, nhiều lần lỡ hẹn do vướng giải phóng mặt bằng, tuyến đường nối từ Lữ Gia đến thượng lưu hồ Xuân Hương đang được nhà thầu tập trung nhân lực, máy móc, phấn đấu thông tuyến trước Tết dương lịch 2027",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/duong-noi-lu-gia-ho-xuan-huong-da-lat-thong-tuyen-truoc-tet-duong-lich-2027-185261224093145109.htm",
+   "publishedAt": "2026-12-24T03:22:00.000Z"
+  },
+  {
+   "id": "r267",
+   "category": "cong-nghe",
+   "title": "Thêm một phần mềm của Nvidia bị nghi 'bào mòn' sức khỏe ổ SSD",
+   "summary": "Sự cố chụp ảnh màn hình đang làm dấy lên lo ngại trong cộng đồng người dùng Nvidia GeForce.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/them-mot-phan-mem-cua-nvidia-bi-nghi-bao-mon-suc-khoe-o-ssd-185261224151609862.htm",
+   "publishedAt": "2026-12-24T09:45:00.000Z"
+  },
+  {
+   "id": "r291",
+   "category": "kinh-te",
+   "title": "244.740 căn nhà được gỡ vướng cấp sổ hồng",
+   "summary": "Tổ Công tác 1645 đã tháo gỡ khó khăn, vướng mắc cấp sổ hồng cho 244.740 căn nhà tại các dự án nhà ở thương mại ở TP.HCM. Đây là một trong những kết quả nổi bật của ngành nông nghiệp và môi trường thành phố trong năm 2026",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/244740-can-nha-duoc-go-vuong-cap-so-hong-185261224163744093.htm",
+   "publishedAt": "2026-12-24T09:54:00.000Z"
+  },
+  {
+   "id": "r322",
+   "category": "the-gioi",
+   "title": "Mỹ-Trung Quốc gia hạn đình chiến thương mại",
+   "summary": "Chính quyền Tổng thống Mỹ Donald Trump ngày 23.12 thông báo Mỹ và Trung Quốc đã nhất trí gia hạn đình chiến thương mại song phương thêm 6 tháng, theo Reuters.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/my-trung-quoc-gia-han-dinh-chien-thuong-mai-185261224141233193.htm",
+   "publishedAt": "2026-12-24T07:52:00.000Z"
+  },
+  {
+   "id": "r339",
+   "category": "bat-dong-san",
+   "title": "Nước láng giềng Việt Nam xây siêu cầu 16 làn xe, nhịp chính dài hơn 2km, lập 5 kỷ lục thế giới: Vừa lắp đặt kết cấu nặng 1.900 tấn ở độ cao tương đương tòa nhà 110 tầng",
+   "summary": "Cầu Thạch Tử Dương tại tỉnh Quảng Đông, Trung Quốc vừa hoàn thành lắp đặt hệ thống sàn công tác nặng gần 1.900 tấn ở độ cao hơn 340m. Công trình có nhịp chính dài 2.180m, thiết kế 16 làn xe trên hai tầng và dự kiến xác l",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/nuoc-lang-gieng-viet-nam-xay-sieu-cau-16-lan-xe-nhip-chinh-dai-hon-2km-lap-5-ky-luc-the-gioi-vua-lap-dat-ket-cau-nang-1900-tan-o-do-cao-tuong-duong-toa-nha-110-tang-188261224220534096.chn",
+   "publishedAt": "2026-12-25T00:51:00.000Z"
+  },
+  {
+   "id": "r340",
+   "category": "bat-dong-san",
+   "title": "Chuyển công an vụ cấp 2 sổ đỏ ‘bất thường’ tại Phú Quốc",
+   "summary": "Thanh tra tỉnh An Giang phát hiện 51/54 hồ sơ cấp giấy chứng nhận quyền sử dụng đất lần đầu tại Phú Quốc chưa đảm bảo trình tự, thủ tục, trong đó có nhiều trường hợp cấp chồng lấn lên đất rừng đặc dụng, rừng phòng hộ. Đá",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/chuyen-cong-an-vu-cap-2-so-do-bat-thuong-tai-phu-quoc-188261225064414858.chn",
+   "publishedAt": "2026-12-25T00:43:00.000Z"
+  },
+  {
+   "id": "r342",
+   "category": "bat-dong-san",
+   "title": "Việt Nam dựng con rồng thép dài 568m, nặng gần 9.000 tấn giữa sông Hàn: Kỹ sư dùng thiết bị nâng 200 tấn để lắp vòm thép",
+   "summary": "Giữa dòng sông Hàn, Đà Nẵng có một cây cầu mang hình dáng con rồng dài 568m, với khối lượng kết cấu được công bố lên tới gần 9.000 tấn.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/viet-nam-dung-con-rong-thep-dai-568m-nang-gan-9000-tan-giua-song-han-ky-su-dung-thiet-bi-nang-200-tan-de-lap-vom-thep-1882612242333512.chn",
+   "publishedAt": "2026-12-24T17:03:00.000Z"
+  },
+  {
+   "id": "r476",
+   "category": "the-gioi",
+   "title": "Trung Quốc mở rộng vai trò của kinh tế tư nhân",
+   "summary": "VTV.vn - Trung Quốc hôm 22/12 đã công bố kế hoạch mở rộng sự tham gia của doanh nghiệp tư nhân vào các dự án trọng điểm quốc gia.",
+   "sourceName": "VTV",
+   "sourceUrl": "https://vtv.vn/trung-quoc-mo-rong-vai-tro-cua-kinh-te-tu-nhan-100261224062422179.htm",
+   "publishedAt": "2026-12-24T23:00:00.000Z"
+  },
+  {
+   "id": "r483",
+   "category": "the-gioi",
+   "title": "Giá nhiên liệu cao gây áp lực chi tiêu dịp Giáng sinh tại châu Âu",
+   "summary": "VTV.vn - Giá nhiên liệu vẫn ở mức cao so với cùng kỳ năm 2025 đang tạo thêm áp lực lên ngân sách của các gia đình trong mùa Giáng sinh năm nay.",
+   "sourceName": "VTV",
+   "sourceUrl": "https://vtv.vn/gia-nhien-lieu-cao-gay-ap-luc-chi-tieu-dip-giang-sinh-tai-chau-au-10026122409265044.htm",
+   "publishedAt": "2026-12-24T04:12:00.000Z"
+  },
+  {
+   "id": "r53",
+   "category": "cong-nghe",
+   "title": "AI Laptop do kỹ sư Việt phát triển",
+   "summary": "VNPT ra mắt AI Laptop do kỹ sư trong nước phát triển, trang bị AI xử lý dữ liệu trực tiếp trên máy tính mà không cần kết nối Internet.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ai-laptop-do-ky-su-viet-phat-trien-5159899.html",
+   "publishedAt": "2026-12-25T00:00:00.000Z"
+  },
+  {
+   "id": "r54",
+   "category": "cong-nghe",
+   "title": "Những khả năng 'như trong phim' của AI",
+   "summary": "Từ đọc khẩu hình trong video không tiếng đến \"nhìn\" xuyên vật cản, AI đang dần đạt được những khả năng trước đây chỉ có trong phim viễn tưởng.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nhung-kha-nang-nhu-trong-phim-cua-ai-5158938.html",
+   "publishedAt": "2026-12-24T22:00:00.000Z"
+  },
+  {
+   "id": "r55",
+   "category": "cong-nghe",
+   "title": "Siêu Trăng xuất hiện đêm Giáng sinh",
+   "summary": "Trăng Lạnh năm nay xuất hiện vào đêm Giáng sinh ở phần lớn khu vực trên thế giới, trong đó Việt Nam gặp thời tiết thuận lợi có thể quan sát được ở nhiều tỉnh thành.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/sieu-trang-xuat-hien-dem-giang-sinh-5159913.html",
+   "publishedAt": "2026-12-24T17:00:22.000Z"
+  },
+  {
+   "id": "r56",
+   "category": "cong-nghe",
+   "title": "GS Võ Thành Nhân - 10 năm 'mở đường' cho kỹ thuật cấy van tim",
+   "summary": "9h sáng, GS.TS.BS Võ Thành Nhân bước vào phòng thông tim can thiệp, khoác áo chì nặng gần 10 kg, chuẩn bị thực hiện ca TAVI lần thứ 202 với chiếc van tim lần đầu có mặt ở Việt Nam.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/gs-vo-thanh-nhan-10-nam-mo-duong-cho-ky-thuat-cay-van-tim-5159831.html",
+   "publishedAt": "2026-12-25T01:00:00.000Z"
+  },
+  {
+   "id": "r82",
+   "category": "the-gioi",
+   "title": "Iran khoe nhà máy chế tạo drone ngầm giữa căng thẳng với Mỹ",
+   "summary": "Iran công bố video các cơ sở chế tạo drone FPV, cho biết chúng được ứng dụng công nghệ tàng hình và đạt tốc độ tối đa 300 km/h.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/iran-khoe-nha-may-che-tao-drone-ngam-giua-cang-thang-voi-my-5159952.html",
+   "publishedAt": "2026-12-25T00:59:15.000Z"
+  }
+ ],
+ "stats": {
+  "rawCollected": 569,
+  "afterDedupe": 489,
+  "legalDeepAnalyzed": 0,
+  "durationSec": 9
+ }
+}
