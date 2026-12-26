@@ -2,7 +2,7 @@
  "date": "2026-12-26",
  "generatedAt": "2026-12-26T01:32:36.015Z",
  "publishAt": "2026-12-26T02:00:00.000Z",
- "aiProvider": "none",
+ "aiProvider": "claude-task",
  "kpis": {
   "totalNewDocs": 0,
   "xpxdHoanCong": 0,
@@ -16,29 +16,58 @@
  "analyses": [
   {
    "id": "an-1",
-   "kind": "phan-tich",
+   "kind": "chi-dao",
    "pillars": [
-    "nha-o"
+    "gpmb",
+    "gcn",
+    "xpxd"
    ],
-   "title": "Diễn viên Tuấn Voi bị bắt vì đóng phim giang hồ 'Bạn và Bè'",
-   "summary": "Sau khi khởi tố 8 người liên quan phim ca nhạc \"Bạn và Bè\" cổ xúy bạo lực, lối sống giang hồ, cảnh sát bắt thêm Đặng Trung Tuấn cùng 5 người tham gia sản xuất, diễn xuất.",
-   "keyPoints": [],
-   "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/dien-vien-tuan-voi-bi-bat-vi-dong-phim-giang-ho-ban-va-be-5160344.html",
-   "publishedAt": "2026-12-25T14:22:11.000Z"
+   "title": "TP.HCM mở rộng diện xem xét hỗ trợ khi vận động hiến đất mở đường, hẻm (triển khai Chỉ thị 18-CT/TU)",
+   "summary": "UBND TP.HCM vừa ban hành văn bản triển khai Chỉ thị 18-CT/TU ngày 07/8/2026 của Ban Thường vụ Thành ủy về vận động Nhân dân hiến đất mở mới, nâng cấp, mở rộng đường, hẻm (số hiệu văn bản mới chưa xác định – cần đối chiếu). Điểm mới là yêu cầu mở rộng diện xem xét hỗ trợ cho các hộ ở đầu tuyến hẻm, bên cạnh nhóm bị ảnh hưởng lớn hoặc có phần đất còn lại không đủ điều kiện xây dựng. Việc hiến đất phải tự nguyện, đồng thuận, công khai, tách bạch hoàn toàn với thu hồi đất – bồi thường – tái định cư. Các sở, ngành phải hoàn thiện cơ chế hỗ trợ, cấp phép, hợp thửa; báo cáo tổng hợp trước 10/01/2027.",
+   "keyPoints": [
+    "Mở rộng diện xem xét hỗ trợ cho hộ dân ở đầu tuyến hẻm (trước đây tập trung nhóm bị ảnh hưởng lớn, đất còn lại không đủ điều kiện xây dựng).",
+    "Phường, xã, đặc khu phải công khai quy hoạch, lộ giới, nguồn vốn, tiến độ trước khi vận động.",
+    "Tách bạch hiến đất với thu hồi đất, bồi thường, tái định cư; tuyệt đối không ép buộc.",
+    "Sở, ngành hoàn thiện cơ chế hỗ trợ, cấp phép xây dựng, hợp thửa phần đất còn lại sau hiến (liên quan KH 569/KH-UBND ngày 19/10/2026).",
+    "Mốc: báo cáo tổng hợp trước 10/01/2027; kết quả đợt 90 ngày trước 17/01/2027."
+   ],
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tin-tuc-sang-26-12-tphcm-mo-rong-dien-ho-tro-khi-van-dong-hien-dat-mo-hem-100261225223451818.htm",
+   "publishedAt": "2026-12-25T18:29:00.000Z"
   },
   {
    "id": "an-2",
-   "kind": "phan-tich",
+   "kind": "tin-nong",
+   "pillars": [
+    "gcn"
+   ],
+   "title": "TP.HCM: thêm gần 1.900 căn hộ được tháo gỡ để cấp sổ hồng",
+   "summary": "Ngày 25/12, Tổ công tác 1645 do Giám đốc Sở NN-MT TP.HCM làm tổ trưởng làm việc với chủ đầu tư 2 dự án nhà ở thương mại, tháo gỡ vướng mắc để cấp GCN cho gần 1.900 căn hộ. Đây là đợt tiếp theo trong chuỗi rà soát các dự án tồn đọng sổ hồng trên địa bàn. Người làm hồ sơ cấp GCN cho người mua nhà dự án nên theo dõi danh sách dự án được gỡ vướng để chuẩn bị hồ sơ đăng ký.",
+   "keyPoints": [
+    "Tổ công tác 1645 (Sở NN-MT chủ trì) tiếp tục gỡ vướng cấp GCN cho dự án nhà ở thương mại.",
+    "Gần 1.900 căn hộ thuộc 2 dự án được giải quyết.",
+    "Chuẩn bị hồ sơ đăng ký, cấp GCN cho người mua khi chủ đầu tư hoàn tất nghĩa vụ."
+   ],
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/tphcm-them-gan-1900-can-ho-duoc-giai-quyet-cap-so-hong-188261225143219327.chn",
+   "publishedAt": "2026-12-25T08:23:00.000Z"
+  },
+  {
+   "id": "an-3",
+   "kind": "tin-nong",
    "pillars": [
     "gpmb"
    ],
-   "title": "Trầm cảm do bị sếp hôn ở tiệc Giáng sinh, nữ nhân viên đòi bồi thường",
-   "summary": "Bị sếp bất ngờ hôn môi tại tiệc Giáng sinh của công ty, Jacinta Bailey mắc chứng trầm cảm nặng và quyết định đưa vụ việc ra tòa.",
-   "keyPoints": [],
-   "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/tram-cam-do-bi-sep-hon-o-tiec-giang-sinh-nu-nhan-vien-doi-boi-thuong-5160149.html",
-   "publishedAt": "2026-12-25T06:13:04.000Z"
+   "title": "Khu Mả Lạng, chợ Gà – Gạo: đã chi hơn 98% hồ sơ bồi thường",
+   "summary": "Tính đến cuối ngày 24/12, dự án chỉnh trang khu Mả Lạng, chợ Gà – Gạo đã chi hơn 98% hồ sơ bồi thường với tổng số tiền hơn 3.953 tỉ đồng. Mới có 453/1.276 hồ sơ bàn giao mặt bằng, cho thấy khâu bàn giao vẫn chậm so với chi trả. Đây là mẫu tham chiếu cho tiến độ GPMB các dự án chỉnh trang đô thị nội thành.",
+   "keyPoints": [
+    "Chi trả bồi thường >98% hồ sơ, tổng hơn 3.953 tỉ đồng.",
+    "Bàn giao mặt bằng mới đạt 453/1.276 hồ sơ.",
+    "Khâu bàn giao sau chi trả là điểm nghẽn cần đôn đốc."
+   ],
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tphcm-da-chi-boi-thuong-hon-98-ho-so-tai-khu-ma-lang-cho-ga-gao-100261225124751395.htm",
+   "publishedAt": "2026-12-25T09:15:00.000Z"
   }
  ],
  "news": [
@@ -318,5 +347,7 @@
   "afterDedupe": 442,
   "legalDeepAnalyzed": 0,
   "durationSec": 14
- }
+ },
+ "editorNote": "Tâm điểm hôm nay: TP.HCM mở rộng diện xem xét hỗ trợ cho hộ dân hiến đất mở hẻm (kể cả hộ đầu tuyến hẻm) và yêu cầu hoàn thiện cơ chế cấp phép, hợp thửa phần đất còn lại – người làm hồ sơ XPXD/GCN cho thửa sau hiến đất nên theo dõi hướng dẫn của Sở NN-MT, Sở Xây dựng trước 10/01/2027. Không có văn bản quy phạm mới thuộc 6 trụ cột trong 48h qua.",
+ "enrichedAt": "2026-12-26T01:45:54.130105+00:00"
 }
