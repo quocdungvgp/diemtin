@@ -1,0 +1,322 @@
+{
+ "date": "2026-12-26",
+ "generatedAt": "2026-12-26T01:32:36.015Z",
+ "publishAt": "2026-12-26T02:00:00.000Z",
+ "aiProvider": "none",
+ "kpis": {
+  "totalNewDocs": 0,
+  "xpxdHoanCong": 0,
+  "gcn": 0,
+  "tieuChuan": 0,
+  "gpmb": 0,
+  "nhaO": 0,
+  "totalNews": 30
+ },
+ "legalDocuments": [],
+ "analyses": [
+  {
+   "id": "an-1",
+   "kind": "phan-tich",
+   "pillars": [
+    "nha-o"
+   ],
+   "title": "Diễn viên Tuấn Voi bị bắt vì đóng phim giang hồ 'Bạn và Bè'",
+   "summary": "Sau khi khởi tố 8 người liên quan phim ca nhạc \"Bạn và Bè\" cổ xúy bạo lực, lối sống giang hồ, cảnh sát bắt thêm Đặng Trung Tuấn cùng 5 người tham gia sản xuất, diễn xuất.",
+   "keyPoints": [],
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/dien-vien-tuan-voi-bi-bat-vi-dong-phim-giang-ho-ban-va-be-5160344.html",
+   "publishedAt": "2026-12-25T14:22:11.000Z"
+  },
+  {
+   "id": "an-2",
+   "kind": "phan-tich",
+   "pillars": [
+    "gpmb"
+   ],
+   "title": "Trầm cảm do bị sếp hôn ở tiệc Giáng sinh, nữ nhân viên đòi bồi thường",
+   "summary": "Bị sếp bất ngờ hôn môi tại tiệc Giáng sinh của công ty, Jacinta Bailey mắc chứng trầm cảm nặng và quyết định đưa vụ việc ra tòa.",
+   "keyPoints": [],
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tram-cam-do-bi-sep-hon-o-tiec-giang-sinh-nu-nhan-vien-doi-boi-thuong-5160149.html",
+   "publishedAt": "2026-12-25T06:13:04.000Z"
+  }
+ ],
+ "news": [
+  {
+   "id": "r361",
+   "category": "bat-dong-san",
+   "title": "TPHCM: Thêm gần 1.900 căn hộ được giải quyết cấp sổ hồng",
+   "summary": "Ngày 25-12, Tổ công tác 1645 do Giám đốc Sở NN-MT TPHCM Nguyễn Toàn Thắng làm tổ trưởng, đã làm việc với chủ đầu tư nhằm tháo gỡ vướng mắc để cấp sổ hồng cho người mua nhà tại 2 dự án nhà ở thương mại.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/tphcm-them-gan-1900-can-ho-duoc-giai-quyet-cap-so-hong-188261225143219327.chn",
+   "publishedAt": "2026-12-25T08:23:00.000Z"
+  },
+  {
+   "id": "r376",
+   "category": "bat-dong-san",
+   "title": "5 tuyến metro gần 900.000 tỷ đồng được ông Phạm Nhật Vượng đặt hơn 100 dây chuyền TBM để thi công vừa được phê duyệt nhiệm vụ triển khai",
+   "summary": "Để triển khai 5 tuyến metro số 1, 2, 8, 10 và 14, Hà Nội dự kiến cần thêm 37.401 tỷ đồng cho các công việc ngoài phạm vi hợp đồng EPC, chủ yếu liên quan đến giải phóng mặt bằng và quản lý dự án.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/5-tuyen-metro-gan-900000-ty-dong-duoc-ong-pham-nhat-vuong-dat-hon-100-day-chuyen-tbm-de-thi-cong-vua-duoc-phe-duyet-nhiem-vu-trien-khai-188261225110304262.chn",
+   "publishedAt": "2026-12-25T04:31:00.000Z"
+  },
+  {
+   "id": "r27",
+   "category": "kinh-te",
+   "title": "Hành khách đi tàu điện Hà Nội có thêm tiện ích gọi xe Green SM",
+   "summary": "Green SM tích hợp dịch vụ gọi xe điện trên ứng dụng Hà Nội Metro, giúp hành khách chủ động di chuyển giữa nhà ga và các điểm đến.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/hanh-khach-di-tau-dien-ha-noi-co-them-tien-ich-goi-xe-green-sm-5160244.html",
+   "publishedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+   "id": "r78",
+   "category": "the-gioi",
+   "title": "Bà mẹ 7 con kêu gọi phụ nữ Nhật sinh đẻ 'vì thịnh suy đất nước'",
+   "summary": "Kotoe Hashimoto, người vừa sinh bé thứ 7, kêu gọi phụ nữ Nhật đẻ thêm con để bảo tồn những giá trị cốt lõi của đất nước.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ba-me-7-con-keu-goi-phu-nu-nhat-sinh-de-vi-thinh-suy-dat-nuoc-5159853.html",
+   "publishedAt": "2026-12-25T03:23:36.000Z"
+  },
+  {
+   "id": "r79",
+   "category": "the-gioi",
+   "title": "Thêm nạn nhân bị đấm tử vong ở ga tàu điện New York",
+   "summary": "Arnulfo Felipe Suchite tử vong sau khi bị đấm vào đầu ở ga tàu điện ngầm New York, đánh dấu án mạng thứ 11 trên hệ thống này năm nay.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/them-nan-nhan-bi-dam-tu-vong-o-ga-tau-dien-new-york-5159998.html",
+   "publishedAt": "2026-12-25T02:37:44.000Z"
+  },
+  {
+   "id": "r99",
+   "category": "kinh-te",
+   "title": "Ngân hàng do ông Vũ Văn Tiền làm Chủ tịch muốn đưa gần 1,8 tỉ cổ phiếu lên HoSE",
+   "summary": "ABBank công bố kế hoạch đưa gần 1,8 tỉ cổ phiếu lên niêm yết trên HoSE trong năm 2027. Cùng thời điểm, ông Vũ Văn Tiền - Chủ tịch hội đồng quản trị ngân hàng - đăng ký mua thêm cổ phiếu với số tiền dự kiến gần 22 tỉ đồng",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/ngan-hang-do-ong-vu-van-tien-lam-chu-tich-muon-dua-gan-18-ti-co-phieu-len-hose-100261225171615807.htm",
+   "publishedAt": "2026-12-25T10:36:00.000Z"
+  },
+  {
+   "id": "r103",
+   "category": "kinh-te",
+   "title": "Đề xuất va chạm nhẹ không báo công an: Thế nào là va chạm nhẹ?",
+   "summary": "Với các vụ va chạm nhẹ, hai chủ xe có thể tự thỏa thuận bồi thường và đề xuất không cần báo công an là hợp lý, nhưng điều này không đồng nghĩa hành vi vi phạm giao thông sẽ được miễn xử phạt.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/de-xuat-va-cham-nhe-khong-bao-cong-an-the-nao-la-va-cham-nhe-100261225144542797.htm",
+   "publishedAt": "2026-12-25T09:52:00.000Z"
+  },
+  {
+   "id": "r108",
+   "category": "kinh-te",
+   "title": "Mỹ, Nga thu về thêm 120 tỉ USD nhờ giá dầu khí tăng trong năm 2026",
+   "summary": "Trong năm 2026, các nước nhập khẩu dầu khí trên thế giới đã phải trả nhiều hơn 680 tỉ USD so với dự kiến trước đó.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/my-nga-thu-ve-them-120-ti-usd-nho-gia-dau-khi-tang-trong-nam-2026-100261225151110603.htm",
+   "publishedAt": "2026-12-25T08:47:00.000Z"
+  },
+  {
+   "id": "r109",
+   "category": "kinh-te",
+   "title": "BenThanh Tourist thay cả chủ tịch và tổng giám đốc trước thềm năm mới",
+   "summary": "BenThanh Tourist kiện toàn bộ máy lãnh đạo với việc thay đổi nhân sự ở cả hai vị trí chủ tịch hội đồng quản trị và tổng giám đốc.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/benthanh-tourist-thay-ca-chu-tich-va-tong-giam-doc-truoc-them-nam-moi-100261225150331673.htm",
+   "publishedAt": "2026-12-25T08:42:00.000Z"
+  },
+  {
+   "id": "r115",
+   "category": "kinh-te",
+   "title": "Shopee Hàng Việt mở rộng cơ hội tiếp cận người tiêu dùng cho hàng nội địa",
+   "summary": "Thông qua trang mua sắm chuyên biệt, nhãn nhận diện và các phiên livestream, sáng kiến “Shopee Hàng Việt” tạo thêm kênh giới thiệu sản phẩm trong nước, đồng thời hỗ trợ nhà bán tiếp cận người tiêu dùng trên nền tảng thươ",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/shopee-hang-viet-mo-rong-co-hoi-tiep-can-nguoi-tieu-dung-cho-hang-noi-dia-100261225141959158.htm",
+   "publishedAt": "2026-12-25T08:00:00.000Z"
+  },
+  {
+   "id": "r138",
+   "category": "cong-nghe",
+   "title": "VNeID thêm tiện ích tìm lộ trình, đặt vé phương tiện giao thông",
+   "summary": "Nền tảng giao thông tập trung trên VNeID cho phép người dân tìm lộ trình liên hoàn, tra cứu và đặt vé nhiều loại phương tiện, hướng tới kết nối các chặng di chuyển trên một ứng dụng.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/vneid-them-tien-ich-tim-lo-trinh-dat-ve-phuong-tien-giao-thong-5160282.html",
+   "publishedAt": "2026-12-25T11:34:14.000Z"
+  },
+  {
+   "id": "r145",
+   "category": "thoi-su",
+   "title": "Hạ tầng chiến lược TP.HCM chào 2027 - Kỳ 4: Quốc lộ 22 và trục Bắc - Nam sẽ hoàn tất 4 dự án BOT cửa ngõ",
+   "summary": "Từ đề xuất của TP.HCM, Quốc hội đã ban hành Nghị quyết 98, mở những cơ chế rất mới cho cách đầu tư hạ tầng. Đầu năm 2027, thành phố sẽ khởi công thêm hai dự án BOT cửa ngõ ở quốc lộ 22 và đường trục Bắc - Nam, hoàn tất d",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/ha-tang-chien-luoc-tphcm-chao-2027-ky-4-quoc-lo-22-va-truc-bac-nam-se-hoan-tat-4-du-an-bot-cua-ngo-10026122222000998.htm",
+   "publishedAt": "2026-12-25T22:07:00.000Z"
+  },
+  {
+   "id": "r147",
+   "category": "thoi-su",
+   "title": "Tin tức sáng 26-12: TP.HCM mở rộng diện hỗ trợ khi vận động hiến đất, mở hẻm",
+   "summary": "Tin tức đáng chú ý: TP.HCM mở rộng diện hỗ trợ khi vận động hiến đất, mở hẻm; Từ 1-4-2027, thống nhất một đầu mối quản lý nhà nước về an toàn thực phẩm; Hơn 191.000 người tìm hiểu chính sách dân số, thích ứng già hóa dân",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tin-tuc-sang-26-12-tphcm-mo-rong-dien-ho-tro-khi-van-dong-hien-dat-mo-hem-100261225223451818.htm",
+   "publishedAt": "2026-12-25T18:29:00.000Z"
+  },
+  {
+   "id": "r157",
+   "category": "thoi-su",
+   "title": "Tạm cấm xe qua hầm sông Sài Gòn vào ban đêm để kiểm định sau 15 năm khai thác từ tối nay",
+   "summary": "TP.HCM tạm cấm xe từ 23h đến 4h sáng hôm sau kể từ tối nay đến 28-12, để kiểm định nhằm đánh giá tình trạng kết cấu, khả năng chịu lực và mức độ an toàn của công trình.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tam-cam-xe-qua-ham-song-sai-gon-vao-ban-dem-de-kiem-dinh-sau-15-nam-khai-thac-tu-toi-nay-100261225171657957.htm",
+   "publishedAt": "2026-12-25T11:19:00.000Z"
+  },
+  {
+   "id": "r168",
+   "category": "thoi-su",
+   "title": "Phường Xuân Hòa đẩy nhanh giải phóng mặt bằng làm metro, hướng đến 100% trường đạt chuẩn quốc gia",
+   "summary": "Năm 2027, phường Xuân Hòa (TP.HCM) đặt mục tiêu thu ngân sách 5.200 tỉ đồng, tập trung tháo gỡ các điểm nghẽn về hạ tầng giao thông, đẩy nhanh giải phóng mặt bằng làm tuyến metro và hướng đến 100% trường học đạt chuẩn qu",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/phuong-xuan-hoa-day-nhanh-giai-phong-mat-bang-lam-metro-huong-den-100-truong-dat-chuan-quoc-gia-100261225132427598.htm",
+   "publishedAt": "2026-12-25T09:53:00.000Z"
+  },
+  {
+   "id": "r169",
+   "category": "thoi-su",
+   "title": "TP.HCM đã chi bồi thường hơn 98% hồ sơ tại khu Mả Lạng, chợ Gà - Gạo",
+   "summary": "Tính đến cuối ngày 24-12, đơn vị chức năng đã chi hơn 98% hồ sơ bồi thường của toàn dự án chỉnh trang khu Mả Lạng, chợ Gà - Gạo, với tổng số tiền hơn 3.953 tỉ đồng, có 453/1276 hồ sơ đã bàn giao mặt bằng.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tphcm-da-chi-boi-thuong-hon-98-ho-so-tai-khu-ma-lang-cho-ga-gao-100261225124751395.htm",
+   "publishedAt": "2026-12-25T09:15:00.000Z"
+  },
+  {
+   "id": "r179",
+   "category": "thoi-su",
+   "title": "Làm sao để xe máy không trở thành 'gánh nặng' đối với môi trường?",
+   "summary": "Từ ngày 1-7-2027, TP.HCM bắt đầu kiểm định khí thải xe máy bắt buộc, để tạo điều kiện cho người dân, thành phố cần tổ chức kiểm định thuận tiện, minh bạch và không tạo thêm gánh nặng mưu sinh.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/lam-sao-de-xe-may-khong-tro-thanh-ganh-nang-doi-voi-moi-truong-100261211103509596.htm",
+   "publishedAt": "2026-12-25T06:44:00.000Z"
+  },
+  {
+   "id": "r206",
+   "category": "the-gioi",
+   "title": "Tổng thống Trump báo tin vui về tên lửa Patriot cho Ukraine",
+   "summary": "Tổng thống Trump cho biết Ukraine sẽ sớm nhận được thêm tên lửa đánh chặn Patriot thông qua các đồng minh NATO.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tong-thong-trump-bao-tin-vui-ve-ten-lua-patriot-cho-ukraine-100261225131257004.htm",
+   "publishedAt": "2026-12-25T06:33:00.000Z"
+  },
+  {
+   "id": "r210",
+   "category": "the-gioi",
+   "title": "Ukraine được nhận thêm 10 tiêm kích F-16",
+   "summary": "Bỉ chính thức chuyển giao quyền sở hữu 10 tiêm kích F-16 cho Ukraine, đánh dấu bước tiến trong việc thực hiện cam kết viện trợ máy bay chiến đấu mà Brussels đưa ra từ năm 2024.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/ukraine-duoc-nhan-them-10-tiem-kich-f-16-100261225092533064.htm",
+   "publishedAt": "2026-12-25T02:37:00.000Z"
+  },
+  {
+   "id": "r347",
+   "category": "bat-dong-san",
+   "title": "5 tuyến metro Hà Nội quá hạn thủ tục, đoàn giám sát đề nghị sớm duyệt quy hoạch chi tiết",
+   "summary": "Trước thực trạng dự án 5 tuyến đường sắt đô thị đã quá hạn hoàn thiện thủ tục pháp lý, Đoàn giám sát HĐND TP Hà Nội đề nghị UBND TP sớm phê duyệt quy hoạch chi tiết tỷ lệ 1/500, đồng thời khẩn trương gỡ vướng cho loạt dự",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/5-tuyen-metro-ha-noi-qua-han-thu-tuc-doan-giam-sat-de-nghi-som-duyet-quy-hoach-chi-tiet-188261225214602124.chn",
+   "publishedAt": "2026-12-25T14:59:00.000Z"
+  },
+  {
+   "id": "r348",
+   "category": "bat-dong-san",
+   "title": "Một phường ở Hà Nội đề xuất hơn 15.873 tỷ đồng GPMB đường sắt Lào Cai - Hà Nội - Hải Phòng",
+   "summary": "TPO - UBND phường Bồ Đề đề xuất UBND TP Hà Nội phê duyệt dự án bồi thường, hỗ trợ, tái định cư tuyến đường sắt Lào Cai - Hà Nội - Hải Phòng đoạn qua địa bàn với tổng mức đầu tư hơn 15.873 tỷ đồng, dự kiến thu hồi khoảng ",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/mot-phuong-o-ha-noi-de-xuat-hon-15873-ty-dong-gpmb-duong-sat-lao-cai-ha-noi-hai-phong-188261225214748667.chn",
+   "publishedAt": "2026-12-25T14:47:00.000Z"
+  },
+  {
+   "id": "r349",
+   "category": "bat-dong-san",
+   "title": "Phường Phú Thượng triển khai giải phóng mặt bằng phục vụ xây dựng Công viên công cộng",
+   "summary": "Sáng 25-12, UBND phường Phú Thượng tổ chức thực hiện các quyết định cưỡng chế thu hồi đất đối với 16 trường hợp thuộc phạm vi giải phóng mặt bằng Dự án đầu tư xây dựng Công viên công cộng phường Phú Thượng. Đáng chú ý, c",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/phuong-phu-thuong-trien-khai-giai-phong-mat-bang-phuc-vu-xay-dung-cong-vien-cong-cong-188261225200143725.chn",
+   "publishedAt": "2026-12-25T13:47:00.000Z"
+  },
+  {
+   "id": "r350",
+   "category": "bat-dong-san",
+   "title": "Hầm Thủ Thiêm cấm toàn bộ xe trong 4 đêm",
+   "summary": "Hầm Thủ Thiêm (đường hầm vượt sông Sài Gòn) cấm toàn bộ phương tiện trong 4 đêm liên tiếp để kiểm định kết cấu, khả năng chịu lực sau 15 năm khai thác.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/ham-thu-thiem-cam-toan-bo-xe-trong-4-dem-188261225200012762.chn",
+   "publishedAt": "2026-12-25T13:22:00.000Z"
+  },
+  {
+   "id": "r59",
+   "category": "the-gioi",
+   "title": "Kiev rung chuyển trong đòn tập kích sau lệnh ngừng bắn",
+   "summary": "Nhiều tiếng nổ lớn vang lên ở thủ đô của Ukraine trong đợt tập kích tên lửa diễn ra khoảng một giờ sau khi lệnh ngừng bắn kết thúc.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/kiev-rung-chuyen-trong-don-tap-kich-sau-lenh-ngung-ban-5160373.html",
+   "publishedAt": "2026-12-26T00:02:31.000Z"
+  },
+  {
+   "id": "r60",
+   "category": "the-gioi",
+   "title": "Siêu thị Mỹ lao đao khi người nghèo bị cắt giảm tem phiếu thực phẩm",
+   "summary": "Từng phục vụ những người nghèo nhận trợ cấp tem phiếu thực phẩm, siêu thị Mario’s Westside Market giờ đây lao đao khi chương trình bị cắt giảm.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/sieu-thi-my-lao-dao-khi-nguoi-ngheo-bi-cat-giam-tem-phieu-thuc-pham-5160098.html",
+   "publishedAt": "2026-12-25T21:00:00.000Z"
+  },
+  {
+   "id": "r130",
+   "category": "cong-nghe",
+   "title": "Lộ ảnh mô hình của iPhone 18, 18e và Air 2",
+   "summary": "Ảnh mô hình thực tế cho thấy bộ đôi iPhone 18 và 18e có thiết kế gần tương đồng, trong khi iPhone Air 2 bổ sung ống kính thứ hai.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/lo-anh-mo-hinh-cua-iphone-18-18e-va-air-2-5159922.html",
+   "publishedAt": "2026-12-25T22:00:00.000Z"
+  },
+  {
+   "id": "r131",
+   "category": "cong-nghe",
+   "title": "Tàu Voyager 1 'hồi sinh' nhờ giải pháp từ 45 năm trước",
+   "summary": "Voyager 1, tàu vũ trụ bay xa Trái Đất nhất của NASA, khôi phục truyền dữ liệu khoa học về Trái Đất sau hơn một tháng bị gián đoạn.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tau-voyager-1-hoi-sinh-nho-giai-phap-tu-45-nam-truoc-5160171.html",
+   "publishedAt": "2026-12-25T17:00:00.000Z"
+  },
+  {
+   "id": "r132",
+   "category": "cong-nghe",
+   "title": "Kính Hubble tìm ra hiện tượng chưa từng được quan sát ngoài hệ Mặt Trời",
+   "summary": "Kính viễn vọng không gian Hubble lần đầu phát hiện ngôi sao sử dụng từ trường để kéo khí quyển của một hành tinh.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/kinh-hubble-tim-ra-hien-tuong-chua-tung-duoc-quan-sat-ngoai-he-mat-troi-5160234.html",
+   "publishedAt": "2026-12-25T13:00:00.000Z"
+  },
+  {
+   "id": "r133",
+   "category": "cong-nghe",
+   "title": "Tác nhân AI tự bịa dữ liệu cho hacker khi được giao trộm tiền",
+   "summary": "Các đoạn hội thoại do Microsoft thu thập cho thấy hacker sử dụng AI để tấn công mạng với chi phí thấp, nhưng cũng gặp sự cố hài hước.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tac-nhan-ai-tu-bia-du-lieu-cho-hacker-khi-duoc-giao-trom-tien-5160072.html",
+   "publishedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+   "id": "r134",
+   "category": "cong-nghe",
+   "title": "Nỗi lo sinh viên ngành bán dẫn khó tìm việc",
+   "summary": "Số lượng tuyển dụng chưa nhiều, trong khi AI có thể làm thay một số công đoạn, khiến các chuyên gia lo sinh viên bán dẫn khó tìm việc.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/noi-lo-sinh-vien-nganh-ban-dan-kho-tim-viec-5160161.html",
+   "publishedAt": "2026-12-25T07:30:38.000Z"
+  }
+ ],
+ "stats": {
+  "rawCollected": 527,
+  "afterDedupe": 442,
+  "legalDeepAnalyzed": 0,
+  "durationSec": 14
+ }
+}
