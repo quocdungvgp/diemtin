@@ -2,7 +2,7 @@
  "date": "2026-12-27",
  "generatedAt": "2026-12-27T01:32:32.102Z",
  "publishAt": "2026-12-27T02:00:00.000Z",
- "aiProvider": "none",
+ "aiProvider": "claude-task",
  "kpis": {
   "totalNewDocs": 0,
   "xpxdHoanCong": 0,
@@ -21,8 +21,12 @@
     "gpmb"
    ],
    "title": "Phó Chủ tịch UBND TP.HCM Nguyễn Mạnh Cường: Phường Phước Long tăng tốc các dự án trọng điểm",
-   "summary": "Phó Chủ tịch UBND TP.HCM Nguyễn Mạnh Cường đề nghị Ban Thường vụ Đảng ủy phường Phước Long tập trung triển khai các dự án trọng điểm trên địa bàn, nổi bật là dự án vành đai 2 dự kiến khởi công năm 2027.",
-   "keyPoints": [],
+   "summary": "Phó Chủ tịch UBND TP.HCM Nguyễn Mạnh Cường làm việc với Ban Thường vụ Đảng ủy phường Phước Long, đề nghị phường tập trung tăng tốc các dự án trọng điểm trên địa bàn. Trọng tâm là dự án đường Vành đai 2 đoạn qua phường, dự kiến khởi công năm 2027, kéo theo yêu cầu chuẩn bị bồi thường, hỗ trợ, tái định cư. Người làm hồ sơ GPMB tại Phước Long nên chuẩn bị sẵn khâu kiểm đếm, xác nhận nguồn gốc đất cho các hộ trong phạm vi tuyến.",
+   "keyPoints": [
+    "Phường Phước Long được yêu cầu tăng tốc các dự án trọng điểm",
+    "Vành đai 2 qua phường dự kiến khởi công năm 2027",
+    "Khâu bồi thường, GPMB cần chuẩn bị sớm trước thời điểm khởi công"
+   ],
    "sourceName": "Tuổi Trẻ",
    "sourceUrl": "https://tuoitre.vn/pho-chu-tich-ubnd-tphcm-nguyen-manh-cuong-phuong-phuoc-long-tang-toc-cac-du-an-trong-diem-100261226142338013.htm",
    "publishedAt": "2026-12-26T10:38:00.000Z"
@@ -305,5 +309,7 @@
   "afterDedupe": 361,
   "legalDeepAnalyzed": 0,
   "durationSec": 11
- }
+ },
+ "editorNote": "Tâm điểm hôm nay: không có văn bản QPPL mới của TP.HCM/trung ương thuộc 6 trụ cột trong 48h qua (đã rà). Người làm GPMB lưu ý phường Long Trường dự kiến thu hồi hơn 286.000 m² làm đường liên cảng Cát Lái (giá bồi thường cao nhất gần 73 triệu/m²) và Vành đai 2 qua Phước Long dự kiến khởi công 2027; hệ số K 2027 của TP.HCM vẫn chưa ban hành dù dự kiến áp dụng từ 01/01/2027 — cần đối chiếu khi có quyết định chính thức.",
+ "enrichedAt": "2026-12-27T01:44:20.097025+00:00"
 }
