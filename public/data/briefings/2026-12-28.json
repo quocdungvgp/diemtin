@@ -2,7 +2,7 @@
  "date": "2026-12-28",
  "generatedAt": "2026-12-28T01:32:19.476Z",
  "publishAt": "2026-12-28T02:00:00.000Z",
- "aiProvider": "none",
+ "aiProvider": "claude-task",
  "kpis": {
   "totalNewDocs": 0,
   "xpxdHoanCong": 0,
@@ -291,5 +291,7 @@
   "afterDedupe": 282,
   "legalDeepAnalyzed": 0,
   "durationSec": 13
- }
+ },
+ "editorNote": "Tâm điểm hôm nay: không có văn bản QPPL mới của TP.HCM/trung ương thuộc 6 trụ cột trong 48h qua (đã rà vanban.chinhphu.vn, luatvietnam, báo ngành). Người làm GPMB lưu ý 17 km đoạn trên cao Vành đai 3 (nút Tân Vạn – nút HLD) thông xe sáng 28/12; hệ số K 2027 của TP.HCM vẫn chưa thấy quyết định chính thức dù dự kiến áp dụng từ 01/01/2027 — cần đối chiếu ngay khi ban hành.",
+ "enrichedAt": "2026-12-28T01:43:58.000Z"
 }
