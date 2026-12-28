@@ -1,0 +1,295 @@
+{
+ "date": "2026-12-28",
+ "generatedAt": "2026-12-28T01:32:19.476Z",
+ "publishAt": "2026-12-28T02:00:00.000Z",
+ "aiProvider": "none",
+ "kpis": {
+  "totalNewDocs": 0,
+  "xpxdHoanCong": 0,
+  "gcn": 0,
+  "tieuChuan": 0,
+  "gpmb": 0,
+  "nhaO": 0,
+  "totalNews": 30
+ },
+ "legalDocuments": [],
+ "analyses": [],
+ "news": [
+  {
+   "id": "r236",
+   "category": "bat-dong-san",
+   "title": "Điều kiện bồi thường về đất khi Nhà nước thu hồi đất",
+   "summary": "Một hộ gia đình có 13,1 m2 đất nằm trong chỉ giới thu hồi, trong đó có diện tích đất lấn chiếm và đất nông nghiệp tự chuyển mục đích sang đất ở. Khi Nhà nước thu hồi đất để giải phóng mặt bằng, các diện tích này có được ",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/dieu-kien-boi-thuong-ve-dat-khi-nha-nuoc-thu-hoi-dat-188261227083415795.chn",
+   "publishedAt": "2026-12-27T01:51:00.000Z"
+  },
+  {
+   "id": "r11",
+   "category": "kinh-te",
+   "title": "Green SM tích hợp dịch vụ gọi xe trên VNeID",
+   "summary": "Green SM cung cấp dịch vụ vận chuyển hành khách và hàng hóa trên Nền tảng Giao thông tập trung của VNeID, cho phép người dùng đặt xe mà không cần đăng ký thêm tài khoản.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/green-sm-tich-hop-dich-vu-goi-xe-tren-vneid-5160628.html",
+   "publishedAt": "2026-12-27T02:00:00.000Z"
+  },
+  {
+   "id": "r38",
+   "category": "the-gioi",
+   "title": "Elon Musk tặng thêm cổ phiếu SpaceX cho trẻ em Mỹ",
+   "summary": "Tỷ phú Elon Musk thông báo SpaceX sẽ chuyển thêm hai cổ phiếu cho mỗi trẻ em Mỹ có tài khoản đầu tư chứng khoán Trump Accounts.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/elon-musk-tang-them-co-phieu-spacex-cho-tre-em-my-5160742.html",
+   "publishedAt": "2026-12-27T08:41:05.000Z"
+  },
+  {
+   "id": "r60",
+   "category": "thoi-su",
+   "title": "Cận cảnh 17km vành đai 3 TP.HCM trên cao trước khi thông xe vào ngày mai 28-12",
+   "summary": "Đoạn đường sắp thông xe này, sau hơn 3 năm thi công, sẽ mở thêm hướng kết nối giao thông tại cửa ngõ phía Đông TP.HCM.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/can-canh-17km-vanh-dai-3-tphcm-tren-cao-truoc-khi-thong-xe-vao-ngay-mai-28-12-100261227164128813.htm",
+   "publishedAt": "2026-12-27T10:31:00.000Z"
+  },
+  {
+   "id": "r99",
+   "category": "the-gioi",
+   "title": "Sắp bước sang 2027, Tổng thống Putin nói gì về hòa bình ở Ukraine?",
+   "summary": "Tổng thống Putin đã đưa ra một số bình luận đáng chú ý về xung đột Nga - Ukraine, quan hệ với châu Âu, quan hệ với ông Trump... trước thềm năm mới 2027.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/sap-buoc-sang-2027-tong-thong-putin-noi-gi-ve-hoa-binh-o-ukraine-100261227185759335.htm",
+   "publishedAt": "2026-12-27T12:42:00.000Z"
+  },
+  {
+   "id": "r106",
+   "category": "the-gioi",
+   "title": "Bộ trưởng Chiến tranh Mỹ bị chỉ trích vì tuyển dư hàng ngàn binh sĩ",
+   "summary": "Mỹ tuyển vượt chỉ tiêu hàng ngàn binh sĩ, gây thêm áp lực lên ngân sách quốc phòng giữa xung đột với Iran.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/bo-truong-chien-tranh-my-bi-chi-trich-vi-tuyen-du-hang-ngan-binh-si-100261227113135048.htm",
+   "publishedAt": "2026-12-27T06:13:00.000Z"
+  },
+  {
+   "id": "r122",
+   "category": "thoi-su",
+   "title": "Dự án tái định cư ở Khánh Hòa ngổn ngang vướng mắc",
+   "summary": "HĐND tỉnh Khánh Hòa vừa thông tin về kết quả giám sát chuyên đề việc triển khai các nghị quyết phê duyệt chủ trương đầu tư dự án khu tái định cư trên địa bàn.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/du-an-tai-dinh-cu-o-khanh-hoa-ngon-ngang-vuong-mac-185261227191002691.htm",
+   "publishedAt": "2026-12-27T23:47:00.000Z"
+  },
+  {
+   "id": "r153",
+   "category": "kinh-te",
+   "title": "Metro số 2 TP.HCM xong tường vây ga Phạm Văn Bạch, sắp đưa 'siêu quái' đào hầm xuống thi công",
+   "summary": "Rạng sáng 25.12, Tổng thầu EPC đã hoàn thành đổ bê tông tấm tường vây cuối cùng thuộc phần thân chính ga ngầm Phạm Văn Bạch (ST10) thuộc tuyến metro số 2 TP.HCM (Bến Thành - Tham Lương). Cột mốc này đạt được sau hơn 5 th",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/metro-so-2-tphcm-xong-tuong-vay-ga-pham-van-bach-sap-ha-sieu-quai-dao-ham-185261227132609357.htm",
+   "publishedAt": "2026-12-27T06:32:00.000Z"
+  },
+  {
+   "id": "r169",
+   "category": "cong-nghe",
+   "title": "WhatsApp thêm lớp bảo vệ tin nhắn trước máy tính lượng tử",
+   "summary": "Meta đang kết hợp công nghệ mã hóa mới với hệ thống hiện có trên WhatsApp, hướng đến bảo vệ thông tin riêng tư lâu dài.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/whatsapp-them-lop-bao-ve-tin-nhan-truoc-may-tinh-luong-tu-185261227140002106.htm",
+   "publishedAt": "2026-12-27T23:20:00.000Z"
+  },
+  {
+   "id": "r184",
+   "category": "kinh-te",
+   "title": "Metro số 2 TP.HCM: Hoàn thành tường vây ga ngầm ST10, chuẩn bị đào đường hầm",
+   "summary": "VTC News -Ga ngầm Phạm Văn Bạch hoàn thành 86/86 tấm tường vây phần thân chính, tạo tiền đề thi công kết cấu ngầm và chuẩn bị đưa máy đào hầm TBM xuống công trường.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/metro-so-2-tphcm-hoan-thanh-tuong-vay-ga-ngam-st10-chuan-bi-dao-duong-ham-188261227133048273.chn",
+   "publishedAt": "2026-12-27T07:10:00.000Z"
+  },
+  {
+   "id": "r199",
+   "category": "bat-dong-san",
+   "title": "Vụ 'tòa nhà đẹp nhất Cà Mau' xây sai phép: Kiểm điểm trách nhiệm cán bộ chưa tương xứng",
+   "summary": "Dù chính quyền địa phương đã tổ chức kiểm điểm trách nhiệm tổ chức, cá nhân để xảy ra việc xây dựng sai phép của \"tòa nhà đẹp nhất Cà Mau\", nhưng mức kiểm điểm chưa tương xứng trách nhiệm. Do đó, Sở Nội vụ tỉnh Cà Mau đa",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/vu-toa-nha-dep-nhat-ca-mau-xay-sai-phep-kiem-diem-trach-nhiem-can-bo-chua-tuong-xung-1882612280705308.chn",
+   "publishedAt": "2026-12-28T00:05:00.000Z"
+  },
+  {
+   "id": "r213",
+   "category": "bat-dong-san",
+   "title": "Giá bất động sản diễn biến thế nào trong 1 năm qua?",
+   "summary": "Theo Bộ Xây dựng, giá bất động sản bước đầu điều chỉnh giảm, trong đó giá chung cư giảm 5-15%, giá nhà ở riêng lẻ và đất nền giảm 10-20%.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/gia-bat-dong-san-giam-toi-20-sau-1-nam-188261227182536567.chn",
+   "publishedAt": "2026-12-27T11:25:00.000Z"
+  },
+  {
+   "id": "r217",
+   "category": "bat-dong-san",
+   "title": "Doanh nghiệp bất động sản tìm nguồn vốn mới",
+   "summary": "Theo các chuyên gia, nguồn vốn rất quan trọng cho sự phát triển của thị trường bất động sản, vì vậy, cần tìm thêm các kênh dẫn vốn mới.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/doanh-nghiep-bat-dong-san-tim-nguon-von-moi-188261227134013266.chn",
+   "publishedAt": "2026-12-27T09:34:00.000Z"
+  },
+  {
+   "id": "r226",
+   "category": "bat-dong-san",
+   "title": "Thêm nguồn cung nhà cho thuê, mở rộng cơ hội an cư tại Hà Nội",
+   "summary": "Đây được kỳ vọng là nguồn cung bổ sung, giúp người thu nhập thấp, công nhân, người lao động có thêm cơ hội tiếp cận nhà ở phù hợp.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/them-nguon-cung-nha-cho-thue-mo-rong-co-hoi-an-cu-tai-ha-noi-188261227113939316.chn",
+   "publishedAt": "2026-12-27T04:49:00.000Z"
+  },
+  {
+   "id": "r235",
+   "category": "bat-dong-san",
+   "title": "Xác định điều kiện được bồi thường bằng đất ở tái định cư",
+   "summary": "Gia đình ông Hoàng Đức Trung (Lạng Sơn) là chủ sử dụng hợp pháp 2 thửa đất diện tích 128 m2 và 272 m2. Cả 2 đều đủ điều kiện bồi thường đất ở và đã nằm trong thông báo phương án bồi thường (phương án bồi thường về đất ở ",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/xac-dinh-dieu-kien-duoc-boi-thuong-bang-dat-o-tai-dinh-cu-188261227080657502.chn",
+   "publishedAt": "2026-12-27T02:06:00.000Z"
+  },
+  {
+   "id": "r248",
+   "category": "kinh-te",
+   "title": "Đầu tư thêm 2.643km cao tốc trước năm 2030",
+   "summary": "VTV.vn - Ngành giao thông đang đầu tư khoảng 2.643km đường bộ cao tốc, dự kiến hoàn thành trước năm 2030.",
+   "sourceName": "VTV",
+   "sourceUrl": "https://vtv.vn/dau-tu-them-2643km-cao-toc-truoc-nam-2030-100261227124113776.htm",
+   "publishedAt": "2026-12-27T14:16:00.000Z"
+  },
+  {
+   "id": "r265",
+   "category": "thoi-su",
+   "title": "UBND cấp tỉnh được cấp giấy chứng nhận huấn luyện an toàn vật liệu nổ",
+   "summary": "Nghị định 457/2026/NĐ-CP giao UBND cấp tỉnh thẩm quyền cấp, cấp lại giấy chứng nhận huấn luyện an toàn vật liệu nổ công nghiệp, tiền chất thuốc nổ.",
+   "sourceName": "VTV",
+   "sourceUrl": "https://vtv.vn/ubnd-cap-tinh-duoc-cap-giay-chung-nhan-huan-luyen-an-toan-vat-lieu-no-100261227122127661.htm",
+   "publishedAt": "2026-12-27T05:23:00.000Z"
+  },
+  {
+   "id": "r0",
+   "category": "kinh-te",
+   "title": "Nhịp điều chỉnh bất động sản lần này khác gì trước?",
+   "summary": "Giá nhà giảm nhưng giao dịch vẫn trầm lắng khi nguồn cung không thiếu, tạo nhịp điều chỉnh khác chu kỳ trước.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nhip-dieu-chinh-bat-dong-san-lan-nay-khac-gi-truoc-5159691.html",
+   "publishedAt": "2026-12-27T23:00:00.000Z"
+  },
+  {
+   "id": "r1",
+   "category": "kinh-te",
+   "title": "Vàng, bạc dự báo tăng giá năm 2027",
+   "summary": "Vàng, bạc dự báo tăng giá trong khi bạch kim và đồng chịu sức ép vào năm sau, theo khảo sát của Kitco.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/vang-bac-du-bao-tang-gia-nam-2027-5160734.html",
+   "publishedAt": "2026-12-27T22:46:08.000Z"
+  },
+  {
+   "id": "r12",
+   "category": "thoi-su",
+   "title": "Bộ Chính trị: Giảm 10% biên chế chưa phải giới hạn cuối cùng",
+   "summary": "Bộ Chính trị đặt mục tiêu đến năm 2031 giảm khoảng 10% biên chế toàn hệ thống chính trị, yêu cầu những nơi còn dư địa phải tiếp tục giảm.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/bo-chinh-tri-giam-10-bien-che-chua-phai-gioi-han-cuoi-cung-5160809.html",
+   "publishedAt": "2026-12-27T19:00:00.000Z"
+  },
+  {
+   "id": "r13",
+   "category": "thoi-su",
+   "title": "Người chủ động nghỉ việc khó quay lại thị trường",
+   "summary": "Chỉ 29% người chủ động nghỉ việc tìm được công việc mới, một nửa vẫn đang tiếp tục tìm công việc đúng chuyên môn dù doanh nghiệp vẫn đẩy mạnh tuyển dụng.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nguoi-chu-dong-nghi-viec-kho-quay-lai-thi-truong-5160740.html",
+   "publishedAt": "2026-12-27T17:00:00.000Z"
+  },
+  {
+   "id": "r14",
+   "category": "thoi-su",
+   "title": "Ký ức của cựu phi công Mỹ về 'O du kích nhỏ'",
+   "summary": "Cựu phi công Mỹ William Andrew Robinson nhớ nụ cười và tình yêu cuộc sống của bà Nguyễn Thị Kim Lai, người từng áp giải mình sau khi máy bay bị bắn rơi năm 1965.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ky-uc-cua-cuu-phi-cong-my-ve-o-du-kich-nho-5160557.html",
+   "publishedAt": "2026-12-27T17:00:00.000Z"
+  },
+  {
+   "id": "r31",
+   "category": "the-gioi",
+   "title": "Ông Trump tuyên bố không duyệt luật kiểm soát xuất khẩu chip",
+   "summary": "Tổng thống Trump cho biết sẽ không ký dự luật kiểm soát xuất khẩu chip AI, vốn nhắm vào Trung Quốc, mà để văn bản thông qua tự động.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ong-trump-tuyen-bo-khong-duyet-luat-kiem-soat-xuat-khau-chip-5160823.html",
+   "publishedAt": "2026-12-28T00:33:07.000Z"
+  },
+  {
+   "id": "r32",
+   "category": "the-gioi",
+   "title": "Rào cản khiến hàng chục F-16 Ukraine nằm đắp chiếu ở Bỉ",
+   "summary": "Bộ trưởng Quốc phòng Bỉ cho biết không thể hoàn tất quá trình đại tu khoảng một nửa số F-16 Ukraine do thiếu động cơ và linh kiện.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/rao-can-khien-hang-chuc-f-16-ukraine-nam-dap-chieu-o-bi-5160817.html",
+   "publishedAt": "2026-12-28T00:25:27.000Z"
+  },
+  {
+   "id": "r33",
+   "category": "the-gioi",
+   "title": "Ứng viên của phong trào sinh viên 'đắc cử tổng thống Serbia'",
+   "summary": "Phong trào sinh viên ở Serbia tuyên bố ứng viên Radomir Saicic được họ hậu thuẫn đã giành chiến thắng áp đảo trong cuộc bầu cử tổng thống.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ung-vien-cua-phong-trao-sinh-vien-dac-cu-tong-thong-serbia-5160814.html",
+   "publishedAt": "2026-12-27T23:50:45.000Z"
+  },
+  {
+   "id": "r109",
+   "category": "cong-nghe",
+   "title": "Starlink Mini vừa bán tại Việt Nam đã có bản kế nhiệm",
+   "summary": "SpaceX bán ra Starlink Mini 2 với pin tích hợp, cổng USB-C, vài tháng sau khi phiên bản Mini đầu tiên có mặt tại Việt Nam.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/starlink-mini-vua-ban-tai-viet-nam-da-co-ban-ke-nhiem-5160802.html",
+   "publishedAt": "2026-12-28T00:24:18.000Z"
+  },
+  {
+   "id": "r110",
+   "category": "cong-nghe",
+   "title": "iPhone Duo 2 có thể đổi cụm camera giống 18 Pro",
+   "summary": "Apple được cho là đang thử nghiệm iPhone Duo 2 với thiết kế cụm camera tương tự trên iPhone 18 Pro, bổ sung ống kính tele.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/iphone-duo-2-co-the-doi-cum-camera-giong-18-pro-5159923.html",
+   "publishedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+   "id": "r111",
+   "category": "cong-nghe",
+   "title": "Trung tâm dạy 400 robot hình người rửa bát",
+   "summary": "Công ty Figure AI giới thiệu The Loop, trung tâm đào tạo robot hình người bằng cách cho chúng liên tục làm việc nhà và học hỏi lẫn nhau.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/trung-tam-day-400-robot-hinh-nguoi-rua-bat-5160566.html",
+   "publishedAt": "2026-12-27T22:00:00.000Z"
+  },
+  {
+   "id": "r112",
+   "category": "cong-nghe",
+   "title": "Cú bắt kép Starship thúc đẩy tham vọng Mặt Trăng của NASA",
+   "summary": "Kỳ tích thu hồi cả hai tầng tên lửa Starship của SpaceX không chỉ là bước ngoặt về khả năng tái sử dụng mà còn tiếp sức cho NASA trong cuộc đua đưa phi hành gia trở lại Mặt Trăng.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/cu-bat-kep-starship-thuc-day-tham-vong-mat-trang-cua-nasa-5160262.html",
+   "publishedAt": "2026-12-27T17:00:00.000Z"
+  },
+  {
+   "id": "r113",
+   "category": "cong-nghe",
+   "title": "Bí mật vật liệu xây dựng từ máu động vật thời cổ đại",
+   "summary": "Các nhà khoa học phát hiện việc bổ sung một lượng nhỏ máu động vật vào vữa có thể làm giảm đáng kể khả năng hút nước, đồng thời mở ra hướng phát triển vật liệu tự phục hồi.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/bi-mat-vat-lieu-xay-dung-tu-mau-dong-vat-thoi-co-dai-5160758.html",
+   "publishedAt": "2026-12-27T12:00:00.000Z"
+  }
+ ],
+ "stats": {
+  "rawCollected": 368,
+  "afterDedupe": 282,
+  "legalDeepAnalyzed": 0,
+  "durationSec": 13
+ }
+}
