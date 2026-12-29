@@ -1,0 +1,322 @@
+{
+ "date": "2026-12-29",
+ "generatedAt": "2026-12-29T01:32:19.930Z",
+ "publishAt": "2026-12-29T02:00:00.000Z",
+ "aiProvider": "none",
+ "kpis": {
+  "totalNewDocs": 0,
+  "xpxdHoanCong": 0,
+  "gcn": 0,
+  "tieuChuan": 0,
+  "gpmb": 0,
+  "nhaO": 0,
+  "totalNews": 30
+ },
+ "legalDocuments": [],
+ "analyses": [
+  {
+   "id": "an-1",
+   "kind": "phan-tich",
+   "pillars": [
+    "gcn"
+   ],
+   "title": "Tra cứu diện tích tách thửa",
+   "summary": "Tra cứu diện tích tách thửa",
+   "keyPoints": [],
+   "sourceName": "LuatVietnam — Văn bản mới",
+   "sourceUrl": "https://luatvietnam.vn/tra-cuu-dien-tich-tach-thua.html",
+   "publishedAt": null
+  },
+  {
+   "id": "an-2",
+   "kind": "phan-tich",
+   "pillars": [
+    "gpmb"
+   ],
+   "title": "Bổ sung chính sách bồi thường, hỗ trợ khi Nhà nước thu hồi khu vực biển",
+   "summary": "Bổ sung chính sách bồi thường, hỗ trợ khi Nhà nước thu hồi khu vực biển",
+   "keyPoints": [],
+   "sourceName": "LuatVietnam — Văn bản mới",
+   "sourceUrl": "https://luatvietnam.vn/tin-van-ban-moi/bo-sung-chinh-sach-boi-thuong-ho-tro-khi-nha-nuoc-thu-hoi-khu-vuc-bien-186-117856-article.html",
+   "publishedAt": null
+  }
+ ],
+ "news": [
+  {
+   "id": "r299",
+   "category": "bat-dong-san",
+   "title": "Sổ đỏ đứng tên hai vợ chồng, gia đình 8 người được tính bồi thường thế nào?",
+   "summary": "Gia đình có 8 nhân khẩu nhưng Giấy chứng nhận quyền sử dụng đất chỉ ghi tên hai vợ chồng, liệu cơ quan chức năng có được căn cứ vào đó để giảm số người được tính bồi thường, hỗ trợ khi Nhà nước thu hồi đất?",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/so-do-dung-ten-hai-vo-chong-gia-dinh-8-nguoi-duoc-tinh-boi-thuong-the-nao-188261228203733153.chn",
+   "publishedAt": "2026-12-28T14:20:00.000Z"
+  },
+  {
+   "id": "r3",
+   "category": "kinh-te",
+   "title": "Nhà đầu tư còn 6 tháng để dừng giao dịch trên sàn crypto không phép",
+   "summary": "Sàn crypto đầu tiên vừa được cấp phép, nhà đầu tư còn 6 tháng trước khi bị phạt đến 25 triệu đồng nếu giao dịch trên hệ thống không phép.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nha-dau-tu-con-6-thang-de-dung-giao-dich-tren-san-crypto-khong-phep-5161198.html",
+   "publishedAt": "2026-12-28T22:40:55.000Z"
+  },
+  {
+   "id": "r4",
+   "category": "kinh-te",
+   "title": "Phó thủ tướng yêu cầu Vinachem phát triển hóa chất phục vụ bán dẫn, xe điện",
+   "summary": "Phó thủ tướng Thường trực Phạm Gia Túc yêu cầu Vinachem phát triển hóa chất tinh khiết phục vụ công nghiệp bán dẫn, vật liệu mới, pin và ắc quy cho xe điện.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/pho-thu-tuong-yeu-cau-vinachem-phat-trien-hoa-chat-phuc-vu-ban-dan-xe-dien-5161233.html",
+   "publishedAt": "2026-12-28T17:00:00.000Z"
+  },
+  {
+   "id": "r14",
+   "category": "kinh-te",
+   "title": "Các ngân hàng tìm cách thu hồi khoản nợ 1.000 tỷ của trứng gà Ba Huân",
+   "summary": "Sau BIDV, thêm một ngân hàng quốc doanh rao bán khoản nợ của Ba Huân Long An, được bảo đảm bằng trang trại, máy móc và cổ phần.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/cac-ngan-hang-tim-cach-thu-hoi-khoan-no-1-000-ty-cua-trung-ga-ba-huan-5160949.html",
+   "publishedAt": "2026-12-28T07:43:21.000Z"
+  },
+  {
+   "id": "r85",
+   "category": "the-gioi",
+   "title": "Sóng biểu tình bạo loạn thành phép thử sớm với tân Thủ tướng Israel",
+   "summary": "Mới nhậm chức hai tuần, Thủ tướng Eisenkot đã đối mặt làn sóng biểu tình bạo loạn, khiến liên minh cầm quyền vốn mong manh nay càng thêm chông chênh.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/song-bieu-tinh-bao-loan-thanh-phep-thu-som-voi-tan-thu-tuong-israel-5160838.html",
+   "publishedAt": "2026-12-28T05:01:19.000Z"
+  },
+  {
+   "id": "r99",
+   "category": "kinh-te",
+   "title": "Thêm một doanh nhân rời danh sách tỉ phú USD, Việt Nam còn 6 người",
+   "summary": "Sau ông Nguyễn Đăng Quang - Chủ tịch Tập đoàn Masan, đến lượt ông Ngô Chí Dũng - Chủ tịch VPBank - không còn góp mặt trong danh sách tỉ phú USD thế giới.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/them-mot-doanh-nhan-roi-danh-sach-ti-phu-usd-viet-nam-con-6-nguoi-100261228212004516.htm",
+   "publishedAt": "2026-12-28T14:37:00.000Z"
+  },
+  {
+   "id": "r105",
+   "category": "kinh-te",
+   "title": "Vinachem công bố đổi tên thành Tập đoàn Hóa chất Quốc gia Việt Nam",
+   "summary": "Ngày 28-12, Tập đoàn Hóa chất Việt Nam chính thức đổi tên thành Tập đoàn Hóa chất Quốc gia Việt Nam (Vinachem), với sự tham dự của Phó Thủ tướng thường trực Phạm Gia Túc.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/vinachem-cong-bo-doi-ten-thanh-tap-doan-hoa-chat-quoc-gia-viet-nam-100261228152147787.htm",
+   "publishedAt": "2026-12-28T12:04:00.000Z"
+  },
+  {
+   "id": "r114",
+   "category": "kinh-te",
+   "title": "HoSE thêm 299 cổ phiếu, mở rộng 'rổ' lựa chọn cho các nhà đầu tư tổ chức",
+   "summary": "Sau chuyển sàn, hàng trăm cổ phiếu có thêm cơ hội gia nhập các rổ chỉ số trên HoSE, tiếp cận dòng vốn từ các quỹ đầu tư. Việc phân bảng cổ phiếu cũng tạo thêm cơ sở sàng lọc doanh nghiệp cho các nhà đầu tư tổ chức.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/hose-them-299-co-phieu-mo-rong-ro-lua-chon-cho-cac-nha-dau-tu-to-chuc-100261228164632147.htm",
+   "publishedAt": "2026-12-28T10:10:00.000Z"
+  },
+  {
+   "id": "r152",
+   "category": "thoi-su",
+   "title": "Phường Phú Nhuận, Bến Thành, Tân Hưng... cúp nước từ tối nay 28-12",
+   "summary": "Theo thông tin từ các đơn vị cấp nước tại TP.HCM, để thực hiện công tác bảo dưỡng, bảo trì hệ thống đường ống nước sạch, nhiều tuyến đường, hẻm tại TP.HCM sẽ cúp nước theo lịch, bắt đầu từ tối nay 28-12.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/phuong-phu-nhuan-ben-thanh-tan-hung-cup-nuoc-tu-toi-nay-28-12-100261228175814881.htm",
+   "publishedAt": "2026-12-28T11:15:00.000Z"
+  },
+  {
+   "id": "r173",
+   "category": "thoi-su",
+   "title": "Hà Nội dự kiến dừng khai thác nước ngầm tại hàng loạt nhà máy, lấy nước từ đâu thay thế?",
+   "summary": "Trong quy hoạch cấp nước tầm nhìn 100 năm đang được lấy ý kiến người dân, Hà Nội dự kiến từng bước dừng khai thác nước ngầm tại hàng loạt nhà máy, xây thêm hai nhà máy nước mặt sử dụng nước sông Hồng.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/ha-noi-du-kien-dung-khai-thac-nuoc-ngam-tai-hang-loat-nha-may-lay-nuoc-tu-dau-thay-the-100261228094639648.htm",
+   "publishedAt": "2026-12-28T03:59:00.000Z"
+  },
+  {
+   "id": "r185",
+   "category": "the-gioi",
+   "title": "'Mỹ chưa có kế hoạch thực hiện thêm các cuộc tấn công vào Cuba'",
+   "summary": "Ngày 28-12, Tổng thống Donald Trump tuyên bố Mỹ đã phát động cuộc tấn công nhằm vào Cuba. Chiều cùng ngày, TTXVN dẫn tin từ CBS News, thông tin hai quan chức quân sự Mỹ cho biết hoạt động quân sự nói trên có quy mô hạn c",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/hang-tin-reuters-tong-thong-trump-tuyen-bo-my-tan-cong-cuba-100261218094344851.htm",
+   "publishedAt": "2026-12-28T07:29:00.000Z"
+  },
+  {
+   "id": "r204",
+   "category": "thoi-su",
+   "title": "TP.HCM kiểm đếm hiện trạng trước khi thu hồi đất từ năm 2027",
+   "summary": "Từ ngày 1.1.2027, TP.HCM áp dụng quy trình mới về điều tra, khảo sát, đo đạc, kiểm đếm đất đai trước khi ban hành quyết định thu hồi đất.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/tphcm-kiem-dem-hien-trang-truoc-khi-thu-hoi-dat-tu-nam-2027-185261228172737339.htm",
+   "publishedAt": "2026-12-28T11:32:00.000Z"
+  },
+  {
+   "id": "r219",
+   "category": "thoi-su",
+   "title": "Phó thủ tướng Hồ Quốc Dũng: Chuyển đổi số không để tăng thêm thời gian, chi phí",
+   "summary": "Phó thủ tướng Hồ Quốc Dũng nhấn mạnh chuyển đổi số phải giúp giảm thời gian, chi phí, tạo thuận lợi cho người dân và nâng cao hiệu quả hoạt động của chính quyền, không phải khiến công việc thêm rườm rà, tốn kém.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/pho-thu-tuong-ho-quoc-dung-chuyen-doi-so-khong-de-tang-them-thoi-gian-chi-phi-185261228131844704.htm",
+   "publishedAt": "2026-12-28T07:05:00.000Z"
+  },
+  {
+   "id": "r278",
+   "category": "cong-nghe",
+   "title": "Lộ thời điểm Apple trình làng iPhone 18 bản tiêu chuẩn",
+   "summary": "Một nguồn tin rò rỉ vừa tiết lộ ngày ra mắt iPhone 18, cùng khả năng Apple giới thiệu thêm hai mẫu iPhone mới.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/lo-thoi-diem-apple-trinh-lang-iphone-18-ban-tieu-chuan-18526122814190711.htm",
+   "publishedAt": "2026-12-28T07:47:00.000Z"
+  },
+  {
+   "id": "r283",
+   "category": "cong-nghe",
+   "title": "Vì sao mã QR đen trắng luôn vượt trội hơn mã có màu?",
+   "summary": "Dù việc thêm màu sắc giúp thiết kế bắt mắt hơn, nhưng mã QR đen trắng vẫn là lựa chọn tối ưu cho người quét.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/vi-sao-ma-qr-den-trang-luon-vuot-troi-hon-ma-co-mau-185261228091436858.htm",
+   "publishedAt": "2026-12-28T03:01:00.000Z"
+  },
+  {
+   "id": "r305",
+   "category": "bat-dong-san",
+   "title": "Bị thu hồi toàn bộ 400m2 đất ở, gia đình có được bố trí tái định cư?",
+   "summary": "Bộ Nông nghiệp và Môi trường trả lời trường hợp gia đình có 2 thửa đất đủ điều kiện bồi thường đất ở, bị thu hồi toàn bộ để thực hiện dự án Khu liên hợp thể thao tỉnh nhưng không được bố trí đất tái định cư.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/bi-thu-hoi-toan-bo-400m2-dat-o-gia-dinh-co-duoc-bo-tri-tai-dinh-cu-188261228153749853.chn",
+   "publishedAt": "2026-12-28T09:14:00.000Z"
+  },
+  {
+   "id": "r308",
+   "category": "bat-dong-san",
+   "title": "Hải Phòng giảm giá đất từ 10 - 40%",
+   "summary": "Thành phố Hải Phòng vừa quyết định điều chỉnh giá đất, giảm từ 10-40% giá đất ở, đất thương mại, dịch vụ, đất nông nghiệp và đất khu, cụm công nghiệp, áp dụng từ 1/1/2027. Trong đó, đất ở đô thị giảm 20%, đất khu cụm côn",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/hai-phong-giam-gia-dat-tu-10-40-188261228141848142.chn",
+   "publishedAt": "2026-12-28T08:18:00.000Z"
+  },
+  {
+   "id": "r312",
+   "category": "bat-dong-san",
+   "title": "KTNN: Thẩm định phương án giá bán tại NOXH Hacom Riverside bị 'đội' thêm 12 tỷ đồng",
+   "summary": "Theo KTNN, công tác thẩm định phương án giá bán NOXH Hacom Riverside chưa chính xác, làm tổng giá trị theo phương án cao hơn khoảng 12 tỷ đồng.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/ktnn-tham-dinh-phuong-an-gia-ban-tai-noxh-hacom-riverside-bi-doi-them-12-ty-dong-188261228134628888.chn",
+   "publishedAt": "2026-12-28T06:53:00.000Z"
+  },
+  {
+   "id": "r317",
+   "category": "bat-dong-san",
+   "title": "Bộ Xây dựng: Thị trường bất động sản có hơn 464.000 giao dịch trong năm 2026",
+   "summary": "Nguồn cung bất động sản năm 2026 đã có những chuyển biến tích cực, với hơn 464.000 giao dịch thành công. Theo Bộ Xây dựng, giá bất động sản bước đầu điều chỉnh giảm ở cả phân khúc chung cư, nhà ở riêng lẻ và đất nền.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/bo-xay-dung-gia-chung-cu-nha-rieng-va-dat-nen-giam-den-20-188261228093225073.chn",
+   "publishedAt": "2026-12-28T05:20:00.000Z"
+  },
+  {
+   "id": "r318",
+   "category": "bat-dong-san",
+   "title": "TPHCM dự kiến xây thêm 3 trường học trên đất nghĩa trang",
+   "summary": "Trước áp lực gia tăng số lượng học sinh, hai phường Bình Hưng Hòa và Dĩ An (TPHCM) dự kiến xây dựng thêm 3 trường học trên các khu đất từng là nghĩa trang.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/tphcm-du-kien-xay-them-3-truong-hoc-tren-dat-nghia-trang-188261228112232075.chn",
+   "publishedAt": "2026-12-28T05:19:00.000Z"
+  },
+  {
+   "id": "r370",
+   "category": "thoi-su",
+   "title": "Hợp tác công - tư: Thêm nguồn lực cho văn hóa Thủ đô",
+   "summary": "VTV.vn - Luật Thủ đô 2026 mở thêm cơ chế hợp tác công - tư, tạo cơ hội huy động nguồn lực xã hội để bảo tồn, khai thác và phát huy giá trị di sản văn hóa Hà Nội.",
+   "sourceName": "VTV",
+   "sourceUrl": "https://vtv.vn/hop-tac-cong-tu-them-nguon-luc-cho-van-hoa-thu-do-10026122820373063.htm",
+   "publishedAt": "2026-12-28T15:53:00.000Z"
+  },
+  {
+   "id": "r372",
+   "category": "thoi-su",
+   "title": "Thông xe 17km đường Vành đai 3 TP Hồ Chí Minh, giảm áp lực giao thông",
+   "summary": "VTV.vn - 17km đầu tiên của đường Vành đai 3 TP Hồ Chí Minh chính thức thông xe, mở thêm hướng kết nối liên vùng, góp phần giảm áp lực cho các tuyến đường hiện hữu.",
+   "sourceName": "VTV",
+   "sourceUrl": "https://vtv.vn/thong-xe-17km-duong-vanh-dai-3-tp-ho-chi-minh-giam-ap-luc-giao-thong-100261228200536604.htm",
+   "publishedAt": "2026-12-28T15:24:00.000Z"
+  },
+  {
+   "id": "r51",
+   "category": "cong-nghe",
+   "title": "Hacker khuấy đảo thế giới những ngày cuối năm",
+   "summary": "Hàng loạt vụ tấn công mạng quy mô lớn nhắm vào lĩnh vực thiết yếu diễn ra hai tuần qua ở một số nước, nhiều trong số đó có bóng dáng AI.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/hacker-khuay-dao-the-gioi-nhung-ngay-cuoi-nam-5160890.html",
+   "publishedAt": "2026-12-29T01:00:00.000Z"
+  },
+  {
+   "id": "r52",
+   "category": "cong-nghe",
+   "title": "'Bị AI thay thế' thành Từ của năm 2026 tại Nhật Bản",
+   "summary": "Sanseido, nhà xuất bản từ điển lớn nhất Nhật Bản, chọn từ của năm là \"gyurareru\", tiếng lóng trên Internet chỉ người bị AI thay thế trong công việc.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/bi-ai-thay-the-thanh-tu-cua-nam-2026-tai-nhat-ban-5161153.html",
+   "publishedAt": "2026-12-28T23:14:08.000Z"
+  },
+  {
+   "id": "r53",
+   "category": "cong-nghe",
+   "title": "Cuộc đua chế tạo máy tính lượng tử hữu dụng",
+   "summary": "Đường đua phát triển máy tính lượng tử đang trở thành màn đối đầu trực diện giữa công nghệ truyền thống nỗ lực hoàn thiện kỹ thuật sửa lỗi với những thiết kế qubit mới mẻ.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/cuoc-dua-che-tao-may-tinh-luong-tu-huu-dung-5160295.html",
+   "publishedAt": "2026-12-28T17:00:00.000Z"
+  },
+  {
+   "id": "r54",
+   "category": "cong-nghe",
+   "title": "Ra mắt trung tâm nghiên cứu năng lượng tương lai tại TP HCM",
+   "summary": "Trung tâm Nghiên cứu và Đổi mới sáng tạo Năng lượng tương lai, thuộc trường Đại học Bách khoa TP HCM, đặt mục tiêu phát triển công nghệ năng lượng, nghiên cứu ứng dụng và đào tạo nhân lực chất lượng cao.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ra-mat-trung-tam-nghien-cuu-nang-luong-tuong-lai-tai-tp-hcm-5161220.html",
+   "publishedAt": "2026-12-28T16:00:00.000Z"
+  },
+  {
+   "id": "r67",
+   "category": "the-gioi",
+   "title": "Hội đồng Bảo an LHQ hôm nay họp khẩn về Cuba",
+   "summary": "Hội đồng Bảo an Liên Hợp Quốc sẽ họp khẩn vào ngày 29/12 về cuộc không kích của Mỹ vào Cuba.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/hoi-dong-bao-an-lhq-hom-nay-hop-khan-ve-cuba-5161255.html",
+   "publishedAt": "2026-12-29T00:25:06.000Z"
+  },
+  {
+   "id": "r68",
+   "category": "the-gioi",
+   "title": "Nhiều nước đồng loạt lên án Mỹ tập kích Cuba",
+   "summary": "Cộng đồng quốc tế cùng lên tiếng chỉ trích Mỹ vì các cuộc tập kích quân sự nhằm vào Cuba theo lệnh từ Tổng thống Trump.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nhieu-nuoc-dong-loat-len-an-my-tap-kich-cuba-5161251.html",
+   "publishedAt": "2026-12-29T00:00:28.000Z"
+  },
+  {
+   "id": "r69",
+   "category": "the-gioi",
+   "title": "6 sự kiện định hình thế giới năm 2026",
+   "summary": "Bức tranh thế giới năm 2026 được vẽ nên bởi những gam màu đan xen, sức ép quân sự và địa chính trị gia tăng, trong khi ngoại giao cường quốc có những bước đi mới.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/6-su-kien-dinh-hinh-the-gioi-nam-2026-5159420.html",
+   "publishedAt": "2026-12-28T23:00:00.000Z"
+  },
+  {
+   "id": "r70",
+   "category": "the-gioi",
+   "title": "Ông Trump đã ra lệnh tấn công vào 9 nước trong nửa đầu nhiệm kỳ hai",
+   "summary": "Từ khi nhậm chức tháng 1/2025, Tổng thống Trump đã phát động chiến dịch tấn công ở ít nhất 9 quốc gia, từ Nam Mỹ cho đến Trung Đông, châu Phi.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ong-trump-da-ra-lenh-tan-cong-vao-9-nuoc-trong-nua-dau-nhiem-ky-hai-5161222.html",
+   "publishedAt": "2026-12-28T18:00:00.000Z"
+  }
+ ],
+ "stats": {
+  "rawCollected": 527,
+  "afterDedupe": 445,
+  "legalDeepAnalyzed": 0,
+  "durationSec": 12
+ }
+}
