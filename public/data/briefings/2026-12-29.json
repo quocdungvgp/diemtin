@@ -2,43 +2,118 @@
  "date": "2026-12-29",
  "generatedAt": "2026-12-29T01:32:19.930Z",
  "publishAt": "2026-12-29T02:00:00.000Z",
- "aiProvider": "none",
+ "aiProvider": "claude-task",
  "kpis": {
-  "totalNewDocs": 0,
+  "totalNewDocs": 1,
   "xpxdHoanCong": 0,
-  "gcn": 0,
+  "gcn": 1,
   "tieuChuan": 0,
-  "gpmb": 0,
+  "gpmb": 1,
   "nhaO": 0,
   "totalNews": 30
  },
- "legalDocuments": [],
+ "legalDocuments": [
+  {
+   "id": "doc-1",
+   "docNumber": "Quyết định 123/2026 (UBND TP.HCM) – cần đối chiếu ký hiệu đầy đủ trên Công báo",
+   "title": "Quyết định quy định trình tự, thủ tục thu hồi đất (kể cả đất vùng phụ cận đường bộ, nhà ga, depot đường sắt địa phương) và trình tự, thủ tục trước khi điều tra, khảo sát, đo đạc, kiểm đếm đất, tài sản dự kiến thu hồi trên địa bàn TP.HCM",
+   "docType": "Quyết định",
+   "issuer": "UBND TP.HCM (PCT Hoàng Nguyên Dinh ký)",
+   "issueDate": null,
+   "effectiveDate": "2027-01-01",
+   "status": "sap-hieu-luc",
+   "isHot": true,
+   "pillars": [
+    "gpmb",
+    "gcn"
+   ],
+   "summary": "UBND TP.HCM vừa ban hành quyết định (báo Thanh Niên ghi Quyết định 123/2026; ngày ký chưa công bố trên báo) cụ thể hoá điểm a, e khoản 3 Điều 37 Luật Phát triển đô thị số 18/2026/QH16: quy định trình tự thu hồi đất, gồm đất vùng phụ cận đường bộ, nhà ga, depot đường sắt địa phương khi xây mới/mở rộng tuyến, và trình tự điều tra, khảo sát, đo đạc, kiểm đếm, phân loại, xác định nguồn gốc đất và tài sản TRƯỚC khi có quyết định thu hồi. Kết quả kiểm đếm do Chủ tịch UBND cấp xã xác nhận, là căn cứ lập phương án bồi thường. Hiệu lực từ 01/01/2027. Số hiệu, ngày ký, văn bản bị thay thế cần đối chiếu toàn văn.",
+   "impactBullets": [
+    "Từ 01/01/2027 phường được kiểm đếm đất, tài sản trước khi có quyết định thu hồi",
+    "Không phối hợp: vận động 15 ngày, quá 10 ngày tiếp theo bị kiểm đếm bắt buộc",
+    "Dự án đã có thông báo thu hồi đất vẫn làm tiếp theo pháp luật đất đai"
+   ],
+   "relatedDocs": [
+    {
+     "docNumber": "18/2026/QH16",
+     "relation": "huong-dan",
+     "note": "Luật Phát triển đô thị – điểm a, e khoản 3 Điều 37"
+    },
+    {
+     "docNumber": "20/2026/NQ-HĐND",
+     "relation": "dan-chieu",
+     "note": "NQ cũ về trình tự điều tra, khảo sát, kiểm đếm đất thu hồi (19/6/2026); luatvietnam ghi đã có NQ 99/2026/NQ-HĐND bãi bỏ – cần đối chiếu"
+    }
+   ],
+   "affectedSubjects": [
+    "Hộ gia đình, cá nhân có đất trong ranh dự án đường bộ, đường sắt địa phương, metro, nhà ga, depot tại TP.HCM",
+    "UBND phường/xã, Ban QLDA, đơn vị bồi thường – GPMB",
+    "Chủ đầu tư dự án; Sở Nông nghiệp và Môi trường"
+   ],
+   "comparisons": [
+    {
+     "topic": "Căn cứ, phạm vi kiểm đếm trước thu hồi",
+     "oldRule": "NQ 20/2026/NQ-HĐND: áp dụng cho dự án thu hồi đất theo Điều 78, 79 Luật Đất đai và dự án theo NQ 98/2023/QH15",
+     "newRule": "Áp dụng theo Luật Phát triển đô thị 18/2026/QH16, bổ sung thu hồi đất vùng phụ cận đường bộ, nhà ga, depot đường sắt địa phương",
+     "article": "Cần đối chiếu toàn văn"
+    },
+    {
+     "topic": "Xử lý người dân không phối hợp kiểm đếm",
+     "oldRule": "NQ 20/2026: vận động 15 ngày; quá 10 ngày sau vận động thì Chủ tịch UBND cấp xã ra quyết định kiểm đếm bắt buộc",
+     "newRule": "Theo báo: giữ cơ chế vận động 15 ngày, quá 10 ngày thì Chủ tịch UBND cấp xã ban hành quyết định kiểm đếm bắt buộc",
+     "article": "Cần đối chiếu toàn văn"
+    },
+    {
+     "topic": "Chuyển tiếp",
+     "oldRule": "Chưa xác định từ nội dung văn bản",
+     "newRule": "Kết quả điều tra, kiểm đếm đã làm trước 01/01/2027 được dùng nếu phù hợp phạm vi dự án; phần chưa làm theo quyết định mới; dự án đã có thông báo thu hồi đất tiếp tục theo pháp luật đất đai",
+     "article": "Điều khoản chuyển tiếp (cần đối chiếu)"
+    }
+   ],
+   "actionItems": [
+    {
+     "action": "Rà soát dự án đang kiểm đếm, phân loại dự án đã/chưa có thông báo thu hồi đất để áp dụng đúng quy trình chuyển tiếp",
+     "target": "Ban QLDA, đơn vị bồi thường – GPMB, UBND phường",
+     "deadline": "Trước 01/01/2027"
+    },
+    {
+     "action": "Cập nhật mẫu thông báo kiểm đếm, biên bản kiểm đếm/phúc tra và quyết định kiểm đếm bắt buộc theo căn cứ Luật Phát triển đô thị",
+     "target": "UBND phường, tổ công tác GPMB"
+    },
+    {
+     "action": "Tư vấn khách hàng có đất ven tuyến đường/metro: kiểm đếm trước không đồng nghĩa thu hồi ngay; lưu giữ giấy tờ nguồn gốc đất, thời điểm tạo lập nhà",
+     "target": "Đơn vị tư vấn hồ sơ đất đai"
+    }
+   ],
+   "keyQuotes": [
+    {
+     "article": "Điều khoản hiệu lực (theo Tiền Phong)",
+     "text": "Quyết định này có hiệu lực thi hành từ ngày 1/1/2027."
+    }
+   ],
+   "sourceName": "Tiền Phong / Thanh Niên (chưa có toàn văn trên Công báo)",
+   "sourceUrl": "https://tienphong.vn/tphcm-ban-hanh-trinh-tu-thu-tuc-thu-hoi-dat-post1907099.tpo",
+   "enriched": true
+  }
+ ],
  "analyses": [
   {
    "id": "an-1",
-   "kind": "phan-tich",
-   "pillars": [
-    "gcn"
-   ],
-   "title": "Tra cứu diện tích tách thửa",
-   "summary": "Tra cứu diện tích tách thửa",
-   "keyPoints": [],
-   "sourceName": "LuatVietnam — Văn bản mới",
-   "sourceUrl": "https://luatvietnam.vn/tra-cuu-dien-tich-tach-thua.html",
-   "publishedAt": null
-  },
-  {
-   "id": "an-2",
-   "kind": "phan-tich",
+   "kind": "tin-nong",
    "pillars": [
     "gpmb"
    ],
-   "title": "Bổ sung chính sách bồi thường, hỗ trợ khi Nhà nước thu hồi khu vực biển",
-   "summary": "Bổ sung chính sách bồi thường, hỗ trợ khi Nhà nước thu hồi khu vực biển",
-   "keyPoints": [],
-   "sourceName": "LuatVietnam — Văn bản mới",
-   "sourceUrl": "https://luatvietnam.vn/tin-van-ban-moi/bo-sung-chinh-sach-boi-thuong-ho-tro-khi-nha-nuoc-thu-hoi-khu-vuc-bien-186-117856-article.html",
-   "publishedAt": null
+   "title": "TP.HCM kiểm đếm hiện trạng trước khi thu hồi đất từ năm 2027",
+   "summary": "UBND TP.HCM ban hành quyết định quy định trình tự điều tra, khảo sát, đo đạc, kiểm đếm, phân loại và xác định nguồn gốc đất trước khi có quyết định thu hồi, cụ thể hoá Luật Phát triển đô thị 2026, hiệu lực từ 01/01/2027. Chủ đầu tư hoặc UBND cấp xã lập hồ sơ đề xuất, Sở NN&MT rà soát trình danh mục; Chủ tịch UBND cấp xã ra thông báo và xác nhận kết quả kiểm đếm. Kiểm đếm trước không đồng nghĩa thu hồi ngay; thu hồi vẫn phải chờ phê duyệt phương án bồi thường.",
+   "keyPoints": [
+    "Hiệu lực 01/01/2027, căn cứ Luật Phát triển đô thị 18/2026/QH16",
+    "Kết quả kiểm đếm do Chủ tịch UBND cấp xã xác nhận, làm căn cứ lập phương án BT-HT-TĐC",
+    "Thông tin thay đổi phải phúc tra, lập biên bản cập nhật",
+    "Không phối hợp: vận động 15 ngày, quá 10 ngày → quyết định kiểm đếm bắt buộc"
+   ],
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/tphcm-kiem-dem-hien-trang-truoc-khi-thu-hoi-dat-tu-nam-2027-185261228172737339.htm",
+   "publishedAt": "2026-12-28T10:27:00.000Z"
   }
  ],
  "news": [
@@ -318,5 +393,7 @@
   "afterDedupe": 445,
   "legalDeepAnalyzed": 0,
   "durationSec": 12
- }
+ },
+ "editorNote": "Tâm điểm hôm nay: UBND TP.HCM ban hành quyết định (Quyết định 123/2026, theo Thanh Niên – cần đối chiếu ký hiệu, ngày ký) về trình tự thu hồi đất và kiểm đếm đất, tài sản trước khi có quyết định thu hồi theo Luật Phát triển đô thị, hiệu lực 01/01/2027 — người làm GPMB, Ban QLDA cần rà soát ngay dự án đang kiểm đếm để áp dụng đúng chuyển tiếp. Hệ số K 2027 của TP.HCM vẫn chưa thấy quyết định chính thức dù dự kiến áp dụng từ 01/01/2027.",
+ "enrichedAt": "2026-12-29T01:40:11.238723Z"
 }
