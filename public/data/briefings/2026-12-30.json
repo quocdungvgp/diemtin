@@ -1,0 +1,322 @@
+{
+ "date": "2026-12-30",
+ "generatedAt": "2026-12-30T01:32:13.162Z",
+ "publishAt": "2026-12-30T02:00:00.000Z",
+ "aiProvider": "none",
+ "kpis": {
+  "totalNewDocs": 0,
+  "xpxdHoanCong": 0,
+  "gcn": 0,
+  "tieuChuan": 0,
+  "gpmb": 0,
+  "nhaO": 0,
+  "totalNews": 30
+ },
+ "legalDocuments": [],
+ "analyses": [
+  {
+   "id": "an-1",
+   "kind": "phan-tich",
+   "pillars": [
+    "gpmb"
+   ],
+   "title": "Đâm chết người cưỡng chế nhà, gia chủ được vô tội sau 3 năm bị bắt",
+   "summary": "Zhang Heng được bồi thường hơn 760.000 tệ (3 tỷ đồng) sau 1.023 ngày bị giam giữ vì đâm chết nhân viên cưỡng chế nhà, tòa án xác định đây là phòng vệ chính đáng.",
+   "keyPoints": [],
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/dam-chet-nguoi-cuong-che-nha-gia-chu-duoc-vo-toi-sau-3-nam-bi-bat-5161560.html",
+   "publishedAt": "2026-12-29T15:43:35.000Z"
+  },
+  {
+   "id": "an-2",
+   "kind": "chi-dao",
+   "pillars": [
+    "gpmb"
+   ],
+   "title": "Vụ đền bù ở sân bay Long Thành: Cựu chủ tịch UBND huyện Long Thành được giảm án, còn 5 năm tù",
+   "summary": "Tòa phúc thẩm Tòa án nhân dân tối cao tại TP.HCM đã chấp nhận một phần kháng cáo, giảm nhẹ hình phạt cho 21 bị cáo trong vụ án vi phạm về bồi thường đất đai ở dự án sân bay Long Thành.",
+   "keyPoints": [],
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/vu-den-bu-o-san-bay-long-thanh-cuu-chu-tich-ubnd-huyen-long-thanh-duoc-giam-an-con-5-nam-tu-100261229133447508.htm",
+   "publishedAt": "2026-12-29T07:18:00.000Z"
+  }
+ ],
+ "news": [
+  {
+   "id": "r216",
+   "category": "thoi-su",
+   "title": "Thanh tra báo cáo gì về vụ xây dựng trái phép 'tòa nhà đẹp nhất Cà Mau'?",
+   "summary": "Thanh tra tỉnh Cà Mau chỉ ra nhiều hạn chế, thiếu sót trong quá trình xử lý vụ xây dựng 'tòa nhà đẹp nhất Cà Mau' trái phép trên đất nông nghiệp của ông Hồ An Tập.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/thanh-tra-bao-cao-gi-ve-vu-xay-dung-trai-phep-toa-nha-dep-nhat-ca-mau-185261229151625255.htm",
+   "publishedAt": "2026-12-29T09:06:00.000Z"
+  },
+  {
+   "id": "r5",
+   "category": "kinh-te",
+   "title": "Ngân hàng toàn cầu 'mở hầu bao' để ngăn tấn công mạng",
+   "summary": "Các nhà băng từ Trung Quốc, Mỹ đến châu Âu sẽ rót thêm tiền cho nhân sự, máy móc, công nghệ sau khi liên tiếp bị tấn công năm nay.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ngan-hang-toan-cau-mo-hau-bao-de-ngan-tan-cong-mang-5161506.html",
+   "publishedAt": "2026-12-29T17:01:00.000Z"
+  },
+  {
+   "id": "r22",
+   "category": "thoi-su",
+   "title": "Lao động trẻ có thể từ chối lương cao vì áp lực",
+   "summary": "Hơn 53% lao động 21-25 tuổi được khảo sát có thể từ chối mức thu nhập cao hơn nếu phải chịu thêm áp lực, 60% ưu tiên công việc ổn định hơn thăng tiến nhanh.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/lao-dong-tre-co-the-tu-choi-luong-cao-vi-ap-luc-5161448.html",
+   "publishedAt": "2026-12-29T19:00:00.000Z"
+  },
+  {
+   "id": "r43",
+   "category": "bat-dong-san",
+   "title": "Hạ tầng hơn 340 tỷ đồng thúc đẩy mở rộng không gian đô thị Vinh",
+   "summary": "Dự án đường Lê Mao kéo dài và tuyến nối đê bao sông Vinh với đường tránh Quốc lộ 1 có tổng vốn đầu tư gần 344 tỷ đồng, mở thêm hướng kết nối và phát triển không gian đô thị Vinh về phía nam.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ha-tang-hon-340-ty-dong-thuc-day-mo-rong-khong-gian-do-thi-vinh-5161569.html",
+   "publishedAt": "2026-12-29T13:00:00.000Z"
+  },
+  {
+   "id": "r89",
+   "category": "kinh-te",
+   "title": "VAT tăng trở lại 10%, giá rục rịch tăng, nhiều nơi tranh thủ mua trước 'giờ G'",
+   "summary": "Việc thuế giá trị gia tăng (VAT) từ 8% trở lại mức 10% đang khiến một số đơn vị kinh doanh cân nhắc điều chỉnh giá bán, một số đơn vị tranh thủ nhập thêm hàng để hưởng được mức thuế ưu đãi.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/vat-tang-tro-lai-10-gia-ruc-rich-tang-nhieu-noi-tranh-thu-mua-truoc-gio-g-100261228213006242.htm",
+   "publishedAt": "2026-12-29T13:41:00.000Z"
+  },
+  {
+   "id": "r99",
+   "category": "kinh-te",
+   "title": "Khu công nghệ cao TP.HCM muốn thu hút 1,6 tỉ USD vốn mới năm 2027",
+   "summary": "Khu công nghệ cao TP.HCM đặt mục tiêu thu hút 1,6 tỉ USD vốn cấp mới, 200 triệu USD vốn điều chỉnh tăng thêm, duy trì giá trị sản xuất 23 tỉ USD và giải ngân vốn đầu tư thực hiện đạt 400 triệu USD.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/khu-cong-nghe-cao-tphcm-muon-thu-hut-16-ti-usd-von-moi-nam-2027-100261229173850188.htm",
+   "publishedAt": "2026-12-29T11:35:00.000Z"
+  },
+  {
+   "id": "r110",
+   "category": "kinh-te",
+   "title": "Đề xuất đặc biệt dành cho con em người dân bị thu hồi đất ở vùng Cái Sắn, Cần Thơ",
+   "summary": "Để giải bài toán nhân lực cho các khu công nghiệp ở vùng Cái Sắn, nhóm nghiên cứu đề xuất TP Cần Thơ tài trợ toàn bộ học phí, sinh hoạt phí và tạo cơ hội việc làm cho con em hộ bị thu hồi đất.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/de-xuat-dac-biet-danh-cho-con-em-nguoi-dan-bi-thu-hoi-dat-o-vung-cai-san-can-tho-100261229160839937.htm",
+   "publishedAt": "2026-12-29T09:36:00.000Z"
+  },
+  {
+   "id": "r131",
+   "category": "thoi-su",
+   "title": "Tin tức sáng 30-12: Nữ tỉ phú Việt Nam có thêm 135 triệu USD sau một ngày",
+   "summary": "Tin tức đáng chú ý: TP.HCM dự kiến trồng mới, cải tạo 6.000 cây xanh tại các tuyến đường, công viên; Nữ tỉ phú Việt Nam có thêm 135 triệu USD sau một ngày; Lãi suất năm 2027 khi nào có thể hạ nhiệt?...",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tin-tuc-sang-30-12-nu-ti-phu-viet-nam-co-them-135-trieu-usd-sau-mot-ngay-100261229215643644.htm",
+   "publishedAt": "2026-12-29T17:17:00.000Z"
+  },
+  {
+   "id": "r134",
+   "category": "thoi-su",
+   "title": "Phường Tân Thành đẩy nhanh giải phóng mặt bằng cao tốc Long Thành - Hồ Tràm",
+   "summary": "Sau khi hoàn thành giải phóng mặt bằng phục vụ khởi công đường vành đai 4 TP.HCM và nút giao cao tốc Biên Hòa - Vũng Tàu, phường Tân Thành đang đẩy nhanh công tác bồi thường dự án cao tốc Long Thành - Hồ Tràm.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/phuong-tan-thanh-day-nhanh-giai-phong-mat-bang-cao-toc-long-thanh-ho-tram-100261229205008398.htm",
+   "publishedAt": "2026-12-29T14:18:00.000Z"
+  },
+  {
+   "id": "r135",
+   "category": "thoi-su",
+   "title": "Metro số 1 TP.HCM miễn vé ngày 1-1-2027, chạy thêm chuyến phục vụ người dân đón năm mới",
+   "summary": "Tối 29-12, Công ty TNHH MTV Đường sắt Đô thị số 1 (HURC1) cho biết sẽ tăng chuyến, tăng thời gian phục vụ và miễn phí 100% giá vé tuyến metro số 1 nhân dịp Tết Dương lịch 2027 (1-1-2027).",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/metro-so-1-tphcm-mien-ve-ngay-1-1-2027-chay-them-chuyen-phuc-vu-nguoi-dan-don-nam-moi-10026122920324376.htm",
+   "publishedAt": "2026-12-29T14:15:00.000Z"
+  },
+  {
+   "id": "r166",
+   "category": "thoi-su",
+   "title": "Phối cảnh nút giao Gò Công, mở thêm hướng kết nối cửa ngõ phía Đông TP.HCM",
+   "summary": "Khi nút giao Gò Công và tuyến đường dài 5,9km nối xa lộ Hà Nội với vành đai 3 hoàn thành, hàng ngàn lượt xe tải, xe container mỗi ngày sẽ có thêm hướng đi, không phải chạy vòng.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/phoi-canh-nut-giao-go-cong-mo-them-huong-ket-noi-cua-ngo-phia-dong-tphcm-100261222201030141.htm",
+   "publishedAt": "2026-12-29T06:10:00.000Z"
+  },
+  {
+   "id": "r175",
+   "category": "the-gioi",
+   "title": "Thêm một đồng minh châu Âu đắn đo chuyện viện trợ quân sự cho Ukraine",
+   "summary": "Ý sẽ tiếp tục viện trợ Ukraine trong năm 2027, song sẽ tạm hoãn việc cung cấp vũ khí.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/them-mot-dong-minh-chau-au-dan-do-chuyen-vien-tro-quan-su-cho-ukraine-100261229221223447.htm",
+   "publishedAt": "2026-12-29T15:25:00.000Z"
+  },
+  {
+   "id": "r185",
+   "category": "the-gioi",
+   "title": "700 tù binh Ukraine sắp trở về nhà trước thềm năm mới",
+   "summary": "700 quân nhân Ukraine sẽ trở về nước trong đợt trao đổi tù binh quy mô lớn, dự kiến diễn ra ngày 30-12.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/700-tu-binh-ukraine-sap-tro-ve-nha-truoc-them-nam-moi-100261229121842934.htm",
+   "publishedAt": "2026-12-29T06:09:00.000Z"
+  },
+  {
+   "id": "r240",
+   "category": "kinh-te",
+   "title": "SATRA vào Top 10 Sao Vàng đất Việt 2026: Tái cơ cấu, định vị chuỗi cung ứng",
+   "summary": "Được vinh danh trong Top 10 Giải thưởng Sao Vàng đất Việt 2026 là niềm vinh dự lớn của Tổng công ty Thương mại Sài Gòn - TNHH một thành viên (SATRA), đồng thời là sự ghi nhận thuyết phục cho những nỗ lực nâng cao hiệu qu",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/satra-vao-top-10-sao-vang-dat-viet-2026-tai-co-cau-dinh-vi-chuoi-cung-ung-185261230071807114.htm",
+   "publishedAt": "2026-12-30T01:00:00.000Z"
+  },
+  {
+   "id": "r266",
+   "category": "the-gioi",
+   "title": "Rộn ràng lễ hội 'gấu nhảy múa' đón năm mới tại Romania",
+   "summary": "Những ngày cuối tháng 12, nhiều người dân tại Romania khoác da gấu xuống phố nhảy múa trong tiếng trống rộn rã, tái hiện nghi lễ cổ xưa cầu chúc may mắn trước thềm năm mới.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/ron-rang-le-hoi-gau-nhay-mua-don-nam-moi-tai-romania-185261229211634802.htm",
+   "publishedAt": "2026-12-29T14:35:00.000Z"
+  },
+  {
+   "id": "r305",
+   "category": "kinh-te",
+   "title": "Bị chậm lương dịp Tết từ 15 ngày, người lao động được trả thêm tiền lãi",
+   "summary": "Công ty trả lương chậm từ 15 ngày phải đền cho người lao động một khoản ít nhất bằng tiền lãi của số tiền trả chậm, tính theo lãi suất tiền gửi kỳ hạn 1 tháng.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/bi-cham-luong-dip-tet-tu-15-ngay-nguoi-lao-dong-duoc-tra-them-tien-lai-188261229133205739.chn",
+   "publishedAt": "2026-12-29T06:33:00.000Z"
+  },
+  {
+   "id": "r322",
+   "category": "bat-dong-san",
+   "title": "Vụ 'tòa nhà đẹp nhất Cà Mau' xây sai phép: Lý do chưa thể kê biên, đấu giá",
+   "summary": "Cơ quan thuế tỉnh Cà Mau cho biết đã phong tỏa 3 tài khoản ngân hàng để thu hồi số tiền sử dụng đất hơn 8,3 tỷ đồng đối với chủ \"tòa nhà đẹp nhất Cà Mau\", nhưng đều không còn tiền. Trong khi biện pháp kê biên, bán đấu gi",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/vu-toa-nha-dep-nhat-ca-mau-xay-sai-phep-ly-do-chua-the-ke-bien-dau-gia-188261229195848638.chn",
+   "publishedAt": "2026-12-29T13:42:00.000Z"
+  },
+  {
+   "id": "r327",
+   "category": "bat-dong-san",
+   "title": "Siêu dự án 40.000 tỷ đồng do Vinhomes đầu tư tại quê của tỷ phú Phạm Nhật Vượng có diễn biến mới",
+   "summary": "Dự án Trung tâm Logistics và Dịch vụ hậu cảng Sơn Dương do CTCP Đầu tư Khu công nghiệp Vinhomes Hà Tĩnh đầu tư đang tiến thêm một bước về quy hoạch. Phạm vi nghiên cứu rộng hơn 472ha, dự kiến tạo việc làm cho khoảng 5.86",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/sieu-du-an-40000-ty-dong-do-vinhomes-dau-tu-tai-que-cua-ty-phu-pham-nhat-vuong-co-dien-bien-moi-188261229153916519.chn",
+   "publishedAt": "2026-12-29T11:40:00.000Z"
+  },
+  {
+   "id": "r328",
+   "category": "bat-dong-san",
+   "title": "Hạ tầng mở rộng không gian phát triển đô thị Vinh",
+   "summary": "Đường Lê Mao kéo dài và đại lộ Minh Giang (tuyến đường nối đê bao sông Vinh với Quốc lộ 1) đang được đầu tư, mở thêm hướng kết nối phía Nam trong bối cảnh đô thị Vinh định hướng mở rộng không gian phát triển.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/ha-tang-mo-rong-khong-gian-phat-trien-do-thi-vinh-188261229165530183.chn",
+   "publishedAt": "2026-12-29T10:30:00.000Z"
+  },
+  {
+   "id": "r330",
+   "category": "bat-dong-san",
+   "title": "Hà Nội: Nhiều công trình lớn nhường mặt bằng mở rộng quốc lộ 1A",
+   "summary": "Những ngày cuối năm 2026, diện mạo dọc đường Giải Phóng, đường Ngọc Hồi đoạn qua các phường Tương Mai, Bạch Mai, Kim Liên và Phương Liệt (Hà Nội) thay đổi rõ rệt khi công tác giải phóng mặt bằng phục vụ dự án mở rộng quố",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/ha-noi-nhieu-cong-trinh-lon-nhuong-mat-bang-mo-rong-quoc-lo-1a-188261229155320974.chn",
+   "publishedAt": "2026-12-29T09:41:00.000Z"
+  },
+  {
+   "id": "r335",
+   "category": "bat-dong-san",
+   "title": "Điều kiện để được xây nhà ở nhiều tầng, căn hộ cho thuê",
+   "summary": "Quy định mới của UBND TPHCM yêu cầu đường giao thông phục vụ chữa cháy tại nhà ở nhiều tầng, nhiều căn hộ cho thuê phải bảo đảm chiều rộng tối thiểu 3,5m, chiều cao thông thủy ít nhất 4,5m và đáp ứng các yêu cầu kỹ thuật",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/dieu-kien-de-duoc-xay-nha-o-nhieu-tang-can-ho-cho-thue-188261229134451972.chn",
+   "publishedAt": "2026-12-29T07:26:00.000Z"
+  },
+  {
+   "id": "r45",
+   "category": "cong-nghe",
+   "title": "Lý do AI khiến ổ cứng HDD khan hàng",
+   "summary": "Không chỉ chip nhớ RAM, SSD, cơn sốt AI khiến cả ổ cứng HDD - công nghệ ra đời từ 70 năm trước - cũng khan hàng và tăng giá nhiều lần.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ly-do-ai-khien-o-cung-hdd-khan-hang-5161484.html",
+   "publishedAt": "2026-12-30T00:00:00.000Z"
+  },
+  {
+   "id": "r46",
+   "category": "cong-nghe",
+   "title": "10 tỷ phú AI tự thân trẻ nhất thế giới",
+   "summary": "Công ty công nghệ tài chính MobiusPay công bố danh sách những tỷ phú tự thân trẻ nhất thế giới trong lĩnh vực AI, hầu hết dưới 30 tuổi.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/10-ty-phu-ai-tu-than-tre-nhat-the-gioi-5161205.html",
+   "publishedAt": "2026-12-29T22:00:00.000Z"
+  },
+  {
+   "id": "r47",
+   "category": "cong-nghe",
+   "title": "Hai sinh viên hack thành công ăng-ten Starlink",
+   "summary": "Hai sinh viên Áo phát hiện lỗ hổng bảo mật trong ăng-ten tín hiệu vệ tinh Starlink của SpaceX, giành quyền kiểm soát mà không cần tiếp cận trực tiếp.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/hai-sinh-vien-hack-thanh-cong-ang-ten-starlink-5161534.html",
+   "publishedAt": "2026-12-29T12:00:00.000Z"
+  },
+  {
+   "id": "r48",
+   "category": "cong-nghe",
+   "title": "Trung Quốc thử nghiệm 'đũa gắp' tên lửa 100 tấn",
+   "summary": "Công ty Astronstone đang thử nghiệm cánh tay bắt tên lửa giữa không trung để loại bỏ càng đáp, giảm trọng lượng và chi phí thu hồi.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/trung-quoc-thu-nghiem-dua-gap-ten-lua-100-tan-5161413.html",
+   "publishedAt": "2026-12-29T06:00:00.000Z"
+  },
+  {
+   "id": "r49",
+   "category": "cong-nghe",
+   "title": "Hơn 70% người Việt có chữ ký số",
+   "summary": "Tỷ lệ người Việt có chữ ký số tăng mạnh, khi số chứng thư được cấp mới tăng 31,7% so với 2025, theo Trung tâm Chứng thực điện tử quốc gia (NEAC).",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/hon-70-nguoi-viet-co-chu-ky-so-5161418.html",
+   "publishedAt": "2026-12-29T06:42:45.000Z"
+  },
+  {
+   "id": "r50",
+   "category": "cong-nghe",
+   "title": "Hãng chip nhớ CXMT thoát 'danh sách đen' của Lầu Năm Góc",
+   "summary": "Mỹ loại nhà sản xuất chip nhớ CXMT khỏi danh sách đen của Lầu Năm Góc, vốn gồm những công ty bị cáo buộc hỗ trợ quân đội Trung Quốc.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/hang-chip-nho-cxmt-thoat-danh-sach-den-cua-lau-nam-goc-5161358.html",
+   "publishedAt": "2026-12-29T04:38:49.000Z"
+  },
+  {
+   "id": "r65",
+   "category": "the-gioi",
+   "title": "Hai tiêm kích F-16 Mỹ bốc cháy dữ dội vì va chạm giữa sân bay",
+   "summary": "Hai tiêm kích F-16 va chạm khi đang di chuyển trên đường lăn sân bay Arizona, gây cháy và buộc phi công bỏ máy bay thoát hiểm.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/hai-tiem-kich-f-16-my-boc-chay-du-doi-vi-va-cham-giua-san-bay-5161628.html",
+   "publishedAt": "2026-12-30T00:15:49.000Z"
+  },
+  {
+   "id": "r66",
+   "category": "the-gioi",
+   "title": "Nga - Trung chỉ trích Mỹ tại phiên họp khẩn của Hội đồng Bảo an LHQ về Cuba",
+   "summary": "Moskva chỉ trích Washington coi khu vực Mỹ Latin như \"sân sau của mình\", Trung Quốc cho rằng \"mọi nỗ lực nhằm thay thế công lý bằng sức mạnh thô bạo\" đều bị cộng đồng quốc tế phản đối.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nga-trung-chi-trich-my-tai-phien-hop-khan-cua-hoi-dong-bao-an-lhq-ve-cuba-5161618.html",
+   "publishedAt": "2026-12-29T23:49:16.000Z"
+  },
+  {
+   "id": "r67",
+   "category": "the-gioi",
+   "title": "Thỏa hiệp phút chót cứu tổ chức an ninh châu Âu khỏi nguy cơ tê liệt",
+   "summary": "OSCE đạt thỏa thuận về lãnh đạo trong 4 năm tới, khép lại cuộc đàm phán ngoại giao căng thẳng cứu tổ chức an ninh này khỏi nguy cơ tê liệt.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/thoa-hiep-phut-chot-cuu-to-chuc-an-ninh-chau-au-khoi-nguy-co-te-liet-5161076.html",
+   "publishedAt": "2026-12-29T22:00:00.000Z"
+  }
+ ],
+ "stats": {
+  "rawCollected": 544,
+  "afterDedupe": 442,
+  "legalDeepAnalyzed": 0,
+  "durationSec": 12
+ }
+}
