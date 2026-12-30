@@ -2,7 +2,7 @@
  "date": "2026-12-30",
  "generatedAt": "2026-12-30T01:32:13.162Z",
  "publishAt": "2026-12-30T02:00:00.000Z",
- "aiProvider": "none",
+ "aiProvider": "claude-task",
  "kpis": {
   "totalNewDocs": 0,
   "xpxdHoanCong": 0,
@@ -15,27 +15,18 @@
  "legalDocuments": [],
  "analyses": [
   {
-   "id": "an-1",
-   "kind": "phan-tich",
-   "pillars": [
-    "gpmb"
-   ],
-   "title": "Đâm chết người cưỡng chế nhà, gia chủ được vô tội sau 3 năm bị bắt",
-   "summary": "Zhang Heng được bồi thường hơn 760.000 tệ (3 tỷ đồng) sau 1.023 ngày bị giam giữ vì đâm chết nhân viên cưỡng chế nhà, tòa án xác định đây là phòng vệ chính đáng.",
-   "keyPoints": [],
-   "sourceName": "VnExpress",
-   "sourceUrl": "https://vnexpress.net/dam-chet-nguoi-cuong-che-nha-gia-chu-duoc-vo-toi-sau-3-nam-bi-bat-5161560.html",
-   "publishedAt": "2026-12-29T15:43:35.000Z"
-  },
-  {
    "id": "an-2",
-   "kind": "chi-dao",
+   "kind": "tin-nong",
    "pillars": [
     "gpmb"
    ],
    "title": "Vụ đền bù ở sân bay Long Thành: Cựu chủ tịch UBND huyện Long Thành được giảm án, còn 5 năm tù",
-   "summary": "Tòa phúc thẩm Tòa án nhân dân tối cao tại TP.HCM đã chấp nhận một phần kháng cáo, giảm nhẹ hình phạt cho 21 bị cáo trong vụ án vi phạm về bồi thường đất đai ở dự án sân bay Long Thành.",
-   "keyPoints": [],
+   "summary": "Tòa phúc thẩm TAND tối cao tại TP.HCM chấp nhận một phần kháng cáo, giảm nhẹ hình phạt cho 21 bị cáo trong vụ án vi phạm về bồi thường đất đai tại dự án sân bay Long Thành (Đồng Nai); cựu Chủ tịch UBND huyện Long Thành còn 5 năm tù. Đây không phải văn bản mới của TP.HCM, nhưng là lời nhắc trách nhiệm hình sự với người ký, thẩm định phương án bồi thường. Chi tiết sai phạm cần đọc toàn văn bài báo.",
+   "keyPoints": [
+    "21 bị cáo trong vụ bồi thường sân bay Long Thành được giảm nhẹ hình phạt ở cấp phúc thẩm",
+    "Cựu Chủ tịch UBND huyện Long Thành còn 5 năm tù",
+    "Bài học cho tổ công tác GPMB: xác nhận nguồn gốc đất, kiểm đếm phải đủ căn cứ, lưu vết hồ sơ"
+   ],
    "sourceName": "Tuổi Trẻ",
    "sourceUrl": "https://tuoitre.vn/vu-den-bu-o-san-bay-long-thanh-cuu-chu-tich-ubnd-huyen-long-thanh-duoc-giam-an-con-5-nam-tu-100261229133447508.htm",
    "publishedAt": "2026-12-29T07:18:00.000Z"
@@ -318,5 +309,7 @@
   "afterDedupe": 442,
   "legalDeepAnalyzed": 0,
   "durationSec": 12
- }
+ },
+ "enrichedAt": "2026-12-30T01:44:59.000Z",
+ "editorNote": "Tâm điểm hôm nay: không có văn bản mới thuộc 6 trụ cột được ban hành trong 48 giờ qua cho TP.HCM. Còn 2 ngày trước mốc 01/01/2027: Quyết định về trình tự thu hồi đất, kiểm đếm trước thu hồi (phiếu ngày 29/12) bắt đầu có hiệu lực, còn hệ số K 2027 của TP.HCM vẫn chưa thấy quyết định chính thức — người làm hồ sơ GPMB, tính tiền sử dụng đất cần theo dõi sát."
 }
