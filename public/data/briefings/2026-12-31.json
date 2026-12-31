@@ -1,0 +1,309 @@
+{
+ "date": "2026-12-31",
+ "generatedAt": "2026-12-31T01:32:25.950Z",
+ "publishAt": "2026-12-31T02:00:00.000Z",
+ "aiProvider": "none",
+ "kpis": {
+  "totalNewDocs": 0,
+  "xpxdHoanCong": 0,
+  "gcn": 0,
+  "tieuChuan": 0,
+  "gpmb": 0,
+  "nhaO": 0,
+  "totalNews": 30
+ },
+ "legalDocuments": [],
+ "analyses": [
+  {
+   "id": "an-1",
+   "kind": "chi-dao",
+   "pillars": [
+    "gpmb"
+   ],
+   "title": "Các xã, phường kiến nghị nhiều vấn đề 'nóng' với Chủ tịch UBND TP.HCM Lê Quốc Phong",
+   "summary": "Gỡ vướng mặt bằng, bố trí quỹ đất tái định cư, giải tỏa ùn tắc giao thông và đầu tư trường công lập chuyên biệt cho trẻ tăng động là những vấn đề được cán bộ nhiều xã, phường kiến nghị lãnh đạo TP.HCM sớm tháo gỡ.",
+   "keyPoints": [],
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/cac-xa-phuong-kien-nghi-nhieu-van-de-nong-voi-chu-tich-ubnd-tphcm-le-quoc-phong-185261230162636922.htm",
+   "publishedAt": "2026-12-30T11:17:00.000Z"
+  }
+ ],
+ "news": [
+  {
+   "id": "r250",
+   "category": "thoi-su",
+   "title": "'Tòa nhà đẹp nhất Cà Mau': Thuế đề nghị thu hồi đất, vì sao chưa thực hiện?",
+   "summary": "Cơ quan thuế đã có văn bản đề nghị thu hồi đất của chủ 'tòa nhà đẹp nhất Cà Mau' xây dựng trái phép trên đất nông nghiệp. Tuy nhiên, UBND phường Tân Thành cho rằng chưa đủ điều kiện, cơ sở thực hiện.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/toa-nha-dep-nhat-ca-mau-thue-de-nghi-thu-hoi-dat-vi-sao-chua-thuc-hien-185261230021822879.htm",
+   "publishedAt": "2026-12-30T05:19:00.000Z"
+  },
+  {
+   "id": "r381",
+   "category": "bat-dong-san",
+   "title": "Kế hoạch tiếp nhận hồ sơ đăng ký mua, thuê, thuê mua nhà ở xã hội thuộc Dự án đầu tư xây dựng Khu nhà ở xã hội xã Tiên Dương 1, xã Phúc Thịnh, thành phố Hà Nội",
+   "summary": "Sở Xây dựng thành phố Hà Nội vừa công bố công khai Kế hoạch tiếp nhận hồ sơ đăng ký mua, thuê và thuê mua nhà ở xã hội đợt 1 thuộc Dự án đầu tư xây dựng Khu nhà ở xã hội Tiên Dương 1, xã Phúc Thịnh, thành phố Hà Nội.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/ke-hoach-tiep-nhan-ho-so-dang-ky-mua-thue-thue-mua-nha-o-xa-hoi-thuoc-du-an-dau-tu-xay-dung-khu-nha-o-xa-hoi-xa-tien-duong-1-xa-phuc-thinh-thanh-pho-ha-noi-188261230150049623.chn",
+   "publishedAt": "2026-12-30T08:25:00.000Z"
+  },
+  {
+   "id": "r15",
+   "category": "thoi-su",
+   "title": "Loạt công trình trọng điểm lỡ hẹn về đích năm 2026",
+   "summary": "Đường Vành đai 1 và 3,5 Hà Nội; sân bay Long Thành, nút giao An Phú, kênh Tham Lương.... là các dự án trọng điểm, song chậm tiến độ, chưa thể về đích năm nay.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/loat-cong-trinh-trong-diem-lo-hen-ve-dich-nam-2026-5162010.html",
+   "publishedAt": "2026-12-30T23:00:00.000Z"
+  },
+  {
+   "id": "r24",
+   "category": "thoi-su",
+   "title": "TP HCM đưa thêm 211 xe buýt điện vào hoạt động",
+   "summary": "Từ 1/1/2027, 211 ôtô điện được đưa vào khai thác trên 7 tuyến, nâng tỷ lệ xe buýt sử dụng năng lượng sạch ở TP HCM lên khoảng 80%.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tp-hcm-dua-them-211-xe-buyt-dien-vao-hoat-dong-5161766.html",
+   "publishedAt": "2026-12-30T04:07:22.000Z"
+  },
+  {
+   "id": "r29",
+   "category": "bat-dong-san",
+   "title": "Nhà 40 m2 cuối hẻm thoát cảnh tối và bí nhờ khoảng thông tầng",
+   "summary": "Ngôi nhà nằm cuối con hẻm nhỏ được cải tạo theo hướng mở, chú trọng ánh sáng tự nhiên và thói quen sinh hoạt của gia chủ.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/nha-40-m2-cuoi-hem-thoat-canh-toi-va-bi-nho-khoang-thong-tang-5161941.html",
+   "publishedAt": "2026-12-30T17:00:00.000Z"
+  },
+  {
+   "id": "r33",
+   "category": "bat-dong-san",
+   "title": "Tăng trưởng du lịch tạo cơ hội khai thác lưu trú tại Quy Nhơn",
+   "summary": "Sự đa dạng về nguồn khách cùng các hoạt động văn hóa, thể thao, hội nghị diễn ra ở nhiều thời điểm trong năm mở thêm cơ hội khai thác bất động sản nghỉ dưỡng tại Quy Nhơn.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/tang-truong-du-lich-tao-co-hoi-khai-thac-luu-tru-tai-quy-nhon-5161940.html",
+   "publishedAt": "2026-12-30T10:00:00.000Z"
+  },
+  {
+   "id": "r92",
+   "category": "thoi-su",
+   "title": "Xã, phường ở TP.HCM làm dự án nhanh, hiệu quả sẽ được điều thêm vốn",
+   "summary": "Đó là một trong những nội dung chỉ đạo của Ủy viên Trung ương Đảng, Phó Bí thư Thành ủy, Chủ tịch UBND TP.HCM Lê Quốc Phong tại buổi làm việc với 36 xã, phường khu vực 4 (thuộc Bình Dương cũ), chiều 30-12.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/xa-phuong-o-tphcm-lam-du-an-nhanh-hieu-qua-se-duoc-dieu-them-von-100261230181037641.htm",
+   "publishedAt": "2026-12-30T11:59:00.000Z"
+  },
+  {
+   "id": "r97",
+   "category": "thoi-su",
+   "title": "TP.HCM áp dụng loạt điều chỉnh giao thông khu vực Gò Vấp từ ngày mai 31-12",
+   "summary": "Từ ngày mai 31-12, TP.HCM tổ chức lại một đoạn đường Lê Thị Hồng thành một chiều, cấm rẽ trái vào hẻm 11 Phạm Ngũ Lão trong giờ cao điểm và tháo dỡ một phần dải phân cách trên đường Phan Văn Trị khu vực Gò Vấp.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/tphcm-ap-dung-loat-dieu-chinh-giao-thong-khu-vuc-go-vap-tu-ngay-mai-31-12-100261230172107335.htm",
+   "publishedAt": "2026-12-30T10:49:00.000Z"
+  },
+  {
+   "id": "r105",
+   "category": "thoi-su",
+   "title": "Hạ tầng chiến lược TP.HCM chào 2027 - Kỳ 8: Giải phóng mặt bằng hai tuyến metro nối Bình Dương cũ",
+   "summary": "Hai tuyến metro nối khu vực Bình Dương cũ với tổng vốn khoảng 255.520 tỉ đồng sẽ được TP.HCM khởi công dự án di dời hạ tầng, giải phóng mặt bằng ngay những ngày đầu năm mới 2027.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/ha-tang-chien-luoc-tphcm-chao-2027-ky-8-giai-phong-mat-bang-hai-tuyen-metro-noi-binh-duong-cu-100261229141411525.htm",
+   "publishedAt": "2026-12-30T10:01:00.000Z"
+  },
+  {
+   "id": "r131",
+   "category": "kinh-te",
+   "title": "Địa phương đua hỗ trợ tiền, kích hoạt thêm 'sóng' đầu tư lắp điện mặt trời mái nhà",
+   "summary": "Nhiều địa phương tung gói hỗ trợ kỹ thuật và hỗ trợ tiền giúp người dân lắp đặt điện mặt trời mái nhà, góp phần tạo nên cú hích cho làn sóng đầu tư và lắp đặt điện mặt trời mái nhà năm 2027.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/dia-phuong-dua-ho-tro-tien-kich-hoat-them-song-dau-tu-lap-dien-mat-troi-mai-nha-100261230132241194.htm",
+   "publishedAt": "2026-12-30T13:24:00.000Z"
+  },
+  {
+   "id": "r134",
+   "category": "kinh-te",
+   "title": "Thêm lãnh đạo xin từ nhiệm, PNJ tính thu gọn hội đồng quản trị còn 5 người",
+   "summary": "Sau khi cả 3 thành viên độc lập hội đồng quản trị xin từ nhiệm hồi tháng 11, PNJ tiếp tục nhận đơn từ nhiệm của bà Đặng Thị Lài, đồng thời đề xuất thu gọn hội đồng quản trị từ 9 xuống còn 5 thành viên.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/them-lanh-dao-xin-tu-nhiem-pnj-tinh-thu-gon-hoi-dong-quan-tri-con-5-nguoi-100261230193646287.htm",
+   "publishedAt": "2026-12-30T12:51:00.000Z"
+  },
+  {
+   "id": "r172",
+   "category": "cong-nghe",
+   "title": "Kỹ sư Anthropic xin lỗi vì thử nghiệm giống 'phần mềm gián điệp'",
+   "summary": "Kỹ sư Anthropic nhận sai sau khi công ty âm thầm thử nghiệm thu thập dữ liệu trên ứng dụng Claude dành cho máy tính mà người dùng không hay biết.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ky-su-anthropic-xin-loi-vi-thu-nghiem-giong-phan-mem-gian-diep-5161779.html",
+   "publishedAt": "2026-12-30T05:39:24.000Z"
+  },
+  {
+   "id": "r181",
+   "category": "the-gioi",
+   "title": "Nga - Ukraine trao đổi thêm 350 tù binh mỗi bên trước dịp năm mới",
+   "summary": "Ngày 30-12, Bộ Quốc phòng Nga cho biết nước này và Ukraine đã trao đổi thêm mỗi bên 350 quân nhân.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/nga-ukraine-trao-doi-them-350-tu-binh-moi-ben-truoc-dip-nam-moi-1002612302201262.htm",
+   "publishedAt": "2026-12-30T15:19:00.000Z"
+  },
+  {
+   "id": "r183",
+   "category": "the-gioi",
+   "title": "Lãnh đạo Triều Tiên gọi Nhật Bản là mối đe dọa an ninh lớn nhất khu vực",
+   "summary": "Ông Kim Jong Un cho biết Triều Tiên đã triển khai thêm lực lượng để đáp trả các động thái gần đây của Nhật Bản.",
+   "sourceName": "Tuổi Trẻ",
+   "sourceUrl": "https://tuoitre.vn/lanh-dao-trieu-tien-goi-nhat-ban-la-moi-de-doa-an-ninh-lon-nhat-khu-vuc-100261230212757269.htm",
+   "publishedAt": "2026-12-30T14:42:00.000Z"
+  },
+  {
+   "id": "r258",
+   "category": "kinh-te",
+   "title": "TP.HCM: Giữ nguyên hệ số K",
+   "summary": "Sở Nông nghiệp và Môi trường TP.HCM đã có báo cáo khẩn gửi UBND TP.HCM tiếp thu giải trình các nội dung tại cuộc họp Hội đồng thẩm định hệ số điều chỉnh giá đất TP, với đề xuất giữ nguyên hệ số K theo Quyết định số 4",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/tphcm-giu-nguyen-he-so-k-185261231063925031.htm",
+   "publishedAt": "2026-12-31T00:24:00.000Z"
+  },
+  {
+   "id": "r276",
+   "category": "kinh-te",
+   "title": "Chào năm mới, TP.HCM ra mắt thêm 7 tuyến xe buýt điện mới",
+   "summary": "Các tuyến sẽ chính thức đưa vào khai thác từ 1.1.2027, góp thêm những chuyến xe xanh, hiện đại phục vụ người dân và du khách trong năm mới.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/chao-nam-moi-tphcm-ra-mat-them-7-tuyen-xe-buyt-dien-moi-185261230130300609.htm",
+   "publishedAt": "2026-12-30T06:08:00.000Z"
+  },
+  {
+   "id": "r303",
+   "category": "the-gioi",
+   "title": "Thêm một loạt vụ tấn công mạng mới",
+   "summary": "Vài ngày qua, các vụ tấn công mạng vẫn xảy ra liên tục trên thế giới, nhắm vào các tổ chức chính phủ lẫn tư nhân. Ngày 29.12, Văn phòng Chính phủ Slovakia thông báo các hệ thống thông tin của cơ quan này đã bị tấn công m",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/them-mot-loat-vu-tan-cong-mang-moi-18526123020483691.htm",
+   "publishedAt": "2026-12-30T22:42:00.000Z"
+  },
+  {
+   "id": "r313",
+   "category": "the-gioi",
+   "title": "Trung Quốc tuần tra quanh bãi cạn Scarborough trước thềm năm mới",
+   "summary": "Chiến khu Nam bộ của quân đội Trung Quốc thông báo đã tiến hành hoạt động tuần tra không - hải xung quanh bãi cạn Scarborough ở Biển Đông.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/trung-quoc-tuan-tra-quanh-bai-can-scarborough-truoc-them-nam-moi-185261230101623226.htm",
+   "publishedAt": "2026-12-30T04:11:00.000Z"
+  },
+  {
+   "id": "r316",
+   "category": "the-gioi",
+   "title": "Sập tòa nhà làm 4 người chết, cảnh sát Đức nghi do cố ý",
+   "summary": "Giới chức hôm 29.12 cho hay thêm 2 thi thể đã được tìm thấy trong đống đổ nát của một tòa nhà 4 tầng bị sập ở thành phố Leverkusen thuộc miền tây nước Đức hôm 27.12, nâng tổng số người chết lên 4, theo AFP.",
+   "sourceName": "Thanh Niên",
+   "sourceUrl": "https://thanhnien.vn/sap-toa-nha-lam-4-nguoi-chet-canh-sat-duc-nghi-do-co-y-185261230092213821.htm",
+   "publishedAt": "2026-12-30T02:33:00.000Z"
+  },
+  {
+   "id": "r321",
+   "category": "kinh-te",
+   "title": "Ngoài xuất khẩu, Việt Nam ghi nhận thêm một chỉ tiêu kinh tế lập kỷ lục chưa từng có trong lịch sử, lần đầu vượt mốc 3 triệu tỷ đồng",
+   "summary": "Trong bối cảnh thế giới diễn biến nhanh, phức tạp, khó lường, đặc biệt là cú sốc nguồn cung năng lượng do xung đột tại Trung Đông, ngành Tài chính đã đạt được những kết quả quan trọng, khá toàn diện.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/ngoai-xuat-khau-viet-nam-ghi-nhan-them-mot-chi-tieu-kinh-te-lap-ky-luc-chua-tung-co-trong-lich-su-lan-dau-vuot-moc-3-trieu-ty-dong-188261229224141528.chn",
+   "publishedAt": "2026-12-30T08:53:00.000Z"
+  },
+  {
+   "id": "r344",
+   "category": "bat-dong-san",
+   "title": "Từ phép cộng địa giới đến phép nhân giá trị và dấu ấn của Lê Phong tại siêu đô thị bậc nhất Việt Nam",
+   "summary": "Ranh giới hành chính được mở rộng đang tạo ra một không gian phát triển mới cho TP.HCM. Ở đó, khu vực Đông Bắc đang đứng trước cơ hội trở thành một cực tăng trưởng quan trọng. Trong hành trình chuyển mình ấy, những doanh",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/tu-phep-cong-dia-gioi-den-phep-nhan-gia-tri-va-dau-an-cua-le-phong-tai-sieu-do-thi-bac-nhat-viet-nam-188261229210953769.chn",
+   "publishedAt": "2026-12-31T01:00:00.000Z"
+  },
+  {
+   "id": "r346",
+   "category": "bat-dong-san",
+   "title": "Bluemarq Group (DXG) tính rót thêm 1.050 tỷ đồng vào chủ đầu tư Gem Sky World, The Privé",
+   "summary": "Bluemarq Group (DXG) dự kiến góp thêm 1.050 tỷ đồng vào Bluemarq Development – doanh nghiệp nắm giữ vai trò chủ lực trong hoạt động phát triển bất động sản của tập đoàn này, gắn với loạt dự án như Gem Sky World, The Priv",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/bluemarq-group-dxg-tinh-rot-them-1050-ty-dong-vao-chu-dau-tu-gem-sky-world-the-prive-188261231074116613.chn",
+   "publishedAt": "2026-12-31T00:55:00.000Z"
+  },
+  {
+   "id": "r352",
+   "category": "bat-dong-san",
+   "title": "Tỉnh sở hữu đảo ngọc nổi tiếng thế giới, được Sun Group và Vingroup tìm tới đầu tư, sắp có thêm khu đô thị rộng gấp hơn 21 lần phường Hoàn Kiếm",
+   "summary": "Đô thị mới Phú Tân được quy hoạch trên diện tích hơn 4.187ha, định hướng phát triển thành đô thị đa chức năng, kết hợp nông nghiệp công nghệ cao, công nghiệp chế biến, thương mại, dịch vụ và du lịch sinh thái.",
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/tinh-so-huu-dao-ngoc-noi-tieng-the-gioi-duoc-sun-group-va-vingroup-tim-toi-dau-tu-sap-co-them-khu-do-thi-rong-gap-hon-21-lan-phuong-hoan-kiem-188261230220029135.chn",
+   "publishedAt": "2026-12-31T00:14:00.000Z"
+  },
+  {
+   "id": "r411",
+   "category": "kinh-te",
+   "title": "VietinBank và bộ giải pháp giải quyết bài toán vận hành của hộ kinh doanh",
+   "summary": "VTV.vn - Với hệ sinh thái giải pháp hỗ trợ từ VietinBank và VNPAY, hộ kinh doanh có thêm công cụ hỗ trợ quản lý, nâng cao hiệu quả vận hành.",
+   "sourceName": "VTV",
+   "sourceUrl": "https://vtv.vn/vietinbank-va-bo-giai-phap-giai-quyet-bai-toan-van-hanh-cua-ho-kinh-doanh-10026122920574494.htm",
+   "publishedAt": "2026-12-30T04:00:00.000Z"
+  },
+  {
+   "id": "r464",
+   "category": "the-gioi",
+   "title": "Nga - Ukraine trao đổi tù binh quy mô lớn trước thềm năm mới",
+   "summary": "VTV.vn - Nga và Ukraine dự kiến trao đổi 1.400 tù binh trong hai ngày cuối năm 2026, một trong những kết quả cụ thể từ nỗ lực ngoại giao do Mỹ thúc đẩy.",
+   "sourceName": "VTV",
+   "sourceUrl": "https://vtv.vn/nga-ukraine-trao-doi-tu-binh-quy-mo-lon-truoc-them-nam-moi-100261230134340719.htm",
+   "publishedAt": "2026-12-30T10:03:00.000Z"
+  },
+  {
+   "id": "r164",
+   "category": "cong-nghe",
+   "title": "Trực thăng đầu tiên do Việt Nam chế tạo bay thử thành công",
+   "summary": "Máy bay trực thăng VT-H1 do các kỹ sư Viettel nghiên cứu, thiết kế và chế tạo, lần đầu cất cánh thử nghiệm thành công.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/truc-thang-dau-tien-do-viet-nam-che-tao-bay-thu-thanh-cong-5162040.html",
+   "publishedAt": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "id": "r165",
+   "category": "cong-nghe",
+   "title": "AI Mỹ, Trung Quốc trong cuộc đua thu hút người dùng Việt",
+   "summary": "Ứng dụng AI của Trung Quốc áp sát Mỹ về lượt tải tại Việt Nam năm 2026, nhưng gặp thách thức khi muốn người Việt chi tiền và dùng thường xuyên.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ai-my-trung-quoc-trong-cuoc-dua-thu-hut-nguoi-dung-viet-5161131.html",
+   "publishedAt": "2026-12-30T22:00:00.000Z"
+  },
+  {
+   "id": "r166",
+   "category": "cong-nghe",
+   "title": "Ứng dụng robot, AI, Trung Quốc vượt 200 tỷ bưu kiện",
+   "summary": "Ngành chuyển phát nhanh Trung Quốc lột xác từ kênh giao nhận thông thường thành chuỗi cung ứng tự động hóa khép kín khi đưa robot AI và phương tiện không người lái vào vận hành.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/ung-dung-robot-ai-trung-quoc-vuot-200-ty-buu-kien-5161159.html",
+   "publishedAt": "2026-12-30T17:00:00.000Z"
+  },
+  {
+   "id": "r167",
+   "category": "cong-nghe",
+   "title": "'Xe tải bay' Trung Quốc thử nghiệm chở hàng 500 km",
+   "summary": "Máy bay HH-200 chở 1,5 tấn hàng vượt quãng đường 507,2 km nối Nội Mông với Thiểm Tây, lần đầu thực hiện trọn vẹn chuỗi giao nhận tự động tầm thấp.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/xe-tai-bay-trung-quoc-thu-nghiem-cho-hang-500-km-5161903.html",
+   "publishedAt": "2026-12-30T13:18:06.000Z"
+  },
+  {
+   "id": "r168",
+   "category": "cong-nghe",
+   "title": "Alexandr Wang xin lỗi vì nói con người 'ngu ngốc'",
+   "summary": "Alexandr Wang, Giám đốc AI Meta, thừa nhận phát ngôn AI vượt trội hơn con người của mình là sai lầm, đồng thời bị hiểu sai ngữ cảnh.",
+   "sourceName": "VnExpress",
+   "sourceUrl": "https://vnexpress.net/alexandr-wang-xin-loi-vi-noi-con-nguoi-ngu-ngoc-5161910.html",
+   "publishedAt": "2026-12-30T12:00:00.000Z"
+  }
+ ],
+ "stats": {
+  "rawCollected": 569,
+  "afterDedupe": 483,
+  "legalDeepAnalyzed": 0,
+  "durationSec": 9
+ }
+}
