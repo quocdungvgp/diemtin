@@ -2,17 +2,165 @@
  "date": "2026-12-31",
  "generatedAt": "2026-12-31T01:32:25.950Z",
  "publishAt": "2026-12-31T02:00:00.000Z",
- "aiProvider": "none",
+ "aiProvider": "claude-task",
  "kpis": {
-  "totalNewDocs": 0,
+  "totalNewDocs": 2,
   "xpxdHoanCong": 0,
-  "gcn": 0,
+  "gcn": 2,
   "tieuChuan": 0,
   "gpmb": 0,
   "nhaO": 0,
   "totalNews": 30
  },
- "legalDocuments": [],
+ "legalDocuments": [
+  {
+   "id": "doc-1",
+   "docNumber": "171/2026/NQ-HĐND",
+   "title": "Nghị quyết quy định mức thu, chế độ thu, nộp, quản lý phí thẩm định hồ sơ cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất trên địa bàn TP.HCM (trích yếu theo tin báo – cần đối chiếu Công báo)",
+   "docType": "Nghị quyết",
+   "issuer": "HĐND TP.HCM",
+   "issueDate": "2026-12-09",
+   "effectiveDate": "2027-01-01",
+   "status": "sap-hieu-luc",
+   "isHot": true,
+   "pillars": [
+    "gcn"
+   ],
+   "summary": "HĐND TP.HCM ban hành mức thu phí thẩm định hồ sơ đăng ký, cấp GCN thống nhất cho toàn TP.HCM mới (gồm địa bàn Bình Dương, Bà Rịa – Vũng Tàu cũ), hiệu lực 01/01/2027. Tổng phí mỗi hồ sơ = cộng 4 nhóm công việc: theo hồ sơ, theo thửa đất, theo Giấy chứng nhận và theo trang A3/A4. Đơn vị thu: UBND phường/xã/đặc khu, Sở NN&MT (giao đất, cho thuê đất cho tổ chức) và Văn phòng Đăng ký đất đai TP. Bảng mức thu nằm ở Phụ lục (bản ảnh) – chưa đối chiếu được con số chính thức.",
+   "impactBullets": [
+    "Từ 01/01/2027 phí thẩm định hồ sơ GCN tính theo 4 nhóm: hồ sơ, thửa, GCN, trang A3/A4",
+    "Theo dự thảo, cấp lần đầu cá nhân (tài sản ≤5 tỷ) khoảng 3,8 triệu – cần đối chiếu Phụ lục",
+    "Báo giá dịch vụ hồ sơ GCN nộp từ 01/01/2027 phải tính lại theo biểu phí mới"
+   ],
+   "relatedDocs": [
+    {
+     "docNumber": "02/2023/NQ-HĐND",
+     "relation": "thay-the",
+     "note": "Mức thu hiện hành địa bàn TP.HCM cũ (theo Dân trí); quan hệ thay thế cần đối chiếu điều khoản chuyển tiếp"
+    },
+    {
+     "docNumber": "13/2020/NQ-HĐND (Bình Dương cũ)",
+     "relation": "thay-the",
+     "note": "Cần đối chiếu"
+    },
+    {
+     "docNumber": "19/2020/NQ-HĐND (Bà Rịa – Vũng Tàu cũ)",
+     "relation": "thay-the",
+     "note": "Cần đối chiếu"
+    }
+   ],
+   "affectedSubjects": [
+    "Cá nhân, hộ gia đình, cộng đồng dân cư, tổ chức đăng ký, cấp GCN tại TP.HCM",
+    "UBND phường/xã/đặc khu, Văn phòng Đăng ký đất đai TP, Sở NN&MT (đơn vị thu)",
+    "Đơn vị dịch vụ làm hồ sơ cấp GCN, đăng ký biến động"
+   ],
+   "comparisons": [
+    {
+     "topic": "Cách tính phí thẩm định cấp GCN lần đầu (địa bàn TP.HCM cũ)",
+     "oldRule": "Theo NQ 02/2023/NQ-HĐND: 2.650.000 đ/hồ sơ (quận, TP Thủ Đức cũ) hoặc 2.400.000 đ/hồ sơ (5 huyện cũ) + 80.000 đ/thửa (theo Dân trí)",
+     "newRule": "Cộng 4 nhóm công việc: theo hồ sơ, theo thửa, theo GCN, theo trang A3/A4; dự thảo: cá nhân lần đầu 3.800.000 đ (tài sản ≤5 tỷ) đến 9.500.000 đ (>100 tỷ) – số chính thức cần đối chiếu Phụ lục",
+     "article": "Phụ lục kèm Nghị quyết"
+    },
+    {
+     "topic": "Phạm vi áp dụng",
+     "oldRule": "Mỗi địa bàn trước sáp nhập (TP.HCM, Bình Dương, Bà Rịa – Vũng Tàu cũ) áp dụng nghị quyết riêng",
+     "newRule": "Một biểu phí thống nhất trên toàn địa bàn TP.HCM",
+     "article": null
+    }
+   ],
+   "actionItems": [
+    {
+     "action": "Tải Phụ lục mức thu bản chính thức (Công báo TP.HCM) và cập nhật bảng báo giá, dự toán chi phí làm GCN cho khách",
+     "target": "Đơn vị dịch vụ hồ sơ / Chủ hồ sơ",
+     "deadline": "2027-01-01"
+    },
+    {
+     "action": "Hồ sơ đang chuẩn bị: cân nhắc nộp trước 01/01/2027 nếu mức cũ thấp hơn (kiểm tra quy định chuyển tiếp)",
+     "target": "Chủ hồ sơ",
+     "deadline": "2026-12-31"
+    },
+    {
+     "action": "Cập nhật biểu thu phí tại bộ phận một cửa, phần mềm thu phí",
+     "target": "UBND phường/xã/đặc khu, VPĐK đất đai TP",
+     "deadline": "2027-01-01"
+    }
+   ],
+   "keyQuotes": [
+    {
+     "article": "Điều khoản hiệu lực",
+     "text": "Nghị quyết này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2027."
+    },
+    {
+     "article": "Cách xác định mức thu (theo trích dẫn của Cổng TTĐT Chính phủ)",
+     "text": "Tổng mức thu phí đối với một trường hợp hồ sơ... được xác định bằng tổng mức thu của bốn nhóm công việc"
+    }
+   ],
+   "sourceName": "Cổng TTĐT Chính phủ – Xây dựng chính sách",
+   "sourceUrl": "https://xaydungchinhsach.chinhphu.vn/muc-thu-phi-tham-dinh-ho-so-cap-so-do-tren-dia-ban-tphcm-tu-01-01-2027-119261229100900044.htm",
+   "enriched": true
+  },
+  {
+   "id": "doc-2",
+   "docNumber": "173/2026/NQ-HĐND",
+   "title": "Nghị quyết quy định mức thu, chế độ thu, nộp, quản lý lệ phí cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất trên địa bàn TP.HCM (trích yếu theo tin báo – cần đối chiếu Công báo)",
+   "docType": "Nghị quyết",
+   "issuer": "HĐND TP.HCM",
+   "issueDate": "2026-12-09",
+   "effectiveDate": "2027-01-01",
+   "status": "sap-hieu-luc",
+   "isHot": false,
+   "pillars": [
+    "gcn"
+   ],
+   "summary": "Quy định lệ phí cấp GCN lần đầu, cấp đổi/cấp lại và đăng ký biến động trên toàn TP.HCM từ 01/01/2027. UBND phường/xã/đặc khu thu với cấp GCN lần đầu và đăng ký biến động chuyển mục đích toàn bộ thửa của cá nhân, cộng đồng dân cư; Sở NN&MT thu các trường hợp còn lại. Miễn cho trẻ em, hộ nghèo, người cao tuổi, người khuyết tật, người có công, và trường hợp cấp đổi do sắp xếp đơn vị hành chính.",
+   "impactBullets": [
+    "Cấp đổi, cấp lại GCN do sắp xếp địa giới hành chính được miễn lệ phí",
+    "Lần đầu cá nhân: 25.000 đ (đất ở phường), 12.500 đ (xã/đặc khu) – theo báo, cần đối chiếu",
+    "Người cao tuổi, khuyết tật, hộ nghèo, người có công được miễn – ghi rõ trong hồ sơ"
+   ],
+   "relatedDocs": [],
+   "affectedSubjects": [
+    "Cá nhân, hộ gia đình, tổ chức được cấp GCN tại TP.HCM",
+    "UBND phường/xã/đặc khu và Sở NN&MT (đơn vị thu)",
+    "Chủ GCN phải cấp đổi do thay đổi địa giới, thông tin hành chính"
+   ],
+   "comparisons": [
+    {
+     "topic": "Mức lệ phí cấp GCN lần đầu cho hộ gia đình, cá nhân",
+     "oldRule": "Chưa xác định từ nội dung văn bản",
+     "newRule": "Theo Người Quan Sát: 25.000 đ/hồ sơ chỉ có đất ở phường; 12.500 đ/hồ sơ chỉ có đất ở xã, đặc khu; 100.000 đ/hồ sơ đăng ký cả đất và tài sản – cần đối chiếu Phụ lục",
+     "article": "Phụ lục kèm Nghị quyết"
+    },
+    {
+     "topic": "Miễn lệ phí khi cấp đổi do sắp xếp bộ máy",
+     "oldRule": "Chưa xác định từ nội dung văn bản",
+     "newRule": "Miễn cho tổ chức, cá nhân phải cấp đổi, cấp lại GCN do sắp xếp lại bộ máy làm thay đổi địa giới hoặc thông tin hành chính",
+     "article": null
+    }
+   ],
+   "actionItems": [
+    {
+     "action": "Bổ sung giấy tờ chứng minh đối tượng miễn (người cao tuổi, khuyết tật, hộ nghèo, người có công) vào hồ sơ cấp GCN",
+     "target": "Chủ hồ sơ / Đơn vị dịch vụ",
+     "deadline": "2027-01-01"
+    },
+    {
+     "action": "Hồ sơ cấp đổi GCN do đổi tên phường/địa giới: ghi rõ căn cứ để được miễn lệ phí",
+     "target": "Chủ hồ sơ",
+     "deadline": null
+    }
+   ],
+   "keyQuotes": [
+    {
+     "article": "Điều khoản hiệu lực",
+     "text": "Nghị quyết này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2027."
+    }
+   ],
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/muc-thu-le-phi-cap-so-do-tren-dia-ban-tphcm-tu-01-01-2027-188261229144240938.chn",
+   "enriched": true
+  }
+ ],
  "analyses": [
   {
    "id": "an-1",
@@ -21,8 +169,12 @@
     "gpmb"
    ],
    "title": "Các xã, phường kiến nghị nhiều vấn đề 'nóng' với Chủ tịch UBND TP.HCM Lê Quốc Phong",
-   "summary": "Gỡ vướng mặt bằng, bố trí quỹ đất tái định cư, giải tỏa ùn tắc giao thông và đầu tư trường công lập chuyên biệt cho trẻ tăng động là những vấn đề được cán bộ nhiều xã, phường kiến nghị lãnh đạo TP.HCM sớm tháo gỡ.",
-   "keyPoints": [],
+   "summary": "Tại buổi làm việc với Chủ tịch UBND TP.HCM Lê Quốc Phong, cán bộ nhiều xã, phường kiến nghị gỡ vướng mặt bằng, bố trí quỹ đất tái định cư, giải tỏa ùn tắc giao thông và đầu tư trường công lập chuyên biệt. Nhóm kiến nghị về mặt bằng và tái định cư cho thấy GPMB vẫn là điểm nghẽn chính ở cấp xã sau sắp xếp chính quyền 2 cấp. Chưa đọc được toàn văn bài để xác định chỉ đạo cụ thể – cần đối chiếu.",
+   "keyPoints": [
+    "Cấp xã kiến nghị gỡ vướng mặt bằng các dự án trên địa bàn",
+    "Thiếu quỹ đất tái định cư – vướng mắc chính khi lập phương án bồi thường",
+    "Người làm hồ sơ GPMB nên theo dõi văn bản trả lời kiến nghị của UBND TP thời gian tới"
+   ],
    "sourceName": "Thanh Niên",
    "sourceUrl": "https://thanhnien.vn/cac-xa-phuong-kien-nghi-nhieu-van-de-nong-voi-chu-tich-ubnd-tphcm-le-quoc-phong-185261230162636922.htm",
    "publishedAt": "2026-12-30T11:17:00.000Z"
@@ -305,5 +457,7 @@
   "afterDedupe": 483,
   "legalDeepAnalyzed": 0,
   "durationSec": 9
- }
+ },
+ "editorNote": "Tâm điểm hôm nay: từ ngày mai 01/01/2027, TP.HCM áp dụng biểu phí thẩm định hồ sơ cấp GCN (NQ 171/2026/NQ-HĐND) và lệ phí cấp GCN (NQ 173/2026/NQ-HĐND) thống nhất toàn thành phố, phí thẩm định tính cộng dồn 4 nhóm (hồ sơ, thửa, GCN, trang) – cập nhật báo giá hồ sơ sổ hồng và đối chiếu Phụ lục mức thu trên Công báo. Cùng ngày, Quyết định 123/2026/QĐ-UBND về kiểm đếm trước thu hồi đất cũng có hiệu lực.",
+ "enrichedAt": "2026-12-31T01:40:45Z"
 }
