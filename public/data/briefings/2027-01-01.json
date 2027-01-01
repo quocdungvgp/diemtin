@@ -2,7 +2,7 @@
  "date": "2027-01-01",
  "generatedAt": "2027-01-01T01:32:31.334Z",
  "publishAt": "2027-01-01T02:00:00.000Z",
- "aiProvider": "none",
+ "aiProvider": "claude-task",
  "kpis": {
   "totalNewDocs": 1,
   "xpxdHoanCong": 0,
@@ -14,33 +14,114 @@
  },
  "legalDocuments": [
   {
-   "id": "doc-1",
-   "docNumber": "124/2026/QĐ-UBND",
-   "title": "Quyết định số 124/2026/QĐ-UBND Quy định cơ quan có thẩm quyền tiếp nhận hồ sơ đề nghị cấp giấy chứng nhận đủ điều kiện sản xuất tiền chất thuốc nổ trên địa bàn Thành phố Hồ Chí Minh",
+   "id": "doc-2",
+   "docNumber": "8579/QĐ-UBND",
+   "title": "Quyết định phê duyệt quy trình nội bộ, quy trình điện tử được tái cấu trúc giải quyết thủ tục hành chính lĩnh vực đất đai thuộc phạm vi chức năng quản lý của Sở Nông nghiệp và Môi trường",
    "docType": "Quyết định",
-   "issuer": "—",
-   "issueDate": null,
-   "effectiveDate": null,
+   "issuer": "UBND TP.HCM",
+   "issueDate": "2026-12-22",
+   "effectiveDate": "2026-12-22",
    "status": "dang-hieu-luc",
    "isHot": false,
    "pillars": [
     "gcn"
    ],
-   "summary": "21-12-2026 Quyết định số 124/2026/QĐ-UBND Quy định cơ quan có thẩm quyền tiếp nhận hồ sơ đề nghị cấp giấy chứng nhận đủ điều kiện sản xuất tiền chất thuốc nổ trên địa bàn Thành phố Hồ Chí Minh 28",
+   "summary": "UBND TP.HCM (PCT Nguyễn Mạnh Cường ký) ban hành 11 quy trình nội bộ, quy trình điện tử tái cấu trúc cho TTHC đất đai cấp Sở NN&MT: giao/cho thuê đất, chuyển mục đích, gia hạn, nhận chuyển nhượng, đăng ký và cấp GCN lần đầu cho tổ chức, đính chính, thu hồi, cấp lại GCN. Hiệu lực từ ngày ký, bãi bỏ các quy trình nội bộ trước đây của các thủ tục này. Ngày ký 22/12/2026 theo CSDL LuatVietnam (khối ký trong bản đăng để trống ngày) – cần đối chiếu Công báo. Văn bản chưa có trong các bản tin trước nên bổ sung hôm nay.",
    "impactBullets": [
-    "21-12-2026 Quyết định số 124/2026/QĐ-UBND Quy định cơ quan có thẩm quyền tiếp nhận hồ sơ đề nghị cấp giấy chứng nhận đủ điều kiện sản xuất t"
+    "Chuyển mục đích, giao/thuê đất cấp Sở: tối đa 15 ngày làm việc",
+    "Nhận chuyển nhượng, thuê QSDĐ, góp vốn (tổ chức): tối đa 23 ngày làm việc",
+    "Hồ sơ nộp qua quy trình điện tử mới, quy trình cũ bị bãi bỏ"
    ],
-   "relatedDocs": [],
-   "affectedSubjects": [],
-   "comparisons": [],
-   "actionItems": [],
-   "keyQuotes": [],
-   "sourceName": "Công báo TP.HCM",
-   "sourceUrl": "https://congbao.hochiminhcity.gov.vn/cong-bao/van-ban/quyet-dinh/so/124-2026-qd-ubnd/ngay/21-12-2026/noi-dung/50496/50527",
-   "enriched": false
+   "relatedDocs": [
+    {
+     "docNumber": "Các quy trình nội bộ đã phê duyệt trước đây",
+     "relation": "bai-bo",
+     "note": "Điều 3 bãi bỏ; văn bản không nêu số hiệu cụ thể"
+    }
+   ],
+   "affectedSubjects": [
+    "Tổ chức, doanh nghiệp làm thủ tục đất đai tại Sở NN&MT TP.HCM",
+    "Văn phòng Đăng ký đất đai TP.HCM",
+    "Đơn vị tư vấn hồ sơ đất đai",
+    "Trung tâm Chuyển đổi số TP"
+   ],
+   "comparisons": [
+    {
+     "topic": "Quy trình nội bộ TTHC đất đai cấp Sở",
+     "oldRule": "Chưa xác định từ nội dung văn bản (quy trình nội bộ đã phê duyệt trước đây)",
+     "newRule": "11 quy trình nội bộ, quy trình điện tử tái cấu trúc; giao đất/chuyển mục đích ≤15 ngày làm việc, điều chỉnh QĐ giao đất ≤07 ngày, nhận chuyển nhượng ≤23 ngày; xã đảo, vùng khó khăn được cộng thêm thời gian",
+     "article": "Điều 1, Điều 3 và Danh mục kèm theo"
+    }
+   ],
+   "actionItems": [
+    {
+     "action": "Cập nhật tiến độ cam kết với khách hàng theo thời hạn mới của từng thủ tục (mã 1.115904, 1.115910–1.115917)",
+     "target": "Đơn vị tư vấn hồ sơ đất đai"
+    },
+    {
+     "action": "Cấu hình quy trình điện tử trên hệ thống giải quyết TTHC",
+     "target": "Trung tâm Chuyển đổi số TP"
+    },
+    {
+     "action": "Đối chiếu ngày ký và Danh mục trên Công báo TP.HCM trước khi trích dẫn",
+     "target": "Người làm hồ sơ"
+    }
+   ],
+   "keyQuotes": [
+    {
+     "article": "Điều 1",
+     "text": "Ban hành kèm theo Quyết định này 11 quy trình nội bộ, quy trình điện tử đã được tái cấu trúc"
+    },
+    {
+     "article": "Điều 3",
+     "text": "Quyết định này có hiệu lực thi hành kể từ ngày ký."
+    }
+   ],
+   "sourceName": "LuatVietnam",
+   "sourceUrl": "https://luatvietnam.vn/dat-dai/quyet-dinh-8579-qd-ubnd-tp-hcm-2026-phe-duyet-quy-trinh-noi-bo-dien-tu-giai-quyet-thu-tuc-dat-dai-461906-d2.html",
+   "enriched": true
   }
  ],
- "analyses": [],
+ "analyses": [
+  {
+   "id": "ana-1",
+   "kind": "tin-nong",
+   "pillars": [
+    "gpmb",
+    "gcn"
+   ],
+   "title": "TP.HCM: Sở NN&MT đề xuất giữ nguyên hệ số điều chỉnh giá đất (K) năm 2027",
+   "summary": "Trong báo cáo gửi UBND TP.HCM, Sở NN&MT đề xuất hệ số K năm 2027 theo công thức K = K1 × K2 × K3, với K1 (biến động thị trường) = 1,00, K3 = 1,00 và K2 (quy hoạch) kế thừa mức của Quyết định 45. Đến 24/12, 121/145 xã, phường, đặc khu phản hồi đề nghị giữ nguyên. Đây mới là đề xuất, UBND TP chưa ban hành quyết định nên tại ngày 01/01/2027 vẫn chưa có hệ số K 2027 chính thức.",
+   "keyPoints": [
+    "K1 = 1,00; K3 = 1,00; K2 kế thừa Quyết định 45 (bài không nêu số cụ thể)",
+    "Áp dụng 168 phường, xã, đặc khu, cả đất nông nghiệp và phi nông nghiệp",
+    "Căn cứ Nghị quyết 254/2025/QH15; dùng xác định nghĩa vụ tài chính, không phải giá thị trường",
+    "Thị trường 2026 ổn định, một số phân khúc thứ cấp giảm giá",
+    "Chưa có quyết định ban hành – theo dõi Công báo"
+   ],
+   "sourceName": "Báo Xây dựng",
+   "sourceUrl": "https://batdongsan.baoxaydung.vn/tphcm-de-xuat-giu-nguyen-he-so-dieu-chinh-gia-dat-nam-2027-192261231160555902.htm",
+   "publishedAt": "2026-12-31T16:37:00+07:00"
+  },
+  {
+   "id": "ana-2",
+   "kind": "chi-dao",
+   "pillars": [
+    "tieu-chuan"
+   ],
+   "title": "Bộ Xây dựng duyệt kế hoạch xây dựng 15 quy chuẩn kỹ thuật năm 2027 (QĐ 2298/QĐ-BXD)",
+   "summary": "Quyết định 2298/QĐ-BXD ngày 24/12/2026 phê duyệt kế hoạch xây dựng 15 QCVN năm 2027 thuộc 5 lĩnh vực. Với người làm hồ sơ nhà ở, đáng chú ý là việc xây dựng quy chuẩn về an toàn cháy cho nhà và công trình và quy chuẩn hạ tầng kỹ thuật thoát nước. Bài không nêu mốc thời gian cho từng quy chuẩn.",
+   "keyPoints": [
+    "Xây dựng dân dụng: QCVN an toàn cháy cho nhà và công trình; QCVN công trình thoát nước",
+    "8 quy chuẩn đường bộ, 2 hàng hải/thủy nội địa, 2 đường sắt, 1 thiết bị xếp dỡ",
+    "Thực hiện theo NĐ 22/2026/NĐ-CP, TT 15/2026/TT-BKHCN, QĐ 833/QĐ-BXD",
+    "Theo dõi dự thảo QCVN an toàn cháy để chuẩn bị thay đổi thiết kế PCCC"
+   ],
+   "sourceName": "Báo Xây dựng",
+   "sourceUrl": "https://baoxaydung.vn/bo-xay-dung-se-xay-dung-15-quy-chuan-ky-thuat-trong-nam-2027-192261230160826633.htm",
+   "publishedAt": "2026-12-30T17:53:00+07:00"
+  }
+ ],
  "news": [
   {
    "id": "r217",
@@ -318,5 +399,7 @@
   "afterDedupe": 515,
   "legalDeepAnalyzed": 0,
   "durationSec": 20
- }
+ },
+ "editorNote": "Tâm điểm hôm nay: từ 01/01/2027, phí thẩm định và lệ phí cấp GCN mới của TP.HCM (NQ 171, 173/2026/NQ-HĐND) và Quyết định 123/2026/QĐ-UBND về kiểm đếm trước thu hồi đất chính thức áp dụng. Hệ số K 2027 vẫn chưa có quyết định: Sở NN&MT mới đề xuất giữ nguyên (K1 = K3 = 1,00), nên hồ sơ tính tiền sử dụng đất cần theo dõi Công báo trước khi chốt số.",
+ "enrichedAt": "2027-01-01T01:39:14+00:00"
 }
