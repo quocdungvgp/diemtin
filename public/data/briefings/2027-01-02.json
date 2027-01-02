@@ -2,109 +2,112 @@
  "date": "2027-01-02",
  "generatedAt": "2027-01-02T01:32:42.950Z",
  "publishAt": "2027-01-02T02:00:00.000Z",
- "aiProvider": "none",
+ "aiProvider": "claude-task",
  "kpis": {
-  "totalNewDocs": 2,
+  "totalNewDocs": 1,
   "xpxdHoanCong": 0,
   "gcn": 0,
-  "tieuChuan": 2,
+  "tieuChuan": 1,
   "gpmb": 0,
-  "nhaO": 0,
+  "nhaO": 1,
   "totalNews": 30
  },
  "legalDocuments": [
   {
-   "id": "doc-1",
-   "docNumber": "82/2026/TT-BKHCN",
-   "title": "Thông tư 82/2026/TT-BKHCN của Bộ Khoa học và Công nghệ sửa đổi, bổ sung Thông tư số 19/2026/TT-BKHCN ngày 30/4/2026 của Bộ trưởng Bộ Khoa học và Công nghệ ban hành “Sửa đổi 01:2026 QCVN 01:2022/BKHCN Quy chuẩn kỹ thuật quốc gia về xăng, nhiên liệu điêzen và nhiên liệu sinh học”",
+   "id": "doc-3",
+   "docNumber": "46/2026/TT-BXD",
+   "title": "Thông tư 46/2026/TT-BXD ban hành QCVN 01:2026/BXD – Quy chuẩn kỹ thuật quốc gia về quy hoạch đô thị và nông thôn",
    "docType": "Thông tư",
-   "issuer": "—",
-   "issueDate": "2026-04-30",
-   "effectiveDate": null,
-   "status": "dang-hieu-luc",
-   "isHot": false,
+   "issuer": "Bộ Xây dựng",
+   "issueDate": "2026-06-30",
+   "effectiveDate": "2027-01-01",
+   "status": "moi-ban-hanh",
+   "isHot": true,
    "pillars": [
-    "tieu-chuan"
+    "tieu-chuan",
+    "nha-o"
    ],
-   "summary": "Thông tư 82/2026/TT-BKHCN của Bộ Khoa học và Công nghệ sửa đổi, bổ sung Thông tư số 19/2026/TT-BKHCN ngày 30/4/2026 của Bộ trưởng Bộ Khoa học và Công nghệ ban hành “Sửa đổi 01:2026 QCVN 01:2022/BKHCN Quy chuẩn kỹ thuật quốc gia về xăng, nhiên liệu điêzen và nhiên liệu sinh học” Tổng quan VB liên quan Hiệu lực Lược đồ Tiếng Anh Tải về",
+   "summary": "Thông tư 46/2026/TT-BXD (Thứ trưởng Nguyễn Tường Văn ký ngày 30/6/2026) ban hành QCVN 01:2026/BXD về quy hoạch đô thị và nông thôn, có hiệu lực từ 01/01/2027, thay thế Thông tư 01/2021/TT-BXD (QCVN 01:2021/BXD). Quy chuẩn áp dụng cho lập, thẩm định, phê duyệt, rà soát, điều chỉnh và quản lý quy hoạch; theo báo chí, công trình cao từ 46 m trở lên bị khống chế hệ số sử dụng đất tối đa 13 lần, trường hợp đặc thù tối đa 18 lần khi đáp ứng đồng thời các điều kiện (khu đất ≥ 3,5 ha, mật độ xây dựng thuần ≤ 35%, thuộc khu vực khuyến khích cao tầng, đủ chỗ đỗ xe và không gian xanh). Quy hoạch đã duyệt trước 01/01/2027 tiếp tục thực hiện; điều chỉnh quy hoạch sau ngày này phải tuân thủ QCVN mới. Chỉ tiêu mật độ/khoảng lùi cho lô nhà ở riêng lẻ, nhà liên kế cần đối chiếu toàn văn QCVN.",
    "impactBullets": [
-    "Thông tư 82/2026/TT-BKHCN của Bộ Khoa học và Công nghệ sửa đổi, bổ sung Thông tư số 19/2026/TT-BKHCN ngày 30/4/2026 của Bộ trưởng Bộ Khoa họ"
+    "Từ 01/01/2027, QCVN 01:2026/BXD thay QCVN 01:2021/BXD khi lập, điều chỉnh quy hoạch",
+    "Đồ án đã duyệt vẫn áp dụng; điều chỉnh quy hoạch sau 01/01/2027 phải theo QCVN mới",
+    "Chỉ tiêu mật độ, khoảng lùi lô nhà liên kế cần đối chiếu toàn văn trước khi dẫn chiếu"
    ],
-   "relatedDocs": [],
-   "affectedSubjects": [],
-   "comparisons": [],
-   "actionItems": [],
+   "relatedDocs": [
+    {
+     "docNumber": "01/2021/TT-BXD",
+     "relation": "thay-the",
+     "note": "Thông tư ngày 19/5/2021 ban hành QCVN 01:2021/BXD"
+    },
+    {
+     "docNumber": "QCVN 01:2021/BXD",
+     "relation": "thay-the",
+     "note": "Quy chuẩn quy hoạch xây dựng 2021"
+    }
+   ],
+   "affectedSubjects": [
+    "Đơn vị tư vấn lập quy hoạch phân khu, quy hoạch chi tiết 1/2000, 1/500 tại TP.HCM",
+    "Sở Quy hoạch – Kiến trúc, UBND phường/xã khi thẩm định, điều chỉnh quy hoạch",
+    "Chủ đầu tư dự án nhà ở, công trình cao tầng",
+    "Đơn vị tư vấn thiết kế hồ sơ XPXD khi dẫn chiếu chỉ tiêu quy chuẩn"
+   ],
+   "comparisons": [
+    {
+     "topic": "Văn bản quy chuẩn quy hoạch áp dụng",
+     "oldRule": "QCVN 01:2021/BXD ban hành kèm Thông tư 01/2021/TT-BXD",
+     "newRule": "QCVN 01:2026/BXD ban hành kèm Thông tư 46/2026/TT-BXD, hiệu lực 01/01/2027",
+     "article": null
+    },
+    {
+     "topic": "Hệ số sử dụng đất công trình cao từ 46 m trở lên",
+     "oldRule": "Tối đa 13 lần; QCVN 2021 cho phép xem xét vượt 13 lần với một số công trình điểm nhấn (theo báo chí)",
+     "newRule": "Tối đa 13 lần; trường hợp đặc thù tối đa 18 lần nếu đồng thời: khu đất ≥ 3,5 ha, mật độ xây dựng thuần ≤ 35%, thuộc khu vực khuyến khích cao tầng, đủ chỗ đỗ xe và không gian xanh, không quá tải hạ tầng (theo báo chí – cần đối chiếu điều khoản)",
+     "article": null
+    },
+    {
+     "topic": "Mật độ xây dựng, khoảng lùi lô nhà ở riêng lẻ/nhà liên kế",
+     "oldRule": "Chưa xác định từ nội dung văn bản",
+     "newRule": "Chưa xác định từ nội dung văn bản – cần đối chiếu toàn văn QCVN 01:2026/BXD",
+     "article": null
+    }
+   ],
+   "actionItems": [
+    {
+     "action": "Tải toàn văn QCVN 01:2026/BXD, đối chiếu bảng mật độ xây dựng thuần và khoảng lùi lô nhà ở với QCVN 2021 trước khi dẫn chiếu trong thuyết minh",
+     "target": "Đơn vị tư vấn thiết kế / người làm hồ sơ XPXD"
+    },
+    {
+     "action": "Cập nhật căn cứ pháp lý trong thuyết minh, tờ trình điều chỉnh quy hoạch: thay QCVN 01:2021/BXD bằng QCVN 01:2026/BXD",
+     "target": "Đơn vị tư vấn quy hoạch"
+    },
+    {
+     "action": "Theo dõi việc TP.HCM rà soát Quy chế quản lý kiến trúc (QĐ 81/2026) cho phù hợp QCVN mới",
+     "target": "Người làm hồ sơ XPXD, hoàn công"
+    }
+   ],
    "keyQuotes": [],
-   "sourceName": "LuatVietnam — Văn bản mới",
-   "sourceUrl": "https://luatvietnam.vn/cong-nghiep/thong-tu-82-2026-tt-bkhcn-sua-doi-thong-tu-19-2026-tt-bkhcn-463031-d1.html",
-   "enriched": false
-  },
-  {
-   "id": "doc-2",
-   "docNumber": "19/2014/QĐ-TTg",
-   "title": "Văn bản hợp nhất 47/2026/VBHN-TT-BKHCN do Bộ Khoa học và Công nghệ ban hành hợp nhất Thông tư quy định chi tiết thi hành Quyết định 19/2014/QĐ-TTg ngày 05/03/2014 của Thủ tướng Chính phủ về việc áp dụng Hệ thống quản lý chất lượng theo tiêu chuẩn quốc gia TCVN ISO 9001:2008 vào hoạt động của các cơ quan, tổ chức thuộc hệ thống hành chính nhà nước",
-   "docType": "Văn bản",
-   "issuer": "—",
-   "issueDate": "2014-03-05",
-   "effectiveDate": null,
-   "status": "dang-hieu-luc",
-   "isHot": false,
-   "pillars": [
-    "tieu-chuan"
-   ],
-   "summary": "Văn bản hợp nhất 47/2026/VBHN-TT-BKHCN do Bộ Khoa học và Công nghệ ban hành hợp nhất Thông tư quy định chi tiết thi hành Quyết định 19/2014/QĐ-TTg ngày 05/03/2014 của Thủ tướng Chính phủ về việc áp dụng Hệ thống quản lý chất lượng theo tiêu chuẩn quốc gia TCVN ISO 9001:2008 vào hoạt động của các cơ quan, tổ chức thuộc hệ thống hành chính nhà nước Tổng quan Nội dung VB được hợp nhất Lược đồ Tải về",
-   "impactBullets": [
-    "Văn bản hợp nhất 47/2026/VBHN-TT-BKHCN do Bộ Khoa học và Công nghệ ban hành hợp nhất Thông tư quy định chi tiết thi hành Quyết định 19/2014/"
-   ],
-   "relatedDocs": [],
-   "affectedSubjects": [],
-   "comparisons": [],
-   "actionItems": [],
-   "keyQuotes": [],
-   "sourceName": "LuatVietnam — Văn bản mới",
-   "sourceUrl": "https://luatvietnam.vn/hanh-chinh/van-ban-hop-nhat-47-2026-vbhn-tt-bkhcn-2026-quy-dinh-thi-hanh-quyet-dinh-19-2014-qd-ttg-ve-tcvn-iso-90012008-463034-d5.html",
-   "enriched": false
+   "sourceName": "Cổng TTĐT Chính phủ – Hệ thống văn bản",
+   "sourceUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=218795",
+   "enriched": true
   }
  ],
  "analyses": [
   {
-   "id": "an-1",
-   "kind": "phan-tich",
+   "id": "an-4",
+   "kind": "tin-nong",
    "pillars": [
-    "tieu-chuan"
+    "gcn"
    ],
-   "title": "Văn bản hợp nhất 53/2026/VBHN-TT-BKHCN do Bộ Khoa học và Công nghệ ban hành hợp nhất Thông tư ban hành “Quy chuẩn kỹ thuật quốc gia về dầu nhờn động cơ đốt trong”",
-   "summary": "Văn bản hợp nhất 53/2026/VBHN-TT-BKHCN do Bộ Khoa học và Công nghệ ban hành hợp nhất Thông tư ban hành “Quy chuẩn kỹ thuật quốc gia về dầu nhờn động cơ đốt trong” Tổng quan Nội dung VB được hợp nhất Lược đồ Tải về",
-   "keyPoints": [],
-   "sourceName": "LuatVietnam — Văn bản mới",
-   "sourceUrl": "https://luatvietnam.vn/cong-nghiep/van-ban-hop-nhat-53-2026-vbhn-tt-bkhcn-ve-quy-chuan-ky-thuat-quoc-gia-dau-nhon-dong-co-463032-d5.html",
-   "publishedAt": null
-  },
-  {
-   "id": "an-2",
-   "kind": "phan-tich",
-   "pillars": [
-    "tieu-chuan"
+   "title": "Thêm 3 dự án tại TP.HCM được Tổ công tác 1645 tháo gỡ, xem xét cấp sổ",
+   "summary": "Tổ Công tác 1645 của TP.HCM tiếp tục tháo gỡ vướng mắc để xem xét cấp giấy chứng nhận cho 3 dự án: Moonlight Residences, Khu nhà ở cán bộ công nhân viên thuộc Cục 12 – Tổng cục II – Bộ Quốc phòng và Khu nhà ở 252 Lý Chính Thắng (phường Nhiêu Lộc). Đây là đợt tiếp nối chuỗi gỡ vướng cấp sổ cuối năm 2026. Tóm tắt dựa trên mô tả bài báo; số hiệu văn bản chỉ đạo và vướng mắc cụ thể từng dự án cần đối chiếu bài gốc.",
+   "keyPoints": [
+    "3 dự án: Moonlight Residences; nhà ở CBCNV Cục 12 – Tổng cục II; 252 Lý Chính Thắng (P. Nhiêu Lộc)",
+    "Người mua nhà tại 3 dự án theo dõi thông báo nộp hồ sơ cấp GCN",
+    "Số hiệu văn bản và vướng mắc cụ thể: cần đối chiếu"
    ],
-   "title": "Văn bản hợp nhất 52/2026/VBHN-TT-BKHCN do Bộ Khoa học và Công nghệ ban hành hợp nhất Thông tư quy định định mức kinh tế - kỹ thuật dịch vụ sự nghiệp công sử dụng ngân sách nhà nước về tư vấn xây dựng, áp dụng Hệ thống quản lý chất lượng theo Tiêu chuẩn quốc gia TCVN ISO 9001:2015 vào hoạt động của các cơ quan, tổ chức thuộc hệ thống hành chính nhà nước",
-   "summary": "Văn bản hợp nhất 52/2026/VBHN-TT-BKHCN do Bộ Khoa học và Công nghệ ban hành hợp nhất Thông tư quy định định mức kinh tế - kỹ thuật dịch vụ sự nghiệp công sử dụng ngân sách nhà nước về tư vấn xây dựng, áp dụng Hệ thống quản lý chất lượng theo Tiêu chuẩn quốc gia TCVN ISO 9001:2015 vào hoạt động của các cơ quan, tổ chức thuộc hệ thống hành chính nhà nước Tổng quan Nội dung VB được hợp nhất Lược đồ Tải về",
-   "keyPoints": [],
-   "sourceName": "LuatVietnam — Văn bản mới",
-   "sourceUrl": "https://luatvietnam.vn/tai-chinh/van-ban-hop-nhat-52-2026-vbhn-tt-bkhcn-2026-dinh-muc-kinh-te-ky-thuat-dich-vu-cong-tu-van-iso-90012015-463033-d5.html",
-   "publishedAt": null
-  },
-  {
-   "id": "an-3",
-   "kind": "phan-tich",
-   "pillars": [
-    "tieu-chuan"
-   ],
-   "title": "Văn bản hợp nhất 48/2026/VBHN-TT-BKHCN do Bộ Khoa học và Công nghệ ban hành hợp nhất Thông tư quy định định mức kinh tế - kỹ thuật cho nhóm dịch vụ sự nghiệp công sử dụng ngân sách nhà nước đối với hoạt động tiêu chuẩn, quy chuẩn kỹ thuật và hoạt động giải thưởng chất lượng quốc gia",
-   "summary": "Văn bản hợp nhất 48/2026/VBHN-TT-BKHCN do Bộ Khoa học và Công nghệ ban hành hợp nhất Thông tư quy định định mức kinh tế - kỹ thuật cho nhóm dịch vụ sự nghiệp công sử dụng ngân sách nhà nước đối với hoạt động tiêu chuẩn, quy chuẩn kỹ thuật và hoạt động giải thưởng chất lượng quốc gia Tổng quan Nội dung VB được hợp nhất Lược đồ Tải về",
-   "keyPoints": [],
-   "sourceName": "LuatVietnam — Văn bản mới",
-   "sourceUrl": "https://luatvietnam.vn/khoa-hoc/van-ban-hop-nhat-48-2026-vbhn-tt-bkhcn-2026-dinh-muc-kinh-te-ky-thuat-dich-vu-cong-463036-d5.html",
-   "publishedAt": null
+   "sourceName": "CafeF",
+   "sourceUrl": "https://cafef.vn/them-3-du-an-duoc-thao-go-vuong-mac-xem-xet-cap-so-188270101132650429.chn",
+   "publishedAt": "2027-01-01T08:12:00.000Z"
   }
  ],
  "news": [
@@ -384,5 +387,7 @@
   "afterDedupe": 348,
   "legalDeepAnalyzed": 0,
   "durationSec": 6
- }
+ },
+ "editorNote": "Tâm điểm hôm nay: QCVN 01:2026/BXD (Thông tư 46/2026/TT-BXD) về quy hoạch đô thị và nông thôn đã có hiệu lực từ 01/01/2027, thay QCVN 01:2021/BXD — hồ sơ điều chỉnh quy hoạch và thuyết minh XPXD cần đổi căn cứ, đối chiếu lại chỉ tiêu mật độ, khoảng lùi. Hệ số K 2027 của TP.HCM vẫn chưa thấy quyết định chính thức, nên tạm chưa chốt số tiền sử dụng đất.",
+ "enrichedAt": "2027-01-02T01:45:36.678767+00:00"
 }
